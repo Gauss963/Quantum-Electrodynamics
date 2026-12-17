@@ -1,0 +1,33 @@
+492 Exact Propagators and Vertex Parts §110 
+Calculation of the same amplitude directly from the diagram (110.8) gives 
+iMfl = iM'fn ■ mP) ■ iM'*. 
+A comparison of the two formulae confirms the limiting expression written above 
+for ^(p) (the first term in (110.9)), and shows that 
+Z' = VZ,. (110.15) 
+We shall now show that, when the limiting form of the electron propagator is 
+known, there is no need to establish any further conditions for the vertex operator. 
+Let us consider the diagram 
+ik 
+p2 
+(110.16) 
+which represents the scattering of an electron in an external field A(e)(k), in the first 
+order with respect to the field, and taking account of all radiative corrections. In 
+the limit k ^>0, p2-^P\ = p, the self-energy corrections to the external-field line are 
+zero (since they vanish for any k2 = 0). Then the diagram corresponds to the 
+amplitude 
+Mfi = -e%(p)T(p,p; 0)%(p) • A(g) (k -»0), (110.17) 
+i.e. the product of the potential A(e) and the electron transition current But 
+when k-H>0 the potential A(e)(x) reduces to a constant independent of coordinates 
+and time. No physical field corresponds to this potential (a particular case of gauge 
+invariance), which therefore can cause no change in the electron current. Thus, in 
+the limit considered, the transition current must be simply the free current 
+uyu: 
+%(p)T^(p, p; 0 )°U(p) = Zim(p)Rm(p) 
+— &(p)ytlu(p). (110.18) 
+This is essentially also a definition of the physical charge on the electron. It is 
+easily seen to be necessarily satisfied, whatever the value of Z\: substituting ^_1(p) 
+from (110.10) in Ward’s identity (108.8), we find 
+p; 0) = y* - y^gCpKyP -m)- (yp - m)g(p)y'1, 
+and (110.18) is satisfied, since (yp - m)u = 0, u(yp - m) = 0. 
+We see that, when the amplitude of the physical process is calculated, the 
+“renormalization constant” Z\ disappears. Moreover, by using the indeterminacy 

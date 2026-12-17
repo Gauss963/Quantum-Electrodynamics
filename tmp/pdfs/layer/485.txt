@@ -1,0 +1,28 @@
+§105 
+8x) as 
+The Exact Electron Propagator 
+471 
+2flv->3)i/LV +SSftfj,,,, 83)^ = dpdld^ix - x'), (105.11) 
+where 
+d(l\x - x') = i(0\T8x(x)8X(x')\0). (105.12) 
+Hence it is clear that d(l) determines the change caused by the gauge transformation 
+in the longitudinal part 2>(,) of the photon propagator. The assumption that d(,) 
+depends only onx-x' implies, of course, a certain limitation on the properties of 
+the operator 8X; in the general case of a completely arbitrary gauge transformation, 
+the propagator may cease to be homogeneous in space and time. 
+In the transformation (105.10), we expand the exponential factors in powers of 
+8X as far as the quadratic terms: 
+(0|Teie8*(x)e-ie8*(x)|0) 
+- -\e\<d\8X\x) + 8X\x’) - 2T8X(x)8X(x')\0). 
+Using the definition (105.12), we thus find the following transformation rule for the 
+electron propagator: 
+(§^(§ + 8%S(S = ie2cS(x - x')[d<0(0) - dm(x - x')]. (105.13) 
+In the momentum representation,t we have 
+8«(p) = ie2 f d(,)(q)[«(p) - «(p - q)] (105.14) 
+d(l)(q) is related to the change in the function 2>(,) by 
+8®(l)(q) = q2d(l)(q). (105.15) 
+t If the function f(x) = fi(x)f2(x), its Fourier components are 
+f(p) = ff(x)ei"xd4x 
+= 111 d*x ^Q*)*1* e‘X(P~q'~q2>M<l <)««*) 
+= jj d Qn)*q2 s'4l(p ~qi~ 
+In deriving (105.14) from (105.13), we also use the result 

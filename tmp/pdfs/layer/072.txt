@@ -1,0 +1,37 @@
+58 Bosons §16 
+with helicity A into one with helicity -A; all that is necessary is to determine the 
+phase factors in these transformations. 
+Under inversion, v-> - v. The vector v is defined by the two angles </> and 6, and 
+the transformation v -> - v is brought about by the changes </>-></> + 7r, 6 -*tt - 6. 
+This determines the £-axis but leaves indefinite the position of the £ and tj axes, 
+which depends also on the third Eulerian angle y; the transformation of 6 and cp 
+alone does not distinguish, in this sense, between reflection of the coordinates and 
+rotation of the £-axis. Expressed in terms of all three Eulerian angles, inversion is 
+the transformation 
+a = </>-></> + 7T, j3 = 0 -> 7T — 0, y -> 7T — y. (16.8) 
+Hence, if D(AJ^(v) is defined as in (16.5) (i.e. with y = 0), and the transformation 
+v -> - v is regarded as being the result of inversion, then 
+D&(-V) = DVM + 77, 77 - 0, 77). (16.9) 
+From formulae QM (58.9), (58.16) and (58.18) we hence find 
+Df»(-v) = d&(77 - 0) eim(^ 
+= (-i rKeim*d%m(e) 
+= (-i y-AD(4m(4>, e,o), 
+or 
+DHU-v) = (- m(v), (16.10) 
+where j - A is an integer. 
+A similar formula for the spinor w(A) can be obtained by noticing that its 
+components wJ,A) are the same, apart from a factor, as the functions 
+w<,A)(v) ~D£(v)*. (16.11) 
+For, by applying the transformation formulae QM (58.7) to the spin eigenfunctions 
+and taking the ^-component of the spin to have a definite value A (i.e. replacing i//Jm 
+by 8m'\ on the right-hand side of QM (58.7), we find that D^(y) are the spin wave 
+functions corresponding to definite values of the z and f components (a and A) of 
+the spin. The set of these functions with a = - s,... , + s forms, according to the 
+correspondence formulae (QM (57.6)), a covariant spinor of rank 2s. The com¬ 
+ponents of the contravariant spinor, which according to the formulae QM (57.2) 
+correspond to the components w(CTA), are transformed as the complex conjugates of 
+the components of the covariant spinor of the same rank. 
+From (16.10) and (16.11), we have 
+w(k\-v) = (-1 rV~A)(v), (16.12) 
+where s - A is an integer. The inversion operation applied to w(A), however, not 
+only changes v into — v but also multiplies w(A) by a common phase factor (the 

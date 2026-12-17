@@ -1,0 +1,38 @@
+192 
+Radiation 
+§52 
+Thus the matrix element of the “forbidden” transition contains a term 
+— (E • d2i)d32 
+Ei~E2 
+which is not zero if transitions from the “intermediate” state 2 to the initial state 1 
+and final state 3 are allowed. 
+§ 52. Radiation from atoms: the hydrogen atom 
+The hydrogen atom is the only one for which the transition matrix elements can 
+be completely calculated in an analytical form (W. Gordon, 1929). 
+The parity of a state of the hydrogen atom is (-1)*, i.e. is uniquely determined 
+by the orbital angular momentum of the electron (the number /, which defines the 
+parity of the state, retains its significance for the exact relativistic wave functions, 
+i.e. when the spin-orbit interaction is taken into account). The parity selection rule 
+therefore strictly forbids electric dipole transitions without change of /; only 
+transitions with l l ± 1 are possible. There is, however, no restriction on the 
+change in the principal quantum number n. 
+The dipole moment of the hydrogen atom is equivalent to the position vector of 
+the electron: d = er. Since the electron wave function in the hydrogen atom is the 
+product of an angular part and the radial function Rnh the reduced matrix elements 
+of the position vector can also be written as the product 
+oo 
+(n', l - l||r||nZ) = (l - 1|M|Z> f Rn j-trR„,r2 dr, 
+0 
+where (l - l\\v\\l) are the reduced matrix elements of the unit vector v in the 
+direction of r. These are 
+<1 - l|H|i> = <i|H|I-D* = i V/; 
+see QM, (29.14). Thus 
+00 
+in', l ~ l||r||nf) = -<nf||r||n', l - 1>= iVl J Rn J-jR„,r3 dr. (52.1) 
+0 
+The non-relativistic radial functions of the discrete spectrum of the hydrogen 
+atom are given in QM, (36.13):f 
+Rnl = n,+2(2l + 1)! V(n-l-l)! (2r)‘ n+ 1 + 1,21 + 2,2r/n). (52.2) 
+t In the present section, atomic units are used. In ordinary units, the expressions given below for the 
+matrix elements of the coordinate are multiplied by h2/me2 (or by h2/mZe2 for a hydrogen-like ion with 
+atomic number Z). 

@@ -1,0 +1,40 @@
+604 
+Asymptotic Formulae of Quantum Electrodynamics 
+§134 
+the question from a more general standpoint, which enables such asymptotic forms 
+to be derived directly. 
+As in §66, we use the invariants 
+S = (P1 + P2)2, t = (P1-P3)2, M = (P1-P4)2, (134.1) 
+with Pi + P2 = P3 + P4; the notation corresponds to reactions in the s channel, which 
+will be considered here. In the ultra-relativistic case, when the energies are much 
+greater than the particle masses, the energies of the two particles in the centre-of- 
+mass system are approximately equal. We denote by e the sum of the energies of 
+the colliding particles, and then have, in the centre-of-mass system, pi = (2e, Pi), 
+P2 = (\e9 -pi), p3 = (ie, p3), p4 = (le, ~p3), Pi = p3 = 4e2, with 
+s = s2, t = —2»s(l - cos 6), u = 2(1 + cos 6), (134.2) 
+0 being the angle between pi and p3. 
+Let us first consider the asymptotic form of the reaction cross-section for a 
+fixed value of the scattering angle 0. Then all three variables s, t and u are 
+proportional, and tend to infinity together. In the ultra-relativistic case, the particle 
+masses cannot appear in the result, and the only quantity having the dimensions of 
+length is 1/e (=ftc/e). Hence it follows from dimensional arguments that the 
+differential cross-section for two-particle reactions decreases with increasing 
+energy in the asymptotic form 
+dcr/do oc 1/s as s, |t|,\u\-»<». (134.3) 
+If the cross-section is related not to the solid-angle element do but to the 
+differential dt, we have, since do dt/s, 
+dcr/dt 1 Is2. (134.4) 
+The cross-section is expressed in terms of the scattering amplitude (in the ultra- 
+relativistic case) as dcr/do \Mfi\2ls; see (64.22), (64.23). The law (134.3) therefore 
+means that in the asymptotic limit the scattering amplitude is independent of s: 
+Mfi = constant. (134.5) 
+It is clear from the manner of the derivation that these results apply not only to 
+the first non-vanishing approximation of perturbation theory, but also to higher 
+approximations (those taking account of radiative corrections), if logarithmic 
+factors (of the form log s/m2) are ignored; the dependence on dimensionless 
+logarithms cannot, of course, be determined from dimensional arguments.! 
+A different situation arises if s increases with t fixed, i.e. with a fixed square of 
+the momentum transfer. This is scattering through small angles, which decrease as 
+t The summation of series containing logarithmic corrections may lead to an exponential depen¬ 
+dence on the logarithms, which changes the exponent in the power law. This change is, however, small if 
+a is small. 

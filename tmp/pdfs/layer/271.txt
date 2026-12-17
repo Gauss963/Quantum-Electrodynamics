@@ -1,0 +1,44 @@
+§66 
+Kinematic Invariants 
+257 
+Here the numbers refer to the particles, and the bar over a number denotes the 
+corresponding antiparticle. The change from one reaction to another, i.e. the 
+transfer of a particle to the opposite side of the formula, corresponds to a change in 
+sign of the corresponding time component q°a and in the sign of the charge (i.e. a 
+replacement of the particle by its antiparticle). The reactions inverse to (66.2) are 
+also possible, of course. 
+The three processes (66.2) are referred to as three cross-channels of a single 
+general reaction. 
+The following are some examples. If particles 1 and 3 are electrons, and 2 and 4 
+are photons, then channel I represents the scattering of a photon by an electron; 
+channel III is the same as channel I, since the photon is strictly neutral. Channel II 
+is the conversion of an electron-positron pair into two photons. If all four particles 
+are electrons, then channel I is the scattering of an electron by an electron, and 
+channels II and III the scattering of a positron by an electron. If particles 1 and 3 
+are electrons, and 2 and 4 are muons, then channel I is the scattering of e by p,, 
+channel III the scattering of e by /I, and channel II the conversion of a pair ee into 
+a pair fiji. 
+In the discussion of scattering processes, the invariant quantities which can be 
+constructed from the 4-momenta are particularly important. The invariant scatter¬ 
+ing amplitudes are functions of these quantities (§70). 
+Two independent invariants can be constructed from four 4-momenta, since, 
+according to (66.1), only three of the 4-vectors qa are independent. Let these be qu 
+q2, <?3- From them, six invariants can be constructed: the three squares qj, q2, q\ and 
+the three products qiq2, qi<?3, ^2^3- But the first three are the given squares of the 
+masses, and the second three satisfy one relation which follows from the equation! 
+(qt + q2+ q})2= ql = ml 
+In order to increase the symmetry it is, however, convenient to consider not 
+two but three invariants, which may be taken as 
+S = (qi + q2)2 = (<}3 + qdl ' 
+t = (q, + q})2 = (q2 + q4)2, ■ (66.3) 
+u = (<Ji + qd2 = (q2 + ql)2 ■ 
+These are easily seen to be related by 
+s + t + u = h, (66.4) 
+where 
+h = m i + m\ + mi + mi (66.5) 
+f In the general case of a reaction involving n (>4) particles, the number of functionally in¬ 
+dependent invariant quantities is 3n — 10. There are altogether An quantities, the components of the n 
+4-momenta qa, between which there are n functional relations ql= ml and four given by the con¬ 
+servation law Xqa = 0. Arbitrary values can be assigned to six quantities, in accordance with the number 
+of parameters which define the general Lorentz transformation (a general four-dimensional rotation). 
+The number of independent invariants is therefore 4n-n-4-6 = 3n-10. 

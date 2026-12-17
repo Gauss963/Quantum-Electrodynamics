@@ -1,0 +1,46 @@
+§63 Resonance Fluorescence 
+restricted to the resonance terms: 
+245 
+dor = 2 (d2„ • e'*)(d„i • e) 
+M„__ 
+(C0ni — CO)2 + 4r2 
+co4 do'. 
+(63.1) 
+The summation is over all states (having different angular-momentum components 
+Mn) corresponding to the resonance level En \ the states 1 and 2 belong to the same 
+level (the ground level), but may differ in the values M{ and M2. 
+The cross-section (63.1) has its maximum value when co = coni, and this value is, 
+in order of magnitude, crmax ~ co4d4IT2n. Since the probability of the spontaneous 
+transition n -> 1, and hence the width Tn, ~co3d3, this value is 
+crmax~ 1/w2~A2, (63.2) 
+of the order of the square of the wavelength and independent of the fine structure 
+constant, as compared with typical values ~r2 outside the resonance region. 
+It must be emphasized that, since the atom is at a strictly discrete level (the 
+ground level) before and after the scattering, the frequencies of the primary and 
+secondary photons are exactly the same. If the incident radiation is mono¬ 
+chromatic, the scattered line will therefore be monochromatic also. If the incident 
+radiation has a spectral intensity distribution I(a>) which varies only slightly over 
+the width Tn, the intensity of scattered radiation will be proportional to 
+I(cuni) dco 
+((O — (L>n\)2 + \T2n 
+(63.3) 
+Thus the shape of the scattered line will be the same as the natural shape for 
+spontaneous emission from the level En. 
+The cross-section (63.1) corresponds to the scattering tensor 
+(Cik) 21 
+2 (dihn(dk)nl 
+M„_^_ 
+to„i - (l) -2iIY 
+In particular, the polarizability tensor is 
+a,k = (c ik) 
+2 (di)Udk)nl 
+Mn_r__. 
+(Onl ~ C0 -2lTn* 
+(63.4) 
+(63.5) 
+It can be seen immediately that the addition of an imaginary part to the energy 
+levels of the intermediate excited states makes the polarizability tensor no longer 
+Hermitian, even at frequencies below the ionization threshold. It contains an 
+imaginary part which is directly related to the absorption of radiation. 
+After absorbing a photon, the atom will sooner or later return to the ground 
+state, emitting one or more photons. The absorption cross-section, viewed in this way, 

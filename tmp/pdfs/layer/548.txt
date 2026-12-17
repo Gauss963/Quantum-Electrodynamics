@@ -1,0 +1,33 @@
+534 
+Radiative Corrections 
+§121 
+An asymptotic expression for the cross-section in the ultra-relativistic case can 
+be obtained, assuming not only that e> m but also that |q| > m, i.e. that the 
+scattering angle is not very small. Then the important range of values of x in the 
+integral in (120.13) is that for which a < 1; the appropriate approximations give 
+i 
+o 
+1 f log (q2/e2) + log x + log (1 - x) 
+2ttJ x(l-x) aX 
+The integral is to be cut off at a — 1, i.e. at x~m2/q2 at the lower limit and 
+1 - x ~ m2/q2 at the upper limit. Then 
+= 2i[l08,i"41°8ml08i]' 
+This formula is valid as far as the squares of the logarithms (with double- 
+logarithmic accuracy). To the same accuracy, it is sufficient to put in the first term 
+in (120.11) 
+F(0~( 4/7r)log£ (£>1). 
+The final result is 
+da 
+2a [\ 
+= — log 
+77 >8^ log — log -^1 + 7 log2 -^2 
+m m 4 m 
+dat u 
+q2 > m2. 
+(120.14) 
+§ 121. Electron scattering in an external field in the 
+second Born approximation 
+In the first two approximations with respect to the external field, the scattering 
+of an electron is represented by the diagrams 
+The first of these corresponds to the amplitude M(1) ~ Ze2 considered in §80. The 
+amplitude of the second approximation is M(2)~ (Ze2)2. 

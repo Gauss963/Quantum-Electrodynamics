@@ -1,0 +1,44 @@
+268 
+The Scattering Matrix 
+§69 
+see the first footnote to §48. For example, in a reaction between unpolarized particles 
+a, b to form unpolarized particles c, d, we have 
+dcr _do_ 
+(2 sa + l)(2sb + 1) 22 
+(A) U' 
+(2 J + 1)(2 J' + 1) x 
+x<AcAd|/J|AaAbKAcAd|//]AaAb)*Dk/.,A(n')D<v/.'l*(n'); 
+(68.15) 
+the z-axisis along n, and the first summation is over Aa, Ab, A„ A<j. Using QM, (58.19) for 
+the function D$l* and then the expansion QM, (110.2), we have finally 
+d<T (2sa + l)(2sb + 1) (A?/'(_ 
+1)A A'(2J + 1)(2J' + 1) x 
+X (AcAd|/;|AaAb)(AcAd|/J |AaAb>* X 
+X?‘2L+1>(J _JA £)(' _JA, J)Pl(coS.), 
+(68.16) 
+where 6 is the angle between n' and the z-axis; the summation with respect to L is over 
+all integers which can occur when J and J' are added vectorially. The expansion of the 
+scattering amplitude in partial amplitudes gives a full expression of all properties of 
+the angular distribution of scattering that are due to the symmetry with respect to 
+spatial rotations. But it does not explicitly reveal the properties that are due to the 
+symmetry with respect to spatial inversion. The P invariance (if possessed by the 
+interaction) leads to certain relations between the various helicity amplitudes (see 
+§69). 
+§ 69. Symmetry of helicity scattering amplitudes 
+The conditions imposed by the symmetry with respect to the transformations P, T, 
+C (if, of course, the particle interaction process in question in fact possesses such 
+symmetry) lead to certain relations between the helicity scattering amplitudes, and 
+therefore reduce the number of independent amplitudes.! 
+To establish these relations, we shall first determine the symmetry properties of 
+the helicity states of a system of two particles. 
+Let us consider the particles in their centre-of-mass system. One particle has 
+momentum pi = p and helicity Ai with respect to the direction of p; the other has 
+momentum p2 = -p and helicity A2 with respect to the direction of -p. If the helicity is 
+defined with respect to the same direction, that of p, its values are Ai and -A2, and the 
+particles will thus be described by plane waves with amplitudes and m£“A2). The 
+two-particle system is described by a (multi-component) function u(pxX2) formed from 
+the products of the amplitudes MpAl) and u(pX2\ 
+Let us next regard the system as a single particle with helicity A = Ai - A2 in the 
+direction n = p/|p|; we can then write the wave function (in the momentum 
+t This number does not, of course, depend on the specific representation of the matrix SJ, and is the same 
+for any choice of the spin variables. 

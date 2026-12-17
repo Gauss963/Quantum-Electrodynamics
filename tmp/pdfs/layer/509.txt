@@ -1,0 +1,41 @@
+§111 
+imaginary part: 
+Analytical Properties of Photon Propagators 
+495 
+00 
+im n(t'+ iO) , , 
+t’-t d 
+im Il(f') , , 
+t'-t-i 0 
+(111.8) 
+Substitution of (111.4) then gives (lll.l).t 
+The analytical properties of the functions £^(t) and 5c(t) are the same as those 
+of II(t), in terms of which they are expressed by the simple formulae (104.2) and 
+(103.21). For 2>(t) we have 
+W) = 4f 
+(111.9) 
+On the positive real t-axis, we must take t as t + iO, as shown above. The imaginary 
+part of Q)(t) can then be calculated from (111.3) and (111.4), bearing in mind that 
+n(f)/t-^0 when t-^0, by (110.6). We thus find 
+im ®(t) = -4tt2S(0 + (4tr/t2) im 11(0 
+= -47r28(t)-(4Tr2lt2)p(t). (111.10) 
+Now, applying to Q)(t) a dispersion relation of the form (111.8), we obtain the 
+integral representation 
+m) = 4tt 
+t + i0 + 477 pin dv 
+t'2 + 
+(111.11) 
+called the Kdllen-Lehmann expansion (G. Kallen, 1952; H. Lehmann, 1954). 
+There is a close relationship between the position of the cut for the function 
+2)(t) (and therefore its imaginary part on the cut) and the unitarity condition for the 
+amplitude of the process a + b -> c + d represented by the diagram (110.4); this 
+reaction is, of course, a purely imagined one, but it does not violate the con¬ 
+servation laws, and the unitarity condition is formally valid for it. 
+In the initial state i of this process there are two “classical” particles a and b, 
+and in the final state there are two other such particles c and d. The unitary 
+condition is (71.2)t 
+Tfi — T* = .(2tt)4 2 TfnT*8i4)(Pf - P,); (111.12) 
+n 
+t Dispersion relations were first used in quantum field theory by M. Gell-Mann, M. L. Goldberger 
+and W. E. Thirring (1954). 
+t The amplitudes Tfi differ from the M/,- only by the factors shown in (64.10). 

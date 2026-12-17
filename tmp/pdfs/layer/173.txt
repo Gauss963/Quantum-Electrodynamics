@@ -1,0 +1,34 @@
+CHAPTER V 
+RADIATION 
+§43. The electromagnetic interaction operator 
+The interaction of electrons with an electromagnetic field can, as a rule, be treated 
+by means of perturbation theory. This is because the electromagnetic interaction is 
+comparatively weak, as is shown by the smallness of the corresponding dimension¬ 
+less “coupling constant”, viz. the fine-structure constant a = e2/hc = 1/137. The 
+smallness of this number is of fundamental importance in quantum elec¬ 
+trodynamics. 
+In classical electrodynamics (see Fields, §28), the electromagnetic interaction is 
+described by the term 
+-ej^A, (43.1) 
+in the Lagrangian density of the “field + charge” system (A being the 4-potential of 
+the field and j the particle current density 4-vector). The current density satisfies 
+the equation of continuity, 
+= 0, (43.2) 
+which expresses the law of conservation of charge. According to Fields, §29, the 
+gauge invariance of the theory is closely related to this law: when A^ is replaced by 
+A^ + d„x (4.1), a term -ej^d^x is added to the Lagrangian density (43.1), and this, by 
+(43.2), may be written as the 4-divergence -ed^ixj^); it therefore disappears on 
+integration over d4x in the action S = f L d4x. 
+In quantum electrodynamics, the 4-vectors j and A are replaced by the 
+corresponding second-quantized operators. The current operator is expressed in 
+terms of the ^-operators by j = if/yij/. The generalized “coordinates” q in the 
+Lagrangian 
+are represented by the values of if/, ip and A at each point in space. Since the 
+Lagrangian density is found to depend only on the “coordinates” q themselves 
+(and not on their derivatives with respect to x), the change to the Hamiltonian 
+density by formula (10.11) amounts simply to a change in the sign of the Lagran¬ 
+gian density.! Thus the electromagnetic interaction operator (the space integral of 
+t Independently of these arguments, it may be noted that, when only the first-order small correction 
+is considered, any small correction in the Lagrangian appears in the Hamiltonian with just a change of 
+sign (see Mechanics, §40). 
+159 

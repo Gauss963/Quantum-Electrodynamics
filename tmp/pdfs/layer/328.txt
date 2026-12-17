@@ -1,0 +1,38 @@
+314 
+Invariant Perturbation Theory 
+§79 
+For example, the conservation laws mentioned do not preclude the formation of 
+a virtual electron by e + y e. This corresponds to a pole of the Compton effect 
+amplitude (and therefore a pole of the other channel of this reaction, namely 
+two-photon annihilation of an electron-positron pair). The formation of a virtual 
+photon by e~ + e+-*y corresponds to a pole of the amplitude for the scattering of 
+an electron by a positron, and therefore that of an electron by an electron. Two 
+photons can give neither a virtual electron nor a virtual photon: the conversion 
+y + y-*e is forbidden by the conservation of charge or angular momentum, and 
+y + y y by that of charge parity. Accordingly, the photon-photon scattering 
+amplitude cannot involve pole diagrams. 
+The origin of the pole singularities of the scattering amplitudes, which has been 
+discussed above on the basis of Feynman integrals, is really more general and is 
+not dependent on perturbation theory. We shall show that such singularities arise 
+simply as a consequence of the unitarity condition (71.2). 
+Let us assume that the intermediate states n which appear in (71.2) include a 
+one-particle state. The contribution of this state is 
+(T Tf)(„ne-P) = j(27r)42 f 8<4\Pf - p)TfnTf„ 
+x J 
+where p and A are the 4-momentum and helicity of the intermediate particle. The 
+integration over d3p is replaced by one over d4p (in the range p0 = e >0): 
+d3p 2e8(p2 - M2) d4p, 
+where M is the mass of the intermediate particle. The integration eliminates the 
+delta function S(4)(Pf -p); we then change from the amplitudes Tfi to Mfi by (64.10), 
+obtaining 
+(M/i - MijO(one-p) = 2m8(p2 - M2) £ (79.3) 
+k 
+Assuming T and P invariance, we have (apart from a phase factor) Mif = M/,-, 
+where the states V, /' differ from i, / only in the sign of the particle helicities (with 
+the same momenta). Taking the sum of equation (79.3) and the corresponding 
+equation for Mf>i> - M we have 
+im M}?ne-p) - - 7t8(P2- M2)R, (79.4) 
+where 
++ Mfi', 
+R = -'Z(MlnM*n + MrnM?n). 
+Hence it follows that Mfi, as an analytic function of p2 = Pf = Pj, has a pole at 

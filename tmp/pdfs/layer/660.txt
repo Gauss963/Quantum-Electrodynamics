@@ -1,0 +1,32 @@
+646 
+Electrodynamics of Hadrons 
+§144 
+The lower vertex here corresponds to the transition current from the vacuum to a 
+hadron state |n), which we denote by (n|J|0) as in §104. 
+The diagram (144.1) corresponds to the scattering amplitude 
+M„ = -(4'n-a/q2)M(-p+)7fiM(P-)K<«|J’'1|°)- (144.2) 
+We shall consider the total cross-section crh for annihilation into hadrons, i.e. sum 
+over all final states |n). Then, in accordance with (64.18), 
+cr„ = -j 2 |M„|2 (2tt)4S(4)(p„ - q), (144.3) 
+where q = p + p+. The mass of the electron will henceforward be neglected; then 
+q2 = 2(p-p+), I = iq2- 
+As in §143, we write the cross-section in the form 
+ah = (4Tr)2w^WJ2t\ (144.4) 
+where 
+= a(p~qv + p2q» - 2p?p5 -IqV”), (144.5) 
+^ = (2ir)4S<4)(p„ - q)(0| J„\n)(n | JjO) (144.6) 
+and t = q2> 0. 
+Note that t is the only kinematic invariant in this problem, with the three-ended 
+diagram (144.1), and q is the only 4-vector on which W^v can depend. Hence, by 
+the requirement of current conservation, the tensor W^v may be written 
+^ = (144.7) 
+where ph(t) is the only invariant function, depending on the properties of the 
+hadron current and determining the annihilation cross-section. Substitution of 
+(144.5)-( 144.7) in (144.4) gives 
+ah=(4ir2alt2)ph(t). (144.8) 
+Note that the function ph(t)= ~3W£ is exactly the same as p(t) defined in 
+(104.9) if the currents in the latter equation are taken to be hadron currents. 
+Moreover, p(t) is the spectral density of the self-energy function 11(0: 
+im 11(0 = - Trp(t). 
+In the lowest approximation with respect to a, which is being considered here, the 
+function n is the same as the polarization operator (3>. In this approximation, 

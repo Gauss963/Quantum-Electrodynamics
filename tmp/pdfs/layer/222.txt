@@ -1,0 +1,34 @@
+208 Radiation §56 
+analytical form for the hydrogen atom and for a hydrogen-like ion (with atomic 
+number Z 137). 
+In the initial state, the electron is at a discrete level = — I (where I is the 
+ionization potential of the atom) and the photon has a definite momentum k. In the 
+final state, the electron has momentum p (and energy ef = e). Since p takes a 
+continuous series of values, cross-section for the photoelectric effect is 
+da = 2ir\Vfi\2d(-I + co — s) d3pl(2rr)3 (56.1) 
+(cf. (44.3)); the wave function of the final state of the electron is normalized to 
+“one particle per unit volume”. The wave function of the photon is, as before, 
+normalized in the same way; in order to obtain the cross-section da, the probability 
+dw then has to be divided by the photon flux density (which is c/V = c when 
+V = 1), but when relativistic units are used this does not affect the form of (56.1). 
+As in (45.2), we choose the three-dimensionally transverse gauge for the photon. 
+Then 
+Vfi = -eA- ] fi ~eV{47T)vkr)Mfh 
+where 
+Mfi = J >y*(ofe)eik ri(>d3x. 
+(56.2) 
+with ijj = ij/i and if/' = ijjf the initial and final wave functions of the electron. Putting 
+in (56.1) d3p ->p2 d|p| do = e|p| de do and integrating to remove the delta function of 
+e, we can write this formula as 
+(56.3) 
+The calculations will be given in two cases, which differ as regards the magnitude 
+of the photon energy: o)>I and o><m. Since I ~ me4Z2 these two ranges 
+partly overlap (when I < co < m), and so an examination of the two cases gives an 
+essentially complete description of the photoelectric effect. 
+We shall take first the case 
+co <m. 
+(56.4) 
+The electron velocity is then small in both the initial and the final state, and the 
+problem is therefore entirely non-relativistic as regards the electron. Accordingly, 
+we replace a in (56.2) by the non-relativistic velocity operator v = - iV/m (cf. §45). 
+We can also use the dipole approximation, putting elk r~l, i.e. neglecting the 

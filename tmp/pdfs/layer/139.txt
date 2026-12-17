@@ -1,0 +1,31 @@
+§33 
+and integrate by parts: 
+Expansion in Powers of 1/c 
+125 
+J (V<t>* • ct)(ct • V<j>) d3x = — J • V)(ct • V)<f> d3x 
+= - J <f>*A(j> d3x 
+(or the same with c/> and c/>* interchanged). Thus 
+f <f>lh<t>schd3x = I {</>*</> -^p(4>*A<t> + d>A4>*)]d3x, 
+whence it is evident that 
+* = <331» 
+To simplify the notation we shall assume a stationary state, replacing the 
+operator ih dldt by the energy e (with the rest energy subtracted). In the next 
+approximation after (33.4) we have from (33.3) 
+- 1 /i e — ed> 
+* 2mc\ 2 me2 )(cr • p)</>. 
+This is to be substituted in (33.2) and c/> then replaced by (/>Sch according to (33.11), 
+omitting all terms of higher order than 1/c2. A simple calculation leads to an 
+equation for </>Sch in the form ec/>sCh = H</>Sch> where the Hamiltonian is 
+»=£- sS?++^>1- 
+The expression in the braces is transformed by means of the formulae 
+(a • p)d>(a • p) = d>p2 + (a • pd>)(a • p) 
+= d>p2 + ih(cr • E)(a • p), 
+p2<I> - <$p2 = - ft2A4> + 2iftE • p, 
+where E = -Vd> is the electric field. The final expression for the Hamiltonian is 
+eh2 A. _ 
+;—2~2 div E. 
+The last three terms are the required corrections of order lie2. The first of these 
+three terms is due to the relativistic dependence of the kinetic energy on the 
+momentum (the expansion of the difference cV(p2+m2c2)-me2). The second, 
+which may be called the spin-orbit interaction energy, is the energy of the 
+QE4 - J 

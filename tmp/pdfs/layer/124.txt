@@ -1,0 +1,40 @@
+110 
+Fermions 
+§29 
+cf. (28.3). If 
+plk) U-pj\l-pfa 
+pt 
+(pos) _ M(pos)I-(pos) 
+KT 
+then these formulae give 
+p(“}= Ucp(pos)Ut (29.15) 
+Substituting for p(pos) the expression (29.13), we obtain, after some simple 
+rearrangements using (26.3) and (26.21), 
+p(_) = kyp ~ m)(l - y5(ya)) (29.16) 
+In particular, for an unpolarized state 
+P(_) — kyp — m). (29.17) 
+In referring to positron density matrices below, we shall intend the matrices p(~\ 
+and the index (-) will be omitted; the matrices p(pos) will not be needed in practice. 
+In various calculations it will often be necessary to average over spin states an 
+expression such as uFu (=UiFikuk) where F is a (four-rowed) matrix and u is the 
+bispinor amplitude of a state having a definite 4-momentum p. This averaging is 
+equivalent to replacing the products ukUi by the density matrix pki of a partially 
+polarized state. 
+In particular, complete averaging over two independent spin states is equivalent 
+to changing to an unpolarized state, and, by (29.10), we have 
+2 2 upFup = 5tr (yp + m)F. (29.18) 
+polar. 
+Similarly, for wave functions with negative frequency, 
+2 2 u-pFu^p = \ tr (yp - m)F. (29.19) 
+polar. 
+If summation over spin states replaces averaging, the result is doubled. 
+Let us see how the density matrix (29.13) tends to its non-relativistic limit. To 
+do so, we use the rest frame of the electron. In the standard representation of the 
+wave functions, the amplitudes up in this frame have two components in the limit, 
+and the density matrix must accordingly have two rows. For, in the rest frame, 
+p=\m{ 7°+l)(l-757*0, 
+and we find from the expressions (21.20) and (22.18) for the matrices y 
+( Pnon-r 0 \ 
+p = \o 0> 
+Pnon-r m(l“l~Cr*£), 
+(29.20) 

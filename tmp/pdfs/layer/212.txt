@@ -1,0 +1,45 @@
+198 
+Radiation 
+§53 
+If the molecule consists of identical atoms (with nuclei of the same isotope), the 
+levels can be classified with respect to interchange of the coordinates of the nuclei: 
+symmetric (s) levels, with wave functions which do not change sign under this 
+transformation, and antisymmetric (a) levels, with functions which do change sign. 
+Since the electron dipole moment operator is unaffected by this transformation, its 
+matrix elements are non-zero only for transitions without change of this sym¬ 
+metry :t 
+s -> 5, a-> a. (53.3) 
+This rule is not absolutely rigorous, however, since the existence of a given 
+symmetry property of a level depends on a certain definite value of the total spin I 
+of the nuclei in the molecule. Owing to the extreme weakness of the interaction 
+between the nuclear spins and the electrons, the spin I is very nearly conserved, 
+but not exactly. When this interaction is taken into account, I does not have a 
+definite value, the symmetry property (s or a) is not conserved, and the selection 
+rule (53.3) no longer applies. 
+The electron terms of a molecule consisting of identical atoms are also described 
+by their parity (g or w), i.e. the behaviour of the wave functions when the electron 
+coordinates (measured from the centre of the molecule) change sign while the 
+coordinates of the nuclei remain unchanged. This property is closely related to the 
+nuclear symmetry and the sign of the rotational levels belonging to this term. The 
+levels which belong to an even (g) electron term can be s + or a -, and those 
+belonging to an odd (u) term can be s - or a +The rules (53.2) and (53.3) therefore 
+give the further rule 
+g-»w, u —> g. (53.4) 
+The rule (53.4) remains approximately valid for molecules consisting of different 
+isotopes of the same element. Since the nuclear charges are equal, we can consider 
+the electron term with fixed nuclei, and thus have a system of electrons in an 
+electric field which possesses a centre of symmetry at the midpoint of the line 
+joining the nuclei. The symmetry of the electron wave function with respect to 
+inversion in this point determines the parity of the term, and since the electric 
+dipole moment vector changes sign under this transformation, we arrive at (53.4). 
+The rule as derived in this way is only approximate, because the nuclei have been 
+regarded as fixed, and it therefore ceases to be valid when the interaction between 
+the electron state and the rotation of the molecule is taken into account. 
+Further selection rules depend on specific assumptions concerning the relative 
+magnitude of the different interactions in the molecule (i.e. the type of coupling), and 
+therefore can only be approximate. 
+The majority of the electron terms in diatomic molecules belong to coupling 
+type a or b. Both these have the property that the coupling of the orbital angular 
+momentum with the axis (the electric interaction between the two atoms in the 
+molecule) is large compared with all other interactions. The quantum numbers A 
+t This rule is clearly valid for transitions of any multipole order. 

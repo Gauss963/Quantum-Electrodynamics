@@ -1,0 +1,33 @@
+NOTATION 
+Four-dimensional 
+Four-dimensional tensor indices are denoted by Greek letters A, /x, v,..., taking 
+the values 0, 1, 2, 3. 
+A 4-metric with signature (H-) is used. The metric tensor is 
+g^vigOQ — L gll — g22 — g33 “ “ !)• 
+Components of a 4-vector are stated in the form a* = (a0, a). 
+To simplify the formulae, the index is often omitted in writing the components 
+of a 4-vector.f The scalar products of 4-vectors are written simply as (ab) or ab; 
+ab = a^b* = a0b0 - a • b. 
+The 4-position-vector is x* = (t, r). The 4-volume element is d4x. 
+The operator of differentiation with respect to the 4-coordinates is d^ = d/dx 
+The antisymmetric unit 4-tensor is eK,xvp, with e0123 = -eom = +1. 
+The four-dimensional delta function S(4)(a) = S(a0)S(a). 
+Three-dimensional 
+Three-dimensional tensor indices are denoted by Latin letters i, k, /,..., taking 
+the values x, y, z. 
+Three-dimensional vectors are denoted by letters in bold type. 
+The three-dimensional volume element is d3x. 
+Operators 
+Operators are denoted by italic letters with circumflex.$ 
+Commutators or anticommutators of two operators are written {/, g}± = fg ± gf. 
+The transposed operator is /. 
+The Hermitian conjugate operator is /+. 
+Matrix elements 
+The matrix element of the operator F for a transition from initial state i to final 
+state f is Ffi or (f\F\i). 
+t This way of writing the components is often used in recent literature. It is a compromise between 
+the limited resources of the alphabet and the demands of physics, and means, of course, that the reader 
+must be particularly attentive. 
+t However, to simplify the formulae, the circumflex is not written over spin matrices, and it is also 
+omitted when operators are shown in matrix elements. 
+xui 

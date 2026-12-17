@@ -1,0 +1,46 @@
+406 
+Interaction of Electrons with Photons 
+§93 
+the term *s absent. Thus a photon radiated by an unpolarized electron is not 
+circularly polarized. Here, however, there is a difference from the corresponding 
+result for the Compton effect: in the latter case such terms were forbidden by 
+spatial parity because of the impossibility of constructing a pseudoscalar from the 
+only two available independent vectors, k and k'. For bremsstrahlung, there are 
+three independent momenta p, p' and k, and these suffice to construct the pseudo¬ 
+scalar k • p x p'. A term of the form ^k • p x p' does not violate spatial parity, and 
+therefore, strictly speaking, need not be zero; but it is not invariant under a change 
+of sign of all the momenta (cf. (87.26)), and is consequently absent in the first Born 
+approximation. 
+The existence of the pseudoscalar k • p x p' also has the result that, as well as 
+the term proportional to £3, a term proportional to £1 is also allowed in the 
+cross-section, unlike the case of the Compton effect. This term arises as a product 
+of the form 
+V«(kx4k*pXp' 
+(where v = kxp), which is invariant both under spatial inversion and under a 
+change of sign of all the momenta. Thus the emitted photon has linear polariza¬ 
+tion of both kinds (both along the axes e(1) and e(2), and in the “diagonal” directions 
+at 45° to these axes). This refers, however, only to conditions where the direction 
+of motion of the secondary electron is also recorded. On integration over all 
+directions of p', the term jn the cross-section vanishes. This is evident from 
+symmetry, since after the integration the two non-coincident “diagonal” directions 
+become equivalent, and there can therefore be no preferential polarization along 
+one of them, such as occurs when g[ ^ 0. 
+The degree of linear polarization is independent of the state of polarization of 
+the incident electron: the correlation terms of the form and in the 
+cross-section are forbidden in the first Born approximation. The term £££, however, 
+is allowed, so that the photon radiated by a polarized electron is circularly 
+polarized (Ya. B. Zel’dovich, 1952). 
+Screening 
+The formulae derived above are for a purely Coulomb field. If radiation in a 
+collision not with a “bare” nucleus but with an atom is considered, allowance must 
+be made for the screening of the nuclear field by the electrons, which reduces the 
+cross-section. For this purpose we must include the atomic form factor F(q) in the 
+potential A(e\q) of the external field; see QM, §139. According to QM (139.2), this 
+is done by writing Z-F(q) instead of Z. We shall show under what conditions 
+screening is important. 
+A given value of q in the form factor corresponds to distances r ~ 1/q in the 
+spatial distribution of the electron charges in the atom. The form factor becomes 
+almost equal to Z (total screening) when q ^ 1/a, where a is the dimension of the 
+atom. 
+In the ultra-relativistic case, as we have seen, an important contribution to the 
+emission cross-section comes from the range of values of q near its minimum 

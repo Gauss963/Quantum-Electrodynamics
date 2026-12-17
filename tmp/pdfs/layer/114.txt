@@ -1,0 +1,36 @@
+100 
+Fermions 
+§27 
+(19.5) (in the spinor representation) 
+P: r 
+we obtain 
+-ri ca* >, jgc * 
+• ca* 
+Sa , 
+where the index c marks the components of the bispinor 
+ifjc = (^c'j charge-conjugate to ip = 
+Taking the complex conjugate and interchanging the indices, we find 
+(27.1) 
+P: Tj (27.2) 
+Thus charge-conjugate bispinors are transformed in the same manner by inversion. 
+Let i//(e) be the wave function of a particle (say an electron) and i//(p) that of the 
+antiparticle (a positron). The latter is a bispinor which is the charge conjugate of a 
+“negative-frequency” solution of Dirac’s equation. In the rest frame, each function 
+becomes a three-dimensional spinor: 
+£(«)« = yjie) = (p(e)af £(P)« = Yj(p) = <p(p)«. 
+According to (27.1), (27.2), these spinors are transformed as follows by inversion: 
+(27.3) 
+the same for both <F(e) and <F(P). The product <F(e)<l>(p), however, changes sign, and 
+this proves the result stated above. 
+A strictly neutral particle is one which coincides with its antiparticle (§12). The 
+^//-operator of a field of such particles satisfies the condition 
+r) = ipc(t, r). 
+For particles with spin this implies the conditions (in the spinor representation)! 
+t= -ir\ rja= -iil (27.4) 
+Like any relation which expresses a physical property, these conditions are 
+invariant under the transformation CPT.t It is easily verified that they are in fact 
+t In the Majorana representation, strict neutrality implies simply that the operator i//' is Hermitian; 
+see §26, Problem. 
+t More precisely, the transformation CPT must here be defined so as to leave relations such as 
+(27.4) unchanged. This is achieved by an appropriate choice of the phase factor in the definition of the 
+matrix Ut; see the third footnote to §26. 

@@ -1,0 +1,37 @@
+§75 
+The Electron Propagator 
+295 
+Substituting the plane waves (64.8), (64.9) for the electron and photon wave 
+functions and separating the delta function as in (73.10), we obtain finally the 
+scattering amplitude 
+Mfi = -4ve2u2{(ye^)G(pl + k,)(ye,) + (ye,)G(p, - k2)(yef)}uh (74.13) 
+where eu e2 are the photon polarization 4-vectors and G(p) the electron propagator 
+in the momentum representation. 
+The two terms in this expression are represented by the following Feynman 
+diagrams: 
+47re2u2 (xe|) G (f) (^e 
+P 2 
+p, 
+p2 
+k, 
+47re2 u2(Xei) G (f') (^e|) u, = ♦ f'~ p, - k2 
+(74.14) 
+The broken-line free ends of the diagrams correspond to real photons; the 
+incoming lines (initial photon) are associated with a factor V(47r)e, and the 
+outgoing lines (final photon) with a factor V(4rr)e*, where e is the polarization 
+4-vector. In the first diagram, the initial photon is absorbed together with the initial 
+electron, and the final photon is emitted together with the final electron. In the 
+second diagram, the final photon is emitted together with the annihilation of the 
+initial electron, and the initial photon is absorbed together with the creation of the 
+final electron. 
+The continuous internal line joining the two vertices represents a virtual 
+electron whose 4-momentum is determined by the conservation of the 4-momentum 
+at the vertices. This line is associated with a factor iG(/). Unlike the 4-momentum 
+of a real particle, that of the virtual electron has a square which is not equal to ra2. 
+If the invariant f2 is considered, for example, in the rest frame of the electron, we 
+easily find that 
+f2 = (p, + k,)2 > m2, f'2 = (Pi - k2)2 < m2. (74.15) 
+§75. The electron propagator 
+The propagation functions or propagators defined in §§73 and 74 are of 
+fundamental importance in the formalism of quantum electrodynamics. The photon 
+propagator D^ is a basic characteristic of the interaction of two electrons, as is 

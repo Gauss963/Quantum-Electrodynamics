@@ -1,0 +1,40 @@
+§93 
+Electron-Nucleus Bremsstrahlung 
+409 
+For a given frequency co, the coherence length increases with the electron 
+energy. However, the formulae obtained for bremsstrahlung at an isolated atom 
+can be valid also for passage through a medium only if there is no secondary 
+photon emission or electron scattering over a distance equal to the coherence 
+length. The condition for no secondary photon emission is lcoh^lrad, but the 
+condition for no electron scattering is violated much sooner: there is repeated 
+scattering of the electron by the atomic nuclei in the medium over a distance ~!rad. 
+To arrive at a quantitative condition, we return to formula (90.22) before the 
+integration with respect to time in the exponent and write this as 
+tt + T ti + T 
+-i^r J (l-n-v)dt*—^J(1-»)t + | f 02dt}, (93.28) 
+h h 
+where 6 is the small angle between v and n which results from scattering by nuclei. 
+For Coulomb scattering, 6 changes by small jumps, and its time variation is 
+therefore a slow “diffusion in angle”. The mean square deflection of the electron 
+over t - t\ is, in order of magnitude, 
+62 ~ (t — 11)//coul> 
+where lCoui is the mean free path for Coulomb collisions, given by 
+1/lcoui ~(NZ V/e)log(^ max/ ^min)? 
+where *max and *min are the maximum and minimum angles of scattering in one 
+collision for which the process may still be regarded as Rutherford scattering (cf. 
+PK, §41).t The value of *min is determined by the atomic dimensions a, over which 
+the field of the nucleus is screened: ^min ~ 1/pa. Large scattering angles are limited 
+(for an ultra-relativistic electron) by distances of the order of the nuclear radius R: 
+A'max ~ 1 IpR. If we put R — 1.5 x i(rl3Z1/3 cm ~ reZm, we find 
+£ Ci£ 
+lcout ~ NZVlogU/aZ1'3) ~ m1 irad‘ 
+The second term in (93.28), which covers a time t ~ lCOh, is now estimated as 
+6 T (coe/e )Loh/Icoul ~ Icoh/aLad* 
+(93.29) 
+For the bremsstrahlung formulae to be valid that were derived without allowance 
+for multiple scattering, this term must be much less than unity. Hence we find the 
+condition 
+Ieoh < airad, (93.30) 
+which is stronger than lCOh< /rad (L. D. Landau and I. Ya. Pomeranchuk, 1953). 
+t The mean free path is determined by the transport cross-section crt = J (1 - cos x) do-(x)- F°r the 
+scattering of ultra-relativistic electrons by a Coulomb centre, the cross-section da{x) is given by (80.10). 

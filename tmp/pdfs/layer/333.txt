@@ -1,0 +1,41 @@
+§80 Scattering of an Electron in an External Field 
+Rutherford cross-section: 
+319 
+dan , = do 
+J (Ze2fe2 . _41/1 
+= do —j—2— sin 2©; 
+4p4 
+in the non-relativistic limit, e2/p4-> l/m2u4. Thus! 
+da = doRu(l - v2 sin2 jd). 
+(80.8) 
+(80.9) 
+In the ultra-relativistic case, the angular distribution differs from the non-relativis¬ 
+tic case in that there is much less backward scattering: as daldaRu-+m2le2. 
+In the ultra-relativistic case, formula (80.7) gives for small-angle scattering 
+W 4(Z*2)2 A ' 
+d<r = -^T^do. 
+(80.10) 
+Although this formula has been derived in the Born approximation (i.e. on the 
+assumption that Ze2 < 1), it remains valid (for angles 0 ^ m/s) even if Ze2 ~ 1. This 
+can be seen by using the ultra-relativistic wave function (39.10), which is exact 
+as regards Ze2. This solution, which is valid in the range (39.2), of course remains 
+valid in the asymptotic range r oo. Here 
+F ~ 1 + constant x ei(pr-f'r\ tt * VF ~ 1 - cos 0 ~ 021, 
+s 
+so that the correction term remains small, as it should. The wave function of the 
+form elp r F, which has the same form as the non-relativistic function (with an obvious 
+change of parameters), has the same asymptotic expression, and therefore the 
+cross-section is given by the Rutherford formula. 
+To calculate the scattering cross-section for electrons with any polarization, we 
+could use the density matrix (29.13), following the general procedure. In this case, 
+however, the result can be more readily obtained by expressing the bispinor 
+amplitudes u(p') and u(p) in the form (23.9). Multiplication gives 
+u*(p')u(p) = w'*{g + m + (e - m)(n' • a)(n • a)}w, 
+or, using (33.5), 
+u*(p')u(p)=w’*fw, (80.11) 
+f The difference between dcr and dcrRu shown by this formula is specific to particles with spin In 
+the scattering of particles with spin 0, if their motion in the electromagnetic field is described by the 
+wave equation, the result is da = do-Ru. At first sight it might appear puzzling that the factor expressing 
+this purely quantum effect does not contain h. However, it must be remembered that the 
+condition for the Born approximation to be valid (ez/hv <11) is contrary to the condition for quasi- 
+classical motion in a Coulomb field, and therefore formula (80.9) cannot be taken to the classical limit. 

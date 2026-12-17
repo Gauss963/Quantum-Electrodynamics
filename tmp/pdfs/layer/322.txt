@@ -1,0 +1,42 @@
+308 
+Invariant Perturbation Theory 
+§77 
+The free operator A (contracting with ct or cf) can correspond to either an initial 
+or a final photon. Thus we obtain sets of several topologically identical diagrams 
+(i.e. diagrams having the same number of lines arranged in the same way), differing 
+only by interchanges of initial and final particles between incoming and outgoing 
+free ends. 
+Each such interchange is clearly equivalent to a certain interchange of the 
+external operators a, b,... in (77.1). It is therefore evident that, if the initial 
+particles or the final particles include identical fermions, diagrams which differ by 
+an odd number of interchanges of free ends must have opposite signs. 
+An uninterrupted sequence of continuous lines in the diagrams constitutes an 
+electron line along which the arrows maintain a constant direction. Such a line may 
+have two free ends or form a closed loop. For example, the diagram 
+(j'AsjQ ^ A p) ' O 
+has a loop with two vertices. The maintenance of direction along the electron line is 
+the graphical expression of the conservation of charge: the “incoming” charge at 
+each vertex is equal to the “outgoing” charge. 
+The arrangement of the bispinor indices along the continuous electron line 
+corresponds to writing the matrices from left to right in motion contrary to the 
+arrows. The bispinor indices of different electron lines can never become confused. 
+Along an open line, the sequence of indices terminates at the free ends with 
+electron (or positron) wave functions; in a closed loop, the sequence of indices is 
+itself closed, and the loop corresponds to the trace of the product of the matrices 
+found on it. This trace must be taken with negative sign, as is easily seen. A loop 
+with k vertices corresponds to a set of k contractions: 
+($ A A 40 • • • (4> a <10 
+(or to another which is equivalent, differing only in an interchange of the vertices). 
+In the (k - l)th contraction the operators tj/ and i// are together in the order (ijj to 
+the right of ip) in which they must appear in the electron propagator. The operators 
+at the ends are brought together by an even number of interchanges with other 
+(//-operators, and are then in the order i//i//. 
+Since 
+(0|Ti//'t//|0) = - (0|Tt//i//|0) 
+(see the second footnote to §74), the replacement of this contraction by the 
+corresponding propagator means a change in the sign of the whole expression. 
+In general, the change to the momentum representation is made in an exactly 
+similar manner to that in §§73 and 74. As well as the general law of conservation of 
+4-momentum, “conservation laws” must also be satisfied at each vertex. But all 
+these laws may not suffice to determine uniquely the momenta of all the internal 
+lines in the diagram. In such cases, there remain integrations over d4p/(27r)4 for all 

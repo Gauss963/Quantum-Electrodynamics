@@ -1,0 +1,39 @@
+24 
+Photons 
+§8 
+and the problem is equivalent to that of finding the matrix elements of the vector a 
+with respect to the eigenfunctions of the orbital angular momentum. According to 
+QM, (107.6), we have 
+<im'|aA|jm) = i(-D'max'ra'(_|n, | ^)<J||a||i). 
+where jmax is the larger of l and j. It is therefore sufficient to know the non-zero 
+reduced matrix elements (I||a||j). These are given by the formulae 
+<1 - l||n||l) = <J|M|l-!>* = < Vl, 
+<(||v„||/ - I) = i(i - 1)VI, 
+<l-l||Vn||l>=i(l + l)Vl, 
+(I||n x V„||/> = iV[l(l + 1)(21 + 1)]. 
+(7.17) 
+§8. The polarization of the photon 
+The polarization vector e acts for the photon as the “spin part” of the wave 
+function (with the limitations stated in §6 in connection with the concept of photon 
+spin). 
+The various cases which can occur with regard to the polarization of the photon 
+are identical with the possible types of polarization of a classical electromagnetic 
+wave (see Fields, §48). 
+Any polarization e can be represented as a superposition of two mutually 
+orthogonal polarizations e(1) and e(2) (e(1) • e(2)* = 0), chosen in some specified manner. 
+In the resolution 
+e = £ie(1) 4- e2e(2\ (8.1) 
+the squares of the moduli of the coefficients e{ and e2 determine the probabilities 
+that the photon has polarization e(I) and e(2) respectively. 
+These polarizations may be taken to be two mutually perpendicular linear 
+polarizations. We can also resolve any polarization into two circular polarizations 
+having opposite directions of rotation. The vectors of the right-hand and left-hand 
+circular polarizations will be denoted by e(+1) and e(1) respectively; in coordinates 
+rj, £, with the £-axis in the direction of the photon n = k/co, 
+J+D = • -^72 (e'4, + ie<T"), 
+„(-i) = V2 (e(0- ie(v)). 
+(8.2) 
+The possibility that the photon has two different polarizations (for a given 
+momentum) is equivalent to the statement that each eigenvalue of the momentum is 
+doubly degenerate. This property is closely related to the fact that the mass of the 
+photon is zero. 

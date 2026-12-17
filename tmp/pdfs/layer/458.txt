@@ -1,0 +1,38 @@
+444 Interaction of Electrons with Photons §100 
+where orYY is the cross-section for pair production by two photons and is given by §§88, Problem, 
+formula (1), with 
+v = V(1 — m2/ wow') = V(1 — ml a)'). 
+Changing to the variable v instead of (o', we have 
+i 
+or = 2r\aZ J v log[a)(l - u2)/m] j(3 - u4) log-j-^ - 2v(2 - v2)J dv. 
+o 
+Because of the convergence at the upper limit, the integral may be taken over the whole range from 
+the reaction threshold (o' = m (v = 0) to co' = °° (v = 1) and with logarithmic accuracy (replacing 
+log[a)(l - i>2)/m] by its value for v = 0 and taking it outside the integral). The result is 
+or = faZ2r2e log(a)/m), 
+in agreement with (94.6); this formula is valid when \og((olm)> 1. 
+§100. Pair production in collisions between particles 
+Electron-positron pair production in a collision between two charged particles 
+is described by diagrams of two types: 
+T 
+i 
+I 
+; l ; (loo.i) 
+p- -p+ p_ -p+ 
+(a) (b) 
+The two upper continuous lines in each diagram correspond to the colliding 
+particles, and the lowest line to the pair formed. 
+Let us consider a collision of two heavy particles (nuclei) in the ultra-relativistic 
+case. The change of the motion of the particles themselves in such a collision may 
+be neglected, i.e. they may be regarded as external-field sources.t This corresponds 
+to two diagrams of the first type: 
+P- p -p+ p_ p -p+ 
+where qil), q(2) are the “momenta” of the Fourier components of the fields of the 
+two particles. 
+The potential A* = (A0, A) due to a classical particle moving with a uniform 
+t The collision of two light particles (electrons), where the change in the motion cannot be 
+neglected, is a considerably more complicated case; see the book by Baier et al. cited in §93. 
+|q(2) |Q(1) 
+I I 
+i i 
+(100.2) 

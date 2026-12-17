@@ -1,0 +1,32 @@
+52 
+Bosons 
+§14 
+(14.5) with respect to the derivative In particular 
+j0=i(ip0k*ipk-4,0kipt) 
+(14.11) 
+and is not an essentially positive quantity. 
+A plane wave normalized to one particle in the volume V = 1 is 
+t/v = V(2e) u^e ‘PX’ = (14.12) 
+where u^ is the unit polarization 4-vector, which, by (14.3), satisfies the condition 
+of four-dimensional transversality, 
+1^=0. (14.13) 
+For, on substituting the function (14.12) in (14.9) and (14.11), we obtain 
+Too=-2e2^*=e, j°= 1. 
+Unlike the photon, a vector particle with non-zero mass has three independent 
+directions of polarization. The corresponding amplitudes are given in (16.21). 
+The density matrix for partially polarized vector particles is defined so that in a 
+pure state it reduces to the product 
+Pw = u^u*v 
+(similarly to (8.7) for photons). According to (14.12) and (14.13), it satisfies the 
+conditions 
+PV-0, p£ = -1. (14.14) 
+For unpolarized particles, p^ must have the form ag^ + bp^pv. When the 
+coefficients a and b are found from (14.14), the result is 
+p^ = -kg^~P,.pJm2). (14.15) 
+The quantization of the vector particle field is entirely analogous to the scalar 
+case, and there is no need to repeat the arguments. The ^-operators of the vector 
+field are 
+4>„ = S \/(2e) e ^ + e>P*)’ 
+= 2 y/(2e) (“i>aU<pa)* e‘PX + bPaut} e~ipx), 
+(14.16) 
+where the suffix a labels the three independent polarizations. 

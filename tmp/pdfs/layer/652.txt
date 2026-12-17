@@ -1,0 +1,37 @@
+638 Electrodynamics of Hadrons § 142 
+charged hadron, therefore, the corrections under consideration occur only in the 
+polarization effects. 
+For scattering by an electrically neutral hadron, Mj?} = 0 and the cross-section is 
+determined by |M}j}|2. After averaging over the polarizations of the final particles 
+and summing over those of the initial particles, it is (in ordinary units) 
+= + (141.11) 
+where is the photon scattering angle and the anomalous magnetic moment is 
+equal to the total moment \x. The angle dependence of this cross-section is the 
+same as for antisymmetric scattering (see §60, Problem 2). 
+§ 142. Multipole moments of hadrons 
+Let us now consider the transition current corresponding to a diagram of the 
+same kind as (138.2): 
+lk 
+i 
+4 
+(142.1) 
+but with the lines p\ and p2 pertaining to different particles (masses Mi and M2); the 
+photon line k = p\-p2 will be more conveniently represented here as leaving the 
+vertex. The photon may be either virtual or real, the only necessary condition being 
+k2 < (Mi - M2)2, so that the value k2 = 0 is permissible. Thus the applications of this 
+diagram include, in particular, processes of photon emission in transformations of 
+nuclei as well as other particles (for nuclei, the initial and final particles are the 
+same nucleus in different states). 
+The most interesting case here is that in which the wavelength of the photon is 
+large compared with the characteristic “dimensions” of the particle (i.e. those 
+which appear in its form factors, equal to the “radius” in the case of a nucleus). 
+Then the transition current can be expanded in powers of k.t 
+Note first of all that we must have 
+Jfi = 0 when k = 0, (142.2) 
+since the limit k -»0 corresponds to a potential constant in space and time, but such 
+a potential has no physical significance and cannot give rise to real processes. The 
+same conclusion can be reached by a more formal argument: the currents discussed 
+in §138 were non-zero for k = 0 on account of the terms proportional to the 
+4-vector P = pi + p2, but when M} t* M2 the product Pk^O, and such terms are 
+therefore forbidden by the condition for the current to be transverse. 
+f The following treatment is due to V. B. Berestetskii (1948). 

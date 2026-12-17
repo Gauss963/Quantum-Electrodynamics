@@ -1,0 +1,33 @@
+266 The Scattering Matrix §68 
+are defined with respect to the states \eJMk). They can be related by means of the 
+expansions 
+\JMk) = J |nA)(nA|JMA) don, 
+(68.3) 
+where the integration is over the directions n; the energy e is, for brevity, omitted from 
+the state symbols. Since this transformation is unitary (see QM, § 12), the coefficients 
+of the inverse transformation are 
+(JMA|nA> - (nA|JMA>*. (68.4) 
+By the general rule of matrix transformation, the same coefficients give the relation 
+between the S-matrix elements in the two representations: 
+<n'A'|S|nA> = 2 <n'A'|JMA')<JMA'|S|JMA)<JMA|nA). (68.5) 
+J,M 
+The coefficients in the expansion (68.3) are easily found by means of the results of 
+§16. Let the wave functions of all states be expressed in the momentum represen¬ 
+tation, i.e. as functions of the direction of the momentum (for a given energy); this 
+direction, as an independent variable, will be denoted by v to distinguish it from the 
+direction n as a quantum number of the state. In this representation, the wave function 
+has the form (16.2): 
+= u(x)8(2\v — n). (68.6) 
+When (68.6) is substituted in the expansion (68.3), the latter reduces to a single term: 
+4>jmx =(vA|JMA)u(a>. (68.7) 
+The helicities ka and kb of the two particles are defined as the components of their 
+spins in the directions of their respective momenta. If the momenta are pa = p, 
+pb = -p, then these directions are n for the first particle and -n for the second particle. 
+If now the system is regarded as a single particle with helicity A in the direction n, then 
+A = Aa - kb. Its wave function (in the momentum representation) can be written, 
+according to (16.4), in the form 
+= uMD%(v) (68.8) 
+Comparison of (68.7) and (68.8), with the variable v replaced by n, gives the required 
+coefficients: 
+(nk\JMK) = Da(n>- 
+(68.9) 

@@ -1,0 +1,42 @@
+618 
+Asymptotic Formulae of Quantum Electrodynamics 
+§137 
+4-vector yv by its “projection” yi on a plane perpendicular to the pep'e plane (or, 
+equivalently, the p^p^ plane, since in ultra-relativistic back-scattering pe — p^ and 
+Pe ~ P/li)- the components parallel to the pep'e plane are the matrices 
+(yPe + yp 9, ^ ('yp* - yv 9 
+(the first being equal to y° and the second to ne • 7, with ne a unit vector along pg), 
+and on using Dirac’s equations for the bispinors u(e) and u(tl\ we have 
+(u^)fylu^)(u{e)f y4u(e))~lls, 
+so that these terms may be omitted. 
+In the next approximation we add the diagram 
+r 1 » 
+f-P^ tPe-f 
+and a diagram with the photon lines “crossed”, which is conveniently taken in a 
+form which differs from (137.5) only as regards the direction of one of the 
+continuous lines: 
+Pe 
+(137.5) 
+•Pf 
+Pe-—,-—-.-Pe 
+fPe^f 
+I I 
+PF-■-1-—-1-—-p^ 
+P/l-Pe+f 
+(137.6) 
+An analysis of the corresponding integrals shows that in both diagrams we have 
+double-logarithmic contributions from the regions of “soft” virtual photons: \(J— 
+Pe)2\<m2e or \(J - p'e)2\ < m\. These contributions arise from the infra-red diver¬ 
+gences of the integrals and, according to the foregoing discussion, must certainly 
+cancel here. In the diagram (137.6), however, there is a double-logarithmic con¬ 
+tribution also from large momenta: \f2\>ml, and this contribution must be cal¬ 
+culated. 
+The diagram (137.6) corresponds to the integral 
+[u(e),y,’(yf + me)yxu{e)][u(>l)'y\yf 4- mjyvuw] 
+(Pe - /)2(/2 - m 2e)(f2 - m l)(pe - f)2 
+d4f, 
+(137.7) 
+where we we have already used the fact that pe * p^. We again put 
+f=upe + vp'e + f± 
+(137.8) 
+(cf. (135.13)). The double-logarithmic contribution comes from the range defined by 

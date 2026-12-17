@@ -1,0 +1,39 @@
+§10 
+The Wave Equation for Particles with Spin Zero 
+35 
+The wave equation must be a differential relationship between the quantities ijj 
+and through the operator p. This relationship must, of course, be given by 
+relativistically invariant expressions. Such expressions are 
+(10.4) 
+where m is a dimensional constant characteristic of the particle.t 
+Substituting i^ from the first equation (10.4) in the second equation, we obtain 
+(p2-ra2)i// = 0 (10.5) 
+(O. Klein, and V. A. Fock, 1926; W. Gordon, 1927). The explicit form of this 
+equation is 
+- + Ay = mfy. (10.6) 
+Substitution of i\t as the plane wave (10.2) gives p2 = m2, from which it is evident 
+that m is the mass of the particle. We may note that the form of equation (10.5) is 
+in any case obvious a priori, since p2 is the only scalar operator which can be 
+derived from p (and, for the same reason, a similar equation is satisfied by every 
+component of the wave function of a particle having any spin value, as will be seen 
+on several occasions below). 
+Thus a particle with spin zero is essentially described by a single (four¬ 
+dimensional) scalar i//, which satisfies the second-order equation (10.5). In the 
+first-order equations (10.4), the wave function is represented by the set of quan¬ 
+tities i\f and the 4-vector i//^ being the 4-gradient of the scalar i//. In the rest 
+frame, the wave function of the particle is independent of the (space) coordinates, 
+and the space components of the 4-vector ^ are therefore zero, as they should be. 
+In order to continue with the second quantization procedure, it is useful to 
+express the energy and momentum of the particle as the space integrals of certain 
+combinations bilinear in i// and i//*, which represent a kind of space density of these 
+quantities. We thus have to find an energy-momentum tensor T^v which cor¬ 
+responds to equation (10.5). In terms of this tensor the law of conservation of 
+energy and momentum is expressed by the equation 
+dji = 0. (10.7) 
+Following the general procedure of field theory (see Fields, §32), we write down 
+a variational principle which would lead to equation (10.5). This principle must be 
+that the “action integral” 
+S = J L d4x (10.8) 
+t The constants m are shown in (10.4) so that i/v and if/ shall have the same dimensions. There 
+would be no point in using different constants mi and m2 in the two equations, since they could always 
+be made the same by redefining 1ft or i/v- 

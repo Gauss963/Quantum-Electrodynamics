@@ -1,0 +1,40 @@
+330 
+Interaction of Electrons 
+§82 
+§ 82. Ionization losses of fast particles 
+Let us consider a collision between a fast relativistic particle and an atom, 
+accompanied by excitation or ionization of the atom. Such inelastic collisions for the 
+non-relativistic case have been discussed in QM, §§148-150; here we shall derive 
+the relativistic generalization of the formulae obtained in QM (H. A. Bethe, 1933). 
+The velocity of the particle incident on the atom is assumed large in comparison 
+with those of the atomic electrons; thus we always assume that Za< 1, i.e. that the 
+atomic number is fairly small. This condition ensures the applicability of the Born 
+approximation to the process under consideration. The solution of the problem 
+depends to some extent on whether the fast particle is light (electron or positron) or 
+heavy (meson, proton, a-particle, etc.). The second case is the simpler, and will be 
+taken here. 
+Let p = (e, p) and p' = (e', p') be the initial and final momenta of the fast particle 
+in the laboratory system, where the atom is at rest before the collision; the 
+difference q = p'- p gives the energy and momentum transferred to the atom by 
+the particle. The range of possible momentum transfers can be divided into two 
+parts: 
+(I) q2/m ^ m, (II) q2/m > I, (82.1) 
+where m is the electron mass and I is a mean energy of the atom, its ionization 
+potential. The two parts overlap with I <^q2/m m; this allows an exact joining of 
+the results for each part separately. The momentum transfer will be said to be 
+respectively small and large in the two parts of the range. 
+Small momentum transfer 
+In this range, the atomic electrons may be regarded as non-relativistic in both 
+the initial and the final state of the atom. 
+The amplitude of the process is 
+M/l0 - e2JU-q)Jvp P(q)D,Aql (82.2) 
+where Jno is the transition 4-current of the atom from the initial state (0) to the final 
+state (n), and Jp>p is the transition 4-current of the fast particle; these currents here 
+replace w'yw, which would occur, for example, in the scattering amplitude of two 
+“elementary” particles such as the electron and muon in (73.17); cf. also (139.3). 
+The transition currents are taken in the momentum representation (see (43.11)). The 
+cross-section of the process in the laboratory system is 
+dan = 2irS(e - e'- <o„0) \Mf\2 (823) 
+where o)n0 = En — E0 is the transition frequency between the states of the atom. The 
+final state may belong to either the discrete or the continuous spectrum, cor¬ 
+responding to excitation and ionization of the atom respectively. In the law of 

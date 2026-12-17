@@ -1,0 +1,37 @@
+588 
+Radiative Corrections 
+§130 
+the left-hand side of (130.10) is zero, since the functions n, ni, n2 are the same. To 
+solve the problem in this case, we have to take into account the dependence of the 
+refractive index on k which appears as co increases. The required inequality is 
+kin(K, ki) + (k - ki)n(K, k - ki) - kn(k, k) > 0. 
+It can be shown by general arguments that m(k, k) is an increasing function of k, 
+and so this inequality cannot be satisfied, so that the above decays also are 
+impossible: replacing n(k - k0 and n(k0 by n(k) will certainly increase the sum, 
+and the result of these changes is a sum equal to zero. This conclusion applies to 
+any transparent media, and follows from Kramers and Kronig’s formula for the 
+refractive index (see ECM, §64). In the present case, the external field is a 
+“transparent medium” for photons of all frequencies co <2m, up to the pair 
+production threshold, i.e. the photon absorption threshold. 
+Thus the only decay processes allowed are 
+7||-*7± + 7±, (130.11) 
+7!"* 7||+ 7±- (130.12) 
+It has already been noted that the momenta ki and k2 are at small angles d to 
+the initial photon momentum k. If these angles are neglected, i.e. if the momenta of 
+all the photons are assumed to be parallel (the collinear approximation), then the 
+decay (130.12) is impossible, as may be shown in the following way. 
+Similarly to (127.4), we express the decay amplitude as 
+Mfi = Mktlveke*t*e2*, 
+where e, e\, e2 are the photon polarization 4-vectors, defined as usual by their 
+4-potentials A. With the three-dimensional potential gauge, e = (0, e), we can 
+rewrite this as 
+Mfi = MiueieUe^i. 
+Two independent polarizations are defined by the unit vectorst 
+e||||kxb, ejkx(kxb). (130.13) 
+It is easy to see that, in the expansion 
+Mikl= 2 
+A,A j ,A2 
+where A, Ai, k2 take the values _L and || (cf. (127.9)), the vectors e± must occur an 
+t The suffixes || and 1 refer to the polarizations defined above. It must be remembered that the unit 
+vectors e determine the direction of the vector potential A (and therefore of the field E') and are 
+perpendicular to B\ 

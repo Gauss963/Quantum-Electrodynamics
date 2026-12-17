@@ -1,0 +1,32 @@
+§121 The Second Born Approximation 537 
+p2 = e2- m2 = p'2, and the integral J is symmetrical in p and p'; from considerations 
+of vector symmetry, it is immediately obvious that the vector J must be parallel to 
+p + p'. Now, eliminating the matrices 7 by means of the equations 
+y • pu = (y°e - m)w, 
+ii'y • p' = u'(y°e - m), 
+we obtain 
+Mf = ~ — Z2a2u(p')[y°e(Ji + J2) + m(J, - J2)] u(p). (121.11) 
+7T 
+In order to continue the calculations, we change (as in §80) from the bispinor 
+amplitudes u and uf to the three-dimensional spinors w and w' which correspond to 
+them in accordance with (23.9) and (23.11). A direct multiplication gives 
+u'u = w'*{(e + m) - (e - m) cos 6 + i v • cr(e - m) sin 6} w, 
+u'y°u = w'*{(e + m) + (e - m) cos 6 - i v • cr(e - m) sin 6} w, 
+where v = nxn'/sin0, n = p/|p|, n' = p'/|p'|, cos 6 = n • n'. Then the amplitude 
+(121.11) may be writtent 
+Mf - 4trw'*(A(2) + B(2) v *) w, 
+A(2) = -r^Z2a2{[(6 + m) + (e - m) cos 6] e(J\ + J2) + 
+Lit 
++ [(s + m) - (e - m) cos 6] m(Ji - J2)}, 
+B(2) = Z2a2(e - m) sin 6[e(J\ + J2) “ m(Ji - J2)L 
+The first-approximation scattering amplitude is, in corresponding notation, 
+- 4trw'*(A(1) + B(1) i/ • cr) w, j 
+(121.12) 
+A(1) = ^ [(e 4- m) 4- (e - m) cos fl], 
+B(1) = - i —~*r (s - m) sin 6, 
+q 
+(121.13) 
+where q = p' - p. 
+The scattering cross-section and the polarization effects are expressed in terms 
+of the quantities A = A(1) + A(2) and B = B(1) + B(2) by the formulae derived in QM, 
+t The definition of A and B is as in §37 and in QM, §140, and differs by a factor from that in §80. 

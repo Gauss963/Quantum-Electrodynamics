@@ -1,0 +1,38 @@
+386 
+Interaction of Electrons with Photons 
+§91 
+stationary state is (when £| = 0) 
+w(gi = -l)-wtf1 = l) 8V3 
+w(£i = -l) + w(k=l) 15 U^Z- 
+Positrons are polarized, to the same degree, parallel to the field. 
+§91. Pair production by a photon in a magnetic field 
+The production of an electron-positron pair by a photon in a magnetic field, and 
+synchrotron radiation, are two cross-channels of the same reaction. The amplitude 
+Mfi of the pair production process is therefore found from the synchrotron 
+radiation amplitude by simply making the changes 
+e, p->— e+, - p+; e', p'-> e_, p_; a),k->~ft),-k. (91.1) 
+Here 8-, p_ and e+, p+ are the electron and positron energies and momenta; 8, p and 
+e', p' the initial and final energies and momenta of the electron in synchrotron 
+radiation. In terms of angles and magnitudes, the momenta are transformed 
+according to 
+IpI~Hp+I> Ip'Hp-I, <f>-*<}) — tt, (91.2) 
+where 6± are the angles between p± and k, <f> the angle between the kp+ and kp_ 
+planes. 
+For synchrotron radiation, the cross-section is given in terms of the amplitude 
+byt 
+da = \Mfif 
+i , dVd3k. 
+8|p|e'wS(e 6 w) (2tt)5 ’ 
+(91.3) 
+see (64.25). The delta function is eliminated by integrating with respect to e'. Since, 
+in the present case, p' and k are independent variables, and 
+d3p' = |p'|e# de# do', d3k = co2 d(odok9 
+we have simply to substitute 
+6(8 -e'-co) d3p' d3k -> <o2|p'|8' dok dof d(o. 
+Then 
+da = \Mfi\2 
+co & 
+8(2ir)3|p| 
+r dok do d(0. 
+(91.4) 
+t In this section we again put h = 1 as well as c = 1. 

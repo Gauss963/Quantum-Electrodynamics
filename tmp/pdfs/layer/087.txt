@@ -1,0 +1,40 @@
+§20 
+Dirac's Equation in the Spinor Representation 
+73 
+larger numbers (threes, fours, etc.) of indices do not appear in this classification, for the obvious reason 
+that an antisymmetric tensor of rank 3 is equivalent (dual) to a pseudovector, and an antisymmetric 
+tensor of rank 4 reduces to a scalar (is proportional to the unit pseudotensor e^vp); antisymmetry in a 
+still greater number of indices is not possible in 4-space. 
+§ 20. Dirac’s equation in the spinor representation 
+A particle with spin \ is described, in its rest frame, by a two-component wave 
+function, i.e. a three-dimensional spinor. The “four-dimensional origin” of this may 
+be either an undotted or a dotted 4-spinor. Both these 4-spinors appear in the 
+description of the particle in an arbitrary frame of reference; we shall denote them 
+by and 
+For a free particle, the only operator which can appear in the wave equation is 
+(as shown in §10) the 4-momentum operator p^ = id^. In the spinor notation, this 
+4-vector corresponds to the operator spinor pajg, with 
+pn = P2i = Pz+po, P22 = Pii = Po-Pz, 
+P12= ~P2i=Px~iPy, P2'= ~Pn = Px + iPy. 
+The wave equation is a linear differential relation between the components of 
+spinors, expressed by the operator pap. The requirement of relativistic invariance 
+leads to the equations 
+(20.1) 
+p“%i = ror, 
+PUa = 
+(20.2) 
+where m is a dimensional constant. There would be no meaning in using different 
+constants mi and m2 here, or in changing the sign of m, since the equations could 
+still be reduced to the above form by an appropriate transformation of or 
+By substituting from the second equation (20.2) in the first, we can eliminate 
+one of the two spinors: 
+pa%=^-p“^r = mr. 
+From (18.4), pa(*pyp = p26“, and thus we obtain 
+(p2- m2)£7 = 0, (20.3) 
+whence it is evident that m is the mass of the particle. 
+It should be noticed that the need to use the mass in the wave equation implies 
+the simultaneous consideration of two spinors (£“ and p«): with only one of these, 
+it would not be possible to construct a relativistically invariant equation containing 
+t A three-dimensional spinor of rank one may also “originate” from 4-spinors of higher odd rank 
+which, in the rest frame, become antisymmetric in one or more pairs of indices. These would, however, 
+lead to higher-order equations (cf. the third footnote to §10). 

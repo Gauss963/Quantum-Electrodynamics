@@ -1,0 +1,37 @@
+174 
+Radiation 
+§48 
+direction n of the photon. This probability must be expressed in terms of density 
+matrices which describe the polarization states of the nucleus and the photon. 
+For this purpose, we shall first write down the emission probability as a 
+function of the direction n and helicity A of the photon (A = ± 1), for the case 
+where the initial and final nuclei have definite values Jh Mf; Jf, Mf. 
+The matrix element for emission of a photon with definite values j, m is 
+proportional to the matrix element of the (electric or magnetic) 2j-pole moment of 
+the nucleus: 
+(JfMfi jm\V\JiMi) « (48.1) 
+The wave function of the emitted photon (in the momentum representation) is 
+proportional to Y$(n) or Y^n). The wave function of a photon whose momentum 
+is in the direction n and whose helicity is A is proportional to the polarization 
+vector e(A). The matrix element for emission of a photon n, A is found by 
+multiplying (48.1) by the projection of the wave function of the state |jm) on that of 
+the state |nA): 
+{JsMf, nA|V|J,M,) oc (-l)ra(J/M/|Qi,_m|JiMj)e<A)* • Yjm. 
+According to (16.23), for photons of either type 
+e(A)* • Yjm(n) a Dfm(n). (48.2) 
+The matrix element of the multipole moment can be expressed in the usual way in 
+terms of the reduced element. Thus we find the transition probability amplitude in 
+the form 
+(JfMf; nA | V|J.-M,) (- i)J/_M/+m ( _ ^ ^JqD&Oi), (48.3) 
+where Q denotes (J/||Q||Ji). 
+We can now proceed to the general case of mixed polarization states. According 
+to the general rules of quantum mechanics, the transition probability is proportional 
+to the expression! 
+2 nk\V\JiMi)(JfMfm9 nA'| V|jT(M'i>* x 
+(m) 
+x (Mi|p(i)|M;>(M/|p(/)|M/>(A'|p(7)|A>, (48.4) 
+t If the initial and final states of the system are described by the superpositions 
+*(,, = 2 *m = EMSP, 
+<f|V|i>=2 bUnVm„.. 
+m, n 
+then the matrix element is 

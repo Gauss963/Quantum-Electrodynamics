@@ -1,0 +1,47 @@
+$90 
+Synchrotron Radiation 
+385 
+With the expansions 
+Bi = ^ - y + \t\ + y 
+B2 
+(o 
+2e 
+(■■■ 
+^n-v-2rv + y 
+r2-r! = tv + —v, 
+and substituting (90.28) in (90.21) and thence in (90.10), we find the differential 
+transition probability per unit time (dw = dl/ha)). The integration over d3k is carried 
+out by means of the formula 
+-m») 
+4tt 
+(xq — i0)2-x2 
+(90.29) 
+where in this case 
+X0=T, 
+r2~ru 
+x2 = xl- 
+' - t2 + T (Oq\ 
+12 r 
+The result of the calculation is 
+w = a_h^ 
+it m (m) 0,1 j(1 + zW [?'“+ (?■+ 1^)<£'T)i'~15 ■ * X 4 
+where z = T(o0elm and the contour of integration passes below the real axis and is 
+closed in the lower half-plane. After this integration we finally obtain for the total 
+probability of a radiative transition with spin reversal 
+5V3a h2 
+W =—77-2 
+16 m 
+8V3 
+15 
+14 
+(90.30) 
+where = £ • v, = £ • H/H. This formula is valid for both electrons (e < 0) and 
+positrons (e > 0). 
+The probability (90.30) is independent of the sign of the longitudinal polarization 
+£ll but depends on that of The polarization resulting from the emission is 
+therefore transverse.! For electrons, the probability of a transition from a state 
+with the spin parallel to the field (£± = 1) to a state with the spin antiparallel to the 
+field is greater than that of the opposite transition. The radiative polarization of the 
+electrons is therefore antiparallel to the field, and the degree of polarization in a 
+t This is also evident from the fact that the axial vector of the resultant polarization must be along 
+H, which is the only axial vector occurring in the problem. 

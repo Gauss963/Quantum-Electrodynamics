@@ -1,0 +1,37 @@
+504 
+Radiative Corrections 
+§114 
+and we first take the case t <0 (so that the denominator does not vanish in the 
+range of integration and the imaginary term iO may be omitted). The result of the 
+integration, in terms of the variable £, is 
+&(0 = am 
+3tt { 
+22 
+3 
+(113.12) 
+The analytical continuation of this formula gives the function SP(t) in the range 
+t>4m2 also; this is done by putting £ = |£|el7T (and the logarithm gives a con¬ 
+tribution to the imaginary part: log £ = log |£| + iir).t For the non-physical region, 
+we must put £ = and then 
+0>(t) = {- f sin24 - 2 + (1 + 2 sin2 cot (113.13) 
+3 71 
+f/4m2 = sin2 2$. 
+In the limit of small |f| (i.e. £1), these formulae become 
+= |t|«4m2. (113.14) 
+In the opposite case of large |f| (i.e. £-*0), we have 
+SP(t) = -^|t| log-ji^, -t>4m2, 
+a , t \ (U3-15) 
+3^(0 = t (log—2 — ITT), t> 4m2. 
+377 \ m / 
+In accordance with the significance of perturbation theory, these formulae are 
+valid if & I Ait < D1 = t\Air. The condition for (113.15) to be applicable is thus 
+^-log-^l. (113.16) 
+377 m 
+The radiative corrections which involve a log (|t|/m) are called logarithmic cor¬ 
+rections. 
+§ 114. Radiative corrections to Coulomb’s law 
+Let us apply the formulae derived above to the problem of the radiative 
+corrections to Coulomb’s law. These corrections may be intuitively described as 
+resulting from the polarization of the vacuum around a point charge. 
+t The analytical continuation thus obtained is, as it should be, a continuation on the upper edge of 
+the cut, since the semicircle in the £-plane corresponds to the upper half-plane of t. 

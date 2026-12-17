@@ -1,0 +1,30 @@
+532 
+Radiative Corrections 
+§120 
+integral over d3k in the non-relativistic limit. For |p| = |p'| <s m, 
+\(p'fc) (pk)j m2a)4 m2a)2’ 
+where q = p' - p. Integration over the directions of k gives 
+Then, from (120.6), 
+‘"-‘“max 
+d<r = d(rd'W / [1_3(k2+A2)] 
+k2 d|k| 
+3(k2 4- A2)J (k2+ A2)3'2’ 
+0 
+or, after integration with the assumption that o>max/A > 1, 
+(120.9) 
+In the general relativistic case, the integral is calculated by means of (131.4). 
+The angle integral is then 
+1 f(pk)(p'k) Idxf[(pk)x 
+do k 
++ (p'k)(l-x)]2 
+or, expanding the scalar products with p = (e, p), p' = (e, p'), 
+dok_ 
+7*1 {eo> - k • [px + p'(l - xW 
+The inner integral is now easily calculated in spherical coordinates with the polar 
+axis along the vector px + p'(l - x), giving 
+T f 4tt dx 
+_ vY|2l-2 
+(ea))2 — [px + p'(l ~ x)] k2 
+7i _47t dx_ 
+[m2 + q2x(l - x)]k2+ e2\2' 
+The other two integrals, with (pk)2 and (p’k)2 in the denominators, are derived from 

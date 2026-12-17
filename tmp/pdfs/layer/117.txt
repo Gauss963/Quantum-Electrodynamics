@@ -1,0 +1,42 @@
+§28 
+Bilinear Forms 
+103 
+us see how such operator forms are transformed under charge conjugation. We 
+havet 
+ipc = Uc$, |c = U+c4>, (28.3) 
+and therefore, using (26.3) and (26.21), 
+$a$b = 'PaUZUciji’b 
+= —tjlaUcUcipb 
+= - 4>a4>b, 
+$aj'l>i>b = IpaU^y^Uc^b 
+= - a U cy^UcH'b 
+= Ipay^ipb- 
+When the operators are restored to their original order (ip to the left of i//). the 
+Fermi commutation rules (25.4) show that the sign of the product is changed (and 
+moreover terms appear which are independent of the state of the field; we omit 
+these, as in the corresponding treatment in §13). Thus we have 
+Ip^lpb = Ma, Ipay^Pb = -ipty^lpa- 
+Proceeding similarly with the other forms, we find the results for charge con¬ 
+jugation!: 
+C: 
+Sab —* Sha* 
+Aab M>a, 
+rab 
+Pba, 
+-TZ. 
+VSfc-^-Vg, 
+(28.4) 
+The behaviour of these forms under time reversal may be ascertained similarly, 
+remembering (see §13) that this operation brings about a change in the order of the 
+operators, so that, for example, 
+(Mbf = $Wa- 
+t To derive the second of these equations from the first, we write 
+tc=[UUh°*)h° 
+= 'y0U'^70i// 
+= -y°U+cy°4' 
+= y°y° *UH 
+= uU, 
+using (26.3), (26.21) and the fact that y° is Hermitian. 
+t It should be noticed that, for bilinear forms constructed from ^-functions (not ^-operators), the 
+transformations (28.4) would have the opposite signs, since the return to the original order of the factors 
+ip and ip would not involve a change of sign. 

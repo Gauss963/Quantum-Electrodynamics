@@ -1,0 +1,30 @@
+88 
+Fermions 
+§24 
+§ 24. Spherical waves 
+The wave functions of states of a free particle (with spin 2) having definite 
+values j of the angular momentum are spinor spherical waves. To determine their 
+form, let us first state the corresponding formulae of the non-relativistic theory. 
+The non-relativistic wave function is a three-dimensional spinor 
+For a state having definite values of the energy e (and therefore of the momentum! 
+p), the orbital angular momentum /, the total angular momentum j and its com¬ 
+ponent m, the wave function is 
+if/ = Rpl(r)lljlm(0, (f>). 
+(24.1) 
+The angular functions fijlm are three-dimensional spinors whose components (for 
+the two values ] = l± \ which are possible for a given I) are 
+N^-A 
+USfv,.! 
+(24.2) 
+(see QM, §106, Problem). We shall call the flJ/m spherical harmonic spinors. They 
+are normalized by the condition 
+i'i'm' do 
+(24.3) 
+The radial functions Rpi are the common factor in the two components of the 
+spinor if/, and are given by 
+Rpl = yj~r~ Ji+{(pr) 
+(QM, (33.10)). They are normalized by the condition 
+(24.4) 
+Jo r2Rp iRpi dr = 2u8(p' - p). 
+(24.5) 
+t In this section, p denotes |p|. 

@@ -1,0 +1,43 @@
+44 
+Bosons 
+§13 
+§ 13. The transformations C, P and T 
+Unlike 4-inversion, three-dimensional (spatial) inversion is not reducible to any 
+rotations of the 4-coordinate system; its determinant is -1, not +1. The symmetry 
+properties of particles with respect to inversion (the P transformation) are there¬ 
+fore not determined already by considerations of relativistic invariance.! 
+The inversion operation, as applied to a scalar wave function, is the trans¬ 
+formation 
+Pipit, r) = ± ip(t,~r), (13.1) 
+where the plus and minus signs on the right correspond to true scalars and 
+pseudoscalars respectively. 
+Hence we see that two features of the behaviour of the wave function under 
+inversion must be distinguished. One of these relates to the coordinate dependence 
+of the wave function. In non-relativistic quantum mechanics, only this aspect was 
+considered; it leads to the concept of the parity of the state (which we shall here 
+call the orbital parity), describing the symmetry properties of the motion of the 
+particle. If the state has a definite orbital parity (+1 or -1), this means that 
+ip(t,-r) = ±ip(t, r). 
+The other feature is the behaviour of the wave function at a given point (which 
+may conveniently be taken as the origin) under inversion of the coordinate axes. 
+This leads to the concept of the internal parity of the particle. The two signs in 
+(13.1) correspond to internal parity 4-1 and -1 (for a particle with spin zero). The 
+total parity of a system of particles is given by the product of their internal parities 
+and the orbital parity of their relative motion. 
+The “internal” symmetry properties of various particles appear, of course, only 
+in their mutual transformation processes. In non-relativistic quantum mechanics, 
+the analogue of the internal parity is the parity of a bound state of a composite 
+system, such as a nucleus. In the relativistic theory, which makes no essential 
+distinction between composite and elementary particles, this internal parity is no 
+different from the internal parity of those particles which are regarded as elemen¬ 
+tary in the non-relativistic theory. In the non-relativistic case, where these particles 
+are regarded as unalterable, their internal symmetry properties are not observable, 
+and a discussion of these would therefore be devoid of physical significance. 
+In the second quantization formalism, the internal parity is expressed by the 
+behaviour of the i^-operators under inversion. Scalar and pseudoscalar fields 
+correspond to the transformation laws 
+P: ip(t, r) -> ± ip(t, -r). (13.2) 
+The actual significance of the action of inversion on the ^-operator must be 
+t The Lorentz group together with spatial inversion is called the extended Lorentz group (in contrast 
+to the original group without P, which in this connection is called the proper Lorentz group). The 
+extended group includes all transformations which leave the t axis within the corresponding light cone. 

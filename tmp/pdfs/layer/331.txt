@@ -1,0 +1,31 @@
+CHAPTER IX 
+INTERACTION OF ELECTRONS 
+§ 80. Scattering of an electron in an external field 
+Elastic scattering of an electron in a constant external field is a simple process 
+which occurs even in the first approximation of perturbation theory (the first Born 
+approximation). It corresponds to a diagram with one vertex: 
+l 
+(80.1) 
+p' p 
+where p and p' are the initial and final 4-momenta of the electron, and q =p' —p. 
+Since the electron energy is conserved in scattering in a constant field (s = s'), we 
+have q = (0, q).t 
+The corresponding scattering amplitude is 
+Mfi = -eu(p')[yA(eXq)Mp), (80.2) 
+where A(g)(q) is the component of the spatial Fourier resolution of the external 
+field. The scattering cross-section is, according to (64.26), 
+d<T = l6~2\Mfi\2 do'. (80.3) 
+For an electrostatic field, A{e) = (Aj>g), 0), and hence 
+Mfi= — eu(p')y°u(p)AoeXq) 
+= - eu*(p')u(p)A{0eXq). (80.4) 
+In the non-relativistic case, the bispinor amplitudes u(p) of the plane waves reduce 
+to the non-relativistic (two-component) amplitudes. For scattering without change 
+of polarization, u' = u, and = 2m by the normalization condition chosen. Thus 
+2 
+da= — -Op- U(q) do’, 
+ZlT 
+t When there is an external field, such a diagram is, of course, not forbidden by the law of 
+conservation of 4-momentum, as the diagram (73.19) with a real photon was: q2, unlike the square of the 
+4-momentum of a real photon, need not be zero, and the component with the necessary q is 
+automatically taken from the Fourier integral which represents the external field. 
+317 

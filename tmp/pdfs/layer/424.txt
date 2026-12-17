@@ -1,0 +1,58 @@
+410 
+Interaction of Electrons with Photons 
+§94 
+§94. Pair production by a photon in the field of a nucleus 
+The formation of an electron-positron pair in a collision between a photon and 
+a nucleus (Z + y -> Z + e + e+) and electron-nucleus bremsstrahlung (Z + e- Z + 
+e- + y) are two cross-channels of the same reaction. Rules have already been 
+formulated in §91 for the transformation of formulae from the latter case to the 
+former. Applying these rules to (93.8), we find the following expression for the 
+differential cross-section for pair production by an unpolarized photon, averaged 
+over the polarizations of the components of the pair:t 
+, Z2ar2e m2p+p-de+ . „ 
+da =-~-3 4-sin 6+ dd+ • sin 6- dd- dcf) x 
+Ltt co q 
+x t (4e- - q2) sin2 0+ + ^r(4e2 - q2) sin2 0 - 
+IK+ K- 
+--^-(p+ sin20+ + p2 sin2 0 )- ^P- (2ei + 2e2 - q2) sin 6+ sin 0_cos $}, 
+K+K— K+K— J 
+(94.1) 
+k± = e±- p± cos 0±, q2 = (p+ + p- - k)2, e+ + e_ = co 
+(H. A. Bethe and W. Heitler, 1934). 
+A similar transformation derives from (93.9) the energy distribution of the 
+components of the pair: 
+daE+ = Z2ar2e de 
+■{- 
+3 — 2e + e- Pj2+^2 + 
++ m2 L^r + l^-hl- 
+P3- 
+l+ n3 
+Ph 
+p+p- 
+p+p- 
++ 
++ L 
+8g + g- ^ co2 
+3 P+P- P+P- (g+e2 +p2p- 
+m2e+e-) 
+m2co 
+2p+p_ 
+£ + £_-p4 
+« 3 
+P + 
++ 1- 
+T , £+£_ + p+p_ + m2 
+— log-;-5, 
+£+£_-p+p_ + m 
+l± = log 
+£± + P± 
+£± P±* 
+(94.2) 
+Since the above formulae are based on the Born approximation, they are valid 
+under the conditions Ze2\v±< 1. The symmetry of (94.1) and (94.2) with respect to 
+the electron and the positron is itself a consequence of the Born approximation, 
+and would not occur in higher approximations. 
+In the ultra-relativistic case (e± > m), the electron and the positron are emitted at 
+angles 0± ~ m/£± relative to the direction of the incident photon. The angular 
+t Polarization effects in pair production by a photon are discussed in the papers already quoted in 
+§93 in connection with bremsstrahlung. 

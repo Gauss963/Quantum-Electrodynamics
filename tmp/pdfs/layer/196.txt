@@ -1,0 +1,41 @@
+182 
+Radiation 
+§49 
+the probability of electric dipole radiation (if this is allowed by the selection rules) 
+considerably exceeds the probabilities of multipole transitions.f For this reason it 
+is electric dipole transitions which are the most important in atomic spectroscopy. 
+As has already been mentioned, such transitions are subject to strict selection 
+rules as regards the total angular momentum J of the atom and the parity P:t 
+|J'-J|^1^J + J', (49.1) 
+PP' = -1. (49.2) 
+The inequality \J’-J\ ^ 1 signifies that the angular momentum J can change only 
+by 0 or ±1; also, the transition 0->0 is forbidden by the inequality J +J’ ^ l. The 
+parities of the initial and final states must be opposite.§ 
+The probability of emission by the transition nJM is determined by 
+the corresponding matrix element of the dipole moment of the atom: 
+w(nJM -»n'J'M') = \(n’J'M’\d^m\nJM)\2, (49.3) 
+(o — o)(nJ —> nfJ 
+On summing (49.3) over all values of M' = M - m (with M given), we obtain the 
+total probability of emission with a given frequency from the atomic level n, J. The 
+summation is carried out by means of (46.20), and the result is 
+w(nJ ->n'J') = jfjp 2J--M Kn'J1MHnJ>l2- (49-4) 
+The squared modulus of the reduced matrix element is sometimes called the 
+transition line strength; it is symmetrical as between the initial and final states. 
+The observed radiation intensity is found by multiplying w by hco and by the 
+number NnJ of atoms in the source which are at the excitation level concerned. For 
+example, in a gas at temperature T this number is NnJ ^ (2J + 1) exp(- EnJ/T); the 
+factor 2J + 1 is the statistical weight of the level with angular momentum J. 
+Further deductions regarding transition probabilities in atomic spectra can be 
+obtained only for specific kinds of atomic states. We shall not here discuss methods 
+of calculating matrix elements where the degree of approximation has no clear 
+theoretical significance, but simply derive some relations valid for a fairly large 
+class of states (especially in light atoms) of the LS coupling type (see QM, §72). 
+Such states are described not only by the total angular momentum but also by 
+definite values of the orbital angular momentum L and the spin S, which in this 
+case are conserved. 
+t Typical values of the dipole transition probability in the optical region of the spectra of atoms are of 
+the order of 108 sec-1. 
+$ We shall now denote the quantum numbers of the initial and final states by unprimed and primed 
+letters respectively. The letters n, n' will denote all the quantum numbers which define the state of the 
+system, other than those shown explicitly. 
+§ The parity selection rule was first established by O. Laporte (1924). 

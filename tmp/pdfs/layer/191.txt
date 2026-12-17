@@ -1,0 +1,37 @@
+§48 
+Angular Distribution and Polarization of the Radiation 
+177 
+only even-order spherical harmonics This result is obvious a priori, since, by 
+the conservation of parity, the probability must be unchanged by inversion, i.e. by 
+putting n-^-n. 
+Thus we have 
+H’(n)^(2j + 1^J- + 1)X(2L+l)({ n)x 
+V Y /_iyn+l/ i i L \/ Jf j Jj \/ Jf j Ji \ , 
+’ \m —m' — -m Mi)\ — Mf —m' M\)' 
+x (Mi|p(i)|M'i). 
+The normalization here is easily verified: with the formula 
+J D$(n) do/4rr = 8U) 8^, 
+integration over all directions leaves only the term with L = 0, jx = 0, and the 
+formulae 
+f] 
+(m 
+m 
+V(2j + 1)’ 
+m 
+Ji\2_ 1 
+Mi) 2/i + r 
+tr p(u = 1 
+then show that the integral is equal to unity. 
+The further summation with respect to m, m', Mf in the inner sum in w(n) is 
+effected by means of QM, (108.4). The final expression for the photon angular 
+distribution is 
+w(n) = (-1)i+J‘+Jf(2j + 1^y(2J-l-+llX 
+477 
+x1?„(-')lv<2l+i,(! -i o){j't i)?«w 
+(48.9) 
+where 
+(48.10) 
+The inner sum in (48.9) is taken over all |/x| *£ L, and the outer sum over all even L 
+such that 
+L«2/, L « 2J, 
+(48.11) 

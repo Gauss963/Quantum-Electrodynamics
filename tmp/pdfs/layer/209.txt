@@ -1,0 +1,45 @@
+§52 
+Radiation from Atoms: The Hydrogen Atom 
+195 
+probability of a transition to a level in the interval dE' is proportional to the density 
+of these levels, which in turn is proportional to n’~3. 
+The Stark effect in hydrogen has the peculiarity that the splitting is proportional 
+to the first power of the electric field (QM, §77). Here the field is assumed to be 
+both weak enough for perturbation theory to be applicable and such that the level 
+splitting is large compared with the fine structure of the levels. Under these 
+conditions, the magnitude of the angular momentum is not conserved, and the 
+levels have to be classified by the parabolic quantum numbers nu n2, m. The last of 
+these, the magnetic quantum number m, again determines the component of the 
+orbital angular momentum along the z-axis (the direction of the field), which is 
+conserved under the conditions stated (neglecting the spin-orbit interaction). It is 
+therefore governed by the ordinary selection rule 
+m'- m = 0, ±1. (52.10) 
+There is no restriction on the changes in nx and n2. 
+The matrix elements of the dipole moment in parabolic coordinates can also be 
+calculated analytically. The resulting formulae, however, are very lengthy, and will 
+not be given here.f 
+PROBLEMS 
+Problem 1. Find the Stark splitting of hydrogen levels when it is small compared with the fine 
+structure intervals (but large compared with the Lamb shift). 
+Solution. Under the conditions stated, there remains a twofold degeneracy of the unperturbed 
+levels with l = j ± i and the Stark splitting is therefore again linear in the field. The splitting A is 
+determined from the secular equation 
+-A - E(dz)i2 
+-E(dz)2i -A 
+A = ± E|(dz)i2|; 
+the suffixes 1 and 2 correspond to states with l = j ± \ and a given magnetic quantum number m; the 
+perturbation V = — Edz is diagonal in m and has no elements diagonal in L The matrix element of the 
+orbital quantity dz is calculated by means of formulae (29.7) and (109.3) in QM: 
+(j, l- 1, m\d,\jlm) = V[j(j+7)(2j + l)]<j'1 ~ 'Wl>’ 
+o;(-i|Ml|ii> = -(2/ + i){'T1 j 1|M||(>, 
+where we must put l = j +2; the quantity (l - l||d||l) is taken from (52.6), and the result is 
+A = ±lV[n2 — (j -t-2)2] 
+nm 
+j(j + D 
+E. 
+Problem 2. Determine the probability of photon emission in the transition 2si->lsi of the 
+hydrogen atom (G. Breit and E. Teller, 1940). 
+Solution. The process is strictly forbidden by parity for an El transition, and by the rule (46.15) 
+for an E2 transition. We have therefore to calculate the probability of an JVf 1 transition, given by (47.5). 
+t These formulae and the corresponding numerical tabulations are to be found in the work by Bethe 
+and Salpeter cited above. 

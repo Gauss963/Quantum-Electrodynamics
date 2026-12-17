@@ -1,0 +1,39 @@
+562 
+Radiative Corrections 
+§126 
+we have 
+(2i)2A2(s, t) = (2m)4 J iB8(l2\ - m2)8(l22 - m2)8(lj - m2)8(l24-m2) d4q, 
+(126.10) 
+the integration being taken over the region q° > 0. 
+It should be noted, however, that formula (126.10) is purely symbolic, since the 
+region s > 0, t > 0 is non-physical, and accordingly lu l2,... are in general complex 
+in this region when q is real; and the delta function is not fully defined for a 
+complex argument. It would be more accurate to refer immediately to the taking of 
+residues at the corresponding poles of the original integral (126.4). In our case this 
+is, however, of no importance. The condition for the four expressions in the 
+denominator in (126.4), or the four arguments of the delta functions, to be zero, 
+entirely determines the components of the 4-vector q. On changing to integration 
+with respect to l2, l\,... (see below) and formally applying the usual rules to 
+(126.10), we obtain (apart from the sign) the expression for A2. 
+To continue the calculations, we use the centre-of-mass system (in the s 
+channel). Then 
+ki = (co, k), k2 = (co,- k), k3 = (co, k'), k4 = (co,~ k'), (126.11) 
+s = 4co2, t = - (k - k')2 = - 4co2 sin2 20, 
+u = - (k + k')2 = - 4co2 cos2 20, 
+where 6 is the angle between k and k' (the scattering angle). The x-axis of spatial 
+Cartesian coordinates is taken along the vector k + k', and the y-axis along k-k'.t 
+We shall now transform the integral (126.10) by taking f2, l\,... as new variables 
+of integration in place of the four components of q. Then 
+d(li)ldq» = 2l^..., 
+and the Jacobian of the transformation is therefore 
+(126.12) 
+ddHUill) 
+d(q\ qx, qy, qz) = 16 D, 
+where D is the determinant formed by the sixteen components of the four 
+4-vectors lu l2,.... The integration in (126.10) amounts simply to replacing the 
+functions B and D in the integrand by their values^ when 
+11 = l\ = l\ = \\ = m2. (126.13) 
+t When t > 0, (k - k')2 < 0, i.e. the vector k - k' is imaginary. This difficulty is, however, easily 
+circumvented by expanding all vector expressions with t < 0 and using analytical continuation to t > 0. 
+$ This method of integration automatically takes account of only one zero of each argument of the 
+delta functions. 

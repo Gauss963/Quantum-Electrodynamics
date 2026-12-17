@@ -1,0 +1,44 @@
+Photons 
+18 
+§6 
+with spin s = 1, and a given non-zero value of j, this would give three states, with 
+the following values of / and the parity P: 
+l=j, P=(-l),+1 = (-iy+1; 
+i = j±i, p = (-D,+i = (-iy. 
+If j = 0, however, only one state is obtained, with l = 1 and parity P = 4-1. 
+In this calculation the condition that the vector A is transverse has not been 
+taken into account; all its three components have been assumed to be in¬ 
+dependent. We must therefore subtract, from the numbers of states found above, 
+the numbers of states which correspond to a longitudinal vector. This vector may 
+be written in the form k(/>(k), whence we see that its three components are 
+equivalent, as regards their transformation properties (under rotations), to a single 
+scalar </>.t We can therefore say that the extra state which is incompatible with the 
+transversality condition would correspond to the state of a particle having a scalar 
+wave function (spinor of rank 0), i.e. having “spin zero”.t The angular momentum j 
+of this state is therefore equal to the order of the spherical harmonics which occur 
+in (/>. The parity of the state as a state of the photon is determined by the action of 
+the inversion operator on the vector function k(j>: 
+P(k<f>) = -(-k)<M-k) - (-iyM(k), 
+and is therefore (- l)j. Thus we must subtract one from the number of states found 
+above which have the parity (-l)j, i.e. two for jV 0 and one for j = 0. 
+The conclusion is, then, that when the photon angular momentum j is non-zero 
+there is one even state and one odd state. When j = 0, no states exist. This means 
+that a photon cannot have zero angular momentum; j therefore takes only the 
+values 1,2,3,.... The impossibility of j = 0 is evident a priori, since the wave 
+function of a state with zero angular momentum must be spherically symmetrical, 
+and this cannot be true for a transverse wave. 
+The following terminology is customary to denote the various states of the 
+photon. A photon with angular momentum j and parity (-1)J is called an electric 
+2]-pole (or Ej) photon; one with parity (-1)J+1 is called a magnetic 2}-pole (or Mj) 
+photon. For example, an odd state with j = 1 corresponds to an electric dipole 
+photon, an even state with j = 2 to an electric quadrupole photon, and an even state 
+with j = 1 to a magnetic dipole photon.§ 
+t This is because the transformation of a quantity under rotation is a transformation at a given point, 
+i.e. for a given value of k. Under such a transformation, k<f>(k) is unchanged, i.e. it behaves as a scalar. 
+$ It should be again emphasized that this does not refer to a state of an actual particle. The 
+calculation given here is a formal one, and amounts mathematically to a classification of the set of 
+quantities which are transformed into combinations of one another, in terms of the irreducible 
+representations of the rotation group. 
+§ This nomenclature corresponds to the terminology of classical radiation theory; we shall see later 
+(§§46, 47) that the emission of electric and magnetic photons is governed by the electric and magnetic 
+moments of a system of charges. 

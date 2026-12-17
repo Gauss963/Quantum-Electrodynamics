@@ -1,0 +1,37 @@
+§24 
+Spherical Waves 
+89 
+Returning now to the relativistic case, let us note first of all that separate laws 
+of conservation of spin and orbital angular momentum do not exist for a moving 
+particle: the operators s and 1 do not separately commute with the Hamiltonian. 
+But the parity of the state is still conserved (for a free particle). The quantum 
+number l therefore no longer refers to a definite value of the orbital angular 
+momentum, but it defines the parity of the state (see below). 
+Let us consider the required wave function (bispinor) in the standard represen¬ 
+tation: 
+*=(*)■ 
+Under rotations, </> and x behave like three-dimensional spinors. Their angular 
+dependence is therefore given by the same spherical harmonic spinors Let 
+</> a fljim, where l is a certain one of the two values j + \ and j - Under inversion 
+</>(r)-*i<M“r) (see (21.18)), and ftjlm(—n) = (—iyftjlm(n), so that 
+The components x(r), under inversion, become —i^(-r). In order that the state 
+should have a definite parity (i.e. that all the components should be multiplied by 
+the same factor on inversion), it is therefore necessary that the angular dependence 
+in x should be given by the spherical harmonic spinor fljrm with the other of the 
+two possible values of l; since these two values differ by 1, (-l)r = -(-1)!. 
+The radial dependence of cp and x will be given by the same functions Rpi and 
+Rpi> (with the values of l and V which give the order of the spherical harmonics in 
+fljim). This is clear because each component of if/ satisfies the second-order 
+equation (jp2- m2)t/> = 0, which for a given value of |p| becomes 
+(A + p2)if/ = 0, 
+and this is formally identical with Schrodinger’s non-relativistic equation for a free 
+particle. 
+Thus 
+$ ~ ARpi(ljim, X ~ BRpi'fljrm, (24.6) 
+and it remains to determine the constant coefficients A and B. To do so, we 
+consider a distant region, where the spherical wave may be regarded as a plane 
+wave. According to the asymptotic formula (QM, (33.12)), 
+Rpi = j^{ei(pr^n - e-i,pr-^l>}, (24.7) 
+so that cp is the difference of two plane waves propagated in the directions 
+± n (n = r/r). For each plane wave, by (23.8), 
+e + m (±n • a)<\>. 

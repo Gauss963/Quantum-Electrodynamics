@@ -1,0 +1,41 @@
+256 
+The Scattering Matrix 
+§66 
+must replace e^e* by a quantity twice as large: 
+e^e%-> -g^. (65.13) 
+The density matrix of the polarized photon is given by formula (8.17). The 
+choice of the 4-vectors e°\ e(2) which appear in this expression is usually governed 
+by the particular conditions of the problem. In some cases they may be related to 
+certain spatial directions in a given frame of reference; in other cases, it is more 
+convenient to relate them to the 4-vectors which characterize the problem, namely 
+the 4-momenta of the particles. 
+In (8.17) the polarization of the photon is described by the Stokes parameters, 
+which form the “vector” £ = (£i, &)• As with the electron, it is necessary to 
+distinguish the polarization g(/) of the final photon as such from the polarization 
+that is selected by the detector. If the square of the scattering amplitude is known 
+as a function of the parameter 
+|M/, |2 = a + p • t', 
+then the polarization £V) = p/a, exactly as in (65.10). 
+§ 66. Kinematic invariants 
+Let us consider some kinematic relations for scattering processes in which 
+there are only two particles, both in the initial state and in the final state. The 
+relations in question are deduced from the general conservation laws alone, and are 
+therefore valid for all particles and all laws of interaction. 
+The law of conservation of 4-momentum, in a general form that does not specify 
+which are the initial and which the final particles, is 
+4i + 42+ 43+ 44 = 0. (66.1) 
+Here ±qa are the momentum 4-vectors; two of them pertain to the incident 
+particles and two to the scattered particles, the momenta for the latter being -qa. 
+Thus for two of the qa the time component 4^>0, and for two 4a<0. 
+The law of charge conservation must be satisfied as well as that of 4-momentum 
+conservation. Here the charge may be interpreted not only as the electric charge 
+but as any other conserved quantity whose sign is opposite for particles and 
+antiparticles. 
+For given types of particles concerned in the process, the squares of the 
+4-vectors qa are the squares of the particle masses, which are fixed (q2a=m2a). 
+Three different reactions occur, according to the values taken by the time com¬ 
+ponents 4® and the values of the charges. These reactions may be written 
+(I) 1 + 2 —> 3 + 4, 
+(II) 1 + 3 —> 2 + 4, 
+(III) 1 + 4-»2 + 3. 
+(66.2) 

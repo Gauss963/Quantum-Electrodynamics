@@ -1,0 +1,34 @@
+476 
+Exact Propagators and Vertex Parts 
+§107 
+connected) diagrams (106.12) represent the scattering of two electrons. The scat¬ 
+tering amplitude is found by assigning the wave amplitudes of the particles (instead 
+of the propagators <$) to the free ends of the diagram:! 
+iMfi = Mi(p3)Mk(p4)[- ieYik> Im(p3, P4\ PbP2)]M/(pi)Mm(p2). (106.17) 
+According to (106.16) this amplitude must have the appropriate antisymmetry with 
+respect to interchanges of electrons. 
+§ 107. Dyson’s equations 
+The exact propagators and the vertex part satisfy certain integral relations, the 
+origin of which is particularly clear if the diagram technique is used. 
+The concepts of reducibility and irreducibility defined in §106 can be applied not 
+only to vertex parts but also to any other diagrams or parts thereof. Let us consider 
+from this aspect the compact self-energy electron diagrams. 
+It is easily seen that only one diagram out of this infinity is irreducible, namely 
+the second-order diagram 
+-rOr 
+Any complication of this diagram can be regarded as the application of further 
+corrections to its internal (electron or photon) lines or to one of its vertices. Here it 
+is important to note that, owing to the obvious symmetry of the diagram, any 
+vertex correction need by assigned only to either one or the other vertex.! 
+Since, therefore, only one of the compact self-energy electron parts is irreduci¬ 
+ble, the ensemble of all such parts (i.e. the mass operator M) is represented by only 
+one skeleton diagram: 
+p 
+(107.1) 
+t It will be seen later (§110) that the self-energy parts in the free ends can be ignored in deriving the 
+amplitudes of real processes. 
+t For clarity, it should be emphasized that, although all the required diagrams are found by applying 
+corrections to only one vertex, for any particular diagram the structure of the correction section in 
+general depends on the vertex to which it is assigned, for example 
+where, in identical diagrams, the squares enclose sections which form the vertex part when it is assigned 
+to the right-hand and left-hand vertices respectively. 

@@ -1,0 +1,30 @@
+172 
+Radiation 
+§47 
+with the notation 
+(QWh = ~T[ VtTTT/r x hl' V(r'Yj>") d?'x- (47-3) 
+These are called the 2!-pole magnetic transition moments. 
+Because of the analogy between the expressions (47.2) and (46.6) for the 
+emission probability, we obtain a formula which differs from (46.10) only in that the 
+electric moments are replaced by magnetic moments. Formula (46.12) for the 
+angular distribution also remains valid (as has already been mentioned in con¬ 
+nection with (7.11)). 
+Let us analyse the form of (47.3) when j = 1. In this case, the functions are 
+xj~rYw=iz, yJ~rYu±i = +^(x±iy), 
+and their gradients are simply the spherical unit vectors e(0), e(±1) (7.14). The 
+quantities e(Q\Z% are therefore the spherical components of the vector 
+lift = k j r x j/f d3x, (47.4) 
+which is similar in form to the classical magnetic moment (see Fields, §44). The 
+total probability of M1 radiation is given in terms of this quantity by the formula 
+(in ordinary units) 
+w = (4co3/3fic3)|jx/j|2. (47.5) 
+We shall show how formula (47.4) is related to the usual non-relativistic quantum 
+expression for the magnetic moment operator. 
+The expression for the transition current is (see QM, §115) 
+j/i = -j^(ipJVipi - ipiV4>J) + -^curl(4>Jsipi), (47.6) 
+where fx is the magnetic moment of the particle and s its spin. Hence 
+^ = ~?m / x Wi d3x + J d3x+j^ f r x curl(i//fsi//i) d3x. 
+(47.7) 
+In the second term, we write 
+J ipi(r x V)t//* d3x = - J if/*(r x d3x + J curl(n//Jif/i) d3x. 
+The last integral can be transformed into one over an infinitely distant surface, and 

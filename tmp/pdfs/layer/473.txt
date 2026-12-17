@@ -1,0 +1,33 @@
+§103 The Exact Photon Propagator 459 
+§ 103. The exact photon propagator 
+The concepts of exact propagators play a central role in the formalism of the 
+exact theory (i.e. without expansion in powers of e2).t 
+The exact photon propagator (denoted by the script letter 2) is defined by 
+- x') = i<0|T(x)Av(x')|0), (103.1) 
+where A^(x) are Heisenberg operators, in contrast to the definition (76.1): 
+D,v(x - xf) = i(0|TAi?t(x)Aint(x')|0), (103.2) 
+in which the operators in the interaction representation were used. The function 
+(103.2) may be called the free (or bare)-photon propagator to distinguish it from 
+the exact propagator (103.1). 
+Since the mean value in (103.1) cannot be exactly calculated, it is impossible to 
+obtain an exact analytical expression for 2^, although the definition does lead to 
+some general properties of this function, as will be discussed in §111; here we shall 
+consider the calculation of 2^v by perturbation theory, using the diagram tech¬ 
+nique. For this purpose, we must express 2^v in terms of the operators in the 
+interaction representation, 
+in the interaction representation. 
+First, let t > t'. Using the relationship between A(x) and Aint(x) (cf. 102.14)), we 
+can write 
+2ILV(x “ *') = KOlA^COA^OOlO) 
+= i<0|S(-cc, t)Ajr*(x)S(t, -°°)S(-°o, n x 
+x Aln,(x')S(t\ -co)|o). 
+According to (102.12) we can make the substitutions 
+§(t, -cc)s(-cc, n = s(t, n, 
+t) = t). 
+Then 
+%„(x - x') = i<0|S-'[SK t)Aj,(x)S(t, f')A‘"‘(x')S(t', -°°)]|0), (103.3) 
+with 
+$-,$(+00,-00). (103.4) 
+Since, according to the definition (102.11), S(t2, fi) includes only operators for times 
+t These concepts were introduced by F. J. Dyson (1949), who also developed essentially the whole 
+of the treatment given in this chapter. 

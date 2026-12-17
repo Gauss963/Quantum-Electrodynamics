@@ -1,0 +1,28 @@
+§106 
+Vertex Parts 
+475 
+They are obtained a£ vacuum mean values of T products of Heisenberg operators, 
+with one operator ijf(x) for each initial electron, one ijf(x) for each final electron, 
+and one A(x) for each photon. 
+A further example is given by diagrams of the form 
+with four external electron lines. These are obtained from the function 
+(106.12) 
+KikJm(x i, x2; x3, x4) = <0|T^(xi)^(x2)^(x3)^(x4)|0), (106.13) 
+which, of course, depends only on the differences of the four arguments. Its 
+Fourier components may be written 
+J KikJm(xu x2; X3, x4)e,(p^+p^-p^-p^> d4x, d% d4x} d4x4 
+= (27r)48(4>(p, + P2-P3- P4)KiMm(p3, p4; pu Pi), (106.14) 
+with 
+Kik,im(p3, Pa; Pu P2) 
+= (2tt)46(4)(Pi - P3mi(Pi)%m(P2) ~ (2rr)48(4)(p2 - p3)%m(Pi)%i(p2) + 
++ %n(P3)%r(P4)[-irnr,st(P3, Pa\ Pu P2)]%l(Pl)%m(P2)- (106.15) 
+In the latter expression, the first two terms exclude from the definition of the 
+function r(p3, P4; Pu P2) diagrams which fall into two disconnected parts, each 
+having two free ends: 
+In the third term the ^ factors exclude from the definition of T those parts of 
+diagrams which are corrections to external electron lines. 
+From the properties of the T product of the Fermi i/f-operators, it follows that 
+the functions T(p3, p4; pu p2) are antisymmetric: 
+r,kjm(P3, P4; pu p 2) = -rkUm(p4, p3; Pu p 2) 
+= -rik,m/(p3,p4;P2,Pi). (106.16) 
+If the momenta pi, p2, p3, Pa correspond to real particles, the non-separating (i.e. 

@@ -1,0 +1,38 @@
+§142 
+Multipole Moments of Hadrons 
+641 
+Y\% • e(A)* and • e(A)* (where A = ± 1 is the helicity of the photon, and e(A)±n) are 
+proportional to D[m, we obtain again the formulae given in §48. 
+The differential emission probability ist 
+dw = 2it8[(d - (Ei ~ Ef)]\Mfi\2d3kl2(o(2Tr)\ (142.13) 
+where Ef and Ef are the initial and final energies of the nucleus. The total 
+probability is found by summation over the polarizations and integration over d3k. 
+Substituting (142.7) or (142.9) in (142.12) and thence in (142.13), and performing the 
+operations just mentioned, we again obtain (46.9) or (47.2). 
+Formulae (142.7)-( 142.9) include all possible cases of the emission of a real 
+photon. For virtual photons, there is another possible case which they do not 
+include (R. H. Fowler, 1930). 
+If the spins and parities of the initial and final states of the nucleus are the 
+same, we can obtain from their wave amplitudes a scalar Q0, and from this a 
+transition current of the form 
+pfi = Qok2, Jfi = Q0wk. (142.14) 
+Qo is called the monopole (E0) transition moment. The corresponding transition 
+amplitude for the emission of a real photon is zero, since e* • k = 0. The monopole 
+current, however, may give rise to transitions involving the emission of a virtual 
+photon. It is, moreover, the only such source when Si = s2 = 0 and all the multipole 
+moments are zero. 
+The monopole current (142.14) is analogous to the electric quadrupole 
+current as regards its dependence on oj and k. Accordingly, the moment Q0 also is a 
+quantity of the same order as the quadrupole moment. The same conclusion can be 
+reached by regarding (142.14) as the Fourier components of the current in the 
+coordinate representation. Using in (142.10) the expansion of e~lk r in powers of 
+k • r and assuming that p/,(r) is spherically symmetrical, we get 
+P/i(k) = -|k2 J pfi(r)r2 d3x. 
+Comparison with (142.14) shows that 
+Qo= ~if pfi(r)r2d3x. (142.15) 
+The similarity to the quadrupole moment is obvious. 
+PROBLEMS 
+Problem 1. Find the probability of ionization of an atom from the K shell because of the 
+excitation energy co of the nucleus (called internal conversion of y-rays), in an Ml nuclear transition, 
+t The factor 2rr8 in this formula, replacing (2tt)4S(4) in (64.11), arises because momentum is not 
+conserved when the recoil of the nucleus is neglected, and so only the conservation of energy remains. 

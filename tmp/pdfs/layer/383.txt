@@ -1,0 +1,34 @@
+§88 
+Two-photon Annihilation of an Electron Pair 
+369 
+determined by the equation of the boundary su = m4. Together with the relation 
+s 4-1 4- u = 2m2, this gives 
+-\t ~W[t(t -4m2)] ^ s - m2^ -\t + W[t(t -4m2)]. (88.5) 
+The integration of (88.4) is elementary; the result must be divided by two to 
+take account of the identity of the two final particles (the photons). Thus we have 
+» = 2?fhj {<t! + T -:>> “>* Vt-V(t-!) "<T + 1)V[T(T ->4 (88'6) 
+where t =|t/m2 (P. A. M. Dirac, 1930). 
+In the non-relativistic limit (r-» 1), this gives 
+(T=Wr2elV( t-1). (88.7) 
+In the ultra-relativistic case (t -» <»), 
+cr = (^rJ/rXlog 4t - 1). (88.8) 
+In the laboratory system, in which one particle (say the electron) is at rest 
+before the collision, the invariant t is 
+t = 2(1 + t), 7 = s+lm. 
+(88.9) 
+Formulae (88.6)-(88.8) give as the dependence of the total cross-section on the 
+energy of the incident positron 
+■>=7TT r V - r1 +y1 - »>] -7(7=1)}- (88'10) 
+In particular, in the non-relativistic limit! 
+or = 7rr2/t)+ (non-relativistic), 
+(88.11) 
+where v+ is the velocity of the positron. 
+In the centre-of-mass system the electron, the positron and the two photons have 
+equal energies, e = The invariants are 
+m2- s = 2e(e - |p| cos 0), 
+m2 - u = 2e(e 4- |p| cos 0), 
+t = 4e2, 
+(88.12) 
+where 0 is the angle between the momentum of the electron and that of one of the 
+t This formula becomes inapplicable, however, when v+ ^ a and the Coulomb interaction of the 
+components of the pair cannot be neglected; cf. the end of §94. 

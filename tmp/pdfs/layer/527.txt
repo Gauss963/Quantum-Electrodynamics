@@ -1,0 +1,37 @@
+§116 
+Electromagnetic Form Factors of the Electron 
+513 
+and is independent of the angle. The integration over do reduces to multiplication 
+by 47t, and we come back to (113.8). 
+The only vital point in the foregoing derivation is that the diagram is divided 
+into two parts by cutting no more than two lines. The rule stated therefore remains 
+valid for diagrams comprising any two sections joined by two (electron or photon) 
+lines. The integral calculated by the substitution (115.9) then gives the contribution 
+to the imaginary part of the diagram that arises (in the unitarity-relation method) 
+from the corresponding two-particle intermediate state. 
+§ 116. Electromagnetic form factors of the electron 
+Let us consider the vertex operator T^ = P*(p2, pi; k) in the case where the two 
+electron lines are external lines and the photon line is internal. The external 
+electron lines correspond to factors ui = u(p{) and u2 = u(p2), and T therefore 
+appears in the expression for the diagram as the product 
+jfi = a2r»u{. (ii6.i) 
+As already noted in §111, this is the electron transition current, including radiative 
+corrections. The conditions of relativistic and gauge invariance enable us to 
+establish the general matrix structure of this current. 
+The electromagnetic interaction operator V = e(fA) is a true scalar (not a 
+pseudoscalar), in accordance with the conservation of spatial parity in these 
+interactions. The transition current jfi is therefore a true 4-vector (not a pseudo¬ 
+vector), and hence can be expressed only in terms of other true 4-vectors formed 
+from the two available 4-vectors pi and p2 (k ~p2~p\ is a third) and the bispinors 
+Mi and u2. There are three independent 4-vectors of this kind bilinear in u2 and Ui: 
+u2yuu (u2ui)pu (u2ui)p2, 
+or, equivalently, 
+u2yui, (u2U\)P, (u2ui)k, (116.2) 
+vvhere P =Pi + P2* The condition of gauge invariance requires that the transition 
+current should be transverse to the photon 4-momentum k: 
+jfik = 0. (116.3) 
+This is satisfied by the first two 4-vectors (116.2), respectively because of Dirac’s 
+equations 
+(ypi - m)ui - 0, u2(yp2 -m) = 0 
+(116.4) 
+and because Pk = 0. The current jfi is given by a linear combination of these two 

@@ -1,0 +1,29 @@
+§89 Annihilation of Positronium 
+ki. Differentiating the equation 
+375 
+O3 — \/(to 1 + o\ H" 2o)\0)2 COS $12), 
+we find 
+d COS 0i2 = ((03/(01(02) d(i)3. 
+The second delta function is removed by integrating over d(o3. The resulting 
+cross-section for annihilation with formation of photons having specified energies 
+is 
+1 8e6 
+~ 6 vm2 (f"Ll^)2+ ("LZ^V+ da)l da)2. (89.14) 
+l\ (0i(02 / \ (0i(03 / \ (02(03 J J 
+the factor 1/6 has been included in order to take account of the identity of the 
+photons in the subsequent integration over frequencies (cf. the third footnote to 
+§64). 
+Each of the frequencies ou o2, (o3 can take values between 0 and m; the latter 
+can be reached by two frequencies when the third is zero. For given (01, the 
+frequency o2 varies between m-o 1 and m. Integrating (89.14) over do2 between 
+these limits, we obtain the spectral distribution of decay photons: 
+dcriy = (8e6/3i;m3)F((Oi) dou 
+T?/ A (Oi(m - (01) , 2m - (01 , f2m(m - (Oi) 2m(m - (O1)2] , m-o 1 
+F(wi)"(2+ l (o 1 (2m-(Oi)3 Jl0g m * 
+The function F(o 1) increases monotonically from zero when wi = 0 to unity when 
+o\ = m, and is shown graphically in Fig. 14. 
+The total annihilation cross-section is obtained by integrating (89.14) over both 
+0 02 04 06 08 10 
+c_ii 
+m 
+Fig. 14. 

@@ -1,0 +1,47 @@
+86 
+Fermions 
+§23 
+For u = u*y° (with y° from (21.20)) we have 
+up = (V(e + m)w*,-V(e - m)w*(n • or)), 
+U-p = (V(e - m)w'*(n • or), - V(e + m)w'*), 
+and multiplication shows that in fact u±pu±p = ± 2m. 
+In the rest frame (e = m), we have 
+up = V(2m)(^, M-p=V(2m)(^, 
+(23.11) 
+(23.12) 
+i.e. w is the three-dimensional spinor to which the amplitude of each wave reduces 
+in the non-relativistic limit. In the bispinor M-p, the first two components, not the 
+second two, vanish in the rest frame. This property of solutions of Dirac’s equation 
+having “negative frequencies” is evident, since by putting p = 0 and replacing e by 
+-m in (23.7), we find </> = O.f 
+The amplitude of the plane wave contains one arbitrary two-component quan¬ 
+tity. Thus, for a given momentum, there are two different independent states, 
+corresponding to the two possible values of the spin component. But the spin 
+component along an arbitrary z-axis cannot have a definite value. This is evident 
+because the Hamiltonian of a particle with definite p (i.e. the matrix H = a • p + 
+/3m) does not commute with the matrix = ~iaxay. In accordance with the general 
+conclusions of §16, however, the helicity A (the component of the spin in the 
+direction of p) is conserved: the Hamiltonian commutes with the matrix n • 2. 
+Helicity states correspond to plane waves in which the three-dimensional spinor 
+w = w(A)(n) is an eigenfunction of the operator n • or: 
+!(n • or)w(A) = Aw(A). 
+The explicit form of these spinors is 
+w 
+w 
+b= (e l cos~2°\ 
+V e*'* sin /’ 
+(~e~^ sin \ 
+V e*+ cos \e ) 
+-b = 
+(23.13) 
+(23.14) 
+where 0 and </> are the polar angle and the azimuth of the direction of n relative to 
+fixed axes xyz.t 
+Another possible choice of the two independent states of a free particle with 
+given p, which is simpler but less clear, corresponds to the two values of the 
+z-component of the spin in the rest frame, which we denote by cr. The spinors are 
+w<'_4=(J)- (23-15> 
+t In the spinor representation £ = - rj, instead of £ = tj as in the rest frame for solutions having 
+“positive frequencies”. 
+t The solution of equation (23.13) can be multiplied by any phase factor, because of the possibility 
+of an arbitrary rotation about the direction of n. 

@@ -1,0 +1,47 @@
+356 
+Interaction of Electrons with Photons 
+§86 
+The cross-section is thus 
+da = $irr2e 
+m2 dt 
+(s - m2) 
+2 
+ft 
+m 
+m 
+2 + 
+m 
+u - m o’ 
++ 
++ 1 
+m 
+m 
+> + - m 
+u-m _1 (s ~ m2 u ~ m2\\ 
+4 \u-m2 s - m2) J ’ 
+(86.6) 
+where re = e2\m. This formula expresses the cross-section in terms of invariant 
+quantities, and can easily be used to express it in terms of the collision parameters 
+in any specified frame of reference. 
+Let us do this for the laboratory system, in which the electron is at rest before 
+the collision: p = (m, 0). Here 
+s - m2 = 2mco, u - m2 = -2ma)'. (86.7) 
+Squaring the equation of conservation of 4-momentum in the form p + k - k' = p', 
+we have 
+pk - pkf - kk' = 0, 
+whence (in the laboratory system) 
+m(co — o)f) — — cos #) = 0, 
+where # is the angle of scattering of the photon. This equation gives the relation 
+between the photon energy change and the scattering angle: 
+— (l-costf). (86.8) 
+CO CO m 
+The invariant t is 
+t = - 2kk' = - 2cocof(l - cos #). 
+For a given energy co we find, using (86.8), 
+dt = 2cofl d cos # = (1/tt)co'2 do’ (do' = 2ir sin d dd). 
+Substitution of these expressions in (86.6) gives the following formula for the 
+scattering cross-section in the laboratory system: 
+da = + sin2 d) do' (86.9) 
+\co} \co CO } 
+(O. Klein and Y. Nishina, 1929; I. E. Tamm, 1930). 
+Since the angle # is unambiguously related to co' by (86.8), the cross-section can 

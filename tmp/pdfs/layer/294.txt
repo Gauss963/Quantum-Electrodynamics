@@ -1,0 +1,34 @@
+280 
+The Scattering Matrix 
+§71 
+Let the elastic scattering amplitude be defined so that 
+da = |(n'A'|/|nA)|2 do', (71.5) 
+where n and n' are the directions of the initial and final momenta, A and A' the 
+initial and final spin quantum numbers. Comparison with (64.19) shows that 
+<n'A'|/|nA) = g^M/i, (71.6) 
+and the unitarity condition (72.4) becomes 
+<n'A'|/|nA>-<nA|/|n'A'>* /<n'A'|/|n"A")(nA|/|n"ATdo", (71.7) 
+which generalizes the familiar formula of the non-relativistic theory, QM (125.8). 
+The “amplitude of zero-angle elastic scattering” is the diagonal matrix element 
+Tti, in which the final states of the particles are the same as their initial states.t For 
+this amplitude the unitarity condition (71.2) becomes 
+2 im T„ = (2t7)4 2 |Tin|2S(4)(P; - P„). (71.8) 
+n 
+The right-hand side of this equation differs only by a factor from the total 
+cross-section for all possible processes of scattering from the given initial state i. 
+For let this cross-section be denoted by at; then summation of the probability (64.5) 
+over states / and division by the flux density j gives 
+Oi = ^P- 2 |Ti„|2S<4)(Pj - P„), 
+J n 
+whence 
+(2V/j) im Tu = at. 
+The normalization volume is eliminated by putting Tu = Mali2ei V • 2e2V) (where ex 
+and e2 are the energies of the particles in the centre-of-mass system) and substitut¬ 
+ing j from (64.17): 
+im Mu = 2|p|eov (71.9) 
+This formula expresses the optical theorem. If the elastic scattering amplitude 
+(71.6) is used, the theorem takes the customary form 
+im(nA|/|nA) = |p|o-t/47r; (71.10) 
+cf. QM, (142.10). 
+t It must be stressed that the matrix elements of T are concerned, not those of S; that is, the 
+diagonal element is taken after subtracting the unit matrix from S. 

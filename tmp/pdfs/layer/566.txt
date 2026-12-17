@@ -1,0 +1,37 @@
+552 
+Radiative Corrections 
+§125 
+potential by the electron vacuum polarization extends to distances ~ 1 \me (§114). 
+In the ordinary hydrogen atom the electron is at distances from the nucleus that are 
+of the order of 1 lmea, i.e. outside the main region of field distortion, but in mesic 
+hydrogen the muon is at distances ~ 1 Im^a which are in this region. 
+To calculate precisely the level shift in the mesic atom, however, it is not 
+possible to use the approximate non-relativistic expression for the polarization 
+operator, as was done when using (123.7) to find the level shift in the ordinary 
+atom. The reason is that the characteristic momenta of the muon in the mesic 
+hydrogen atom are — For the muon these momenta are non-relativistic, 
+but for the electron they are relativistic. 
+We must therefore use the full relativistic formula (114.5) for the effective 
+potential of the nuclear field as modified by the electron vacuum polarization. The 
+level shift is found by averaging over the wave function of the muon in the atom: 
+8Enl = - |e| J |t/>„i|25<t>(r) d3x 
+= - |e| J R2ni(r)8<P(r)r2 dr, (124.1) 
+0 
+where Rni is the radial part of the (non-relativistic) Coulomb wave function. For a 
+hydrogen-like ion with nuclear charge Z\e\, the functions Rni(r) depend on r only 
+through the dimensionless combination p = Zam^r (the distance in Coulomb units). 
+Using this fact and substituting 8<&(r) from (114.5) (with the charge Z\e\ in place of 
+Ci), we can bring the integral (124.1) to the form 
+8Eni = - Za^m^QniimelZam^), (124.2) 
+where 
+QAx) = j P dp j R2,(p)<T2^( 1 + 2^)V(^2 l)dC. 
+0 1 
+The first few levels of mesic hydrogen are shown by numerical evaluation to have 
+the following relative shifts: 
+8E\ol\E\o\ — — 6.4x 10 3, 
+8E20/|E20| = — 2.8x 10~4, 
+8E21/|E21| = - 2.0x lO 5, 
+§125. The relativistic equation for bound states 
+The method used in the preceding sections to calculate the radiative shift of the 
+atomic levels is not valid for solving a problem such as that of determining the 
+corrections to the levels of positronium, a system consisting of two particles of 

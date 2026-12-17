@@ -1,0 +1,46 @@
+§90 
+Synchrotron Radiation 
+381 
+We next transform the remaining factors in (90.13). A direct expansion of the 
+product in R(t), using the matrix a from (21.20), leads to 
+R(t) = w*e* • (A+ iB x <r)w„ 
+* _i-/! , 1 \ e + e'_. 
+* i /1 , 1 \ e + e' 
+A=!Pt+?r^v' 
+B = i(—^-r!r—) = ^ (n - v + vm/e), 
+\e + m e+m/ 2s 
+(90.20) 
+where p'(t) = p(t) - ftk; terms of higher order in m/e are omitted. Thus we have 
+finally 
+e-i“'(i\Q+2Ql\i) = mRlL(r), 
+R$R\ = tr 1(1 + & • or)(A2~ iB2 x cr) • e • |(1 + £/ • cr)(Ai + iBx x a) • e*. 
+(90.21) 
+The factors 2(1+ £•«■) are two-rowed polarization density matrices of the initial 
+and final electron. 
+Let us consider the radiation intensity summed over the polarizations of the 
+photon and of the final electron, and averaged over the polarizations of the initial 
+electron. These operations give, after a simple calculation,! 
+1 ^ s2 + e'2. ^ , 1 /tuo\2/m\2 
+i 2 RiRi = 
+■(vvl)+ R T 
+With sufficient accuracy we can put 
+Vl • V2 = V2 - 4T2V2 + 4T2V • V 
+1 rn2 1 2 2 
+= 1-T~20)oT . 
+£ 
+Substitution of these expressions in (90.21) and thence in (90.10) gives 
+e2 
+di = — -—* Qj2 do) don x 
+47T 
+J& 
+2 c2 -4- o'2 
+, 8 + 8 2 _2 
+"4"£“2.0)07 )exp{-^(l-n-T + ^«S)}dT. (90.22) 
+t This calculation makes use also of the following result. In the summation over e, 
+2 (vi • e)(v2 • e*) = vi • v2 - (vi • n)(v2 • n). 
+e 
+On substituting (90.21) in (90.10), we can integrate by parts, noting that 
+(V, • n) exp(- i ± k • n) = ± exp(- i ± k • r,). 
+and similarly for V2 • n. Consequently, in the remaining integration vi • n and V2 • n can be replaced by 
+unity. 
+QE4 - 

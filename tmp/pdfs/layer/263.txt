@@ -1,0 +1,39 @@
+§64 The Scattering Amplitude 
+electron plane wave will be 
+249 
+ifj = ue 
+uu = 2m, 
+(64.8) 
+and the photon wave 
+A = V(4ir)ee lkx, ee*=-l, ek = 0. 
+(64.9) 
+The scattering amplitude calculated with these functions will be denoted by Mfi 
+to distinguish it from Tfi. Evidently 
+rri _ _iVffi_ 
+fi ~ (2eV...2 eiV...)1'2’ 
+(64.10) 
+the denominator contains one factor V(2eV) for each initial or final particle. 
+In particular, the decay probability is, instead of (64.7), 
+(64.11) 
+where e is the energy of the decaying particle; as we should expect, the nor¬ 
+malization volume does not appear in this formula.f 
+Formula (64.11) can be given a more definite form by eliminating the delta 
+functions, if the decay produces two particles (with momenta pj, P2 and energies ej, 
+£2)- In the rest frame of the decaying particle pj = - P2 = p\ ei + £2 = m. We have 
+dw = (2^ylM/il22m S(pi + p2>5CeJ + e2 — m) cf3p5 d3p'2. 
+The first delta function is eliminated by integration over d3p2, the differential d3p [ 
+is written as 
+d3p' = p'2d|p'| do 
+Ip'I do e[ejd(e\ + eQ 
+ei + £2 
+(64.12) 
+The validity of this is easily seen by noting that e|2- mi2= ef- mj2= p'2. The 
+integration over £1 + 82 eliminates the second delta function, and the result is 
+dw 
+1 
+32ir 2m2 \Mfi\y\do*. 
+(64.13) 
+Let us now consider a collision of two particles (having momenta pi and p2 and 
+t If the final particles include N which are identical, a factor 1/N! must be inserted when integrating 
+over their momenta to obtain the total probability; this factor takes into account the identity of states 
+which differ only by an interchange of the particles. 

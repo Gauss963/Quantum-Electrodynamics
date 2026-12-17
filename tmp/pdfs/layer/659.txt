@@ -1,0 +1,28 @@
+§ 144 Hadron Formation from an Electron-Positron Pair 645 
+there are four such. Lastly, the condition of current conservation, i.e. 
+W»vqv = 0, - 0, 
+reduces the number of independent tensors to two. These may be taken as 
+Ta, = _ gfm T© = (p^ _ vqjt)(phv - vqjt), (143.12) 
+and be written as 
+W»v = 4 irMWtr™ + (4ir/M) W2t®. (143.13) 
+Substituting (143.10) and (143.13) in (143.8), we put the cross-section in the form 
+da = (W2 + 2Wx tan2 l0)deldach (143.14) 
+where 
+dcr ei = a2 cos2ifl 
+4s2 sin4 20 
+do' 
+is the cross-section for scattering of an ultra-relativistic electron in a Coulomb 
+field; cf. (80.7). 
+We see that the cross-section is determined by two structure functions which 
+depend on the two invariants t and v. If the physics of hadrons at high energies 
+does not contain characteristic quantities having the dimensions of mass (the 
+hypothesis of scale invariance), we may expect that the structure functions 
+depend, at high energies, on the only dimensionless parameter, t\v. Then the 
+functions Wi, W2 must be functions of one variable: 
+Wx = (Mlv)F{(tlv), W2 - (Mlv)F2(tlv); (143.15) 
+the ratio M/v is independent of M. 
+§ 144. Hadron formation from an electron-positron pair 
+Let us now consider the transformation of an electron-positron pair into 
+hadrons. We denote the 4-momenta of the electron and positron by p_ and p+, and 
+the (total) 4-momentum of the hadrons formed by ph, with p_ + p+ = ph. The process 
+is represented by the diagram 

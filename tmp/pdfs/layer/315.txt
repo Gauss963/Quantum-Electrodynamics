@@ -1,0 +1,44 @@
+§76 
+The Photon Propagator 
+301 
+In the momentum representation, we correspondingly have 
+D^(k) = D(k2)g^ + kJivD{l)(k2). (76.3) 
+where D(k2), D{l\k2) are the Fourier components of the functions D(£2), D(l)(g2). 
+The photon propagation function, in physical quantities (scattering amplitudes), 
+is multiplied by the transition currents of two electrons, i.e. it appears in com¬ 
+binations of the form (jtl)2iDfMl)(jJ/)43; see, for instance, (73.13). But, because of the 
+conservation of current (dj^ = 0), the matrix elements j2i = satisfy the 
+condition of 4-transversality, 
+MT)2i = 0, (76.4) 
+where k = p2-p\; cf. (43.13). It is therefore clear that all physical results are 
+unchanged by the substitution 
+D^v -> + XfxK + (76.5) 
+where the Xu are anY functions of k and k0. This arbitrariness in the choice of D^ 
+corresponds to that in the field potential gauge. 
+The arbitrary gauge transformation (76.5) can violate the relativistically in¬ 
+variant form D^ assumed in (76.3) if the quantities do not make up a 4-vector. 
+But, even considering only relativistically invariant forms of the propagator, we see 
+that the choice of the function D(l\k2) in (76,3) is entirely arbitrary; it does not 
+affect any physical results, and can be made in any convenient manner (L. D. 
+Landau, A. A. Abrikosov and I. M. Khalatnikov, 1954). 
+Thus the determination of the propagation function amounts to that of a single 
+gauge-invariant function D(k2). If we take a given value of k2, and the z-axis in the 
+direction of k, the transformations (76.5) will not affect the components Dxx - Dyy = 
+-D(k2). It is therefore sufficient to calculate the component Dxx, using any gauge 
+for the potentials. 
+We shall use a gauge in which div A = 0 and the operator A is given by the 
+expansion (2.17), (2.18): 
+A = 2 \l— (4ae(“> e~ik* + ciJa)* eikx), a> = |k|; (76.6) 
+k, a '(O 
+the index a - 1, 2 labels the polarizations. The only non-zero vacuum expectation 
+values of products of the operators c, c+ are (0|ckaCka|0) = 1. Then, by the definition 
+(76.1), we have 
+Dik(0 = 
+1 C27Tid3k 
+(2 IT-)3 J 0) 
+£-io>M+ik-£ 
+(76.7) 
+where i, k are three-dimensional vector indices; the summation over k has been 
+replaced by an integration over d3k/(27t)3. The absolute value of r = t - t' appears in 
+the exponent, because the operator product in (76.1) is chronological. 
+QE4 - U 

@@ -1,0 +1,38 @@
+§102 
+Field Operators in the Heisenberg Representation 
+457 
+The Schrodinger and Heisenberg representations are the same as regards the 
+Hamiltonian, which is expressed in the same way in terms of the field operators. 
+Here, to calculate the right-hand side of (102.3), we may omit from the Hamiltonian 
+the part which depends only on the operator A(x) (the Hamiltonian of the free 
+electromagnetic field), since this part commutes with 4/(x). According to (21.13) and 
+(43.3), 
+H=j if/*(t, r)(oL • p + pm)ij/(t, r)d3x + e J if/(t, r)(yA(t, r))ij/(t, r) d3x 
+= J $(t, r){yp + m 4- e(yA(t, r))}^(t, r) d3x. (102.4) 
+When the commutator {H, ip(t, r)}_ is calculated from (102.2) and the delta func¬ 
+tion is eliminated by integration over d3x, we get 
+(yp ~ eyA - m)ift(t, r) = 0. (102.5) 
+As we should expect, the operator tjf(t, r) satisfies an equation which is formally the 
+same as Dirac’s equation. 
+The equation for the electromagnetic field operator A(t, r) is obvious from the 
+correlation with the classical case. When that case applies, i.e. when the occupation 
+numbers are large (cf. §5), the operator equation must become the classical 
+Maxwell’s equation for the potentials, Fields (30.2), after averaging over the state 
+of the field. It is therefore clear that the equation for the operator is simply the 
+same as Maxwell’s equation, so that we have (for an arbitrary gauge) 
+dvd^{x)~ d^d^Av{x) = -4ire]v(x), (102.6) 
+where jv(x) = ijj(x) yv ijf(x) is the current operator, satisfying identically the equa¬ 
+tion of continuity 
+dvjv(x) = 0. (102.7) 
+It is important to note that the equations (102.6) are linear in A* and j^, and the 
+question of the sequence of these operators therefore does not arise. 
+Like the similar equations for wave functions, the operator equations (102.6) 
+and (102.7) are invariant under the gauge transformation 
+A#1(x)->A#1(x)-a^(x), 
+4f(x)->4f(x)eie*, 
+tj/(x)->e~ie*ij/(x)9 
+(102.8) 
+where £(x) is any Hermitian operator which commutes (at a particular time) with 
+iff.t 
+t This refers specifically to the Heisenberg (//-operators. In the interaction representation, the gauge 
+transformation of the electromagnetic potentials does not affect the (//-operators. 

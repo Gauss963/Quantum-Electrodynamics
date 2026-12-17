@@ -1,0 +1,32 @@
+§46 
+Electric Multipole Radiation 
+167 
+For an Ej photon we take the wave function from (7.10), with the arbitrary 
+constant C having the value 
+The reason for this choice is to ensure that, in the spatial components of the wave 
+function (A), the terms containing spherical harmonics of order j - 1 cancel (as is 
+seen from formulae (7.16)). Then A will include only spherical harmonics of order 
+j + 1, and therefore the corresponding contribution to Vfi is (as will be clear from 
+the subsequent calculation) of a higher order of smallness (in a/A) than the 
+contribution from the component A° = d>, which includes spherical harmonics of 
+the lower order j. 
+Thus we put 
+A* = (<!>, 0), <!> = -Jctl^[8(\k\-ta)YSm(n) 
+V J CO 
+(n = k/co). Substituting this expression in (46.1) and carrying out the integration 
+over d|k|, we obtain 
+dix'Pf>(r) J done~ik'Yfm(n). (46.2) 
+To calculate the inner integral, we use the expansion (24.12), written in the form 
+eik r = 4ir 2 2 ilgl(kr)YUklk)Ylm(rir), (46.?) 
+1= 0 m = —l 
+where 
+gi(kr) = Jl+2(kr); (46-4) 
+see QM, 134.3)A 
+SiiHtlp't;;:n of this expansion in (46.2) gives 
+J e ik'rYfm(n) don = 4ttI Jgi(kr)Yj&l(r/r); 
+the remaining terms are zero because of the orthogonality of the spherical har¬ 
+monics. On account of the condition a/A 1, only distances such that kr < 1 will be 
+important in the integral with respect to d3x. We can therefore replace the 
+t The normalization of the functions gi is such that their asymptotic form as kris 
+gi(kr) « (1/kr) sin(kr-ihr). 
+(46.4a) 

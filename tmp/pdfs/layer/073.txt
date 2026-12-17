@@ -1,0 +1,39 @@
+§16 Helicity States of a Particle 
+“internal parity” of the particle), which we shall denote by tj: 
+59 
+Pw(A)(v) = rjvv(A)(-v) = V(~l)sxw(-x)(v). (16.13) 
+For the relativistic amplitude w(A)(k), this transformation becomes 
+Pw(A)(k) = Tj/3M(A)(-k) 
+= rj(-l)5“Au(-A)(k), (16.14) 
+where ]8 is a certain matrix which is a unit matrix with respect to the components 
+of w(A) which remain in the limit |p|->0. It is important to note that this matrix does 
+not depend on the quantum numbers of the state, and in this sense the difference 
+between (16.13) and (16.14) is unimportant.f 
+On applying (16.14) to (16.2), we obtain the law of transformation of the wave 
+functions of the states |nA): 
+P«Mv) = tj(-1)s“V_„,-x(v). (16.15) 
+For spherical helicity states, using (16.10) and (16.12), we obtain the transformation 
+law 
+P^jm\(v) = Tj(-l)J >im,-A(v). (16.16) 
+The states are transformed into themselves, according to (16.16), i.e. they 
+have a definite parity. If A t* 0, however, only superpositions of states with opposite 
+helicities have a definite parity: 
+(±1,= 
+'I'jmU 
+V2 (i/W ± ^K-a). 
+On inversion, these are transformed into themselves: 
+P^mlx|(v) = ± tj(-1)j“>^A|(v). 
+(16.17) 
+(16.18) 
+It should be noted that in this section we have arrived at a classification of 
+states of a free particle with a given angular momentum, using only conserved 
+quantities and without invoking the concept of the orbital angular momentum 
+(which was employed, for instance, in §§6 and 7 for classifying photon states). 
+As an example, let us consider the case of spin one. In the rest frame the 
+amplitudes w(A) (4-vectors) become the three-dimensional vectors e(A), which here 
+take the place of the amplitudes w(A). The action of the operator of spin one on the 
+vector function e is given by the formula 
+(Sie)k = - ieikxei; (16.19) 
+t For example, when .s = 1 the amplitudes m(a) are the 4-vectors (16.22); /3 is then entirely a unit 
+matrix with respect to the 4-vector indices, = 8^v. When s = 2, as we shall see in Chapter III, m(a) is a 
+bispinor, the phase factor 77 = /, and /3 is the Dirac matrix yu (see (21.10)). 

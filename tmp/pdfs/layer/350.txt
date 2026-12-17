@@ -1,0 +1,54 @@
+336 
+Interaction of Electrons 
+§83 
+and in the ultra-relativistic case 
+4 irZ(ze2)2 
+me2 
+2 me2 
+1(1 - v2/c2) 
+(82.28) 
+The retardation depends only on the velocity of the fast particle, and not on its 
+mass. The decrease of the retardation with increasing velocity (82.27) changes to a 
+slow (logarithmic) increase in the ultra-relativistic range. 
+PROBLEMS 
+Problem 1. Determine the effective retardation of a relativistic electron. 
+Solution. The contribution of the range of small momentum transfers is again given by (82.20). 
+For large momentum transfers, (82.24) must be replaced by (81.14), which includes exchange effects. 
+Integrating A • da a over dA from \q2\\l2m2 to 2(7 - 1) and adding to (82.20), we get 
+2irZe4 
+: T 
+log mV-l)(-r 
+211 
+l)c4 
+ol0g2+V^ 
+y I y 
+8-y 1 
+(1) 
+where 
+7 = (1 - v2lc2y\ 
+In the non-relativistic case, we get the formula given in QM, §149, Problem, and in the ultra-relativistic 
+case (7 > 1) 
+K = 2trZeA /, m2cV 
+( Og ir 
+(2) 
+Problem 2. The same as Problem 1, but for a positron. 
+Solution. For da\ in the range of large momentum transfers, the expression (81.23) must be used, 
+the upper limit for A being 7 - 1. In the ultra-relativistic case, the result is 
+2irZeA 
+k = ——r (log 2m 
+2 4 3 
+C 7 
+71- 
+12/ 
+§83. Breit’s equation 
+In classical electrodynamics, a system of interacting particles can be described 
+by means of a Lagrangian function depending only on the coordinates and 
+velocities of the particles, and correct as far as terms — 1/c2 (Fields, §65). This is 
+because radiation appears only as an effect of order 1/c3. 
+In the quantum theory, this corresponds to the possibility of describing the 
+system by Schrodinger’s equation including second-order terms. For an electron 
+moving in an external electromagnetic field such an equation has been derived in 
+§33. We shall now derive a similar equation describing a system of interacting 
+particles. 
+We start from the relativistic expression for the scattering amplitude for two 
+particles. In the non-relativistic approximation, this becomes the usual Born 

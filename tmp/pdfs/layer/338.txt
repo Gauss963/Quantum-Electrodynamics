@@ -1,0 +1,46 @@
+324 
+Interaction of Electrons 
+§81 
+the energy (in units of m) transferred by the incident electron (electron 1) to 
+electron 2.f The invariants are 
+s=2m(m + ei), t = - 2m2A, u = - 2m(e, — m — m A). (81.13) 
+Substitution of these expressions in (81.7) gives the following formula for the 
+energy distribution of the secondary electrons (called 5 electrons) formed in the 
+scattering of fast primary electrons: 
+da = 2irr2 dA f (Y-py 
+y2 — 1 1 A2(y — 1 — A)2 
+2y2 + 2y-l 
+A(y - 1 - A) 
+(81.14) 
+where y = ei/m. The quantities m A and m(y — 1 — A) are the kinetic energies of the 
+two electrons after the collision; the identity of the two particles is shown here by 
+the symmetry of the formula with respect to these quantities. If the term “recoil 
+electron” is arbitrarily applied to the electron with the smaller energy, A takes 
+values from 0 to \{y — 1). When A is small, formula (81.14) becomes 
+dcr = 2 irri 
+y2 dA 
+y2 — 1 A2 
+2-rrr2 d A 
+x>\ A2’ 
+A<§ y - 1. 
+(81.15) 
+This formula, if expressed in terms of the velocity of the incident electron 
+0>i = |Pi|/e i), retains the same form in the non-relativistic case. Its form is naturally, 
+therefore, the same as that of the result given by the non-relativistic theory (cf. 
+QM, (148.17)). 
+Let us now consider the scattering of a positron by an electron (H. J. Bhabha, 
+1936). This is another cross-channel of the same general reaction as the electron- 
+electron scattering. If p_, p+ are the initial momenta of the electron and positron, and 
+pi, p + their final momenta, the change from one case to the other is made by the 
+substitutions 
+p2-»p_, p{-»—p+, p2-»pi. 
+The kinematic invariants (81.2) become 
+s=(p--pl)2, t = (p+-pi)2, U = (p- + p+)2. (81.16) 
+If ee scattering is the s channel, ee scattering is the u channel of the reaction. The 
+square of the scattering amplitude, expressed in terms of s, t and u, remains as 
+before; in the denominator of (81.5), s must be replaced by u. Thus the cross- 
+section for scattering of a positron by an electron is, instead of (81.7), 
+d<T = u(™4m2) {? [2(s2 + "2) + 4m2(t “ m2)] + 
++ “2 [:>(s2+ t2) + 4m2(u - m2)] (^s - m2)(ls - 3m2)J. (81.17) 
+t The kinematic relations for elastic collisions in various frames of reference are given in Fields, 
+§13. 

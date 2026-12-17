@@ -1,0 +1,40 @@
+568 
+Radiative Corrections 
+§127 
+helicities; s, t and w again remain unaltered. The condition of T invariance 
+therefore gives the equation 
+MW3A4(s, t, m) = MA3W2(s, t, m). (127.11) 
+Lastly, one further relation follows from the invariance of the amplitude Af/* under 
+the interchange of the two initial or the two final photons. If both interchanges are 
+made (ki <h> k2, k3 <h> k4), the variables s, t, u are unaltered, and the interchange in 
+the polarization indices leads to 
+Mk]hhk4(s, t, u) = MA2W3(s, f, m). (127.12) 
+It is easy to see that, because of the symmetry properties (127.10)—(127.12), the 
+number of independent invariant amplitudes is only five, which may be chosen, for 
+example, as 
+M++++, M++—, M+-+-, M+—+, M+++- 
+(the suffixes + and - denoting, for brevity, helicity values + 1 and - 1). 
+If one of the amplitudes MA)A2A3A4 is substituted for Mfi in (127.3), the result is the 
+cross-section for scattering with specified polarizations of the initial and final 
+photons. The cross-section summed over the final polarizations and averaged over 
+the initial polarizations is obtained by the substitution 
+| Mfi |2 -> 1{2|M++++|2 + 2|M++—|2 + 2|M+-+-|2 + 
++ 2jM+—+|2 + 8|M+++-|2}. (127.13) 
+The symmetry relations (127.10)—(127.12) connect different invariant amplitudes 
+as functions of the same variables. Further functional relations are obtained from 
+crossing invariance (§78), since the amplitude Mfi describes the same reaction 
+(photon-photon scattering) in every channel, and therefore must be the same for 
+every channel. 
+The s channel (corresponding to the arrow directions as shown in the diagrams 
+(127.1)) is converted to the t channel by interchanging the 4-momenta k2 and - k3 
+(i.e. by changing the variables s +* t) and interchanging the helicity suffixes 
+A2<h>-A3. Similarly, it is converted to the u channel by interchanging k2 and - k4 
+(s <h> u) and A2 *-> - A4. This leads to the relations 
+M+-+_(s, t, u) = M++++(w, f, 5), 
+M+—+(s, t, w) = M++++(f, s, w), 
+M++++(5, t,u) = M ++++ (s,u, t); 
+(127.14) 
+M++— and M+++- are completely symmetrical in s, t and u.t It is therefore sufficient 
+t Here we have also used the symmetry with respect to the two final photons. Since the three 
+variables s, t and u are not independent, it would be sufficient to write two arguments (for example, the 
+first two), but we have retained all three, simply in order to clarify the symmetry of the interchanges. 

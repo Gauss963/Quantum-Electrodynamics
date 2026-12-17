@@ -1,0 +1,37 @@
+CHAPTER XIV 
+ELECTRODYNAMICS OF HADRONS 
+§ 138. Electromagnetic form factors of hadrons 
+So far, we have been discussing in this book the quantum electrodynamics of 
+particles not capable of strong interactions (electrons, positrons and muons). There 
+are also many particles known as hadrons,t which take part in strong interactions. 
+These include, for example, protons and neutrons with spin pions with spin zero, 
+and other particles. Atomic nuclei, which consist of protons and neutrons, are of 
+course hadrons also. 
+Present-day theory does not enable us to derive a complete electrodynamics of 
+hadrons. It is clearly impossible to set up equations which determine the elec¬ 
+tromagnetic interactions of hadrons without taking account of the considerably 
+more powerful strong interactions. In particular, the latter must be included in 
+order to obtain the explicit form of the hadron current, in order to describe the 
+interactions in quantum electrodynamics. The hadron current will therefore be 
+introduced as a phenomenological quantity whose structure is determined only by 
+the general kinematic requirements independent of any assumption about the 
+dynamics of the inter action s.t 
+The electromagnetic interaction operator will again have the form 
+e(JA), (138.1) 
+where the current is now denoted by the capital letter J to distinguish it from the 
+electron current j. Since the order of magnitude of this interaction is specified by 
+the same elementary charge e, we can again use the methods of perturbation 
+theory. § 
+Let us first establish the form of the transition current between two states of a 
+hadron in free motion (without any transformation of the hadron itself). This 
+current occurs in the three-ended diagram 
+I 
+♦q 
+J>2 
+*Pj 
+(138.2) 
+t From the Greek hadros, “large, massive”. 
+$ Topics of hadron electrodynamics which involve the quark model will not be discussed in this 
+book. 
+§ In this chapter, e (>0) denotes the unit charge. 
+624 

@@ -1,0 +1,32 @@
+158 
+Particles in an External Field 
+§42 
+must be small compared with the distances r ~ 1/q which are important in the 
+integral Eq. Hence hq<^p, so that the scattering angle d~hqlp<£ 1. Thus the 
+required condition is in fact satisfied for small-angle scattering. 
+For a Coulomb field with potential d> = Ze\r, the Fourier component of the field 
+is 
+Eq = -i qOq = -iq 47rZe 
+see Fields, (51.5). Substitution in (42.2) gives 
+£ • f 
+/em = ,iWa,pXp- 
+For small scattering angles, hq ~ pO and pxp'~ p2Sv, where v is a unit vector in 
+the direction of p x p'. Thus 
+r . 2Zep, 
+The nuclear scattering amplitude must be added to this expression. Owing to the 
+rapid decrease of the nuclear forces with increasing distance, this amplitude tends 
+for small angles to a finite (energy-dependent) complex limit, which we denote by 
+a. The total scattering amplitude is therefore 
+/ = a + i(bld)<r • v, b = IZepb/ch = IZapile. (42.3) 
+We see that the electromagnetic scattering is indeed predominant at sufficiently 
+small angles. 
+The expression (42.3) is the same in form as that discussed in QM, §140. We can 
+therefore make direct use of the formulae derived there. The scattering cross- 
+section summed over all possible final polarization states is 
+^ = H2 + ^2 + 2f> ima • v • 5, (42.4) 
+where £ is the initial polarization of the neutron beam (called P in QM, §140). If the 
+initial state is unpolarized (£ = 0), then the polarization after scattering is 
+Y, _ 2bO im a 
+4 ~\a\282+b2V- 
+(42.5) 
+This is a maximum when 0 = bl\a\, and £!nax = im a/|a 

@@ -1,0 +1,41 @@
+§73 
+Feynman Diagrams for Electron Scattering 
+291 
+regard to electrons and positrons. The conjugate function i//(-p+) will therefore 
+now describe the initial positron, and i//(~P+) the final positron, both being 
+functions of the 4-momentum with reversed sign. Taking account of this difference, 
+we obtain the scattering amplitude! 
+Mfi = ~ e2(M(p-)y'iM(p-))D(i„(p_ — p'-)(u(—p+)y''u(—p+)) + 
++ e2(u(-p+)yllu(p~))Dllv(p-. + p+)(u(p-)yyu(—p+)). (73.15) 
+The two terms in this expression are represented by the following diagrams: 
+| p_-p! t P-+p+ (73.16) 
+p' -p'. 
+The rules for constructing the diagrams are altered only as regards the positrons. 
+The incoming and outgoing continuous lines are again associated with factors u and 
+u respectively. Now, however, the incoming lines correspond to final positrons and 
+the outgoing lines to initial positrons, the momenta of all the positrons being taken 
+with reversed sign. 
+The difference between the two diagrams (73.16) should be noted. In the first 
+diagram, lines of the initial and final electrons meet at one vertex, and those of the 
+two positrons at the other. In the second diagram, initial electron and positron lines 
+meet at one vertex, and final lines at the other. The upper vertex represents 
+annihilation of a pair with emission of a virtual photon; the lower vertex represents 
+the creation of a pair from this photon. 
+This difference affects the properties of the virtual photons in the two diagrams. 
+In the first diagram (“scattering” type), the 4-momentum of the virtual photon is 
+the difference between those of the two electrons (or positrons); hence k2 < 0 (cf. 
+(73.1)). In the second diagram (“annihilation” type), k' = p_ + p+, and hence k'2 > 0. 
+Here it should be noted that for a virtual photon we always have k2 ^ 0, unlike a 
+real photon, for which k2 = 0. 
+If the colliding particles are not identical and also not a particle and its 
+antiparticle (for instance, an electron and a muon), then the scattering amplitude is 
+represented by a single diagram: 
+p(e) 
+P 
+(73.17) 
+t The sign of the whole amplitude is definite in the scattering of non-identical particles, being 
+determined by the fact that in (73.5) the “external” operators must be arranged so that the two electron 
+operators are both at the ends: (Q|a'b'... b+a+|0) (or both in the middle); this condition ensures the 
+“same sign” of the initial and final vacuum states. The sign of the amplitude can also be verified from 
+the non-relativistic limit: we shall see later (§81) that, in this limit, the second term in (73.15) tends to 
+zero, and the first term tends to the Born amplitude of Rutherford scattering. 

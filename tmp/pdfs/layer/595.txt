@@ -1,0 +1,42 @@
+§129 
+Radiative Corrections to the Electromagnetic Field Equations 
+581 
+progression, and the subsequent calculations are similar to those given previously: 
+we express in terms of m2, E and H, integrate twice with respect to m2, subtract 
+the value for E = H = 0, and determine the constants of integration as in the 
+derivation of (129.13). The final result ist 
+yyi ^ r e 71 
+L = 8tt2 J {_ ^va cot coth vb) + 1 - 3172(a2 - b2)} d% 
+0 
+a = \e\Elm2 (= \e\HE/mV), b = \e\Him2 (= \e\hHlm2c3). 
+The parameters a and b may be written in the invariant form 
+(129.17) 
+a = —; te 7{(^ + i«)l/2-(^-i«)1/2}, 
+V2 m 
+b = {(9 + i«),/2 + (&- i<S)m}, 
+(129.18) 
+where 8F and denote the invariants 
+^ = l(H2-E2), « = E-H, 9 ± i<g = j(H ± i'E)2. (129.19) 
+When (129.17) is expressed in terms of the invariants 5F and % it becomes 
+applicable in any frame of reference (not only in that where E||H). 
+The formula (129.17) is written in a somewhat arbitrary manner. It is valid only 
+if the electric field is small: a < 1 (129.3); this condition is not shown explicitly in 
+(129.17), but can be seen from the fact that the integrand in (129.17) has poles at 
+7} = nrrla (n = 1,2,...), and the integral as written above has, strictly speaking, no 
+meaning. Hence (129.17) can essentially be used only to derive the terms of the 
+asymptotic series (see below) in powers of a by a formal expansion of cot a. 
+The integral (129.17) can be given a mathematical meaning by passing round the 
+poles in the complex 17-plane. Then L', and therefore the energy density W', have 
+an imaginary part. Since the energy is complex, there are quasi-stationary states.t 
+In the present case, the stationarity condition is violated by pair production, and 
+-2im W' is the probability w of pair production per unit volume and time; since 
+the small increments of W and L differ only in sign, the probability w, expressed in 
+terms of E and H, is simply 
+w = 2imL'. (129.20) 
+This is clearly proportional to e-ir/a (see (129.22) below). Because im W' is 
+exponentially small when a < 1, an asymptotic series in powers of a, retaining any 
+finite number of terms, is meaningful. 
+t This was first derived by W. Heisenberg and H. Euler (1935). The analysis given above makes use 
+also of the principles of a proof suggested by V. F. Weisskopf (1936). 
+$ The direction of passage round the poles must be chosen so that im W’ <0; this corresponds to 
+the usual rule m2-^ m2 - iO (i.e. here a a + iO). 

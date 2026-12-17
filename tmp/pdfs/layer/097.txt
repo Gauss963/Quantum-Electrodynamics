@@ -1,0 +1,36 @@
+§22 
+Algebra of Dirac Matrices 
+83 
+The product y°yly2y3 is of particular importance. There is a special notation for 
+it which is customarily used: 
+y 
+5 
+iy°y'y2y3. 
+(22.14) 
+It is easily seen that 
+y V + 7 V = 0, (y5)2 = 1, (22.15) 
+i.e. the matrix y5 anticommutes with all the yp. For the matrices ol and /3, the rules 
+are 
+oly - y cl = 0, /3y + y /3 = 0; 
+(22.16) 
+the commutability with a follows because a = y°y is a product of two matrices y*. 
+The matrix y5 is Hermitian, since 
+y5+ - iy3+y2V V+ - -iy3y2y1y°, 
+and hence 
+y5+ - y5, 
+(22.17) 
+because the sequence 3210 is changed to 0123 by an even number of transpositions. 
+The form of this matrix in two particular representations is: 
+spinor 
+standard 
+The trace of the matrix y5 is zero: 
+tr y5 = 0, 
+(22.18) 
+(22.19) 
+as can be seen directly from (22.18). The traces of the products y5yliyv are also 
+zero. For the products of y5 with four factors y* we have 
+\ tr 75y V-yV = ie^. (22.20) 
+Another formula is 
+yN = iy\ya)(yb)(yc), Nk = e^vp a»bvcp, (22.21) 
+which is valid for mutually normal 4-vectors a, b, c: 
+ab = ac = be = 0. 

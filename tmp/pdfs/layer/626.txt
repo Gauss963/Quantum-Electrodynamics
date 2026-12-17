@@ -1,0 +1,46 @@
+612 
+Asymptotic Formulae of Quantum Electrodynamics 
+Virtual electron lines 
+§135 
+Let the momenta px and p2 correspond to virtual electrons, with 
+\pi\,\pl\>m2. (135.17) 
+We shall see that the most important range of integration, which leads to a 
+double-logarithmic expression, is in this case given by the inequalities 
+0<p <\tu\, \tv\, 
+\p2ilt\<\v\< 1, \pllt\<\u\< 1. (135.18) 
+Accordingly, in the denominator of the integrand in (135.9) we can neglect m2, p\, 
+p2 and /2 in comparison with (pj) and (p2/): 
+‘‘-JmrSxFuor <l3519) 
+The quantities pj, p2f and /2 are given by 
+Then 
+/2 = (up 1 + vp2)2 - p ~ - tuv-p, 
+2(pi/) = 2p\(up\ + up2)« - tr, 
+2(p2/)« ~ tw. 
+77 f dp du dv 
+2\t\ J p + tui; - iO u i; 
+(135.20) 
+In accordance with the conditions (135.18), the integration over dp is taken from 
+0 to the smaller of |lu| and |tu|; the result is 
+min (|fw|, |ft>|) 
+/ 
+0 
+dp 
+p 4- tuv — i0 =l0«min{RPi}+{ 
+177 when tuv < 0, 
+0 when tuv > 0. 
+(135.21) 
+The logarithmic integration over dv is taken from -1 to —|pi/f| and from \p]lt\ to 1 
+(and similarly over du). When (135.21) is substituted in (135.20), the integral of the 
+first term over du dv is zero, because the integrand is an odd function. The 
+integration of the second term is carried over ranges of u and v having the same 
+sign when t < 0 and opposite signs when t > 0. In either case the ranges v > 0 and 
+v < 0 give the same contribution after integration over du, and the result is 
+h = 
+ITT 
+It 
+dv 1*772 . 
+— = — log 
+V t 
+log 
+(135.22) 
+the sign being the same as that of t. 

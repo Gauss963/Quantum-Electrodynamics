@@ -1,0 +1,37 @@
+144 
+Particles in an External Field 
+§39 
+and an unpolarized beam remains unpolarized after scattering (see QM, (140.8)- 
+(140.10)). We may also note that, when 6->tt, the expression (38.5) for A(0) tends 
+to zero as (7r - 6)2 (since Pt(—1) = (-1)'). The cross-section 
+^ = |A|2 + |B |2 = |A(0)|2/cos2\6 (38.6) 
+therefore tends to zero also. These properties do not occur, of course, in higher 
+approximations with respect to the small quantity m/e. In particular, analysis shows 
+that as 0 -> tt the cross-section tends to a limit proportional to (m/e)2. 
+For a Coulomb field in the ultra-relativistic case, the phases 8K are independent 
+of the energy, as is seen from (36.19).f Hence, in a purely Coulomb field, the 
+scattering cross-section for e > m has the form 
+da = ^ do, (38.7) 
+e 
+where r is a function of the angle only. 
+§ 39. The continuous-spectrum wave functions for 
+scattering in a Coulomb field 
+In later sections (§§95, 96) we shall consider various inelastic processes which 
+occur when ultra-relativistic electrons are scattered in the field of a heavy nucleus 
+(Za ~ 1). To calculate the relevant matrix elements, we need wave functions whose 
+asymptotic form (as r -> ^) is the sum of a plane wave and a spherical wave. 
+We shall see that, in the ultra-relativistic case (electron energy e > m), the most 
+significant values of the momentum transfer from electron to nucleus in scattering 
+are q = |p'-p| ~ m. These values of q correspond to impact parameters p ~1 /q ~ 
+1/m, the electron being deflected through angles$ 
+0 ~ qlp ~ m/e. (39.1) 
+In terms of the coordinates r (distance from the centre) and z = r cos 6, this 
+represents the region 
+p = r sin 6 ~ 1/m, p(r - z) = pr( 1 - cos 6) ~ 1, (39.2) 
+and r ~ e/m2, so that the distances concerned are large. 
+We write Dirac’s equation in the form 
+(e — U — m/3 + ia • V)i// = 0, U = —Za/r, (39.3) 
+and transform it into a second-order equation by applying the operator e - U + 
+t This is also evident directly from equations (38.1), since for a Coulomb field the energy e may be 
+eliminated from the equations by the substitution r-»r'/e. 
+$ In this section, p denotes |p|. 

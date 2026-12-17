@@ -1,0 +1,40 @@
+§7 Spherical Waves of Photons 
+spherical harmonics Yjm. For the vectors Y$ the normalization integral is 
+21 
+xprij / V„Yim • VnYfm. do = -Jjjjy f Y?m.AnYim do, 
+and, since A„Yjm = -j(j + 1 )Yjm, equation (7.5) follows. The normalization for the 
+vectors leads to a similar integral. 
+The spherical harmonic vectors (7.4) could also be derived without the direct 
+verification of equations (7.1) that has been carried out above, using only general 
+arguments concerning the transformational properties of functions. In §6, these 
+arguments were employed to show that a vector function n<j> corresponds to an 
+angular momentum j which is the same as the order of the spherical harmonics 
+occurring in (f>. If we put simply (j> = Yjm, the function n<ft will also correspond to a 
+definite value m of the angular-momentum component. Thus we derive at once the 
+spherical harmonic vectors Y$. But the discussion of transformational properties 
+in §6 is unaffected if the factor n in the product n<p is replaced by the vector Vn or 
+by n x Vn. This leads to the other two types of spherical harmonic vectors. 
+Let us now consider the photon wave functions. For an electric photon of type 
+Ej, the parity of the vector A(k) is (-1)J. The spherical harmonic vectors Y$ and 
+Yfm possess this parity, but only the former satisfies the transversality condition. 
+For a magnetic photon of type Mj, the parity of the vector A(k) is (-1)J+1; only Yj™} 
+has this parity. The wave functions of a photon having a given angular momentum 
+j, component thereof m, and energy to, are therefore 
+Anj-2 
+Ao,jm(k) = —372 <5(|k| — <t>)Yjm(n), (7.6) 
+0) 
+where YJm must be taken as Y$ and YJ%) for electric and magnetic photons 
+respectively. The given value of the energy is taken into account by the factor 
+8(|k|-o>). 
+The functions (7.6) are normalized by the condition 
+-7^—4 f a)(o'A*'j'm’(k) • Awjm(k) d3k = co8((o' - (o)8jr8mm'. (7.7) 
+(Z7T) J 
+For wave functions of the coordinate representation, the condition (7.7) is 
+equivalent to the condition! 
+^ f (E*'j'm'(r) • Ewim(r) + H*Tra (r) • H^Cr)} d3x = a>8(a,' - <o)8jr8mm.: (7.8) 
+the integral on the left, when written in terms of the potentials, is 
+_1_ 
+2tt / A*Tm'(r) ■ Awjm(r){o o) d x, 
+t This condition is of the same type as (2.22). The factor 5(w'-w) on the right-hand side appears 
+because we are now considering a field (spherical wave) throughout infinite space instead of in the finite 
+volume V = 1. 

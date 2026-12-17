@@ -1,0 +1,52 @@
+X 
+Contents 
+IV. PARTICLES IN AN EXTERNAL FIELD 
+§32. Dirac’s equation for an electron in an external field 118 
+§33. Expansion in powers of 1/c 122 
+§34. Fine structure of levels of the hydrogen atom 126 
+§35. Motion in a centrally symmetric field 128 
+§36. Motion in a Coulomb field 133 
+§37. Scattering in a centrally symmetric field 140 
+§38. Scattering in the ultra-relativistic case 142 
+§39. The continuous-spectrum wave functions for scattering in a Coulomb field 144 
+§40. An electron in the field of an electromagnetic plane wave 148 
+§41. Motion of spin in an external field 151 
+§42. Neutron scattering in an electric field 157 
+V. RADIATION 
+§43. The electromagnetic interaction operator 159 
+§44. Emission and absorption 161 
+§45. Dipole radiation 164 
+§46. Electric multipole radiation 166 
+§47. Magnetic multipole radiation 171 
+§48. Angular distribution and polarization of the radiation 173 
+§49. Radiation from atoms: the electric type 181 
+§50. Radiation from atoms: the magnetic type 186 
+§51. Radiation from atoms: the Zeeman and Stark effects 189 
+§52. Radiation from atoms: the hydrogen atom 192 
+§53. Radiation from diatomic molecules: electronic spectra 197 
+§54. Radiation from diatomic molecules: vibrational and rotational spectra 203 
+§55. Radiation from nuclei 205 
+§56. The photoelectric effect: non-relativistic case 207 
+§57. The photoelectric effect: relativistic case 212 
+§58. Photodisintegration of the deuteron 216 
+VI. SCATTERING OF RADIATION 
+§59. The scattering tensor 221 
+§60. Scattering by freely oriented systems 231 
+§61. Scattering by molecules 237 
+§62. Natural width of spectral lines 240 
+§63. Resonance fluorescence 244 
+VII. THE SCATTERING MATRIX 
+§64. The scattering amplitude 247 
+§65. Reactions involving polarized particles 252 
+§66. Kinematic invariants 256 
+§67. Physical regions 258 
+§68. Expansion in partial amplitudes 264 
+§69. Symmetry of helicity scattering amplitudes 268 
+§70. Invariant amplitudes 274 
+§71. The unitarity condition 278 
+VIII. INVARIANT PERTURBATION THEORY 
+§72. The chronological product 283 
+§73. Feynman diagrams for electron scattering 286 
+§74. Feynman diagrams for photon scattering 292 
+§75. The electron propagator 295 
+§76. The photon propagator 300 

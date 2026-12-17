@@ -1,0 +1,39 @@
+408 
+Interaction of Electrons with Photons 
+§93 
+since F(£)~ £ when £<^1; see (131.23). This formula can, of course, be obtained 
+by direct integration of the non-relativistic Born formula (92.16). 
+In the ultra-relativistic case, 
+Krad = 4Z2ar2e (log^-|); (93.25) 
+when £ > 1, F(£)~Hog2£; see (131.20). The two log2 terms in (93.23) can then be 
+omitted. 
+The ratio KraJe is also called the cross-section for energy loss by radiation. It 
+increases logarithmically when e is large. This increase no longer occurs, however, 
+when screening is taken into account. For total screening, Krad/e tends to a constant 
+limit ~ 4Z2ar2 log(l/aZ1/3). 
+For a collision with an atom, it must also be remembered that some radiation 
+originates from the electrons, as well as that from the nucleus. We shall see later 
+(§97) that, in the ultra-relativistic case, the electron-electron emission cross-section 
+differs from the electron-nucleus cross-section only in that the factor Z2 is absent. 
+Hence the presence of Z atomic electrons can be approximately allowed for by 
+replacing Z2 by Z(Z + 1). 
+On passing through a medium containing N atoms per unit volume, a fast 
+electron loses its energy, on average, over a distance 
+U ~ e/NKrad ~ [Z2aNr2e log(l/aZ1'3)]"1, (93.26) 
+called the radiation length. 
+Coherence length 
+Formula (93.20) may be given a different and more general interpretation. For 
+the expressions derived above to be valid, it is necessary that the external field in 
+which the electron moves should vary only slightly (in the direction of motion) over 
+distances 
+Ieoh ~ l/<Jmin ~ ee'lm2(o (= ee'lc3m2(o); (93.27) 
+this is called the coherence length.t The value (93.27) obtained in the Born 
+approximation is actually quite generally valid for ultra-relativistic particles: it is 
+easily derived in the opposite case of quasi-classical motion also, since from 
+(90.22)$ we see at once that the important times for radiation at small angles to the 
+direction of motion are 
+t ~ efI£(o(l — i?) ~ e'e/ra2co, 
+corresponding to a section of the trajectory with length ct ~ JCOh. 
+t The discussion here is due to M. L. Ter-Mikaelyan (1953). 
+$ The derivation of (90.22) was based only on the smallness of the curvature of the trajectory, and in 
+that sense does not depend on the fact that a magnetic field was specifically under consideration in §90. 

@@ -1,0 +1,34 @@
+148 
+Particles in an External Field 
+§40 
+where en is the non-relativistic discrete energy level. Here we have omitted terms of relative order 
+~(Za)2; in the non-relativistic case, the important distances are of the order of the Bohr radius, 
+r ~ 1 ImZa. The solution of this equation is i/r( ) = ~(il2m)au • Vi/rn0n-r, and therefore 
+* = (1- 2m 
+• V Wn( 
+§40. An electron in the field of an electromagnetic plane 
+Wave 
+Dirac’s equation can be solved exactly for an electron moving in the field of an 
+electromagnetic plane wave (D. M. Volkov, 1937). 
+The field of a plane wave with wave 4-vector k (k2 = 0) depends on the 
+4-coordinates only in the combination (/> = kx, so that the 4-potential is 
+= A^((/>), (40.1) 
+and satisfies the Lorentz gauge condition 
+= = 0, 
+the prime denoting differentiation with respect to cp. Since the constant term in A is 
+unimportant, we can omit the prime, writing the condition as 
+kA = 0. (40.2) 
+We start from the second-order equation (32.6), in which the field tensor is 
+Jv = Mi ~ k^ (40.3) 
+When expanding the square (id eA)2 it must be remembered that, from (40.2), 
+d^(Apip) = A^d^ip. The result is 
+[- d2 - 2ie(Ad) + e2A2 - m2 - ie(yk)(yA')]ijt = 0, (40.4) 
+where d2 = d^d*1. 
+We seek a solution of this equation in the form 
+= e-ipxF(<f>\ (40.5) 
+where p is a constant 4-vector. This form of the function ip is unaltered by adding 
+to p any constant multiple of the vector k, if the function F(<fi) is appropriately 
+redefined. We can therefore, without loss of generality, impose one further con¬ 
+dition on p. Let 
+p2=m2. (40.6) 
+Then, when the field is removed, the quantum numbers p^ become the components 

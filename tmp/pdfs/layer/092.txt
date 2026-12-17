@@ -1,0 +1,36 @@
+78 
+Fermions 
+§21 
+Multiplying the equation (yp - m)if/ = 0 on the left by if/, and the equation 
+if/(yp + m) = 0 on the right by ifj, and adding, we obtain 
+*Ay 11 (P^) + (pA) = 0, 
+where the parentheses indicate the function on which the operator p acts. This 
+equation is in the form of an equation of continuity, = 0, so that 
+r = 
+= (^9^*y°y^) (2l.ll) 
+is the particle current density 4-vector. Its time component j° = if/*if/ is positive- 
+definite. 
+Dirac’s equation may be put in the form of an expression for the time 
+derivative: 
+i difj/dt = Hifj, (21.12) 
+where H is the Hamiltonian of the particle.! To obtain this form, we need only 
+multiply equation (21.2) on the left by y°. The resulting expression for the 
+Hamiltonian is 
+where 
+H = a • p + /3m, 
+a = y°y, j3 = y° 
+is the customary notation for the matrices concerned. 
+It may be noted that 
+(21.13) 
+(21.14) 
+0Liak + akQLi = 28ik, /3 a -f- a/3 = 0, j32=l, (21.15) 
+i.e. all the matrices a, /3 anticommute and their squares are unity; they are all 
+Hermitian. In the spinor representation, 
+-g h° i> 
+In the limit of small velocities the particle must be described, as in the 
+non-relativistic theory, by a single two-component spinor: on taking the limit p-^0, 
+8 -> m in equations (20.5), we find £ = 17, so that the two spinors which form the 
+bispinor are equal. This, however, reveals a defect of the spinor form of Dirac’s 
+t For a particle with spin zero, the wave equation was not capable of being written in this form: the 
+equation (10.5) for the scalar if/ is of the second order in the time, while the first-order equations (10.4) 
+for the five-component quantity (if/, t//M) contain the time derivatives of only some of the components. 

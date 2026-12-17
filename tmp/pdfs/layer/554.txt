@@ -1,0 +1,42 @@
+540 Radiative Corrections 
+On adding the two integrals, 8\ disappears, as it should, leaving 
+ITT 1 
+3 dialog 
+1 2|p|3 sin2i0 
+The integral J2 is calculated similarly: 
+j _ j 7t3(1 - sin\0) 
+J2 ~ Ji “ ^OT—ZTTTZIZJ 
+ITT 
+4|p|3 cos2 20 sin 20 2|p|3 cos2 T77 log sin \ 6. 
+§122 
+(121.16) 
+(121.17) 
+We now have only to substitute these expressions in (121.14) and (121.15), 
+obtaining as the final results 
+acr 
+4|p|3 sin 
+, _ 2Zam |p| sin3 \ 6 log sin \6 
+* ~ e2 (1 - u2 sin2 2^ 
+0) cos 
+(121.18) 
+(121.19) 
+(W. A. McKinley and H. Feshbach, 1948; R. H. Dalitz, 1950). 
+In the first Born approximation, the electron and positron scattering cross- 
+sections are the same (in the same external field); in the second approximation, this 
+symmetry does not occur. In the scattering of a positron (charge +\e\) the 
+amplitude of the first approximation (121.6) has the opposite sign, but the sign of 
+M\f is unchanged. The cross-section da(2\ which is the interference term between 
+and M}2), therefore changes sign. The same occurs for the expression (121.19) 
+for the polarization vector. The formulae for electron scattering are all converted 
+to those for positron scattering by the formal change Z - Z. 
+§ 122. Radiative corrections to electron scattering in an 
+external field 
+Let us now calculate the radiative corrections to electron scattering in an 
+external field (J. Schwinger, 1949). The corresponding part of the scattering 
+amplitude is represented by the two diagrams (121.2). The contribution from the 
+first of these to the amplitude is 
+— (W y°M) D( — q2) • cO(q), 
+where ^(-q2) is the polarization operator corresponding to the loop in the 
+diagram. The contribution from the second diagram is 
+-(fi,A0n)g$(q), 
+where A0 is the correction term in the vertex operator (T^ = y^ + A*1); according to 

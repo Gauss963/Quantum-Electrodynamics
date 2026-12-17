@@ -1,0 +1,46 @@
+§115 
+Imaginary Part of the Polarization Operator 
+509 
+not need regularization. For the scalar function im 3P = 3 im we have 
+1m = 1 
+tr y^jyp + m)yu(yp + yk + m) 
+. (. 4ire2 f 
+™ ll 3(2ir)4 J (p2 - m2 + iO)[(p -k)2-m2 + i0] 
+After calculating the trace, we get 
+im SP(k2) = imj 
+V). 
+i<}>(p) d4p 
+(p- m2+ iO)[(p - k) - m2 + i0]’ 
+2e2 
+<MP) = fp (2m2 + pk- p2). 
+(115.2) 
+Let k2 > 0. We shall use a frame of reference in which k = (k0,0), and 
+(p - k)2 = (p0 - k0)2 - p2. 
+Using also the notation e = V(p + m2) (this is not the “energy” of the virtual 
+electron p0), we can write (115.2) in the form 
+im SP(k2) = im 
+oo 
+Wn id>(p0,p)_ 
+ap° (pI-e2 + /0)[(po - k0)2 - e2 + iO]’ 
+<p(p0, p) = r—3 (m2 + e2 + pofco - Po). 
+JTT 
+The integrand has poles at four values of p0: 
+(a) po = e - iO, (a') p0 = - e + iO, 
+(b) po = k0 - e + iO, (b') p0 = k0 + e - iO. 
+(115.3) 
+Figure 21 shows the configuration of these poles; we shall take the specific case 
+k0 > 0, but the final answer depends only on kj>, and not on the sign of ko. We can 
+a' b 
+• • 
+/ 
+/ 
+/ 
+/ 
+T 
+/ 
+Fig. 21. 
+calculate the discontinuity of the function SP(t) at the cut in the complex plane of 
+t = k2 = ko or, equivalently, on the real axis in the ko-plane. The real part of 3P(t) is 
+continuous at the cut, and the discontinuity is therefore 
+A0k(t) = 2iim0k(t). (115.4) 
+QE4 - HH 

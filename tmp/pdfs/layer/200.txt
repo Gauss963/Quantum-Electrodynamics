@@ -1,0 +1,42 @@
+186 
+Radiation 
+§50 
+n,L 
+a 
+b 
+c 
+i , 
+n; L-1 j 
+Fig. 1. 
+between components of the doublet levels n, L and n',L- 1 give only three lines, because of the 
+selection rule for J (Fig. 1). Their relative intensities (denoted by a, b, c) are most simply determined 
+from the rules (49.16), instead of using (49.15) directly. The ratios of total intensities of lines having each 
+initial (or final) level give two equations 
+b + c 2L a + b 2 L 
+a ~ 2L +2’ c ~2L-T 
+whence 
+a:b:c=(L+ 1)(2L - 1): 1: (L - 1)(2L + 1). 
+If L = 1, the lower level is unsplit, line c does not appear and alb =2. 
+§ 50. Radiation from atoms: the magnetic type 
+The magnetic moment of an atom is equal, in order of magnitude, to the Bohr 
+magneton: p, ~ eh/mc. This differs by a factor a from the order of magnitude of the 
+electric dipole moment, d ~ ea ~ h2lme (since v/c ~ a, we have ja ~ dv/c, as is to be 
+expected). Hence it follows that the probability of magnetic dipole (M1) radiation 
+from the atom is about a2 times less than that of electric dipole radiation at the 
+same frequency. The magnetic radiation is therefore important in practice only for 
+transitions forbidden by the selection rules for the electric case. 
+The ratio of the probability of electric quadrupole (E2) radiation to that of M1 
+radiation is, in order of magnitude, 
+E2 (ea2)2(o2/c2 a4m2a)2 /A E\2 /crk 
+m ]? ¥ (5(U) 
+the quadrupole moment ~ea2, E ~ h2lma2 is the energy of the atom, and AE the 
+change in energy in the transition. We see that, for medium atomic frequencies (i.e. 
+when AE ~ E), the probabilities of E2 and Ml radiation are of the same order of 
+magnitude (assuming, of course, that both are allowed by the selection rules). If, 
+however, AE E (as for transitions between fine structure components of the 
+same term), then M1 radiation is more probable than E2. 
+The magnetic dipole transitions are subject to the rigorous selection rules 
+\J'~J\^ 1 ^ J + J', 
+PP'= 1. 
+(50.2) 
+(50.3) 

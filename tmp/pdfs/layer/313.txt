@@ -1,0 +1,36 @@
+§75 
+The Electron Propagator 
+299 
+The poles p0 = ±e are therefore moved off the real axis: 
+-e + iO 
+—___._ (75.16) 
+o 
++ e - iO 
+and the integration along this axis is equivalent to integration along the path 
+(75.14).t Using the rule (75.15), we can write the propagator (75.10) in the form 
+G(p) = 
+yp + m 
+p2 - m2+ iO* 
+(75.17) 
+The rule of integration with displaced poles can be proved by means of the 
+relation 
+(75'18> 
+which is to be taken in the sense that multiplication by any function f(x) and 
+integration gives 
+\M>dx-p <75-,9) 
+(the symbol P denoting the principal value). 
+The Green’s function (75.10) is the product of the bispinor factor yp 4- m and a 
+scalar, 
+G(0)(p) = l/(p2 — m2). (75.20) 
+The corresponding coordinate function G(0)(£) is evidently a solution of the 
+equation 
+(p2 - m2)G(0)(x - xf) = 8(4)(x - xf), (75.21) 
+i.e. it is the Green’s function of the equation (p2- m2)if/ = 0. In this sense we can 
+say that G(0)(jc - x’) is the scalar-particle propagator. It is easily seen by calculation, 
+in the same manner as above, that the scalar field propagation function can be 
+expressed in terms of the i//-operators (11.2) by 
+G(0)(jc - xf) = -i(0|Ti//(x)i//+(x')|0>, (75.22) 
+which is analogous to the definition (75.1). The chronological product is defined (as 
+t It is useful to note that the rule for moving the poles corresponds to an infinitesimal damping of 
+G(x - x') with respect to |t| = |t - t'|: if the value of p0 at the displaced poles is written as -(e - iS) and 
++ (e - id), with 8 +0, then the time factor in the integral (75.13) becomes exp(— ie|t| - 5|t|). 

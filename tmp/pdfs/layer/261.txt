@@ -1,0 +1,32 @@
+CHAPTER VII 
+THE SCATTERING MATRIX 
+§ 64. The scattering amplitude 
+The general problem concerning collisions is to find, for a given initial state of the 
+system (an assembly of free particles), the probabilities of various possible final 
+states (other assemblies of free particles). If |i) denotes the initial state, the result 
+of the collision can be represented as the superposition 
+X \M\S\i), (64.1) 
+/ 
+in which the summation is taken over the various possible final states |/). The 
+coefficients in this expansion (/|S|i) (or, more concisely, S/,-), form the scattering 
+matrix or S-matrix. The squares |S/;|2 give the probabilities of transitions to 
+particular states |/). 
+If there were no interaction between the particles, the state of the system would be 
+unchanged, corresponding to a unit S-matrix (absence of scattering). It is con¬ 
+venient to separate this unit matrix in all cases, writing the scattering matrix in the 
+form 
+Sfi = 8fi + i(2ir)48(4)(Pf - Pi)Tfh (64.2) 
+where Tfi is another matrix. In the second term we have written separately the 
+four-dimensional delta function which expresses the law of conservation of the 
+4-momentum (Pt and Pf being the sums of the 4-momenta of all the particles in the 
+initial and final states); the other factors are included for subsequent convenience. 
+In the non-diagonal matrix elements, the first term in (64.2) does not appear, and so, 
+for the transition i -»/, the elements of the matrices S and T are related by 
+= i(2n)48(4)(Pf - Pi)Tfi. (64.3) 
+The matrix elements Tfi which remain after separation of the delta function will be 
+called the scattering amplitudes. 
+When the moduli |S/j| are squared, the square of the delta function appears, and 
+is to be interpreted as follows. The delta function comes from the integral 
+8(4>(P, - P,) = ~-j4 f ei(p'-p‘>x d4x. (64.4) 
+If another such integral is calculated with Pf = P, (since one delta function is 
+247 

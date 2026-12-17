@@ -1,0 +1,41 @@
+416 Interaction of Electrons with Photons §95 
+The integral J can be written in terms of the complete hypergeometric function:t 
+J=7 
+_ = ? q2(P+P- ~ P+ • P-) + 2(p+ • q)(p- • q) 
+(<12 ~ 2p+ • q)(q2 — 2p_ • q) ' 
+(95.13) 
+The differentiation with respect to p± must be carried out with q fixed, only 
+thereafter putting q = p+ + P- - k. The result, after making the approximations 
+corresponding to the ultra-relativistic case and the conditions (95.9), is 
+I± 
+477 £ + 
+q2 m2co 
+v<*^F(z) + ' £ F'(z)(q£* -mS±)}, (95.14) 
+with, for brevity, the notation 
+i± = 
+l 
+l + SV 
+F(z) = F(-iv,iv, 1 ,z), 
+(95.15) 
+F(z) being a real function. The integral I is then found immediately from (95.8). 
+Substituting the values of the integrals in (95.11) and thence in (95.1), we find 
+the required cross-section: 
+, 4 / uv 
+da = —‘ 
+—( ■ Z1' ) Z2<*r2e s+ d8+ • 8- d8- ■ d(f> de+ x 
+77\sinh7n// q a) 
+X |f2(z)[—2e+e-(Si£i + S24-) + *>2(82+ + 82)£+£- + 
++ 2(e+ + e?.)S+S_£+£_ cos cp] + 
++ £ F/2(z)[-2s+e-(SUl + 8-C-) + o>2(l + S2+82)£+£- 
+- 2(ei + e2)S+8-£+£_ cos </>]!. 
+(95.16) 
+When ^->0, 
+uv 
+sinh uv * 1> 
+F(z)^ 1, 
+F'(z) ~ v2^>0. 
+The expression (95.16) then reduces, as it should, to Bethe and Heitler’s formula 
+(94.3), which corresponds to the Born approximation. It also reduces to this 
+formula for any v if the angles of emission of the pair satisfy the conditions 
+|8+-8_|<1, |t7-</>H1. 
+t The calculations are given in Nordsieck’s paper quoted in §92. 

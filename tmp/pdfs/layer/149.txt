@@ -1,0 +1,32 @@
+§36 
+Motion in a Coulomb Field 
+135 
+Let us now turn to the exact solution of the wave equation (C. G. Darwin, 1928; 
+W. Gordon, 1928). 
+(a) Discrete spectrum (e < m). We seek the functions f and g in the form 
+/ = V(m + £)e-5'>p^1(Q1 + Q2), 
+. , , (36.3) 
+g = -V(m - e) e 2Ppy (Q, - Q2), J 
+with the notation 
+p = 2Ar, \=V(m2-£2), y = V(k2- Z2a2). (36.4) 
+This is reasonable, since we already know the behaviour of the functions as p-*0 
+(36.2) and their exponential decrease (~e~1P) as o. Since, as p^00, the func¬ 
+tions / and g must have the same asymptotic behaviour, we must expect that 
+Qi > Q2 as p 
+Substitution of (36.3) in (35.4) yields the equations 
+p(Qi + QiY +(y + k)(Q, + Q2) - PQi + Zayl^~(Q1 - Q2) = 0, 
+p(Qi - QiY + (y - K)(Q, - Q2) + pQ2 - Za + QO = 0, 
+where the prime denotes differentiation with respect to p. The sum and difference 
+of these give 
+pQi + (y - ^)Q. + (k - ^)Q2 = 0, 
+PQ2 + (y + ^^-p)Q2+ (k = °, 
+or, eliminating either Qi or Q2, 
+(36.5) 
+pQT + (2y + 1 - p)Qi - (y - ^)q, = 0, 
+pQS + (2y + l-p)QJ-(y + l-^£)Q2 = 0, 
+where we have used the fact that y2- (Zae/A)2 = k2 - (Zam/A)2. The solution of 
+these equations which is finite when p = 0 is 
+Q, = AF(y-^,2y + l,p), 
+(36.6) 
+Q2 = BF(y+l-^p,2y + l,p), 
+A 

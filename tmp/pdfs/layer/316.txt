@@ -1,0 +1,40 @@
+302 
+Invariant Perturbation Theory 
+§76 
+It is evident from (76.7) that the integrand without the factor elk i is the 
+component of the three-dimensional Fourier expansion of the function Dik(r, t). 
+For Dxx = —D, it is 
+(2iri/<o) e_i“|T| 2 Ka)|2 = (2vi/(o) 
+a 
+To find Dxx(k2) we now have to represent this function as a Fourier integral over 
+time. The appropriate formula is 
+2iri 
+a) e 
+-ko|r| 
+00 
+— 00 
+4tt 
+kl-k2 + iO e~ik«T dk0. 
+As explained in §75, this integration is understood to be taken along a contour 
+passing below the pole k0 = |k| - co and above the pole k0 = — |k| = — <o; for r > 0 the 
+value of the integral is determined by the residue at the pole k0 = + co, and for r < 0 
+by that at fc0 = - co. 
+Thus we have finally 
+D(k2) = 47r/(k2+ iO). (76.8) 
+The term +i0 in the denominator which results from this proof is in accordance 
+with the rule (75.15), i0 being subtracted from the (zero) mass of the photon. It is 
+evident from (76.8) that the corresponding coordinate function D(£2) satisfies the 
+equation 
+- d^D{x -x') = 4tt8{4\x - jc'), (76.9) 
+i.e. it is the Green’s function of the wave equation. 
+We shall generally take Dil) = 0, i.e. use the propagation function 
+D„v = g^D(k2) = fc24;.0 (76.10) 
+(the Feynman gauge). 
+There are also other gauges which may be advantageous in certain applications. 
+Putting D(l) = - Dlk2, we obtain the propagator in the form 
+= (76.11) 
+(the Landau gauge), with D^vkv = 0. This choice is similar to the Lorentz gauge for 
+potentials (A^k^ = 0). 
+The propagator gauge conditions Duk1 = 0, D0ikl = 0 are analogous to the three- 
+dimensional gauge condition div A = 0 for the potentials. Together with 
+Dxx=-D = -47r/k2, 

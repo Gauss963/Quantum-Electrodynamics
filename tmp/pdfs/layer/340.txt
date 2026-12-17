@@ -1,0 +1,47 @@
+326 
+Interaction of Electrons 
+§81 
+the energy distribution of the secondary electrons: 
+da = lirrl d A 
+~2- Jjl. 
+llA2 
+2y2 + 4y + 1 1 3y2 + 6y + 4 
+7 + 1 A (7+I)2 
+2y 
+A + - 
+1 
+(y + 1) (y +1) 
+’}• 
+(81.23) 
+where y = e+/m ; A varies from 0 to 7 - 1. When A <1 7 - 1, (81.23) leads to the same 
+formula (81.15) as for electron scattering. 
+The polarization effects in the scattering of electrons or positrons are calculated 
+by the general rules given in §65. In all but special cases, the resulting formulae are 
+lengthy. Here we shall give only some comments.! 
+In the approximation considered (the first non-vanishing approximation of 
+perturbation theory), the cross-section contains no terms linear in the polarization 
+vectors of the initial or final particles. As in the non-relativistic theory (QM, §140), 
+such terms are forbidden in consequence of the requirement for the scattering 
+matrix to be Hermitian. The scattering cross-section is therefore unchanged if only 
+one of the colliding particles is polarized; and unpolarized particles do not become 
+polarized as a result of scattering. 
+The same conditions prohibit correlation terms in the cross-section which 
+contain the products of the polarizations of three of the particles (initial and final) 
+concerned in the process. The cross-section does, however, contain double and 
+quadruple correlation terms. In the scattering of unlike particles (electron and 
+positron, electron and muon), these terms vanish in the non-relativistic limit, since 
+there is no spin-orbit interaction. In collisions of like particles, however, there are 
+correlation terms even in the non-relativistic case, because of exchange effects. 
+PROBLEMS 
+Problem 1. Determine the scattering cross-section for polarized electrons in the non-relativistic 
+case. 
+Solution. In the non-relativistic case, the bispinor amplitudes in the standard representation have 
+two components, and the density matrices are the two-rowed matrices (29.20). In the scattering 
+amplitude (81.3), the only non-zero terms are those with /x = v = 0, which contain matrices y° that are 
+diagonal (in the standard representation). Instead of (81.4) we have 
+|M/l|2=167rV-4m4|(p + ^) tr (1 + cr • £,) tr (1 + cr • fc)tr (1 + a • ?,)(! + • £)] 
+= 167r V ' 4m4 • 4|p + p-T(i + £, . £,)j, 
+the summation being over the polarizations of the final electrons. Hence the scattering cross-section is 
+where 0 is the scattering angle in the centre-of-mass system and dcro the scattering cross-section (81.9) 
+for unpolarized particles. For completely polarized electrons, this formula is the same as the result in 
+f For further details see the paper by W. H. McMaster, Reviews of Modern Physics 33, 8, 1961. 

@@ -1,0 +1,38 @@
+432 
+Interaction of Electrons with Photons 
+§98 
+off” from some (external or internal) electron line, i.e. by replacing 
+p 
+by 
+k \ \ 
+p-k p 
+(98.2) 
+It is easily seen that the most important diagrams will be those in which this change 
+is made in external electron lines. For, if p is the momentum of the external line 
+(p2 = m2), then for small k we have also (p-k)2~m2, i.e. the factor G(p - k) 
+added to the diagram is near its pole. 
+For an initial electron line p the change (98.2) amounts to the following change 
+in the reaction amplitude: 
+M(p)->cV(47r)G(p - k)(ye*)u(p) 
+= eV(4n) (ye*)u(p) 
+= - eV(4ir) yP2pkm (ye*)u(p). 
+Since (yp)(ye*) = 2pe* - (ye*)(yp) and ypu(p) = mu(p), we obtain the following 
+rule: 
+u(p)-*-eV(4ir)^ky u(p). (98.3) 
+Similarly, for a final electron line p', the replacement of 
+k\ \ 
+- — by -—^--- 
+P’ P' P'+k 
+in the diagram implies the change 
+u (p') eV(4ir)u (p') 
+(98.4) 
+in the amplitude. 
+In the rest of the diagram we can everywhere neglect the changes in the 
+momenta of the lines as a result of the emission of the photon k. Here it is assumed 
+that the photon energy (o is always small in comparison with the energies of all the 
+particles participating in the reaction (and in comparison with those of the hard 
+photons, if any, that are emitted). 
+Let the cross-section da0 refer, say, to the scattering of an electron by a fixed 
+nucleus (with possible emission of hard photons). The amplitude of this process, 
+which will be conventionally called “elastic”, is 
+M }f> = Q(p ')Mu (p). 

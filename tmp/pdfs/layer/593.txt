@@ -1,0 +1,33 @@
+§129 Radiative Corrections to the Electromagnetic Field Equations 579 
+value of the resulting quantity when H = 0. This gives 
+i r -m2 t, 
+L' = ~g^2 I —r~{v\e\H coth (j)\e\H)- 1} dr] + cx + c2ra2, (129.12) 
+o 
+where c{ and c2 depend on H but not on m2. 
+From considerations of dimensions and of parity with respect to H, it is evident 
+that L' as a function of H and m must have the form 
+L' = m4f(H2lm4). 
+Hence there can be no terms in L' which are odd in ra2, and so c2 = 0. The 
+coefficient C\ is given by the condition that the expansion of L' in powers of H2 
+begins with a term in H4: a term in H2 would simply alter the coefficient in the 
+original Lagrangian L0 = - H2l$rr, and this would essentially signify a changed 
+definition of the field and therefore of the charge. The elimination of the H2 terms 
+thus corresponds to a renormalization of charge. It is easily verified that this is 
+achieved by putting 
+c i = H2e2 
+1 3x87t2J tj 
+0 /t*- 
+Finally, making the change of variable m2r\ -» tj in (129.12), we have 
+L'(H;E = 0) = fp J{-T)&cothbT, + l + lby}f--’>^4, (129.13)' 
+where h = |e|H/m2. 
+Let us now go to the general case where there is not only a magnetic field but 
+also an electric field E parallel to it, satisfying the condition (129.3). 
+To find L' in this case it is not necessary to determine afresh the energy levels 
+£(p-) of the electron in the field; we need only note that, if the wave function (the 
+solution of the second-order equation (32.7)) is sought as a product 
+l// = eiPxXXna(y), 
+where XnAy) is the wave function in the magnetic field when E = 0 and pz = 0, then 
+the mass m and the field H appear in the equation for i//e(z) only in the 
+combination 
+m2 + |e|H(2n + 1 + cr). 
+If now the factor |e|H/27r is again taken from the summation over px (the energy 

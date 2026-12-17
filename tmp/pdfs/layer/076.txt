@@ -1,0 +1,38 @@
+CHAPTER III 
+FERMIONS 
+§17. Four-dimensional spinors 
+In the non-relativistic theory, a particle with arbitrary spin s is described by a 
+quantity with 2s + 1 components, a symmetrical spinor of rank 2s. These quantities 
+are, mathematically, realizations of the irreducible representations of the spatial 
+rotation group. 
+In the relativistic theory, this group is only a subgroup of the wider group of 
+four-dimensional rotations, the Lorentz group. It is therefore necessary to develop 
+the theory of four-dimensional spinors (4-spinors), as quantities which are realiza¬ 
+tions of the irreducible representations of the Lorentz group. This theory will be 
+given in §§17-19. In §§17 and 18 we shall consider only the proper Lorentz group, 
+which excludes spatial inversion; the latter will be dealt with in §19. 
+The theory of 4-spinors is analogous in structure of that of three-dimensional 
+spinors (B. L. van der Waerden, 1929; G. E. Uhlenbeck and O. Laporte, 1931). 
+A spinor is a quantity having two components (a = 1,2); as components of 
+the wave functipn of a particle with spin % and £2 correspond to the respective 
+eigenvalues and of the z-component of the spin. Under any transformation 
+belonging to the (proper) Lorentz group, the two quantities £* and £2 are trans¬ 
+formed into linear combinations of themselves: 
+g1' = a£1 + |B£2,l 
+£2' = yr + ^2.J 
+(17.1) 
+The coefficients a, /3, y, 8 are definite functions of the angles of rotation of the 
+4-coordinate system, and must satisfy the condition 
+a8-py = l; (17.2) 
+that is, the determinant of the binary transformation (17.1) is equal to unity, as are 
+the determinants of the coordinate transformations in the Lorentz group. 
+Because of the condition (17.2), the bilinear form ^1H2-g2H1 (where and 
+Ha are two spinors) is invariant under the transformation (17.1), and corresponds to 
+a particle with spin zero which “consists” of two particles with spin In order to 
+write such invariant expressions in a natural way, the “covariant” components 
+are used as well as the “contravariant” components £a of the spinor. Their 
+relationship is governed by the “metric spinor” ga[i:t 
+& = (17.3) 
+t The spinor indices will be denoted by the letters at the beginning of the Greek alphabet: a, /3, 
+7,. . .. 
+62 

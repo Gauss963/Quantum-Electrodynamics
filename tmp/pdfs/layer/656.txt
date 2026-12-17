@@ -1,0 +1,38 @@
+642 Electrodynamics of Hadrons § 142 
+neglecting the binding energy of the electron in the atom and the influence of the nuclear field on the 
+wave functions of the nucleus.! 
+Solution. The process is described by the diagram 
+P 
+P. 
+(1) 
+where pi and p2 pertain to the nucleus at rest in different states, and p = (m, 0) and p' = (m +a), p') are 
+the 4-momenta of the initial and final electrons. This diagram corresponds to the amplitude 
+Mfi = -e2 ~r u(p')(yjfi)u(p), 
+where Jy is the transition current of the nucleus. After summation over the final polarizations of the 
+electron, and averaging over its initial polarizations, we get 
+i \M„l2=e4^{q2(JfJf,) + 4(Jfip)(ffiP)}, 
+using the fact that Jflq = 0 and therefore Jyp = Jyp'. The conversion probability is calculated from 
+dWconv = 2|i//,(0)|2 dcr) , 
+\m /p^o 
+where dcr is the cross-section for the scattering process represented by the diagram (1) with p = (e, p), 
+and i//, is the wave function of the atomic electron; for a K electron |i//,(0)|2 = (Zamflrr. The factor 2 
+takes account of the two electrons in the K shell of the atom. The cross-section dcr is 
+da = 2irHe + «-e')\Mn\22]pl. %2«f 
+cf. the last footnote. 
+For Ml transitions, the current Jy must be taken from (142.9). The integration of dwconv over de' 
+removes the delta function, and the integration over do' replaces |Y}^)|2 by unity. The conversion 
+probability is thus expressed in terms of |Qi,-!n|2. But, according to (46.9), the probability w7 for the 
+spontaneous emission of a photon in the same nuclear transition can be expressed in terms of the same 
+quantity. The final result is 
+Wconv 
+W7 = 2 a{Zaf™ 
+(X) 
+this ratio being called the conversion coefficient. 
+Problem 2. The same as Problem 1, but for an El nuclear transition. 
+Solution. By the same method, with the transition current given by (142.7) and (142.8), we obtain 
+Wconv 
+W7 
+f This approximation implies that the nuclear charge is small and the excitation energies to are 
+sufficiently large (but 1/to is assumed large compared with the dimensions of the nucleus). In practice, 
+the approximation is somewhat unsatisfactory, and a more precise calculation has to take into account 
+the Coulomb field of the nucleus. 

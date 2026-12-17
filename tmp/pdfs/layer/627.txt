@@ -1,0 +1,34 @@
+§135 
+Separation of the Double-logarithmic Terms 
+613 
+Finally, substituting in (135.11), we get 
+Pu <?) = y11 log 
+log 
+k2\>\p2i\,\pl\>m2. 
+(135.23) 
+Physical external electron lines 
+Now let the momenta pi and p2 correspond to real electrons, so that 
+Pi = p\ — m2. (135.24) 
+Then the important range of integration is 
+0 < p <\tu\, \tv\, 
+0 < |i;|, \u\ < 1. (135.25) 
+Since p2- m2 = pl~ m2 = 0, we can neglect p\ and pi in comparison with p\f and 
+p2/, and again bring the integral (135.9) to the form (135.19). To eliminate the 
+infra-red divergence which then occurs, however, we must apply a finite photon 
+mass A m in the photon propagator (cf. §117): 
+h = j _d*i_ 
+2(Pi/)-2(p2/)(/2-A2+iO)’ 
+(135.26) 
+In this case 
+f2 ~ - tuv - p, 
+2pi/ ~ - tv 4- 2m2u, 
+2p2f ~ - tu + 2m2v, 
+and hence 
+7r f_dp_du dv 
+2\t\ J p + tuv 4- A2 - iO u - tv v - tu9 
+(135.27) 
+where r = 2m2lt < 1. 
+After the integration over dp, similarly to (135.21), we obtain 
+T _ _ f f du dv 
+1 2|t| J J U - TV V - tu' 
+the integration being subject to the condition fnu + A2<0. The ranges v>0 and 

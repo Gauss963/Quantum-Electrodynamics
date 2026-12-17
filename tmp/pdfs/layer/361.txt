@@ -1,0 +1,41 @@
+§85 
+The Interaction of Atoms at Large Distances 
+347 
+Problem 2. Determine the difference between the energies of the ground states (n = 1, l = 0) of 
+orthopositronium and parapositronium. 
+Solution. The dependence of the energy on the total spin S when l = 0 arises only from the mean 
+value of the second term in VV, the first term gives zero on averaging over angles in the spherically 
+symmetric S state.! The ground level of orthopositronium (JSi) lies above that of parapositronium ( So) 
+by an amount 
+ECSi)-E(So) 
+1 2 me* 
+12 a ~hr = 8.2 x 1(T4 eV. 
+§85. The interaction of atoms at large distances 
+Attractive forces act between two neutral atoms at a distance r apart which is 
+large compared with the dimensions of the atoms themselves. The usual quantum- 
+mechanical calculation of these forces (see QM, §89) is, however, inapplicable at 
+very large distances, because this calculation considered only the electrostatic 
+interaction, i.e. retardation effects are ignored. Such a treatment is valid only if the 
+distance r is small in comparison with the characteristic wavelengths A0 of the 
+interacting atoms. In this section we shall give a calculation not subject to that 
+limitation. 
+The procedure is much the same as in §83: the amplitude of elastic scattering 
+(i.e. scattering without change of internal state) for two different atoms is cal¬ 
+culated in the first non-vanishing approximation. The resulting expression is com¬ 
+pared with the amplitude which would result if the interaction between the atoms 
+were described by the potential energy U(r). 
+In the latter case, the first non-vanishing S-matrix element describing the 
+process in question would be the first-approximation element 
+Sfi = -i J iAi*(ri)i//2*(r2)t/(r)i//1(r1)i//2(r2) d3xl d3x2x 
+x j exp{-i(£! + g2” e[ - e2)t} dt. (85.1) 
+Here i/q, if/2 and i/d, ifj2 are the time-independent parts of the wave functions (plane 
+waves), describing the translational motion of the two atoms with initial and final 
+momenta; ei, e2 and ej, e2 are the kinetic energies of this motion; the coordinates ri 
+and r2 of the atoms as a whole can be regarded as the coordinates of their 
+nuclei, and the distance r = |ri — r2|. The time integral in (85.1) gives, as usual, the delta 
+function which expresses the law of conservation of energy. For convenience in the 
+subsequent comparison, however, it is better to consider formally the limiting case of 
+atoms of infinite mass; for given momenta, this limit corresponds to zero energies e. Or 
+we can say that the times considered are small in comparison with the periods 1/e. 
+t The averaging over angles must precede the integration over r, as is evident from the manner of 
+calculation of the integral (83.14) which leads to the first term in V3. 

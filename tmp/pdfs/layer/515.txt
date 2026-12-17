@@ -1,0 +1,34 @@
+CHAPTER XII 
+RADIATIVE CORRECTIONS 
+§113. Calculation of the polarization operator 
+Let us now go on to the actual calculation of the radiative corrections, and begin 
+with that of the polarization operator (J. Schwinger, 1949; R. P. Feynman, 1949). In 
+the first approximation of perturbation theory, this is given by the loop in the 
+diagram 
+k 
+p-k 
+k 
+(113.1) 
+As already mentioned, the problem becomes easier if we first calculate the 
+imaginary part of the required function. This in turn is most conveniently done by 
+using the unitarity relation. The virtual-photon lines are regarded as corresponding 
+to a fictitious “real” particle, a vector boson with mass M2 = k2 which interacts 
+with an electron in the same way as a photon does. Then (113.1) becomes the 
+diagram of a “real” process, and the unitarity condition can be justifiably applied to 
+it. 
+Thus we regard (113.1) as a diagram giving the amplitude of the transition of the 
+boson into itself (a diagonal element of the S-matrix) via a decay into an electron- 
+positron pair. The crosses in the diagram show where it is to be cut into two parts 
+so as to show the intermediate state that figures in the application of the unitarity 
+relation. This state contains an electron with 4-momentum p_ = p and a positron 
+with p+ = - (p - k). 
+The unitarity relation with a two-particle intermediate state (71.4), for coin¬ 
+cident initial and final states, gives 
+2 im Ma = 2 f \Mni\2do. (113.2) 
+(477) 8 polar. J 
+Here the amplitude Mu, from (113.1), is 
+iMH = V(4ir)e* • V(4ir)e„ l-~, (113.3) 
+where is the boson polarization 4-vector, which according to (14.13) satisfies the 
+equation 
+eji* = 0. 
+501 

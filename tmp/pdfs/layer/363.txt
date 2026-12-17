@@ -1,0 +1,57 @@
+§85 
+The Interaction of Atoms at Large Distances 
+349 
+Let us now average the operator (85.5) over the photon vacuum. According to 
+Wick’s theorem, the expectation value of the product of four field operators E is 
+the sum of products of pairwise expectation values (contractions). The division into 
+pairs can be made in three ways, which may be represented by the diagrams 
+1 2 
+o-o 
+o-o 
+3 4 
+1 
+3 
+2 
+P 
+/ 
+b 
+4 
+1 2 
+? ? 
+I 
+I 
+A 
+3 
+A 
+4 
+(85.6) 
+where the broken lines represent contractions and the numbers correspond to the 
+arguments tu L, L, h- Moreover, spatial coordinates ri or r2 may correspond to 
+each point, with two points having ri and two r2, since otherwise, in the relevant 
+term of the sum, one of the operators di and d2 will appear in the first degree, giving 
+zero on averaging with respect to the state of the atom. It is clear that there must 
+be one r} and one r2 at the ends of each line, since otherwise the diagram (i.e. the 
+corresponding term in the matrix element) will reduce to a product of independent 
+functions of ri and of r2 instead of being a function of the difference ri -r2; such 
+terms do not pertain to scattering.f In accordance with these conditions, the 
+arguments ri and r2 can be assigned to the four points in the diagram in four ways. 
+Using also the commutativity of the operators di and d2 and averaging over the 
+states of each atom, we find that all the 3 x 4 = 12 terms thus obtained are equal, 
+differing only in the naming of the variables of integration. The result is 
+{Sir)) = lfdt>...f dU. <T(E,(r„ U)Ek(r2, t2))> x 
+x <T(E,(r2, h)Em{r„ t4)))<T(dii(t.)di»(t4))><T(d2t(t2)d2i(t3))>, (85.7) 
+where i, k, l, m are three-dimensional vector indices. 
+To calculate the quantities 
+Dfk(Xl - x2) = <T(E,(x,)Ek(x2))> (85'8) 
+we use the gauge in which the scalar potential d> = 0. Then E = — dA/df, and we 
+have 
+Dl(x, - x2) = OXAifccOAkta))) 
+ati at2 
+. d2 
+= ijpDik(x), 
+where Jt = X\ - x2 and Dik(x) is the photon propagator in this gauge.$ 
+t They give corrections, of no interest here, to the energy eigenvalues of each atom. 
+$ The first derivative dDik(t)ldt has a finite discontinuity at t = 0. The second derivative, i.e. the 
+function Dfk(t), therefore includes a delta-function term ~8(4)(*2 - xi). This term, however, is zero for 
+all ri 7^ T2 and is of no interest here. 
+QE4 - X 

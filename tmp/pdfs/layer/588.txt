@@ -1,0 +1,43 @@
+574 
+Radiative Corrections 
+§128 
+(the field of the nucleus with charge Ze) in the second order, we conclude that the 
+scattering cross-section is 
+da ~ Z4a4r2e((olm)4 do (<o < m). (128.1) 
+The frequency dependence is, of course, in agreement with the general results of 
+§59. 
+The coefficient in (128.1) cannot be calculated from the Lagrangian for a 
+uniform electromagnetic field (as was done for photon-photon scattering). The 
+reason is that, in the process here considered, distances from the nucleus 1/m 
+at which its field cannot be regarded as uniform are important. 
+The result of the exact calculation is 
+da++ = da__ = 1.004 x l(T3(Za)4r2(co/m)4 cos4\d do, 
+(128.2) 
+da+~ = da-+ = 3.81 x 10~\Za)4r2e(o)lm)4 sin4^ do. 
+Here, as in §127, the suffixes + and - denote the helicities + 1 and - 1 of the final 
+and initial photons; 0 is the scattering angle in the rest frame of the nucleus (V. 
+Costantini, B. De Tollis and G. Pistoni, 1971). 
+To estimate the cross-section at high frequencies, we use the optical theorem 
+(§71). The intermediate state which appears on the right-hand side of the unitarity 
+relation is here a state of the electron-positron pair (corresponding to the division 
+of the diagrams at two internal electron lines between external photon lines). The 
+optical theorem therefore relates the amplitude for elastic scattering of a photon 
+through an angle of zero and the total cross-section crpair for photon pair production 
+in the field of the nucleus. If the amplitude /(&>, 0) for scattering through an angle 0 
+is so defined that the scattering cross-section is da = |/|2 do (cf. (71.5)), we have 
+im /(co, 0) = cocrpair/47r. 
+The cross-section crpair is, of course, zero unless o) > 2m. In the ultra-relativistic 
+case, taking crpair from (94.6), we get 
+/V)-im/(o),0) = ^(Za)2r^[log^-^] (a> §> m). (128.3) 
+The real part of the scattering amplitude is determined by the imaginary part, 
+through the dispersion relation. The latter must here be written “with one subtrac¬ 
+tion”, i.e. for the function fit (where t = co2), since as co ->0 the amplitude / co2; 
+compare the dispersion relation “with two subtractions” (111.13). Separating the 
+real part of the dispersion integral (for which it is sufficient to take the integral as a 
+principal value), and changing from integration with respect to t' = co'2 to that with 
+respect to co', we have 
+f'(.<*>) = re f(o>, 0) = P f 
+2m 
+/"(*>') dco' 
+cow2 - «>2y 
+(128.4) 

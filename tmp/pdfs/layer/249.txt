@@ -1,0 +1,47 @@
+§60 Scattering by Freely Oriented Systems 235 
+Solution. Formula (60.7) can be applied to natural (unpolarized) incident light by the substitution 
+eiel ->2(5* - rum), 
+which corresponds to averaging over the direction of polarization e with a given direction of incidence n. 
+The scattered light will be partly polarized, and from considerations of symmetry it is evident that its 
+two independent components will be linearly polarized in the scattering plane of n and n' (intensity I\\) 
+and perpendicularly to this plane (intensity IL). The scattering angle between n and n' will be denoted by 
+ft. 
+For scalar scattering 
+I — I± + J|| — 4(1 + cos2 ft), I\\lh — cos2 ft. 
+For symmetric scattering 
+I = 5j(13 + cos2fl), J||/Jx = (6 + cos2 ■9)11- 
+For antisymmetric scattering 
+I = 1(2 + sin2 ft), I\\II± = 1 + sin2 ft. 
+Problem 3. For scattering of circularly polarized radiation, determine the reversal factor (the ratio 
+of the intensity of the component circularly polarized in the “reverse” direction to that of the 
+component polarized in the original direction). 
+Solution. For circularly polarized incident radiation, the angular distribution and the degree of 
+depolarization (Ij|/I±) are the same as in the scattering of natural light. 
+Let the vector e of the incident radiation have components (1/V2)(1, i, 0) in coordinates such that the 
+XZ'-plane is the scattering plane and the z-axis is along n. Then the polarization vectors for the reverse 
+and original circularly polarized components of the scattered radiation are 
+e' = ^2 (cos - U - sin ft) and e' = ^ (cos ^ h ~ sin #)• 
+Calculation of the intensity by means of (60.7) gives the reversal factors P for the three types of 
+scattering: 
+: tan42 ft, 
+s _ 13 + cos2 ft + 10 cos ft 
+lyTcoP^d^-l^cos-^’ 
+_ 1 - cos4 2# 
+1 - sin4 2#’ 
+where ft is the scattering angle. 
+Problem 4. Calculate the cross-section for scattering of a low-frequency photon by a hydrogen 
+atom in the ground state. 
+Solution. A low-frequency photon can undergo only elastic scattering. Since the orbital angular 
+momentum l of the hydrogen atom in the ground state is zero, the selection rules (neglecting the spin-orbit 
+interaction) allow only scalar scattering. The static polarizability of the atom is (in ordinary units) 
+a = (9l2)(h2lme2)3; see QM, §76, Problem 4. Substitution in (60.8) gives the required cross-section: 
+<Tt = 547r(aV c)4(h21 me2)6. 
+Problem 5. Calculate the cross-section for elastic scattering of 7 rays by a deuteron (H. A. Bethe 
+and R. E. Peierls, 1935). 
+Solution. The wave functions of the deuteron ground state and of its continuous-spectrum states 
+(the dissociated deuteron) are 
+ifto = 
+e -xr 
+r 
+<|/p = eip'r, k=V(MJ); 
+see (58.2), (58.3). The matrix element of the dipole moment is dpo = -ieppo/Ma>po and has been calculated 

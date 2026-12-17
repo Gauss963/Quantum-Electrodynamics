@@ -1,0 +1,36 @@
+524 
+Radiative Corrections 
+§119 
+Adding (118.10) and (118.3), we find as the magnetic moment of the muon 
+(U8"> 
+The contribution of the muon vacuum polarization (118.9) is here about 2% of the 
+total value of g(2)(0). The pion vacuum polarization would give a contribution of the 
+same order (because of the similarity of the masses), but this cannot be calculated 
+exactly, and so there would be no point in finding the corrections ~a3 in the 
+magnetic moment of the muon. 
+§ 119. Calculation of the mass operator 
+The method of direct regularization of the Feynman integrals may be demon¬ 
+strated by a calculation of the mass operator. In the first non-vanishing ap¬ 
+proximation, the mass operator is represented by the loop in the diagram 
+p-k 
+P 
+k 
+(119.1) 
+corresponding to the integral 
+- iJ(p) = (- ief f y»G(p - k)y'DUk) ^*5 
+on substituting the propagators and combining the factors y*... y^ by means of 
+formulae (22.6), we get 
+M(p) = 
+Siri 2 [ 2m- yp + yk 
+(IttY6 J [(p - k)2 - m2](k2 - A2) d4k 
+(119.2) 
+(the bar over M denotes the non-regularized value of the integral). The fictitious 
+“photon mass” A is used in the photon propagator in order to eliminate the 
+infra-red divergence (as in §117). 
+The integral may be transformed by means of formula (131.4), with a\ and a2 
+the two factors in the denominator of (119.2). A simple rearrangement of the terms 
+in the denominator of the new integral gives 
+<n9'3) 
+o 
+with 
+a2 = m2x2 - (p2 - m2)x( 1 -x) + A2(l - jc). (119.4) 

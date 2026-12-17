@@ -1,0 +1,40 @@
+§127 
+Photon-Photon Scattering 
+569 
+to calculate only three of the sixteen amplitudes, for instance M++++, M++— and 
+M+++-. 
+The relations (127.10)—(127.12) and (127.14) apply to the total amplitudes, i.e. the 
+sums of the contributions of all three diagrams (127.1). But these contributions 
+themselves are related in a manner which is obvious on comparing the diagrams. 
+For example, diagram (b) is obtained from diagram (a) by the substitutions 
+k2<->-k4, e2^e%, and so their contributions to the invariant amplitudes are 
+obtained from each other by interchanging the variables s u and the suffixes 
+\2<r+ - A4; similarly, the contribution of diagram (c) is obtained from that of 
+diagram (a) by the changes t <h> w, A3 <h> - A4. 
+Calculation of the amplitudes 
+The integral corresponding to the diagram (127.1a) has the form (126.4), 
+with 
+4 
+B(a> = -2 tr {ye,(yq - yk2 + m)(ye2) x 
+7T 
+x (yq + mXyefXyq ~ yk4 + m)(ye%){yq - ykx - yk2 + m)}. (127.15) 
+The integrals (126.4) are logarithmically divergent. In accordance with the 
+condition (127.6), they are regularized by subtracting the value when kx = k2 = • • • = 
+O.t The calculation of the regularized integrals is, however, exceedingly laborious. 
+The most straightforward way to calculate the photon-photon scattering am¬ 
+plitudes is based on the use of the double dispersion relation (B. De Tollis, 1964). 
+This method makes the most complete allowance for the symmetry of the 
+diagrams, and almost entirely eliminates the difficulties of the integrations. 
+The function A^}(s, t) (and similarly Aft}) for any given set of helicities Aj, A2, 
+A3, A4 is calculated in accordance with (126.6); owing to the presence of two delta 
+functions in the integrand, the value of B(a) is needed only for 
+l] = q2 = m2, l24 = (q ~ k\ - k2)2 = m2. (127.16) 
+These equations can be utilized in calculating the trace (127.15). For substitution in 
+t In the summation of the contributions from all the diagrams, the divergent parts of the integrals cancel, 
+as is easily seen by noting the asymptotic form of the integral as q 
+MitP a J tr{yk(yq)y^(yq)yp(yq)y,(yq)} d4ql(q2)\ 
+After averaging over the directions of q (cf. (131.10)), the trace is easily calculated, giving 
+Af ap.vp a "b §\v§p.p ~ 2g\pgp,v) J d ql(q ) . 
+The summation over the diagrams is equivalent to symmetrizing this expression with respect to the suffixes 
+A, ix, v and p, the result of which is zero. However, this is in a certain sense fortuitous, and does not remove 
+the need for regularization, even though the latter amounts only to the subtraction of a finite quantity. 

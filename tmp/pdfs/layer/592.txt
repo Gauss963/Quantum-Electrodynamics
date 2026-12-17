@@ -1,0 +1,30 @@
+578 
+Radiative Corrections 
+§129 
+are 
+- = - V[m2 + \e\H(2n - 1 + <r) + pi], (129.9) 
+n = 0, 1,2,... ; a = ± 1 
+(see §32, Problem). To find the sum, we note that the number of states in the 
+interval dpz is 
+\e\H dpz 
+2 IT 2 IT 
+(see QM, §112); the first factor is the number of states with various values of px, 
+which do not affect the energy. Moreover, all the levels except n = 0, cr = - 1 are 
+doubly degenerate, the levels n, a = + 1 and n + 1, cr = - 1 coinciding. Hence 
+-W° = M" j j\/(m2 + pi) + 2 2 V(m2 + 2\e\Hn + p2)J dpz. (129.10) 
+The divergence of the integrals in (129.10) is eliminated in the calculation of L' 
+(129.8) by subtracting the value of the sum when H= 0. To carry out this 
+“renormalization”, it is convenient to calculate first the convergent expression 
+d2% 
+(dm2) 
+= - j(2n)2 j {(m2 + P;) 3/2 + 2 2 (m2 + 2\e\Hn + p2) 3,2| dp2 
+0 
+= _l£l«U_ + 2y_J_] 
+87t2 im2 n = i m2 + 2|e|Hn. 
+The sum in the braces can be reduced to that of a geometrical progression, as 
+follows: 
+= e~mhl^2 J) e-2l«|Hi.tl_iJd^ 
+0 
+o 
+= -^Je“ra2’>coth(|e|HT,)dT,. (129.11) 
+To find L', we must now integrate <f> twice with respect to m2 and then subtract the 

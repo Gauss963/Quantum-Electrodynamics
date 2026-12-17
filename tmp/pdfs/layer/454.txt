@@ -1,0 +1,31 @@
+440 
+Interaction of Electrons with Photons 
+§99 
+(99.4) is equivalent to the inequality |kj m and to a considerably weaker 
+inequality for co: a> < m/V( 1 - v2). 
+From the condition for the current J to be transverse (Jk = 0) we have, using 
+(99.6), 
+We therefore obtain for the scalar product jJ 
+jj = 2(J0e - Jxpx) 
+<9«> 
+The product Je in (99.2) can be expanded by taking the polarization 4-vector of 
+the real photon in the three-dimensionally transverse gauge: ek = -e- k = 0, 
+whence ex ~ - e± • kJ<o. Then 
+Je = -ei-(ji-^JI). (99.9) 
+The expressions (99.8) and (99.9) are proportional if the second terms in the 
+parentheses are negligible. Since the current J pertains to the upper vertex of the 
+diagram (99.1b), it does not depend on the direction of p; hence Jx and J± must be 
+taken to be quantities of the same order. For the terms in question to be negligible, 
+therefore, we must have |kJ<^<o and (o<e2\k±\/M2; these conditions are com¬ 
+patible with the previous ones on kL and co. 
+Assuming that in (99.9) the photon is polarized in the plane of x and k (so that 
+e_L || kj_) and noting that the conditions stated imply that ei ~ e2 = 1, we now have 
+Mft = M$ Ze^(k427r) |kx|. (99.10) 
+In accordance with the previous discussion, the following conditions are here 
+assumed satisfied: 
+|kj_| o) my, (99.11) 
+(oly2 < |kJ m, (99.12) 
+with the notation 
+y = e/M = 1/V(1 - v2). 
+From this we can find the relation between the corresponding cross-sections. 
+According to the general formula (64.18) we have (in the rest frame of the 

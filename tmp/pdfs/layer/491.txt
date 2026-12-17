@@ -1,0 +1,31 @@
+§107 Dyson’s Equations 
+In analytical form, this graphical equation becomest 
+477 
+M(p) = G-‘(p)-<g-,(p) 
+= -ie2J y"<3(p + k)r»(p + k,p;k) • %v(k) (107.2) 
+A similar expression can be derived for the polarization operator 9. Again only 
+one of the compact self-energy photon parts is irreducible, and 9 is therefore 
+represented by a single skeleton diagram: 
+p 
+The corresponding analytical equation is 
+^p- = D-\v{k)-®-\Ak) 
+= ie2 tr f 7ll<S(p + k)Tv(p + k, p; fc)«(p) (107.4) 
+the bispinor indices are omitted from (107.2) and (107.4). 
+The relations (107.2) and (107.4) are called Dyson's equations; they can also be 
+obtained by direct calculation. For example, to derive (107.2) we consider the 
+quantity 
+(yP ~ m)u%k(x - x') = -i(yp - m)ii<0|T<M*)<M*')|0>, 
+where p = id is the operator of differentiation with respect to Jt, which is found 
+from (102.5) in exactly the same way as was done when deriving (75.7) for the 
+free-particle propagator. The result is 
+(yp - m)n%k(x - x') 
+= - iey5<0|TA,(x)*(x)^(ac')|0> + 8ikSi4)(x - x’); 
+the delta-function term on the right is the same as in (75.7), since the commutation 
+properties at t = t’ are the same for ^-operators in the Heisenberg and interaction 
+representations. The first term is -ieyvKik(x, jc, xr), and we can thus write (again 
+omitting the bispinor indices) 
+(yp - m)<S(x - x') = -iey^ijc, jc, jc') + 8{4)(x - jc'). (107.5) 
+To obtain the Fourier components we note that, if the definition (106.3) is 
+t If the exact vertex part is assigned to the left-hand vertex in (107.1), the factors y and Y are 
+interchanged in (107.2). The two forms of the equation are, of course, essentially equivalent. 
+QE4 - FF 

@@ -1,0 +1,26 @@
+418 
+Interaction of Electrons with Photons 
+§95 
+Expressing sin <f> and cos 4> in terms of the other quantities by means of this 
+equation and substituting in (95.16), we obtain after some simple algebra 
+, _ . , _2 dg+ d£- dz_ 
+d<T A ds+ [z( 1 - z) - (1 - z)(£+ + £_ - l)2 - z(£+ - ?-)T2' 
+X {(fS)5 [(e+ + ei)(1 ~Z) + 2e+e-(£+ " ^2] + 
++ [(el + e2-)z + 2e+8_(£+ + £_ - l)2]}, 
+A _ / 7TV \2 Z2ar2 
+\sinh7r^/ lire*3' 
+Finally, we replace £+ and in terms of new “spherical” variables x and {lf: 
+tj+ + - 1 = Vz sin x cos i//, 
+£+-£- = V(1 - z) sin x sin i//, 
+0 ^ X ^ 271% 0 ^ l// ^ 27T, 
+2 d£+ V[z(l - z)] sin x cos x dx dty. 
+These ranges of variation of x and ^ correspond to the range 0 to 1 for £+ and 
+i.e. to the range 0 to ^ for 5+ and <5- (or, equivalently, 6+ and 0-); the rapid 
+convergence of the integral allows the range of variation of the angles to be 
+extended in this way. After the transformation, the root in the denominator 
+becomes V[z(l - z)] cos x\ the integration over x and is elementary, and the 
+result is 
+dcr = 2A • 2tt dz(el+ s2- + \s+s JF2(z) 
+jLl-z 
+ds+. 
+Fig. 18. 

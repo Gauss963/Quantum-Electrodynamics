@@ -1,0 +1,37 @@
+§123 
+Radiative Shift of Atomic Levels 
+547 
+In the second term, this approximation is insufficient: the zero-order approximation 
+with respect to the non-relativistic functions is zero on account of the absence of 
+diagonal elements in the matrices y. Here, therefore, we must use the approximate 
+relativistic function 
+-o 
+derived in §33, retaining the components x which are small (in the standard 
+representation). We have 
+= </>*cr* - x*cr</> 
+and, substituting from (33.4) 
+x = A: • p</> = -^r ■ v<#>. 
+2m ~ ^ 2m 
+we get, using the identity (33.5) and integrating by parts, 
+(s|y • V$>|s) = -^ J■ V<t>)(o- • V<t>) + (V<f>* ■ a)(a • V<D)</>} d3x 
+= fm\ x v<£]} d'x- 
+Since O = <F(r), 
+V<D - r dO 
+r dr ’ 
+and hence 
+ia • [V$> x V] = - o’ • 1, 
+r dr 
+where 1 = - ir x V is the orbital angular momentum operator. Finally, bringing 
+together the expressions obtained and substituting in (123.9), we have 
+8E{'> = 
+(l08f+ l)<s|A'1>|s> + 4^(i 
+, 1 d® 
+a ■ 1 -~r 
+r dr 
+(123-10) 
+37Tin1 
+in which the averaging is over the non-relativistic wave function in both terms. 
+The low-frequency part of the shift 
+In order to calculate the second part of the level shift, we use a technique based 
+ultimately on the unitarity condition. 
+Since a photon can be emitted, the excited state of the atom is not strictly 

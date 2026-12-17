@@ -1,0 +1,37 @@
+§19 
+Inversion of Spinors 
+71 
+we obtain quantities which are transformed under inversion as follows: 
+(19.10) 
+The 4-vector to which such a spinor is equivalent is transformed, according to 
+(18.1), by (a0, a) -> (a0, -a), i.e. it is a true 4-vector, and the three-dimensional 
+vector a is a polar vector. 
+It is also possible, however, to define f thus: 
+(19.11) 
+Thent 
+C*-+-£aP. (19.12) 
+Such a spinor corresponds to a 4-vector such that under inversion (a0, a)-»(-a°, a), 
+i.e. a 4-pseudovector (the three-dimensional vector a being an axial vector). 
+Symmetrical spinors of rank two, with indices of the same type, are defined by 
+r^r30 + £/3H^ + (19.13) 
+On inversion they are transformed into each other: 
+- T/dfj. (19.14) 
+The pair (£af3, rj^) forms a bispinor of rank two. It has 3 + 3 = 6 independent 
+components. The antisymmetric 4-tensor of rank two a*1" also has this number of 
+independent components. There must therefore be a certain correspondence be¬ 
+tween the bispinor and the tensor; both are realizations of equivalent irreducible 
+representations of the extended Lorentz group. 
+Since the spinors ^ and rare transformed independently by the proper 
+Lorentz group, we can construct from the components of the 4-tensor a^v two 
+groups of quantities which are transformed only into combinations of one another 
+under any rotation of the 4-coordinates. This division is achieved as follows. 
+We define a three-dimensional polar vector p and a three-dimensional axial 
+vector a related to the components of the 4-tensor a^v by 
+/ o px py 
+a'xv = [ ZPx 0 n 
+l Py @z 
+\ P Z Uy Clx 
+where (p, a) is a concise notation which we shall use in order to specify the 
+t It must be emphasized that the transformation rules (19.10) and (19.12), which differ in the sign on 
+the right, are not equivalent, since components of the same spinor appear on both sides (cf. the last 
+footnote). 

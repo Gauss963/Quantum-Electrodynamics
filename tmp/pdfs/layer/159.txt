@@ -1,0 +1,41 @@
+§39 
+m/3 - ia • V: 
+The Continuous-spectrum Wave Functions 
+145 
+(A + p2 -2e[/)t/' = (-ia ■ V17 - U2)ip. (39.4) 
+Since r>Za/e in the region considered, U <£ e. As a first approximation, the 
+right-hand side of (39.4) may be neglected. The remaining equation, 
+(A + p2 + 2eZa/r)i// = 0, (39.5) 
+is of the same form as the non-relativistic Schrodinger’s equation in a Coulomb 
+field: 
+A+S- + ^ 
+2m r 
+= 0, 
+(39.5a) 
+differing only in an obvious change in the notation for the parameters (the 
+“potential energy” containing an extra factor e/m). We can therefore write down 
+immediately the solution which has the required asymptotic form (see QM, §136). 
+For example, the wave function which asymptotically comprises a plane wave 
+( oc elp r) and an outgoing spherical wave is 
+=c V(2e)' 
+JiZae 
+, 1, i(pr — p • r) 
+C = e”Zae,2pT(l - iZaelp), 
+(39.6) 
+where F is the confluent hypergeometric function and uep the constant bispinor 
+amplitude of the plane wave, normalized by the condition stated earlier (23.4): 
+urpuip = 2m. (39.7) 
+The wave function (39.6) is normalized in such a way that the plane wave in its 
+asymptotic limit has the usual form, 
+Ugp 
+V(2e) e ipr 
+corresponding to “one particle in unit volume”. Since p ~ e in the ultra-relativistic 
+case, we can write Zaelp ~ Za in (39.6): 
+= c e'prF(iZa, l,i(pr-p- r)), 
+(39.8) 
+C = eZa7rl2r( \ - iZa). J 
+It should be noted that, although we are considering distances so large that 
+pr> 1, the hypergeometric function in (39.8) cannot be replaced by its asymptotic 
+form: the argument of F is not pr but pr(l - cos 6), which is not assumed large.t 
+t In QM, §135, we were concerned with arbitrarily large r, and this approximation was therefore 
+allowable for all values of 6. 

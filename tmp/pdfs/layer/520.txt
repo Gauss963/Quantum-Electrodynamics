@@ -1,0 +1,32 @@
+506 
+Radiative Corrections 
+§114 
+extends upwards along the imaginary axis from the point 2im, the physical sheet 
+corresponding to the left side of the cut. Replacing y by a new variable, y = ix, we 
+get 
+8<$>(r) = -X- J im Sd>(x2) e rxxdx. 
+2m 
+Finally, on returning to the integration over t = jc2, we have 
+s<I)(r) = 4~^ f im 8<P(t) e~rVt dt. (114.4) 
+4m2 
+The imaginary part 
+im 8<$(t) = -pr^im 0>(t) 
+is taken from (113.8), and after an obvious change of variable we have 
+<D(r) = ^ + 5<D(r) = ^ 
+(114.5) 
+(E. A. Uehling and R. Serber, 1935). 
+The integral can be evaluated in two limiting cases. Let us first take that of 
+small r (mr <£ 1), and divide the integral of the first term in the parenthesis into two 
+parts: 
+I = | e ~2mrl 1} dC 
+1 
+Cl 
+= f ■ • ■ d£ + J • • • d£ 
+i £i 
+= h + h, 
+with chosen so that 1 /mr S> fi > 1. Consequently, we can take r = 0 in the first 
+integral, so that 
+fV(f2-l) 
+J C 
+dC 
+“ log 2£, - 1. 

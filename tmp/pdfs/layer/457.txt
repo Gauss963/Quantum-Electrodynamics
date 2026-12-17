@@ -1,0 +1,54 @@
+§99 
+The Method of Equivalent Photons 
+443 
+from the range of w 1 near the lower limit, i.e. we may put wi.max-^00. Calculating the integral with 
+logarithmic accuracyf, we have 
+d<rb, = 4r]aZ^--(~ 
+0) E \E 
+fP 
+e 
+ee' 
+mu)r 
+For this result to be valid, besides the condition e >m (ultra-relativistic electron), the condition 
+(99.11) must also be satisfied: the frequencies wi ~ wi,min important in the integration must be <^e. Hence 
+e - e' = aP < ee'lm. Under these conditions the result agrees (to logarithmic accuracy) with (93.17), as it 
+should. 
+Problem 2. The same as Problem 1, but for electron-electron bremsstrahlung. 
+Solution. In this case, the virtual photon can be scattered either by the fast electron or by the 
+recoil electron; the photons equivalent to the field of either electron are scattered by the other. The 
+scattering of virtual photons by the fast electron gives the cross-section dabV, which is equal to the 
+cross-section for an electron and a nucleus with Z - 1. 
+The scattering of virtual photons by the recoil electron gives a cross-section 
+da 
+I 
+do) • n(co) dasc(co, aP), 
+with dcrsc(a), aP) given by (1) with the appropriate change of notation for the frequencies. The range of 
+values of w for given aP is (cf. (4)) 
+o)' for o)' > 2m, 
+aP ^ w ^ aP/(m - 2aP) for a/<2m. 
+When (o' <im, integration with respect to w gives 
+. (2) 16 2 do)' O)' w,2\. e 
+dab/ = jare —r 1-+ —I log — 
+r.P \ mm o) 
+in agreement with (97.4). But when aP >\m we must distinguish the cases aP ~ m and aP ~ e m. In the 
+former case, 
+da hr =30tr2e 
+£ 
+m’ 
+in agreement with (97.3); in the argument of the logarithm we have, with sufficient accuracy, replaced 
+e/aP by e/m. In the case aP~ e, the method of equivalent photons is not valid for calculating da®. The 
+frequency to of the virtual photons takes values beginning with aP, and the condition (99.11) is therefore 
+not satisfied when 0) = aP ~ e. 
+Problem 3. Determine the total pair production cross-section in a photon-nucleus collision from 
+the pair production cross-section in a collision between two photons. 
+Solution. The energy of the photon in the rest frame K of the nucleus is <0 m. If we change to a 
+frame Ko in which the nucleus moves to meet the photon at a speed vo such that 1/V(1 - uo) = io)/m, then 
+in this frame the photon energy is 
+a)° = o) ~ 20)V{\ - do) = m. 
+The required cross-section a is calculated in the frame Ko as the pair production cross-section in 
+collisions between an incident photon wo and the equivalent photons of the nucleus, whose energy we 
+denote by w': 
+a = I ayyn((o') dco'. 
+f This means that, by one integration by parts, the term containing the large logarithm is separated 
+and the remaining terms then neglected. This operation is equivalent to taking the logarithm log(e/wi) 
+outside the integral, with wi = o>i,min. 

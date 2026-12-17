@@ -1,0 +1,34 @@
+542 
+Radiative Corrections 
+§122 
+and in the cross-section (121.5) 
+dormfra = - aF log (ml\)\u'y°u\2\e<i>(q)\2 do'/167r2. 
+Comparing this with the Born cross-section 
+dor(1) = |M'y°M|2|e<l>(q)|2 do'/167r2, 
+we find that 
+damfra = -aF log (mlA) da(l). (122.3) 
+The second term in (122.2), with / dww from (120.11), gives 
+"max 
+do-ei | dww = aF log (2a»max/A) dcril). (122.4) 
+0 
+Finally, adding (122.3) and (122.4), we obtain 
+- dcr(1)aF(|q|/2m) log (m/2ow). (122.5) 
+We see that the divergent contribution from soft (|k| — A) virtual photons does 
+in fact cancel with that from the emission of real photons of the same kind. A 
+similar result occurs in any other scattering process. 
+There is also a dependence of the scattering cross-section on comax, resulting 
+from the fact that comax appears in the definition of scattering as a process in which 
+any number of soft photons can be emitted. The cross-section for such a process 
+will of course decrease with the upper frequency limit comax for photons whose 
+emission we regard as belonging to the scattering process in question. 
+Let us now determine the complete radiative correction to the scattering 
+cross-section. Proceeding in accordance with the standard rules (see (65.7)), we find 
+as the cross-section averaged over the polarizations of the initial electron and 
+summed over the polarizations of the final electron 
+dor = dcT(1) -h d(Jrad 
+= |e<D(q)|2tr{(yp' + m)(y°+ y°Qrad)(yp + m)(y°+ y°Qrad)} do732^. (122.6) 
+According to (122.1), 
+Qrad = a + b y • q, Qrad = y°Qr+ady0 = a-b y • q, 
+a=/(-q2)-l-^(-q2), b=^g(-q2). 
+As far as the terms linear in a and b, the trace in (122.6) is given by 
+Ur {• • •} = 2(e2 - |q2)(l + 2a) - 2bmq2. 

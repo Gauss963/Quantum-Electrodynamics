@@ -1,0 +1,38 @@
+§89 Annihilation of Positronium 373 
+The inequality Fi<^|Egr| is here, of course, satisfied even more markedly than for 
+parapositronium. 
+Let us now calculate the cross-section for three-photon annihilation of a free 
+pair (A. Ore and J. L. Powell, 1949). According to (64.18), the cross-section in the 
+centre-of-mass system is expressed in terms of the squared amplitude by 
+, (2ir)4|Mfl|2 e/1 , d% d% d3k 
+dcrjy —-1 S(ki 4-k2 + k3)S(o)i + 0)2+01)3 — 2m) . 
+(27r) 2Cl) 1 • 2(i>2 * 2(i>3 
+(89.8) 
+where, according to (64.16), I = 2m ■ \mv = m2v7 v being the relative velocity 
+(assumed small) of the positron and the electron; ki, k2, k3 and o)U w2, co3 are the 
+wave vectors and frequencies of the photons formed; the delta functions express 
+the laws of conservation of energy and momentum. Because of these laws, the 
+three frequencies o>i, co2, w3 must be represented by the lengths of the sides of a 
+triangle with perimeter 2m. Thus the magnitudes of the momenta ki, k2, k3 and the 
+angles between them are entirely determined by specifying two frequencies. 
+The three-photon annihilation corresponds to the diagram 
+ki 
+k2 
+k3 
+P_ 
+-P+ 
+and a further five diagrams obtained from it by interchanging the photons ku k2, 
+k3. The amplitude may be written 
+Mfi = (47r)3/2el3)*e(AA2)*e(i;1)*M(- p+)Qktlvu(p-), (89.9) 
+where 
+Q** = 2 yXG(k3 - p+)y»G(p- - k,)y', (89.10) 
+int. 
+the sum being taken over all interchanges of the photon numbers 1, 2, 3 together 
+with corresponding simultaneous interchanges of the tensor indices A, /jl, v. The 
+squared modulus of the amplitude, averaged over the polarizations of the electron 
+and the positron and summed over those of the photons, is 
+4 2 |JVf/i|2 = (47t)3 Mp+Q^p-Qxn,,}, (89.11) 
+polar. 
+where 
+p- = 2(yp-+m), p+ = j(yp+-m). 
+The matrices QXflv differ from the matrices QA^ in that the order of the factors is 

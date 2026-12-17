@@ -1,0 +1,37 @@
+216 
+Radiation 
+§58 
+In the ultra-relativistic case, this formula reduces to the simple expression 
+a = 27rZ5a4r2ely; (57.12) 
+in the case I the limit of small y - 1 in (57.10) yields the already known 
+result (56.14). 
+§58. Photodisintegration of the deuteron 
+A distinctive property of the deuteron is that its binding energy is small in 
+comparison with the depth of the potential well. This enables reactions involving 
+the deuteron to be described without a detailed knowledge of the behaviour of 
+nuclear forces, using only the binding energy (see QM, §133). Here it is assumed 
+that the wavelengths of the colliding particles are large compared with the range a 
+of the action of nuclear forces. 
+This applies to the disintegration of the deuteron by y quanta having ka < 1. It 
+will also be assumed that pa < 1, where p is the momentum of relative motion of 
+the neutron and proton released; this is a stronger condition than ka < l.t 
+We start from the non-relativistic formula (56.5) for the photoelectric effect 
+cross-section, integrating over all directions: 
+or 
+e2p M 4tt 
+2tt(o 2 3 i(vP)/,r, 
+where p is the momentum of relative motion of the proton and neutron,t and m in 
+(56.5) has been replaced by their reduced mass M/2 (where M is the nucleon mass). 
+The matrix element is that of the proton velocity vp, since only the proton interacts 
+with the photon. Expressing vp in terms of the momentum p (vp = \\ = p/M), we 
+have 
+cr(e) = e2p 
+3 M(o IP/.-I2- 
+(58.1) 
+The superscript (e) denotes that this formula corresponds to electric dipole tran¬ 
+sitions: ep/M = e\p = d, so that eprJM = i(odfi. 
+The normalized wave function of the initial (ground) state of the deuteron 
+is 
+*1* = K = V(MI)> <58-2) 
+t The photon energy for which pa ~ 1 (with a = 1.5 x 10 13 cm) is 15 MeV. 
+t In this section, p denotes |p|. 

@@ -1,0 +1,32 @@
+§11 
+Particles and Antiparticles 
+37 
+Formula (10.13) can be used for the normalization of the wave function. A plane 
+wave, normalized to “one particle in the volume V - 1”, is 
+(10-16) 
+since for this function T00 = e, and the total energy in the volume V = 1 is therefore 
+equal to the energy of a single particle. 
+The angular momentum, whose conservation is due to the isotropy of space, 
+can also be expressed as a space integral, but we shall not need this representation. 
+There is one further conservation law allowed by equations (10.4) in addition to 
+those arising directly from space-time symmetry. It is easily seen that these 
+equations and those for i/f* lead to the equation 
+3^=0, (10.17) 
+where 
+= (10.18) 
+Thus acts as a current density 4-vector, and (10.17) is the equation of continuity 
+expressing the law of conservation of the quantity 
+Q = Jjod3x, (10.19) 
+where 
+= (10.20) 
+It should be noted that j0 need not be positive. This shows that it cannot in 
+general be interpreted as the probability density of spatial localization of the 
+particle. The significance of the conservation law expressed by equation (10.17) will 
+be shown in §11. 
+§11. Particles and antiparticles 
+In accordance with the general procedure of the second quantization method, 
+we have to consider the expansion of an arbitrary wave function in terms of the 
+eigenfunctions of a complete set of possible states of a free particle, for instance in 
+plane waves ijjp: 
+= f* = 2 a*4,*. 
+P P 

@@ -1,0 +1,40 @@
+128 
+Particles in an External Field 
+§35 
+the fine structure, is 
+lsi/2; 
+2s 1/2, 2p 1/2, 2p3/2; 
+3s 1/2, 3pi/2, 3p3/2, 3^3/2, 3d5/2; 
+The level with principal quantum number n is split into n fine-structure com¬ 
+ponents. 
+In non-relativistic mechanics, the “accidental” degeneracy of the energy levels 
+in a Coulomb field is due to the existence of a conservation law peculiar to this 
+field, relating to a quantity A whose operator is 
+A = - + 
+r 
+1 
+2 ma (lxp-px 1); 
+see QM, (36.30). This specific conservation law is also responsible for the twofold 
+degeneracy which remains in the relativistic case: the Hamiltonian H = 
+a • p + ftm - e2/r of Dirac’s equation commutes with the operator 
+/ = -•£ + — /3(2 • i + 1 )y5(H - m/3) 
+r ma 
+(M. H. Johnson and B. A. Lippmann, 1950). In the non-relativistic limit, I • A. 
+We shall see later (§123) that this remaining degeneracy is removed by “radia¬ 
+tive corrections” (the Lamb shift), which are neglected in Dirac’s equation for the 
+single-electron problem. 
+To anticipate, it may be mentioned here that the order of magnitude of these 
+corrections is mZ4a5 log (1/a). The second-order spin-orbit interaction correction 
+would be ~m(Za)6, and the ratio of this to the radiative corrections is therefore 
+~Z2a/log (1/a). For hydrogen (Z = 1), this ratio is certainly small, and the exact 
+solution of Dirac’s equation is therefore of no significance in that case, but it may 
+be significant as regards the electron energy levels in the field of a nucleus with 
+large Z (§36). 
+§35. Motion in a centrally symmetric field 
+Let us now consider the motion of an electron in a centrally symmetric electric 
+field. 
+Since the angular momentum and the parity (relative to the centre of the field, 
+which is taken as the origin) are conserved in a central field, the discussion in §24 
+regarding spherical waves of free particles is entirely applicable to the angular 
+dependence of the wave functions of such a motion; only the radial functions vary. 
+Accordingly, we shall seek the wave function of the stationary states (in the 

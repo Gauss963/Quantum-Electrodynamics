@@ -1,0 +1,38 @@
+§128 Coherent Scattering of a Photon in the Field of a Nucleus 573 
+Since this operator is of the fourth order in the field, it has matrix elements for the 
+relevant transition, even in the first approximation. 
+For the calculation, we substitute in (127.26) 
+E=-dA Idt, H = curl A, 
+A = V(4'ir) 2 (4. ekA e~ikx + 4a e£A eto), (127.27) 
+k,A 
+where A numbers the polarization; the S-matrix element is then given by 
+Sfl = ~i<flJ V'dt\i) 
+= - i<0|cMj cM4 f V' dt ck|A, 4J0) (127.28) 
+(cf. §§72 and 77). When A is normalized as in (127.27), the scattering amplitude Mfi 
+is found immediately from S/,-: 
+Sfi = i(27r)48(4)(k3 + k4 ~ ki ~ k2)Mfi (127.29) 
+(cf. §64). The mean value in (127.28) is calculated by means of Wick’s theorem, 
+using (77.3), with contraction of only the “external” operators ckA, c£A with the 
+internal operators A. 
+§ 128. Coherent scattering of a photon in the field of a 
+nucleus 
+Other effects which are non-linear, like photon-photon scattering, and are 
+described by square diagrams of the form (127.1), are the disintegration of one 
+photon into two in an external field (and the reverse process of combination of two 
+photons into one), and photon scattering in an external field. The former cor¬ 
+responds to diagrams in which one of the four external photon lines is replaced by 
+an external field line; the latter process corresponds to diagrams with two external 
+lines of real photons and two of virtual photons. 
+This class includes, in particular, coherent (elastic) scattering of a photon in the 
+constant electric field of a stationary nucleus. In general, the calculations lead to 
+very lengthy formulae involving multiple quadratures.t Here, only some estimates 
+will be given. 
+Because of the requirements of gauge invariance, the scattering amplitude as 
+o) 0 must contain products of the components of the 4-momenta of the initial 
+photon (k) and the final photon (k')> just as the expansion of the photon-photon 
+scattering amplitude begins with the quaternary products of the components of the 
+4-momenta of all the photons. Thus the scattering amplitude for a low-frequency 
+photon is proportional to co2. Since also this amplitude involves the external field 
+t See V. Costantini, B. De Tollis and G. Pistoni, Nuovo Cimento [11] 2A, 733, 1971; B. De Tollis, M. 
+Lusignoli and G. Pistoni, ibid. 32A, 227, 1976. 
+QE4 - LL 

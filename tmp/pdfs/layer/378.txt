@@ -1,0 +1,47 @@
+364 
+Interaction of Electrons with Photons 
+§87 
+From formula (87.12) it is also possible to deduce the polarization of the 
+secondary photon itself; we shall denote the parameters of this polarization by 
+to distinguish them from the detected polarization According to the rules given 
+in §65, the quantities ijP are equal to the ratios of the coefficients of the & to the 
+term independent of 
+t¥) = (FnlF)€u «?) = (F22/F)&, f?) = (F3 + F33&)/F. (87.17) 
+In particular, for the scattering of an unpolarized photon 
+gP = gP = 0, 
+0 = _sin2 d_ 
+to/a»' + ft)'/ft) ~ sin2 ft' 
+(87.18) 
+Here gP > 0, i.e. the secondary photon is polarized perpendicular to the scattering 
+plane. Circular polarization of the secondary photon occurs only if the primary 
+photon is circularly polarized: ^ 0 only if £2 ^ 0. 
+Let us consider the case of complete linear polarization of the incident photon 
+(f2 = 0, + £3 = 1), and find the cross-section for scattering with detection of a 
+linearly polarized secondary photon. Expressing the parameters g and in terms 
+of the components of the photon polarization vectors e and e\ we obtain the 
+following expression for the scattering cross-section: 
+da 
++ — -2 + 4 cos2 0 
+co 
+do'. 
+(87.19) 
+where 0 is the angle between the directions of polarization of the incident and 
+scattered photons.f 
+According to this formula, the cross-section behaves quite differently when the 
+polarizations e and e' are perpendicular and when they are parallel. Distinguishing 
+these two cases by the suffixes _L and ||, we have in the non-relativistic limit (co m, 
+co' ~ o>) 
+da± = 0, da\\ = r\ cos2 0 do', 
+(87.20) 
+in agreement with the classical formulae. In the opposite, ultra-relativistic, case we 
+have co>m, co'« m/(l - cos #). Here the two ranges of large and small angles 
+(large and small co/co') must be distinguished: 
+da! = deni = \r2e — do' = \r\ - — for #2 > m/co; 
+11 (O co(l - COS #) 
+da± = 0, da\\ = r\ cos2 © do' for t>2 m/w. 
+(87.21) 
+f Formula (87.19) itself could be more simply derived by writing from the start e = (0, e), e’ = (0, e') 
+in the scattering amplitude (86.3) and continuing the calculation of the squared amplitude in three- 
+dimensional form (i.e. separating the time and space components of the 4-vectors). 
+On averaging cos2 0 = (e • e')2 over the directions of e and e' (using (45.4a)), and doubling the 
+cross-section (to sum over e'), we of course return to (86.9). 

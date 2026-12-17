@@ -1,0 +1,40 @@
+§92 Electron-Nucleus Bremsstrahlung 389 
+§92. Electron-nucleus bremsstrahlung. The non-relativistic case 
+This section and those following are concerned with the important phenomenon 
+of bremsstrahlung, the radiation emitted in a collision between particles. We shall 
+first consider a non-relativistic collision between an electron and a nucleus, 
+assuming that the nucleus remains at rest; that is, we consider radiation from the 
+scattering of an electron in the Coulomb field of a fixed centre (A. Sommerfeld, 
+1931). 
+We begin from formula (45.5) for the probability of dipole radiation: 
+dw = (<o3/27r)|e* • d/f|2 dok. (92.1) 
+In the present case, the initial and final states of the electron belong to the 
+continuous spectrum, and the photon frequency 
+co = (l/2m)(p2 — p'2), (92.2) 
+where p = m\ and p' = mV are the initial and final momenta of the electron. If the 
+initial and final wave functions of the electron are normalized to “one particle per 
+unit volume” (V = 1) the expression (92.1), on multiplication by d3p'l(2tt)3 and 
+division by the incident flux density v/V = v, will give the cross-section dakp> for 
+emission of a photon k into the solid angle dok with scattering of the electron into 
+the range of states d3pf. Replacing the matrix element of the dipole moment d = er 
+by that of the momentum: 
+, 1 e 
+d/i io> m P/i’ 
+we can write the expression for the cross-section in the formt 
+_2 
+d(Tkp’ = 
+(oe 
+(2tt) mp |e* • p/i| d<>k d p\ 
+(92.3) 
+where 
+P/i = J 'I'fP'I'i d3x = - i J i//fVifji d3x. 
+For if/i and ijjf we must use the exact wave functions in an attractive Coulomb field, 
+whose asymptotic form consists of a plane wave and a spherical wave. The 
+spherical wave must be ingoing in iand outgoing in to (see QM, §136). These 
+functions are 
+Ih = Ai eip rF(iv, 1, i(pr-p • r)), 
+ft = A/e^Ff-iV, 1, —i(p'r + p' • r)), 
+t In this section, p and p' denote |p| and |p'| respectively. 
+v = Ze2mlp; 
+v' = Ze2mlp\ 
+(92.4) 

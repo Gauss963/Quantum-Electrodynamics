@@ -1,0 +1,44 @@
+226 
+Scattering of Radiation 
+§59 
+the transitions of the atom between various mutually degenerate states. This is a 
+purely quantum effect; in the classical theory, any scattering without change of 
+frequency is coherent. 
+The coherent scattering tensor is given by the diagonal matrix element (cik)n, 
+and will be denoted by aik, omitting for brevity the index which shows the state of 
+the atom. According to (59.6), 
+aik(a>) = (cik) 
+y> (dj)ln(dk)nl (dk)ln(dj)nl 1 
+n L^ni ~ CO ~ iO COni + CO ~ lOJ 
+(59.17) 
+This expression may also be written as 
+aik(co) = mco 
+— Z8ik + - m 
+V (Pi)ln(Pk) 
+n 1 tt) 
+n 1 
+i 0 + (Pk)ln(Pi)nl 1) 
+(On\ + co — iOjJ’ 
+(59.18) 
+using the limiting form (59.14). Here p is the total momentum of the electrons in the 
+atom. The equivalence of the two forms is easily seen by noting that the matrix 
+elements of the momentum and the dipole moment are connected by 
+6pin/m ico\ndin 
+and using the same relationships as in the derivation of (59.14). 
+If the sum and difference E{ ± co are not equal to any of the energy levels En of 
+the atom (including the continuous spectrum), the terms i0 in the denominators 
+may be omitted. Since p*n = pnU the tensor aik is then seen to be Hermitianf: 
+aik = ati. (59.19) 
+This means that its scalar and symmetric parts are real, and its antisymmetric part 
+is imaginary. The latter is certainly zero if the atom is in a non-degenerate state; the 
+wave function of such a state is real, and therefore the diagonal matrix elements 
+are also real. 
+The tensor aik is related to the polarizability of the atom in an external electric 
+field. To show this relation, let us calculate the correction to the mean value of the 
+dipole moment of the system when the latter is placed in an external electric field 
+l(E*TlW+ E* ei(0t). (59.20) 
+This can be done by using a well-known formula of perturbation theory (QM, §40). 
+If the system is subjected to a perturbation 
+V = Fe~i(0t+ F+ eiti,t. 
+t This result depends on the neglect of the natural line width, and therefore of the possible 
+absorption of the incident radiation; see §62. 

@@ -1,0 +1,44 @@
+§13 
+The Transformations C, P and T 
+47 
+Here, however, it must be emphasized that, although the arguments given in 
+§§11 and 12 and the present section are a natural development of the ideas of 
+ordinary quantum mechanics and classical relativity theory, the results thus 
+obtained go beyond these both in form ((//-operators including both particle creation 
+and particle annihilation operators at the same time) and in content (particles and 
+antiparticles). They cannot therefore be regarded as logically necessary, but 
+embrace new physical principles whose correctness can be tested only by experi¬ 
+ment. 
+If the operator (13.4) transformed by (13.9) is denoted by ifrCPT(t, r), we can 
+write 
+>pCFT(t, r) = —r). (13.10) 
+Thus, if 4-inversion is formulated as the transformation (13.9), we thereby 
+establish also the formulation of the time-reversal transformation of the if/-opera¬ 
+tor: together with the combined inversion transformation CP, it must give 
+(13.9). Using the definitions (13.3) and (13.6), we therefore find 
+T:dp^±d±p, bp^>±b%, (13.11) 
+where the signs ± correspond to those in (13.3). The significance of this trans¬ 
+formation is obvious: time reversal not only changes motion with momentum p into 
+motion with momentum -p, but also interchanges initial and final states in the 
+matrix elements. The annihilation operators for particles with momentum p are 
+therefore replaced by creation operators for particles with momentum —p. Making 
+the substitutions (13.11) in (13.4) and changing the notation for the summation 
+variable (p — p), we obtainf 
+<pT(t, r) = ± 4>+(—t, r). (13.12) 
+This is similar to the general rule for time reversal in quantum mechanics: if a 
+certain state is described by the wave function i//(f, r), then the “time-reversed” 
+state is described by the function i//*(-f, r). The change to the complex conjugate 
+function is necessary because the “correct” time dependence must be restored, 
+after being lost through the change in the sign of t (E. P. Wigner, 1932). 
+Since the transformation T (and therefore CPT) interchanges the initial and 
+final states, there are no eigenstates and eigenvalues, and therefore no new 
+properties of particles as such. The consequences as regards scattering processes 
+will be discussed in §§69 and 71. 
+Let us see how the current 4-vector operator (12.8) is affected by the 
+transformations C, P and T. The transformation (13.2), together with (d0, d,)-* 
+(do,-di), gives 
+P:(f,j)t.r^(J°,-j)<.-r, (13.13) 
+t If the operation T is defined without regard to the other transformations, there is the same 
+arbitrariness in the choice of the phase factor as occurs for the operation C. The requirement of CPT 
+symmetry implies that the phase factor can be chosen arbitrarily for only one of the transformations C 
+and T. 

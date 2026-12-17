@@ -1,0 +1,45 @@
+236 
+Scattering of Radiation 
+§60 
+in §58: 
+dpo — — 
+4 Trie I k p 
+Mojpo V 277 k2 + p2’ 
+with the frequencies wpo = (p2+ k2)/M. 
+The polarizability tensor is 
+aik - {I / |dop|2 
+The first term is due to the virtual excitation of the internal degrees of freedom of the deuteron, and is 
+written in the form (60.11). The second term is due to the action of the wave field on the translational 
+motion of the deuteron as a whole. Since this motion is quasi-classical, the corresponding part of the 
+scattering tensor is given by (59.14), with m replaced by the deuteron mass 2M. 
+The calculation of anc depends on that of the integral 
+We have 
+z4 dz 
+(F+TFkP+TF rr 
+z = p/k, 7 = Mcd/k2 = coll. 
+where 
+r =! f 
+J° 2 J (z^ + A^+l)2--/2]' 
+When 7 < 1, the integrand has poles at the points ik, iV(l + 7), iV(l — 7) in the upper half-plane of the 
+complex variable z; the integral Jo can be calculated from the residues at these poles. The result is 
+(l + yf2 (1 - y)m 
+-*- + - “(87+7).- 
+274 274 
+The total scattering cross-section is expressed in terms of a* by (60.8), and is (in ordinary units) 
+= T (a^7)!- 1 ~ 3? + 37[(1 + 7)3,2 + (1 “ t)3,2] 
+for 7 = hco/I < 1. 
+For 7 > 1 the scattering amplitude (above the deuteron dissociation threshold) is found from that for 
+7 < 1 by analytical continuation; it has an imaginary part, which must be positive (in accordance with the 
+avoidance rule in (59.17)): 
+877 / e2 
+= T\ M? 
+-1- 37 37 '(7 + 1)3/2 + i 3^7(7 “ 1) 
+for 7 > 1. 
+When 7 > 1 we have cr = (87r/3)(62/Mc2)2, which agrees, as it should, with (non-relativistic) scattering by 
+a free proton. 
+The angular distribution of radiation is 
+dcr = cr • |(1 + cos2 6) do/47r, 
+where 6 is the scattering angle. If the scattering amplitude is defined by (59.24), we have 
+im/,0, = .Wr<- r!>1 
+for 7 > 1. 
+According to the optical theorem (59.26), this quantity must equal aW47r, where at is the total 

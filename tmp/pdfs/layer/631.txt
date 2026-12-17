@@ -1,0 +1,46 @@
+§137 
+The Electron-Muon Scattering Amplitude 
+617 
+angle 6 = tt (V. G. Gorshkov, V. N. Gribov, L. N. Lipatov and G. V. Frolov, 1967). 
+This is a simple process in two respects. Firstly, exchange diagrams do not appear, 
+because the two particles are not identical. Secondly, in back-scattering there is 
+very little emission of soft photons, and therefore no infra-red divergence: accord¬ 
+ing to (98.8) the soft-photon emission cross-section is 
+dcr = a\( - Vi + -t—5 
+L\l-Vg*n l-v^-n 1-^ 
+dcodon 
+4tt2(o do-ei, 
+(137.1) 
+where \e, and \'e, v/i. are the particle velocities before and after the collision; in 
+the ultra-relativistic case equality of momenta implies equality of velocities, and to 
+this accuracy, in the centre-of-mass system, for back-scattering, \e = —\tL= — v'g = 
+v^, so that (137.1) is zero. 
+If the scattering process considered corresponds to the s channel of the reaction, 
+in the t channel it becomes the conversion of an electron-positron pair into a ja V 
+pair. In this channel the condition 6 = tt signifies that the directions of motion of e~ 
+and (and of e+ and n+) coincide. The elimination of the bremsstrahlung in this 
+channel is particularly clear, since the direction of motion of the charge of each 
+sign is unchanged. 
+The cancelling of the leading terms in the emission cross-section has the result 
+that its asymptotic form does not contain double-logarithmic corrections. Cor¬ 
+respondingly, there is (with the same double-logarithmic accuracy) no infra-red 
+divergence even on integration over the momenta of the virtual photons in the 
+scattering amplitude. 
+If the process is described by means of the invariants 
+S=(Pe+ P^f, t = (pe -p'ef, U = (pe ~ ptf, 
+the values corresponding to back-scattering in the ultra-relativistic case are 
+s=-t>ml, w — 0. (137.2) 
+In the first approximation (with respect to a) of perturbation theory, electron- 
+muon scattering is represented by the diagram 
+pe' 
+p; 
+---Pc 
+I 
+tPe-Pc 
+I 
+J---Pf 
+The corresponding amplitude is 
+Mf = (uw'yl'u(li))(u,e),y„u(e)). 
+(137.3) 
+(137.4) 
+The value of this expression in the limit (137.2) is obtained by replacing the matrix 

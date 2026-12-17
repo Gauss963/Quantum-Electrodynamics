@@ -1,0 +1,41 @@
+300 
+Invariant Perturbation Theory 
+§76 
+for all boson operators) by 
+= 4f+(x')4f(x), t < t\ 
+with the same sign for both t> t’ and t < t’. 
+(75.23) 
+§76. The photon propagator 
+Hitherto we have been concerned (in §§43 and 74) with the explicit form of the 
+electromagnetic field operator A only in finding the matrix elements with respect to 
+a change in the number of real photons. For this purpose it was sufficient to use the 
+representation (§2) of the free field potentials in terms of transverse plane waves. 
+This representation, however, does not give a complete description of every 
+field, as is clear from the fact that the scattering diagrams (73.13), (73.14) must also 
+take account of the Coulomb interaction of the electrons. The latter is described by 
+the scalar potential d> and certainly cannot be reduced to an exchange between 
+transverse virtual photons (describable by a vector potential such that div A = 0).t 
+Thus we have as yet essentially no complete definition of the operators A, and 
+without this it is impossible to carry out a direct calculation of the photon 
+propagator by means of the formula 
+D.v(x -x’) = i(0|TA^(x)A,(x')|0). (76.1) 
+On the other hand, the fact that the potentials are not gauge-invariant deprives of 
+much of their physical meaning the operators which would be needed for a 
+complete quantization of the electromagnetic field. 
+These difficulties, however, are purely formal, not physical, and can be avoided 
+by using certain general properties of the propagator, which are evident from the 
+requirements of relativistic invariance and gauge invariance. 
+The most general 4-tensor of rank two which depends only on the 4-vector 
+£ = Jt - x' is 
+D,„(0 = g^Di?) - d„dj)w(e), (76.2) 
+where D and D<0 are scalar functions of the invariant £2.$ This tensor is necessarily 
+symmetrical. 
+t With the condition div A = 0, Maxwell’s equations lead to the following equations for A and d>: 
+dd> 
+□A = -4tt] + V —Ad> = —4irp. 
+at 
+In this gauge, the potential d> satisfies the static Poisson’s equation; cf. (76.13) below with Doo in the 
+same gauge. 
+t These functions are different in the three ranges of values of the argument which are not mutually 
+interchanged by Lorentz transformations: the regions outside the light cone (£2<0), and within its two 
+parts (£2>0; £o>0, £o<0). 

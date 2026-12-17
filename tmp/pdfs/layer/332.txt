@@ -1,0 +1,34 @@
+318 
+Interaction of Electrons 
+§80 
+where U(q) = eAtfXq) is the Fourier component of the potential energy of the 
+electron in the field; this expression is the same as the familiar Born’s formula 
+(QAf, (126.4)). 
+In the general relativistic case, the cross-section for scattering of unpolarized 
+electrons is obtained by averaging \Mfi\2 over initial polarizations and summing over 
+final polarizations, i.e. by taking the quantity 
+polar. 
+where the summation is over the spin directions of the initial and final electrons; 
+the factor \ changes one of these summations into an averaging. According to the 
+rules given in §65, we obtain 
+2 2 |M/j|2 = 2 tr p'(yA(e))p(yA(e)*) 
+polar. 
+= 2|Af,c)(q)|2 tr (m + yp')y°(m + yp) y°. 
+To calculate the trace, we note that y°(yp)y° = (yp), where p = (e, — p), and 
+therefore 
+\tr (m + yp')y°(m + yp)y° = \ tr (m + yp')(m + yp) 
+= m2 + p’p 
+= e2+ m2 + p • p' 
+= 2s2-W- 
+Hence the cross-section is 
+(80.5) 
+For a field due to a static distribution of charge with density p(r), we have 
+A^(q) = 47rp(q)/q2, (80.6) 
+where p(q) is the Fourier transform of the distribution p(r) (the form factor). In 
+particular, for the Coulomb field of a point charge Ze we have p(q) = Ze. The 
+cross-section is then 
+da = do 
+, 4(Ze2)2e2 
+(80.7) 
+(N. F. Mott, 1929). The quantity q2 = 4p2 sin2 20, where 6 is the scattering angle. The 
+angular dependence of the quantity preceding the parenthesis is therefore that of a 

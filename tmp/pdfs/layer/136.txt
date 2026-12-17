@@ -1,0 +1,31 @@
+122 
+Particles in an External Field 
+§33 
+This equation is the same in form as Schrodinger’s equation for a linear oscillator. The eigenvalues of e 
+are given by 
+£2 m2 Pz — \e\H(2n + 1) - eHa, n = 0,1, 2,... ; 
+cf. QM, §112. The wave function iJ/, which is to be determined from $ according to (32.8), is not an 
+eigenfunction of the operator 2Z, in accordance with the fact that the spin is not conserved for a particle 
+in motion. 
+§33. Expansion in powers of 1/ct 
+We have seen in §21 that, in the non-relativistic limit (v -»0), 
+two components (x) of the bispinor tjj = 
+vanish. 
+X> 
+Hence x ^ <t> when the electron velocity is small. This leads to an approximate 
+equation involving only the two-component quantity c£>, obtained by a formal 
+expansion of the wave function in powers of 1/c. 
+Dirac’s equation for an electron in an external field may be written 
+ih = |ca • ^p - ^ + /3me2 + e<5> Ji//. (33.1) 
+The relativistic energy of the particle includes also its rest energy me2. This must 
+be excluded in arriving at the non-relativistic approximation, and we therefore 
+replace ^ by a function defined as follows: 
+= e~imc2tlh. 
+Then 
+(ift ~^+ = jea • ^p + /3me2 + e3> ji//. 
+Substituting ifjf = we obtain the equations 
+= ccr- (p-^Ajx', (33.2) 
+jj- e<P + 2mc2^jx’ = ccr • (p-^- A^</>'. (33.3) 
+The primes to 4> and x will henceforth be omitted; this will cause no misunder¬ 
+standing, since only the transformed function if/' is used in the present section. 
+f In this section, ordinary units are used. 

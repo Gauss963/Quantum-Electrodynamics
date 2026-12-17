@@ -1,0 +1,40 @@
+§122 Radiative Corrections to Electron Scattering 541 
+(116.6), 
+A0 = y°[/( - q2) - 1] - 2^ <**( - q2)- 
+Adding the two contributions, we havet 
+Mlf?=-(a'y0Qradu)e<P(q), 
+Qrad(q) = /(- q2) - 1 - ^2 - q2) + 2^- g( - q2)q • 7- 
+Let us first consider the infra-red divergence in the form factor /(— q2) and 
+therefore in the scattering amplitude (122.1). It has already been mentioned in §98 
+that the exact value of the purely elastic scattering amplitude is zero, i.e. it has no 
+meaning. The only physically significant thing is the amplitude of scattering defined 
+as a process in which any number of soft photons can be emitted, each having an 
+energy less than a specified value wmax satisfying the conditions for soft-photon 
+emission theory to be valid. That is, only the sum 
+wmax wmax wmax 
+da = dcrei + dcrei J dww + daet-^ j dwui j dwM2+ • • • (122.2) 
+0 0 0 
+is meaningful, where dae\ is the cross-section for scattering without emission of 
+photons, and dvvw the differential probability for the emission by the electron of a 
+photon with frequency a). Here it is assumed that dorei itself is calculated as a 
+perturbation-theory series, i.e. as an expansion in powers of a.i Then, on bringing 
+together the terms of each order in a in (122.2), we obtain da as an expansion in 
+powers of a in which each term is finite. 
+In the first Born approximation, dorei~a2. This term has, of course, an in¬ 
+dependent significance. If, however, the next correction (~a3) to dorei is to be 
+taken into account, we must also include the second term in the sum (122.2): since 
+dWu ~ a, multiplication by dae\~ a2 likewise gives a quantity ~a3. We shall show 
+that the infra-red divergence disappears when these two quantities are added. 
+The divergent term in the form factor f (117.17) is§ 
+— 20LF(\q\l2m) log (m/A). 
+The corresponding term in the amplitude (122.1) is 
+2<xF log (ml\)(u'y0u) ed>(q), 
+t Note that q^ = (0, - q) if q* = (0, q), and therefore ct°1 qv = - y°q • y. 
+t The need to take account of radiative corrections in the probability dww is governed by the value 
+of WmaX; the limit o) -»0 corresponds to the classical case where the radiative corrections are zero, and so 
+the latter can always be made small by taking a sufficiently small wmax- 
+§ This expression is easily verified by using the relation 
+|q| lm =(l-£)/V£ 
+between |q| and the variable £ in terms of which (117.17) is written. 
+(122.1) 
+QE4 - JJ 

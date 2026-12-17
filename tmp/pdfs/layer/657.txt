@@ -1,0 +1,38 @@
+§143 
+Inelastic Electron-Hadron Scattering 
+643 
+Problem 3. The same as Problem 1, but for a monopole nuclear transition. 
+Solution. With the transition current given by (142.14), the result is 
+/ ? m \ 3^2 
+Wconv = 16a2(Za)3m V ( 1 |Qo|2. 
+Since monopole emission of a photon is impossible, |Qo|2 cannot be eliminated. 
+§ 143. Inelastic electron-hadron scattering 
+Elastic electron-hadron scattering has been discussed in §139. The problem of 
+inelastic scattering may be formulated similarly. The only difference is that the final 
+hadron state now corresponds to another hadron or several hadrons. The law of 
+conservation of momentum (139.1) remains valid if ph denotes the 4-momentum of 
+the final hadron or the total 4-momentum of the group of hadrons formed in the 
+scattering process. We thus have now p'h2 ^p\ — M2, where M is the mass of the 
+initial hadron. 
+With this difference, the inelastic scattering process is described by the same 
+diagram (139.2). The lower vertex of the diagram is denoted by Jfi as in §138. 
+However, in contrast to (138.3) or (138.6), we shall not express the transition 
+current in terms of the vertex operator and the amplitudes of the states, in order 
+not to specify in advance the nature of the final hadron state. 
+We can now write the scattering amplitude in a form analogous to (139.3): 
+Mfl= -rn4”e*.2(u^ue)J?i; (143.1) 
+\Pe P e) 
+a similar amplitude has already been used in §142, Problem 1, where energy 
+transfer to an electron was considered, and the amplitude has a similar structure in 
+the problem of the excitation of nuclei by electrons. 
+We shall assume that the initial electron energy is so high that many hadrons 
+can be formed in the final state, and consider the “inclusive” cross-section, for 
+which only the electron momentum in the final state is fixed, with summation over 
+all the hadron states. This differential cross-section is written as follows, in 
+accordance with the formulae of §64: 
+da = Alible’, ? +P'»-Pe~P31 |2. (143.2) 
+The inclusive cross-section can depend only on three kinematic invariants, 
+which may be determined by measurements on electrons only. The three invariants 
+are 
+t = q2 = (Pe-Pe)2, S=(pe+ph)2, (143.3) 
+and p’h2. The need to include the third invariant arises because, in contrast to the 

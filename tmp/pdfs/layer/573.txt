@@ -1,0 +1,40 @@
+§126 
+The Double Dispersion Relation 
+559 
+If only the diagrams (125.2) were used in f, but including in them (and in the 
+next terms in the expansion in powers of 1/c, we should arrive at Breit’s equation 
+(§83). The inclusion of the diagrams (125.4) (together with the further terms in the 
+expansion in 1/c) gives the radiative corrections to the positronium levels, but the 
+calculations become very complicated. 
+The following is the difference between the ground levels of ortho- and 
+para-positronium, including the above-mentioned corrections:! 
+E(3S,) - E('S0) = a2 (y+ log 2) J —lia}; (125.19) 
+the first term in the braces is the fine splitting (see §84, Problem 2). The second term 
+is the radiative correction to the difference between the levels. The imaginary part 
+of the difference arises from the parapositronium annihilation probability (see 
+(89.4)), i.e. from the fact that the level !S0 is complex; for parapositronium, the 
+level width is found to be of the same order as the radiative correction to the real 
+part of the level. 
+§126. The double dispersion relation 
+After the vertex part with three external lines, the next in order of complexity is 
+a section with four external lines. In quantum electrodynamics, three basic 
+diagrams of this type are possible: 
+\ y 
+\ / 
+/-k \ 
+a 
+\ 
+(126.1) 
+The first describes the scattering of a photon by a photon; the others are individual 
+terms in the radiative corrections to the scattering of (b) a photon and (c) an 
+electron, by an electron. 
+This §126 deals with some general properties of such diagrams, but to be simple 
+and specific we shall refer only to (126.1a). 
+The momenta of the lines in such a diagram will be denoted as follows: 
+k^kj+k^-kj k 
+\ ■ / 
+q-k4 
+q-k2 
+H. 
+(126.2) 
+t R. Karplus and A. Klein, Physical Review 87, 848, 1952. 

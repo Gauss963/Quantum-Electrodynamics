@@ -1,0 +1,47 @@
+240 
+Scattering of Radiation 
+§62 
+scattering, together with the cognate question of vibrational emission (or ab¬ 
+sorption) spectra of molecules.! 
+For scattering, the problem is simply to find the conditions under which there 
+are non-zero matrix elements of the tensor aik(q) with respect to the vibrational 
+wave functions i(/v(q); the scalar a0 (for scalar scattering) and the irreducible 
+symmetrical tensor asik (for symmetric scattering) have to be considered separately. 
+A corresponding role in emission (or absorption) is played by the matrix elements 
+of the vector d(q), the dipole moment of the molecule averaged over the electronic 
+state with a given position of the nuclei. This has already been stated in §54 for 
+diatomic molecules. 
+The vibrations of a polyatomic molecule are classified according to types of 
+symmetry, the irreducible representations Da of the corresponding point group, 
+where a numbers the representation (see QM, §100). These representations also 
+define the symmetry of wave functions of vibrational states of the molecule (see 
+QM, §101). The symmetry of the wave functions of the first vibrational state 
+(quantum number va = 1) is the same as the symmetry Da of the vibration type; the 
+symmetry of the higher states (va > 1) is given by the representations [Dva ], which 
+are symmetric products of va representations Da. Finally, the symmetry of states in 
+which different vibrations a and b are simultaneously excited is given by the direct 
+product [Dva ] x [Dvb ].$ The selection rules for the various quantities (scalar, vector, 
+tensor) with respect to types of symmetry are found as described in QM, §97. 
+The selection rules resulting from the symmetry properties of the molecule are 
+rigorous. There are also approximate rules based on the assumption that the 
+vibrations are harmonic and that the functions aik(q) or d(q) can be expanded in 
+powers of the vibrational coordinates q. These are a consequence of the known 
+selection rule for a harmonic oscillator, according to which the matrix elements of 
+the oscillator coordinate q are zero except for transitions in which the change in 
+the vibrational quantum number Av = ±1. 
+§ 62. Natural width of spectral lines 
+So far, in the study of emission and scattering of radiation, we have regarded all 
+the levels of the system (an atom, say), as being strictly discrete. But in fact excited 
+levels have a certain probability of decay by emission, and therefore a finite 
+lifetime. According to the general principles of quantum mechanics, this has the 
+result that the levels become quasi-discrete, with a certain small but finite width 
+(see QM, §134); they can be written in the form E-\iT, where T(=T/ft) is the total 
+probability (per unit time) of all possible processes of “decay” of the state 
+concerned. 
+Let us consider how this situation affects the process of emission (V. Weisskopf 
+and E. Wigner, 1930). It is evident that, because of the finite width of the levels, the 
+emitted radiation will not be strictly monochromatic: its frequencies will be spread 
+t These spectra lie in the infra-red, and are usually observed as absorption spectra. 
+$ The symmetry properties of the vibrational wave functions are, of course, independent of the 
+specific form of the vibrational potential energy, and in particular are independent of the assumption 
+made in QM, §101, that the vibrations are harmonic. 

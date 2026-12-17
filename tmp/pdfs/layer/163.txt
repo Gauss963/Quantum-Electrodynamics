@@ -1,0 +1,41 @@
+§40 
+An Electron in the Field of an Electromagnetic Plane Wave 
+149 
+of the free particle 4-momentum. The significance of the components of the 
+4-vector p, when the field is present, is more clearly seen in a particular frame of 
+reference chosen so that A0 = 0. Let the vector A in this frame be along the x*-axis 
+and k along the x3-axis; the electric field of the wave is then along x1, the magnetic 
+field along x2, and the wave itself is propagated along x3. Then (40.5) will be an 
+eigenfunction of the operators 
+Pl = laP’ 
+P2 = 'aP 
+P0~ p3 
+.(_d_d\ 
+lW° dx3)’ 
+with eigenvalues pu p2, P0-P3’, the operators themselves are easily seen to 
+commute with the Hamiltonian of Dirac’s equation. Thus, in this frame of 
+reference, p1 and p2 are the components of the generalized momentum along the x1 
+and x2 axes; p°-p3 is the ditference between the total energy and the x3- 
+component of the generalized momentum. 
+In substituting (40.5) in (40.4), we note that 
+d^F = k^F' d d^F = k2F” — 0 
+and obtain for F(cp) the equation 
+2i(kp)F' + [-2e(pA) + e2A2 - ie(yk)(yA')]F = 0. 
+The integral of this equation is 
+kx 
+F 
+e 
+(kp) (pA)- 2 (kp) 
+e(yk)(yA)) u 
+2 (kp) JV(2 
+where u/V(2p0) is an arbitrary constant bispinor; the reason for writing it in this 
+form will be shown below. 
+All powers of (yk)(yA) above the first are zero, since 
+(yk)(yA)(yk)(yA) = -(yk)(yk)(yA)(yA) + 2(kA)(yk)(yA) = ~k2A2 = 0. 
+We can therefore write 
+exp e(yk)(yA) 
+2 (kp) 
+1 + 2 (kp) (yk)(yA), 
+so that \p becomes 
+^ = [1 + 2(fej(7kXHv^e“ 
+(40.7) 

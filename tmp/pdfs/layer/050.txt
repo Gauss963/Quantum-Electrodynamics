@@ -1,0 +1,39 @@
+36 
+Bosons 
+§10 
+of some real 4-scalar L, the Lagrangian density of the field,! should take a 
+minimum value. Using the scalar i\t (and the operator d^), we can construct a real 
+bilinear scalar expression of the form 
+L = d^* • - m V*</r, (10.9) 
+where m is a dimensional constant. Regarding i// and i//* as independent variables 
+describing the field (“generalized field coordinates” q), we easily see that 
+Lagrange’s equation 
+d dL _ dL 
+dx* dqtfl dq 
+(10.10) 
+(where q ^ = d^q) is in fact the same as the equation (10.5) for i// and i//*, m being 
+the mass of the particle. The sign of the expression (10.9) has been taken such that 
+the square of the time derivative, |di///df|2, appears in L with a positive sign; 
+otherwise, the action could not take a minimum value (cf. Fields, §27). The choice 
+of the numerical factor in L is arbitrary (and affects only the normalization factor 
+in iff). 
+The energy-momentum tensor can now be calculated from the formula 
+= (10.11) 
+the summation being over all q. Substitution of (10.9) gives 
+= drf* ■ dvip + d^* ■ - Lg^; (10.12) 
+these quantities are real (as they should be), since L is real. In particular, 
+Too = 2 dt dt 
+dip* dip 
+dt dt + Vip* ■ Vip + m2ip*ip. 
+dip* dip dip* dip 
+i0 dt ax' ax' dt' 
+The 4-momentum of the field is given by the integral 
+P»= J Ty.0 <?X, 
+(10.13) 
+(10.14) 
+(10.15) 
+i.e. Too and T0i act as the energy and momentum densities. The quantity Too is 
+essentially positive. 
+t The corresponding second-quantized operator L is called the Lagrangian of the field. To simplify 
+the terminology, we shall use this term for either the “quantized” or the “non-quantized” Lagrangian 
+density, as convenient. 

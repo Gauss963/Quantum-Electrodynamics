@@ -1,0 +1,39 @@
+§39 
+The Continuous-spectrum Wave Functions 
+147 
+The following comment is necessary regarding the above calculations. Our 
+asymptotic condition is not in itself sufficient to provide a unique choice of the 
+solution of the wave equation; this is clear, since we can always add to ip any 
+outgoing Coulomb spherical wave without violating the condition. By writing the 
+solution of equation (39.5) in the form (39.6), we have tacitly presupposed the 
+choice of a solution finite at r = 0. This requirement was necessary in QM, §§135, 
+136, where we were considering solutions, valid in all space, of the exact 
+Schrodinger’s equation.t In the present case, however, equation (39.5) applies only 
+to large distances, and therefore the choice of solution demands further 
+justification. 
+This is provided by the fact that large impact parameters p = r sin 6 correspond 
+to large orbital angular momenta l and small scattering angles 0: when p ~ 1/m, we 
+have 
+I ~ pp ~ pe ~ elm > 1, 
+and the angle 6 may be estimated by a quasi-classical procedure: 
+p J dr p e 
+Thus, in the expansion of ip in terms of spherical waves the main contribution (in 
+this range of r and 0) will come from waves with these large values of /. But a 
+spherical wave with large l will certainly decrease to small values at distances from 
+the origin r<^l/e which are “classically inaccessible” (because of the centrifugal 
+barrier). Hence, if we “join” the solution of equation (39.5) to that of the exact 
+equation (39.4) at short distances r ~ ru where lie > r\ > Za/e, then the boundary 
+condition for the solution of equation (39.5) will be that it is small, and this justifies 
+our choice. 
+PROBLEM 
+For an attractive Coulomb field with Za < 1, find the correction (of relative order Za) to the 
+non-relativistic wave function of the discrete spectrum. 
+Solution. The electron velocity in a bound state is v ~ Za, and therefore, for Za< 1, the wave 
+function is non-relativistic in the zero-order approximation, i.e. 
+ifr — Ulpnon-r, 
+where i//non-r is the Schrodinger function and u a bispinor of the form 
+with w a spinor describing the polarization state of the electron. In the next approximation, we write 
+ifj = Mi//n0n-r+ »^(1) and, substituting this in (39.4), obtain for ip(1) the equation 
+(s;a - I'-i * t)*'" “1 i; (v')' <«“>*■— 
+t In the method of solution given in QM, §135, this condition was satisfied by taking the particular 
+integral in the form (135.1) instead of as a general sum of integrals with different values of /31 and P2. 

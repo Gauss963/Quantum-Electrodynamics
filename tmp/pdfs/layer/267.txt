@@ -1,0 +1,39 @@
+§65 
+Reactions Involving Polarized Particles 
+253 
+Let there be one electron in the initial state and one in the final state. Then the 
+form of the scattering amplitude is 
+Mfi = u'Au (= u'iAikuk), 
+(65.1) 
+where u and u’ are the bispinor amplitudes of the initial and final electrons, and A 
+is some matrix, which depends on the momenta and polarizations of the other 
+particles (if any) which take part in the reaction. 
+The scattering cross-section is proportional to \Mfi\2, and 
+wheref 
+Thus 
+(m'Am)* = w'y°*A*w* 
+= w*A+y0+w' 
+= UAu\ 
+A = 7°A V- 
+\Mfi\2 = (u' Au)(uAuf) 
+= UiUkAklUiUmAmi. 
+(65.2) 
+(65.3) 
+If the initial electron is in a mixed (partially polarized) state with density matrix 
+p, and if we wish to find the cross-section for a process in which the final electron 
+is in a specified polarization state p', the products of the bispinor amplitude 
+components must be changed as follows: UiUk-* p\k, W/Wm->p/m. Then 
+\Mfi\2 = tr (p'ApA). (65.4) 
+The density matrices are given by formula (29.13): 
+P = i(yp + m)( 1 - y5(ya)) (65.5) 
+and similarly for p'. 
+If the initial electron is unpolarized, then 
+P=kyP + m). (65.6) 
+Substituting this expression is equivalent to averaging over the polarizations of the 
+electron. If it is desired to determine the cross-section for scattering with any 
+t Since the matrix A has to be constructed, we shall note here, for future reference, the following 
+easily verified equations: 
+y'1 = y*, y V • • • yp = yp • • • y 
+V = - y5, y V = y V* 
+(65.2a) 
+QE4 - R 

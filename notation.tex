@@ -1,0 +1,116 @@
+% Source PDF 11
+\frontchapter{Notation}
+\begingroup
+\newcommand{\nhead}[1]{\par\Needspace{5\baselineskip}\bigskip\noindent\textit{#1}\par\nobreak\smallskip}
+\nhead{Four-dimensional}
+Four-dimensional tensor indices are denoted by Greek letters $\lambda,\mu,\nu,\ldots$, taking the values $0,1,2,3$.
+
+A 4-metric with signature $(+---)$ is used. The metric tensor is
+\[g_{\mu\nu}\quad(g_{00}=1,\quad g_{11}=g_{22}=g_{33}=-1).\]
+Components of a 4-vector are stated in the form $a^\mu=(a^0,\mathbf a)$.
+
+To simplify the formulae, the index is often omitted in writing the components of a 4-vector.\fn{This way of writing the components is often used in recent literature. It is a compromise between the limited resources of the alphabet and the demands of physics, and means, of course, that the reader must be particularly attentive.} The scalar products of 4-vectors are written simply as $(ab)$ or $ab$;
+$ab\equiv a_\mu b^\mu=a_0b_0-\mathbf a\cdot\mathbf b$.
+
+The 4-position-vector is $x^\mu=(t,\mathbf r)$. The 4-volume element is $\dd^4x$.
+
+The operator of differentiation with respect to the 4-coordinates is $\partial_\mu=\partial/\partial x^\mu$.
+
+The antisymmetric unit 4-tensor is $e^{\lambda\mu\nu\rho}$, with $e^{0123}=-e_{0123}=+1$.
+
+The four-dimensional delta function $\delta^{(4)}(a)=\delta(a_0)\delta(\mathbf a)$.
+
+\nhead{Three-dimensional}
+Three-dimensional tensor indices are denoted by Latin letters $i,k,l,\ldots$, taking the values $x,y,z$.
+
+Three-dimensional vectors are denoted by letters in bold type.
+
+The three-dimensional volume element is $\dd^3x$.
+
+\nhead{Operators}
+Operators are denoted by italic letters with circumflex.\fn{However, to simplify the formulae, the circumflex is not written over spin matrices, and it is also omitted when operators are shown in matrix elements.}
+
+Commutators or anticommutators of two operators are written $\{\hat f,\hat g\}_\pm=\hat f\hat g\pm\hat g\hat f$.
+
+The transposed operator is $\tilde{\hat f}$.
+
+The Hermitian conjugate operator is $\hat f^+$.
+
+\nhead{Matrix elements}
+The matrix element of the operator $\hat F$ for a transition from initial state $i$ to final state $f$ is $F_{fi}$ or $\langle f|F|i\rangle$.
+
+% Source PDF 12
+The notation $\ket{i}$ is used as an abstract symbol for a state independently of any specific representation in which its wave function may be expressed. The notation $\bra{f}$ denotes a final (‘‘complex conjugate’’) state.\fn{This notation is due to Dirac.}
+
+Correspondingly, $\langle s|r\rangle$ denotes the coefficients in the expression of a set of states with quantum numbers $r$ as superpositions of states with quantum numbers $s$:
+$\ket{r}=\sum_s\ket{s}\langle s|r\rangle$.
+
+The reduced matrix elements of spherical tensors are $\langle f\Vert F\Vert i\rangle$.
+
+\nhead{Dirac's equation}
+The Dirac matrices are $\gamma^\mu$, with $(\gamma^0)^2=1$, $(\gamma^1)^2=(\gamma^2)^2=(\gamma^3)^2=-1$. The matrix $\bm\alpha=\gamma^0\bm\gamma$, $\beta=\gamma^0$. The expressions in the spinor and standard representations are (21.3), (21.16) and (21.20).
+
+$\gamma^5=-\ii\gamma^0\gamma^1\gamma^2\gamma^3$, $(\gamma^5)^2=1$; see (22.18).
+
+$\sigma^{\mu\nu}=\tfrac12(\gamma^\mu\gamma^\nu-\gamma^\nu\gamma^\mu)$; see (28.2).
+
+Dirac conjugation is expressed by $\bar\psi=\psi^*\gamma^0$.
+
+The Pauli matrices are $\bm\sigma=(\sigma_x,\sigma_y,\sigma_z)$, defined in \S20.
+
+The 4-spinor indices are $\alpha,\beta,\ldots$ and $\dot\alpha,\dot\beta,\ldots$, taking the values $1,2$ and $\dot1,\dot2$.
+
+The bispinor indices are $i,k,l,\ldots$, taking the values $1,2,3,4$.
+
+\nhead{Fourier expansion}
+Three-dimensional:
+\[
+f(\mathbf r)=\int f(\mathbf k)\,\e^{\ii\mathbf k\cdot\mathbf r}\frac{\dd^3k}{(2\pi)^3},
+\qquad f(\mathbf k)=\int f(\mathbf r)\,\e^{-\ii\mathbf k\cdot\mathbf r}\,\dd^3x,
+\]
+and similarly for the four-dimensional expansion.
+
+\nhead{Units}
+Except where otherwise specified, \emph{relativistic units} are used, with $\hbar=1$, $c=1$. In these units, the square of the unit charge is $e^2=1/137$.
+
+\emph{Atomic units} have $e=1$, $\hbar=1$, $m=1$. In these units, $c=137$. The atomic units of length, time and energy are $\hbar^2/me^2$, $\hbar^3/me^4$ and $me^4/\hbar^2$; the quantity $\mathrm{Ry}=me^4/2\hbar^2$ is called a \emph{rydberg}.
+
+Ordinary units are given in the absolute (Gaussian) system.
+
+\nhead{Constants}
+\noindent\renewcommand{\arraystretch}{1.23}%
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}ll@{}}
+\toprule
+Velocity of light & $c=2.998\times10^{10}$ cm/sec.\\
+Unit charge\footnotemark & $|e|=4.803\times10^{-10}$ CGS electrostatic units.\\
+% Source PDF 13
+Electron mass & $m=9.11\times10^{-28}$ g.\\
+Planck's constant & $\hbar=1.055\times10^{-27}$ erg. sec.\\
+Fine-structure constant & $\alpha=e^2/\hbar c$;\quad $1/\alpha=137.04$.\\
+Bohr radius & $\hbar^2/me^2=5.292\times10^{-9}$ cm.\\
+Classical electron radius & $r_e=e^2/mc^2=2.818\times10^{-13}$ cm.\\
+Compton wavelength of the electron & $\hbar/mc=3.862\times10^{-11}$ cm.\\
+Electron rest energy & $mc^2=0.511\times10^6$ eV.\\
+Atomic energy unit & $me^4/\hbar^2=4.360\times10^{-11}$ erg $=27.21$ eV.\\
+Bohr magneton & $|e|\hbar/2mc=9.274\times10^{-21}$ erg/G.\\
+Proton mass & $m_p=1.673\times10^{-24}$ g.\\
+Compton wavelength of the proton & $\hbar/m_pc=2.103\times10^{-14}$ cm.\\
+Nuclear magneton & $|e|\hbar/2m_pc=5.051\times10^{-24}$ erg/G.\\
+Mass ratio of muon and electron & $m_\mu/m=2.068\times10^2$.\\
+\bottomrule
+\end{tabular*}
+\footnotetext{Throughout the book (except in Chapter XIV), $e$ denotes the charge with the appropriate sign, so that $e=-|e|$ for an electron.}
+
+\nhead{References \textup{to volumes in the} Course of Theoretical Physics\textup{:}}
+\emph{Mechanics} = Vol. 1 (\emph{Mechanics}, third English edition, 1976).
+
+\emph{Fields} = Vol. 2 (\emph{The Classical Theory of Fields}, fourth English edition, 1975).
+
+\emph{QM} or \emph{Quantum Mechanics} = Vol. 3 (\emph{Quantum Mechanics}, third English edition, 1977).
+
+\emph{ECM} = Vol. 8 (\emph{Electrodynamics of Continuous Media}, English edition, 1960).
+
+\emph{PK} = Vol. 10 (\emph{Physical Kinetics}, English edition, 1981).
+
+\medskip\noindent All are published by Pergamon Press.
+\endgroup

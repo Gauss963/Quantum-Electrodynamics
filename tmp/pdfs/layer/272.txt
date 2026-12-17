@@ -1,0 +1,43 @@
+258 
+The Scattering Matrix 
+§67 
+In the principal channel (I), the invariant s has a simple physical significance. It 
+is the square of the total energy of the colliding particles (1 and 2) in their 
+centre-of-mass system (for pi + p2 = 0, s = (£i + £2)2)- In channel II, the invariant t 
+has a similar significance, and in channel III the invariant u. The three channels are 
+therefore often called s, t and u channels. 
+It is easy to express each of the invariants s, t and u in terms of the energies 
+and momenta of the colliding particles in each channel. Let us consider the 5 
+channel. In the centre-of-mass system of particles 1 and 2, the time and space 
+components of the 4-vectors qa are 
+Qi = Pi = (ei,ps), 
+<?3 = -p3 = (-e3,-pi), 
+q2 — p2 — (£2, ps), 
+Q4 Pa ( £4? Pi)? 
+(66.6) 
+the suffix s in ps and p’s indicates that these momenta refer to the reaction in the s 
+channel. Then 
+S £ $, Sg £ 1 "I"" £ 2 £ 3 ~£ 4 ? 
+4sp2 = [s- (mi + m2)2][s - (m 1 - m2)2], 
+4sp's2 = [s - (m3 + ra4)2][s - (m3 - m4)2]; 
+21 = h - s +4p5 • p's-^(m2- m2)(m2- m4), 
+2u = h - s - 4p5 * Ps + ~ (w2 ~ m27)(ml - m4). 
+For elastic scattering (mi = m3, m2-m4), we have |ps| = |pi|, and hence £i = e3, 
+e2 = £4. Instead of (66.9), the simpler formulae 
+t = ~(p, - p's)2 = -2p2(l - cos 6S), 
+u = -2p2(l -1- cos 6S) + (£1 - e2)2 
+are then obtained, where 6S is the angle between ps and p's. The invariant -t is here 
+the square of the (three-dimensional) momentum transfer in the collision. 
+Similar formulae for the other channels are found by a straightforward change of 
+notation. For the t channel we must interchange s and t, and 2 and 3, in 
+(66.6)-(66.10); for the u channel, we interchange s and m, and 2 and 4. 
+(66.10) 
+(66.7) 
+(66.8) 
+(66.9) 
+§67. Physical regions 
+When considering the scattering amplitudes as functions of the independent 
+variables 5, t, u (which are related only by s + t + u = h), we encounter the need to 
+distinguish regions in which their values are physically permissible from those in 
+which they are not. Values which can correspond to a physical process of 
+scattering must satisfy certain conditions which follow from the law of con- 

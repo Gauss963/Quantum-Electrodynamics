@@ -1,0 +1,41 @@
+176 
+Radiation 
+§48 
+As previously, 2(m) denotes summation over all m-type quantities which occur 
+twice. Here it must be noted that A and A' differ from the other quantities, since 
+they have only two values, A, A' = ± 1, corresponding to the two polarizations of 
+the photon, and not 2j + 1 values for any given j. 
+Formula (48.5) embodies all the necessary information about the angular dis¬ 
+tribution and polarization of the emitted photons, and also about the polarization of 
+the secondary nuclei (i.e. those which have emitted a photon). It is assumed that 
+the initial density matrix is given. 
+Angular distribution 
+The angular distribution of the photons is obtained by summation over all 
+polarizations of the photon and the secondary nucleus. The averaging with respect 
+to polarizations is done by substituting the density matrices of the unpolarized 
+states: 
+(A|Pw|A'> = iSxx, = 2j~j7j' (48.6) 
+after which the summation amounts to a multiplication by 2 for the photon or by 
+2Jf + 1 for the nucleus. Thus the summation is effected by simply making the 
+changes 
+(A|pw|A')^Saa, (Vf |ptf)|M}> -*■ 8jvf;M j, (48.7) 
+and the angular distribution is 
+w(n) = (2i + 1j(2Ji + 1)^(- 
+OTT L (m) 
+■l)m'+l(2L+ l)D$(n)x 
+x 
+] 
+u 
+)(' 
+J L )( Jf J Ji V Jf J h \x 
+-m’ -fL/K-Mf -m MiJK-Mf -m' M\i 
+x<Mi|p<i)|Mi). 
+This formula can be considerably simplified by carrying out the summation over 
+m-type quantities. First of all, we note that 
+and therefore 
+j l) = (-iWj i L) 
+-A 0/ V ’ V-A A 0/’ 
+-A o)_2(l -1 o)foreVenL’ 
+= 0 for odd L. 
+(48.8) 
+In the sum over L, therefore, only the terms with even L remain, and it involves 

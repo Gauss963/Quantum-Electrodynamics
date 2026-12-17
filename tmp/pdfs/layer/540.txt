@@ -1,0 +1,39 @@
+Radiative Corrections 
+526 
+§119 
+where we have also used the identity p2- m2 = (yp - m)(yp + m). The integration 
+over d4k is immediate: assuming that p2 — m 2<o and using (131.14), we have 
+i i 
+(yp ~m)j^ J dx J dz 
+0 0 
+(yp + m)[2m - yp(l - x)]jc(1 - x) 
+m2x2 + A2(l -x) + (m2-p2)x(l -x)z' 
+We now need to subtract a similar integral with the substitution (119.6), omitting 
+temporarily the factor yp - m; after some simple calculations, we get 
+i i 
+M(p) = (yp - m)2^ J dx J dz x 
+0 0 
+m(l - x2) — (yp + m)(l - »)’[l - 
+m2x + (mi- p2)( 1 - x)z 
+(119.8) 
+(the term in A2 is omitted from the common denominator, since this causes no 
+divergence in the present case; elsewhere, A2(l-x) is replaced by A2, since the 
+infra-red divergence will correspond to the divergence as x ->0). 
+The integration in (119.8) (first over dz and then over dx) is fairly lengthy but 
+elementary, and the result is 
+M(p)=2^'(w - m,!krb) (' - log p) “ 
+yp + m 
+mp t^(2-p+£i^H+1+2lo4]}’ (119'9) 
+with 
+p = (m2 - p2)/m2 
+(R. Karplus and N. M. Kroll, 1950). The integral has been calculated on the 
+assumption that p > 0 and p > A/m. In accordance with the rule for passing round 
+poles, in the analytical continuation of (119.9) into the region p <0 the phase of the 
+logarithm is found by making m m - iO; then p -> p - iO, and log p must be taken 
+for p < 0 as 
+log p =l0g|p|-l7T, p< 0. 
+(119.10) 
+Let us now consider how the mass operator behaves when p2>m2. Then 
+-p ~p2\m2> 1, and with logarithmic accuracy we have 
+M(p) = -[<§~x(p)-G-\p)] 
+(119.11) 

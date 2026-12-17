@@ -1,0 +1,36 @@
+80 
+Fermions 
+§22 
+Solution. In the spinor representation of t//, an infinitesimal Lorentz transformation gives 
+f = (1 — • 5V)fe 7|, = (1 + 2(T- 5V)tj; 
+see (18.8), (18.8a), (18.10). These formulae may be combined as 
+t//= (1-4a • SV)t//. 
+(i) 
+Similarly, the transformation under an infinitesimal rotation is 
+if/1 = (1 + 2iX • 80)t//. 
+(2) 
+In this form the results are valid for any representation of t/r if a and X are matrices in that 
+representation. 
+It is easily verified that the matrices a and X are the components of an antisymmetric “matrix 
+4-tensor”, 
+(T'*1' = 5(Y V - Y V) = («, i2); 
+the components are arranged as shown in (19.15). Using also the infinitesimal antisymmetric tensor 
+SeM,/ = (SV,Se), we have 
+(T^SSfiv = 2iX • 60 — 2a • 8V, 
+and formulae (1) and (2) above may be combined as 
+if/' = (1 4- 4cr*iV8en,v)i}j. (3) 
+Problem 2. Write Dirac’s equation in a representation such that it contains no imaginary 
+coefficients (E. Majorana, 1937). 
+Solution. In the standard representation, the only imaginary quantities in the equation 
+(7(+a4+a4+a4+im/3)^=o 
+are the matrices ay and i/3. These may be eliminated by a transformation t//' = Uif/ such that the 
+imaginary matrix ay and the real matrix j3 are interchanged. This is achieved by putting 
+U ~ \72 (ay + 0) = ^ l> 
+then a'x= UaxU = — ax, aj= j3, a'z = - az, (3' = ay, and Dirac’s equation becomes 
+in which all the coefficients are real. 
+§ 22. Algebra of Dirac matrices 
+In calculations using Dirac’s equation, the matrices y occur repeatedly without 
+reference to their specific form in any particular representation. The rules of operation 
+with these matrices are entirely given by the commutation relations 
+y»yv + = 2g"v 0*, 1/ = 0,1, 2, 3), (22.1) 
+which determine all their general properties. 

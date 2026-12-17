@@ -1,0 +1,39 @@
+598 
+Asymptotic Formulae of Quantum Electrodynamics 
+§132 
+free-photon propagator has the form (76.11): 
+= (132.5) 
+(D({) = 0 in (103.17)). It is found that in this gauge the perturbation-theory series for 
+^ and P1 do not contain any terms with zero power of the logarithms. In (132.4) it 
+is therefore sufficient to substitute the zero-order approximations ^ = G, F" = y*1, 
+obtaining 
+9(k2) = i ~ tr | yMP + k)y^G(p) 0. (132.6) 
+This is the Feynman integral corresponding to the diagram (113.1) of the first 
+approximation (with respect to a), and leads (after appropriate renormalization) to 
+(132.1). 
+In order to prove the foregoing statements, let us first examine the origin of the 
+logarithm in the integral (132.6). It is easily seen that the logarithmic term comes 
+from the range of integration 
+p2>\k2\ when \k2\>m2: (132.7) 
+formally expanding G in powers of 1 /yp, we, have 
+G(p) ~ llyp = yplp2, 
+G(p -k)~ 1 l(yp - yk) 
+1 , 1 ,1.1 .1 .1 
+~-1-yk-1-yk — yk — 
+yp yp yp yp yp yp 
+yp . (yp)(yk)(yp) 
+^2 
+(P2) 
++ 
+, (yp)(yk)(yp)(yk)(yp) 
++ ip? - 
+On substitution in (132.6) the first term, which is independent of k, is removed by 
+regularization (in accordance with the condition S^/fc2 —>0 when k2->0); the second 
+term gives zero on integration over the directions of p; the third integral is 
+logarithmically divergent with respect to p2, and on taking it from p2 — |k2| (the 
+lower limit of the range (132.7)) to some “cut-off parameter” A2 we get 
+(132.8, 
+In regularizing, we have to subtract from SP/k2 its value for k2 = 0. But, since 
+logarithmic accuracy presupposes the condition |k2|>m2, in calculation to this 
+accuracy the regularization is achieved by subtracting the value for |k2| ~ m2, and 
+A2 in the argument of the logarithm is replaced by m2, giving (132.1). 

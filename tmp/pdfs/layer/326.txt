@@ -1,0 +1,41 @@
+312 Invariant Perturbation Theory §79 
+variance.! Crossing invariance, however, allows this transformation not only for all 
+the particles at once but also for any one particle. 
+§ 79. Virtual particles 
+The internal lines in the Feynman diagrams play a role in invariant perturbation 
+theory analogous to that of the intermediate states in the “ordinary” theory, but the 
+nature of these states is different in the two theories. In the ordinary theory the 
+(three-dimensional) momentum is conserved in the intermediate states, but the 
+energy is not, and for this reason they are said to be virtual states. In the invariant 
+theory, the momentum and the energy appear on an equal footing: in the inter¬ 
+mediate states, the whole 4-momentum is conserved (this results from the fact that 
+the integration in the S-matrix elements is over both coordinates and time, thus 
+ensuring the invariance of the theory). But the relation between energy and 
+momentum which holds for real particles and is expressed by the equation p2 = m2 
+is no longer satisfied in the intermediate states, which are therefore spoken of as 
+intermediate virtual particles. The relation between the momentum and energy of a 
+virtual particle may be anything required by the conservation of 4-momentum at 
+the vertices. 
+Let us consider a diagram consisting of two parts I and II, joined by a single 
+line. Ignoring the internal structure of these parts, we can represent the diagram in 
+the schematic form 
+(79.1) 
+(the lines shown may be either continuous or broken lines). By the general 
+conservation law, the sums of the 4-momenta of the external lines for parts I and II 
+are equal. Because of the conservation at each vertex, they are also equal to the 
+4-momentum p of the internal line joining parts I and II. Thus this momentum is 
+uniquely defined, and there is therefore no integration with respect to it in the 
+matrix element. 
+The quantity p2 may be either positive or negative, depending on the reaction 
+channel. There is always a channel in which p2>0.$ Then the virtual particle is 
+entirely analogous, as regards its formal properties, to a real particle with real mass 
+M = Vp2. Its rest frame can be defined, its spin determined, and so on. 
+The tensor structure of the photon propagator (76.11) is the same as that of the 
+density matrix of an unpolarized particle with spin 1 and non-zero mass: 
+Puy 3(^/liv PuPJm ) 
+t The formal description of the change from one of these reactions to the other by reversing the 
+signs of all the 4-momenta in the Feynman diagrams corresponds to the significance of the operation 
+CPT as 4-inversion. 
+$ For example, the channel (if it is allowable on energy grounds) in which all the free ends of part I 
+correspond to initial particles and those of part II to final particles. Then p = Pi (the sum of the 
+4-momenta of all the initial particles), and in the centre-of-mass system p = (P?, 0), so that p2> 0. 

@@ -1,0 +1,33 @@
+§126 The Double Dispersion Relation 
+From the conditions lj = l4 = m2 we have, as in §115, 
+563 
+q° = co, q 2 = (o2~m2. 
+The other two conditions give 
+(q - k4)2 - m2 = - 2qk4 = - 2a)2 - 2q • k' = 0, 
+(q - k2)2- m2 = - 2d)2 - 2q • k = 0, 
+and hence 
+q * k = q • k' = — Js, 
+or, in components, 
+q°= (o, qx = ~ s/2(s + t), qy = 0, 
+qz = ±V(io2-m2-q2x) 
+st -4m2(s + t)Vn 
+4(s + 0 J • 
+Thus the integral (126.10) is 
+A2(s,t) = ^'Z(-X), (126.16) 
+where the summation is over the two values of q given by (126.15). 
+The determinant D can be written in terms of the antisymmetric unit tensor: 
+D = e^imw 
+= ~ e^qVMk* 
+= “ W(<? “ kin** - ki)v(k2 - fciW, 
+where the antisymmetry of e^vpa has been used. Since only ki among the four 
+factors has a time component, we deduce that 
+D = — a>q • (k T k') x (k — k'). 
+Expanding this expression with t < 0 and then continuing to t > 0, we find 
+D = -<oqzV(s + f)V(- t)^>±J4i{st[st -4m2(s T (126.17) 
+The choice of sign needed here can be made as follows. For simplicity, let 
+B = 1. Then A!s(s, t) < 0 in the physical region (s > 0, t < 0), since the two factors 
+in the denominator in (126.6) have the same (negative) sign: 
+(q - k4)2 — m2 = - 2(o2 - 2q • k' < - 2a>(a> - |q|) < 0, 
+(q - k2)2 - m2 = - 2d)2 - 2q • k < - 2<o(<o - |q|) < 0 
+(126.14) 
+(126.15) 

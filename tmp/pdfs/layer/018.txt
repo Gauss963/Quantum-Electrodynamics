@@ -1,0 +1,12 @@
+4 
+Introduction 
+§1 
+field theory (see §10). The theory is, however, largely constructed on the pattern of 
+ordinary quantum mechanics. This structure of the theory has yielded good results 
+in quantum electrodynamics. The lack of complete logical consistency in this 
+theory is shown by the occurrence of divergent expressions when the mathematical 
+formalism is directly applied, although there are quite well-defined ways of eli¬ 
+minating these divergences. Nevertheless, such methods remain, to a considerable 
+extent, semiempirical rules, and our confidence in the correctness of the results is 
+ultimately based only on their excellent agreement with experiment, not on the 
+internal consistency or logical ordering of the fundamental principles of the theory. 

@@ -1,0 +1,29 @@
+§44 Emission and Absorption 161 
+The wave function of a photon with a definite momentum k and a definite 
+polarization is 
+A'l = V(4ir)y^-^etk'r (43.9) 
+(see (4.3); the time factor is omitted). Substituting in (43.6), we find the matrix 
+element for the emission of such a photon: 
+v„ = eV(4IT) e*jfi(k), (43.10) 
+where j//(k) is the transition current in the momentum representation, i.e. the 
+Fourier component 
+J/i(k) = f J/i(r) e_ik r d3x. (43.11) 
+The corresponding formula for photon absorption is 
+Vf, = eV(47T) ej?i(-k). (43.12) 
+The equation of conservation of current in the momentum representation is the 
+condition of 4-transversality of the transition currents: 
+kjfi = wp/,(k) - k • j/i(k) = 0. (43.13) 
+The formulae given in this section do not assume any particular form of the 
+current operator, and are generally valid for electromagnetic processes involving 
+any charged particles. The existing theory allows the form of the current operator 
+to be determined (and hence, in principle, its matrix elements to be calculated) only 
+for electrons. For applications to systems of strongly interacting particles, includ¬ 
+ing nuclei, a semi-phenomenological theory will be used, in which the transition 
+currents appear as empirically determined quantities subject only to the conditions 
+of space-time symmetry and to the equation of continuity. 
+§44. Emission and absorption 
+The transition probability under the action of a perturbation V is given, in the 
+first approximation, by the well-known formulae of perturbation theory (QM, §42). 
+Let the initial and final states of the emitting system belong to the discrete 
+spectrum.! Then the probability (per unit time) of the transition i ->/ with emission 
+f This certainly implies that recoil is neglected, the emitter as a whole remaining at rest. 

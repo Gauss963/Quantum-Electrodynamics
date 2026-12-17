@@ -1,0 +1,32 @@
+414 
+Interaction of Electrons with Photons 
+§95 
+function ist 
+=wh 1 ~i(p-r+p- • 
+= eml2T(l +iv), v = Za.. 
+The function i//^ ^ must have an asymptotic form which includes an outgoing 
+spherical wave (indicated by the superscript (+)), since it denotes the wave 
+function of an “initial state with negative energy”. The asymptotic form of the 
+wave function of the positron, obtained from i/f(_+e}*_p+, then has an ingoing wave, as 
+is correct for a final particle. According to (39.11), this function is 
++ 1, i(p+r + p+ • r))«(-p+), 
+C(+) = e~W2r(l + ip). 
+The terms ~l/e in (95.3) and (95.4) have to be included because of the matrix 
+structure of Mfi (95.2). The matrix element (ct)fi is a vector whose direction is close 
+to that of k. The leading term in (a • e)fi is therefore small, and the correction terms 
+are of the same order of magnitude as that term. 
+Substituting (95.3) and (95.4) in (95.2) and neglecting terms — l/e+e-, we find 
+Mfi = 2V(l+e ) • a)I + (e • a)(a •I+) + (a • !-)(e • (95 5> 
+where 
+N = C(+)C( } = TTv/sinh ttv. 
+(95.6) 
+I = J e~i’, rF*F+ d3x, 
+1+ = 2^~J e-iq rF*VF+d3x, 
+I=2tf e”iq'r(VF_)*F+ d3x, 
+q = p+ + p_-k; 
+(95.7) 
+F_ and F+ are used for brevity to denote the hypergeometric functions which 
+appear in (95.3) and (95.4). The integrals I, I+, I- satisfy one identical relation: from 
+/ 
+V(e~iq TF*F+) d3x = 0, 
+t In this section, p± = |p±|, q = |q|. 

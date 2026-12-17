@@ -1,0 +1,34 @@
+480 Exact Propagators and Vertex Parts §108 
+^(p) is equal to the vertex operator with zero momentum transfer.! The derivative 
+of the function <S(p) itself is 
+~ mp) = mp)[-iT^p, p; 0)]i«(p). (108.9) 
+op* 
+The higher derivatives could be found similarly by continuing the calculations 
+to higher orders in 8x, but we shall not need these expressions. 
+Let us now consider the derivative d^(k)ldk^ of the polarization operator. 
+Unlike S(p), 0>(k) is gauge-invariant and is unchanged by the application of the 
+fictitious external field (108.4). Its derivative therefore cannot be calculated in the 
+same way, but a diagram expression can be obtained for this derivative too. To do 
+so, we consider the first diagram in the definition of (3>\ the second-order diagram 
+i£ 
+4n 
+(108.10) 
+The continuous lines correspond to the factors iG(p) and iG(p + k). Differentiation 
+with respect to k replaces the second factor by idG(p + k)/dk, and according to the 
+identity (108.9) this change is equivalent to adding a further vertex on the electron 
+line: 
+ic 
+47r dk 
+(108.11) 
+We see that, in the first non-vanishing order, the required derivative has been 
+expressed in terms of a diagram having three photon ends. It must be stressed 
+immediately that this diagram does not itself give the amplitude for the trans¬ 
+formation of one photon into two. The amplitude of this process is the sum of 
+(108.11) and a similar diagram in which the loop is traversed in the other direction, 
+and the sum is zero by Furry’s theorem. The diagram (108.11) is not itself zero. 
+In a similar manner, we can differentiate more complicated diagrams by 
+successively adding vertices with k' = 0 on all the electron lines which depend on k. 
+There are, however, diagrams in which the dependence on k occurs in the internal 
+photon lines also, for instance the diagram on the left in the next equation: 
+t In the zero-order approximation, i.e. for the free-particle propagator, this identity is obvious: 
+G~\p) = yp - m, and therefore dG~lldp^ = 7'*. 

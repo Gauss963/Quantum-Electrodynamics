@@ -1,0 +1,44 @@
+§19 
+and one where 
+Inversion of Spinors 
+69 
+P2=-1, P=±L (19.3) 
+Here it is important to note that the concept of inversion must be defined in the 
+same way for all spinors. It is not permissible for different spinors to behave 
+differently under inversion (i.e. in accordance with both (19.2) and (19.3)), since in 
+that case it would not be possible to construct a scalar (or a pseudoscalar) from 
+every pair of spinors: if the spinor i//“ were transformed according to (19.2), and </>“ 
+according to (19.3), then the quantity i//“</>« would be multiplied by ±i under 
+inversion, instead of remaining constant (or simply changing sign). 
+It should be emphasized that (whatever the definition of inversion) the assign¬ 
+ment of a particular parity P to a spinor has no absolute significance, since spinors 
+change sign on rotation through 2ir, and this can always be carried out 
+simultaneously with inversion. The “relative parity” of two spinors, defined as the 
+parity of the scalar ijja4>a formed from them, has absolute significance, however; on 
+rotation through 2ir, both spinors change sign, and the indeterminacy therefore 
+does not influence the parity of this scalar. 
+Let us now go on to discuss four-dimensional spinors, first noting that inversion 
+changes the sign of only three coordinates x, y, z out of four x, y, z, t; it 
+therefore commutes with spatial rotations but not with transformations which 
+rotate the t-axis. If L is the Lorentz transformation to a frame of reference moving 
+with velocity V, then PL = L'P, where L' is the transformation to a frame moving 
+with velocity -V. 
+Hence it follows that the components of the 4-spinor cannot be transformed 
+into multiples of themselves under inversion. If the inversion of the spinor were 
+given by the transformation (19.1) as before (i.e. if it were represented by a matrix 
+proportional to the unit matrix), it would commute with every Lorentz trans¬ 
+formation, and this certainly cannot be true, since the operations L and L' are not 
+the same when applied to £a. 
+Thus inversion must transform the components of the spinor into expres¬ 
+sions involving other quantities. The latter can only be the components of some 
+other spinor rja whose transformation properties are not the same as those of 
+Since inversion does not affect the z-component of the spin (as mentioned above), 
+the components and £2 can only become rj\ and rj2 on inversion, these cor¬ 
+responding to the same values sz=\ and sz = If inversion is taken to be an 
+operation which gives identity when carried out twice, its effect may be expressed 
+by the formulae 
+€a-+Va, (19.4) 
+For the covariant components and contravariant components rja, these trans¬ 
+formations change sign: 
+(19.4a) 
+since the lowering and raising of the same index lead to opposite signs (cf. (17.5) 

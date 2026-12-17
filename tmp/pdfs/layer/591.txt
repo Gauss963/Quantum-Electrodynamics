@@ -1,0 +1,32 @@
+§129 
+Radiative Corrections to the Electromagnetic Field Equations 
+577 
+where ip(vJ are the negative-frequency solutions of Dirac’s equation in the field 
+concerned. We shall assume that the integration is over a unit volume, and that the 
+wave functions are normalized to unity in that volume; then <£0 is the energy per 
+unit volume. According to the preceding discussion, we have to subtract from <£0 
+the quantity 
+Uo = 2 f 4>(pJ* etfr'I'U d3x, 
+p,cr J 
+where </> = - E • r is the potential of the uniform field. According to the theorem on 
+the differentiation of an operator with respect to a parameter (see QM, (11.16)), 
+p ,or U 
+= -E-2de(iJldE 
+p,cr 
+= E • d(90/dE. 
+Thus the total change in the vacuum energy density is 
+W’ = («0 - E • d%0ldE) - («0 - E • d%oldE)E=H=0- (129.5) 
+We can relate W’ to the change L' in the Lagrangian density (L = L0 + L') by 
+using the general formula 
+W = 2 qflL/flq-L, 
+where q represents the “generalized coordinates” of the field (see Fields, §32). For 
+an electromagnetic field, the quantities q are the potentials A and (/>. Since 
+E = — A — V(/>, H = curl A, (129.6) 
+A is the only “velocity” q which appears in L, and the differentiation with respect 
+to A is equivalent to one with respect to E; hence 
+W' = E- dL’IdE-L'. (129.7) 
+Comparison of (129.5) and (129.7) gives 
+L' = -[«0-(«o)e=h=o]. (129.8) 
+Thus L' can be calculated by means of the sum (129.1). 
+Let us first take the case where there is only a magnetic field. The “negative” 
+energy levels of the electron (charge e = — \e\) in a constant uniform field Hz = H 

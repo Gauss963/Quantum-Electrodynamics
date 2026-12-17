@@ -1,0 +1,37 @@
+114 
+Fermions 
+§30 
+are no states which are mixed (with respect to the spin). It may nevertheless be 
+convienent to define a two-rowed polarization “density matrix” simply as the spinor 
+of rank two 
+pap = uAuj, (30.12) 
+for which tr p = 2s. An expression for this matrix can be obtained by noting that it 
+must satisfy the equations 
+(s + p • cr)p = p(e + p • a) = 0. 
+Hence we have 
+p = e-p-ar. (30.13) 
+In the consideration of various interaction processes, neutrinos may appear 
+together with other particles having spin \ and possessing mass, which are therefore 
+described by four-component wave functions. In such cases it is convenient to retain 
+uniformity of notation by formally defining for the neutrino also a “bispinor” wave 
+function having two components zero: 
+♦-©• 
+But this form of i\j is in general not preserved in another (non-spinor) representation. 
+This difficulty can be overcome by noting that in the spinor representation we have 
+identically 
+1 + y5 
+2 
+(t?*£*) 
+1 
+where £ is an arbitrary “makeweight” spinor which does not appear in the final result; 
+the matrix y5 is given by (22.18). The condition for a true “two-component” neutrino 
+will therefore be maintained when it is described by a four-component if/ in any 
+representation, if ij/ is taken to be the solution of Dirac’s equation with m = 0: 
+(yp)* = 0, (30.14) 
+subject to the additional condition i(l + y5)i/> = i/t, or 
+yV = <fc (30.15) 
+This condition may be taken into account by replacing i// and *//, wherever they 
+would occur, by the following expressions: 
+i 1 "f" y5 i 7 7 1 — y5 
+2~ fa y~. 
+(30.16) 

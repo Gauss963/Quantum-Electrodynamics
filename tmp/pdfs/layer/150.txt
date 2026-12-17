@@ -1,0 +1,43 @@
+136 
+Particles in an External Field 
+§36 
+where F(a, /3, z) is the confluent hypergeometric function. Putting p = 0 in either of 
+the equations (36.5), we obtain the relation between the constants A and B: 
+— _ y ~ a 
+K-Zamjk 
+(36.7) 
+The two hypergeometric functions in (36.6) must reduce to polynomials, since 
+otherwise they would increase as ep when p^00, and the wave function itself 
+would increase as e*p. The function F(a, /3, z) reduces to a polynomial if a is a 
+negative integer or zero. We write 
+y — Zaelk — —nr. (36.8) 
+If nT — 1,2,..., the two hypergeometric functions reduce to polynomials. If nr = 0, 
+only one of them does so. In that case, y = Zaelk, and Zamlk = |k|, as is easily 
+verified. If k < 0, the coefficient B (36.7) is zero, so that Q2 — 0 and the necessary 
+condition is satisfied. If k >0, however, then B = — A, and Q2 remains divergent 
+when nr = 0. Thus the following values are possible for the quantum number nr: 
+nr = 0, 1, 2,... for k < 0, 
+= 1, 2, 3,... for k > 0. 
+(36.9) 
+The definition (36.8) then yields the following expression for the discrete energy 
+levels: 
+8 
+m 
+1 + (Za>2 
+{V[K2-(Za)2] + nr}2 
+(36.10) 
+In particular, the energy of the ls^ ground level (|k| = 1, nr = 0) is 
+e, = mV[l-(Za)2]. 
+For Za< 1, the leading terms in the expansion of (36.10) are 
+i = (Z«)2 fi , (Za)2fl 3 1] 
+m 2(|k| nr)2l |K| + nrL|/<| 4(|k| nr)JJ‘ 
+On writing nr + \k\ = n (=1,2,...) and noting that \k\ = j + we return to formula 
+(34.4), which was previously derived by means of perturbation theory. As already 
+mentioned at the end of §34, the further terms in this expansion have no 
+significance, since they are certainly exceeded by the radiative corrections. For¬ 
+mula (36.10) as it stands, however, is meaningful when Za ~ 1. The double 
+degeneracy of the levels shown by the approximate formula (34.4) exists also in the 
+exact formula, which involves only |k|, so that levels with the same j and different I 
+again coincide. 
+We have still to determine the common normalization factor A in the wave 
+function. The wave function of the discrete spectrum must, as usual, be normalized 

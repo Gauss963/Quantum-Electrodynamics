@@ -1,0 +1,37 @@
+§73 
+Feynman Diagrams for Electron Scattering 
+289 
+The sign of the entire sum is arbitrary, and depends on the order of the “external” 
+electron operators in (73.5). This is in accordance with the fact that the sign of the 
+matrix element for scattering of identical fermions is itself arbitrary. The relative 
+sign of the various terms in (73.9), of course, does not depend on the order of the 
+external operators. 
+The two terms in each line of (73.9) differ only by a simultaneous interchange of 
+the indices /x, v and the arguments x, x'. This interchange clearly does not affect 
+the matrix element (73.3), in which the order of factors is still established by the 
+symbol T. Hence when (73.3) is multiplied by (73.9) and integrated over d4xd4x', 
+the four terms in (73.9) give two pairs of equal results, and the matrix element is 
+therefore 
+Sfi = ie2 J J d4x d4x' D^ix - xO{(<A4Y'>2)(</'3Y,'</''i) - 
+(73.10) 
+the factor \ has now disappeared. 
+The electron wave functions are the plane waves (64.8). The expression in the 
+braces is therefore 
+{...} = (u4y^U2)(u3yvU]) e'i(p^)x'i(p^)x' - 
+- (M4y^,)(M37^2) e-‘(Pi-P4)*-i(P2-P3)*' 
+= {(u4y^U2)(u3yvUi) g-i[(P2-P4)+(P3-Pi)]^2_ 
+-(u4y»ul)(u3yvU2) g-i^i-P4H(P3-P2)i^} g-i(P,+P2-P3-P4)*? 
+where X=2(x + x'), £ = x —x'. The integration over d4xd4x' is replaced by one 
+over d4£ d4X. The integral over d4X gives a delta function, so that p\ + p2 = P) + p4. 
+Then, changing from the matrix S to the matrix M (§64), we have finally for the 
+scattering amplitude 
+Mfi = e2{(a4yuU2)D^(p4 - p2Xu3yvu])-(u4y^ul)D^(p4- p^iu^y^)}^ (73.11) 
+Here we have used the photon propagation function in the momentum represen¬ 
+tation: 
+D^(k) = fD^)eik^d4l (73.12) 
+Each of the two terms in the amplitude (73.11) can be symbolically represented 
+by means of a Feynman diagram: the first term by 
+e2(u4y;iu2) Dr, (k) (u3rv*J1) 
+Pi 
+P2 
+(73.13) 

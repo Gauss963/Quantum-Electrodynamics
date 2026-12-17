@@ -1,0 +1,36 @@
+CHAPTER IV 
+PARTICLES IN AN EXTERNAL FIELD 
+§ 32. Dirac’s equation for an electron in an external field 
+The wave equations of free particles express essentially only those properties 
+which depend on the general requirements of space-time symmetry. Physical 
+processes involving the particles, however, depend on their interaction properties. 
+The description of the electromagnetic interactions of particles in relativistic 
+quantum theory can be effected by a generalization of the method used in classical 
+non-relativistic quantum theory. 
+This method, however, is applicable to the description of electromagnetic 
+interactions only of particles that are not capable of strong interactions. These 
+include electrons (and positrons), and the very wide domain of electron quantum 
+electrodynamics is therefore accessible to the existing theory. There are also 
+unstable particles, the muons, which are not capable of strong interactions; they 
+are described by the same quantum electrodynamics as regards phenomena occur¬ 
+ring in times short in comparison with their lifetime (with respect to weak 
+interactions). 
+In -this chapter we shall discuss problems of quantum electrodynamics which 
+fall within the scope of single-particle theory. These are problems in which the 
+number of particles is unchanged, and the interaction can be represented in terms 
+of an external electromagnetic field. Besides the conditions which ensure that the 
+external field may be regarded as given, there are conditions arising from “radiative 
+corrections” which also impose limits on the validity of such a theory. 
+The wave equation of an electron in a given external field can be derived in the 
+same way as in the non-relativistic theory (QM, §111). Let A* = (<3>, A) be the 
+4-potential of the external electromagnetic field (A being the vector potential and <I> 
+the scalar potential). We obtain the desired equation on replacing the 4-momentum 
+operator p in Dirac’s equation by p - eA, where e is the charge on the particle t: 
+[y(p “ eA) — m]i// = 0. (32.1) 
+The corresponding Hamiltonian is found by making the same change in (21.13): 
+H = a. • (p - eA) + /3m + e$>. (32.2) 
+The invariance of Dirac’s equation under gauge transformations of the elec¬ 
+tromagnetic field potential is shown by the fact that it is unchanged in form if the 
+transformation A A + ipx (where x is an arbitrary function) is accompanied by 
+t The charge together with its sign is meant, so that for the electron e = — \e\. 
+118 

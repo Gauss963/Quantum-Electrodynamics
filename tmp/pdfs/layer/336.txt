@@ -1,0 +1,30 @@
+322 Interaction of Electrons §81 
+According to the rules given in §65 for the states of initial and final particles 
+described by polarization density matrices pi, pi,..., we make the change 
+\Mfi\21677V' p tr (P27MP27‘') tr (pi7Mpi7„) + yp tr (pi 7^27'') tr ipiy„p\yv) “ 
+1 1 1 
+_ tM tf (P27'iP27‘'pl7/*Pi7»-) (Pi7^P27^P27nP 17*) J • (81-4) 
+For the scattering of unpolarized electrons (without regard to their polarization 
+after scattering), we must put for all the density matrices p = 2(7p + m), and 
+multiply the result by 2x2 = 4 (averaging over the polarizations of the two initial 
+electrons, and summation over the polarizations of the two final electrons). The 
+scattering cross-section is given by formula (64.23), in which, by (64.15a), I2 = 
+4S(s -4m2). It may be written 
+4'Trg4 
+d(J = dt s(s - JmTj + 8^’ + + 1^ 
+fit, u) = pjp tr [(7P2 + m)yM(YP2 + m)y"] tr [(yp[ + m)yll(ypi + m)yv], 
+1 
+g(t, u) = -yppytr [(7P2 + m)y,l(yp2 + m)yv(yp[ + m)ypi(ypi + m)yv\. 
+(81.5) 
+In f(t,u) the traces are first calculated (using (22.9), (22.10)), followed by sum¬ 
+mation over fx and v;t in g(t, u) the summation over jx and v is taken first, using 
+formulae (22.6). The result is 
+fit, U) = p [(Pip2)2 + (PiP92 + 2m2(m2 -p,pi)], 
+2 
+git, m) = —(P1P2- 2m2)(pip2), 
+or, in terms of the invariants (81.2), 
+fit, w) = p [2(s2 + u2) + 4m2(t - m2)], 
+git, u) = g(u, t) = yp (2s - m2)(|s - 3m2). 
+(81.6) 
+t The following formula is given for future reference: 
+4 tr (ypi + m)y*(yp2+ m)yv = g^(m2- p\p2) + + p\p$. 

@@ -1,0 +1,46 @@
+§32 
+Dirac's Equation for an Electron in an External Field 
+121 
+The stationary-state solutions of Dirac’s equation in an external field may 
+include states of both the continuous spectrum and the discrete spectrum. As in the 
+non-relativistic theory, states of the continuous spectrum correspond to infinite 
+motion, in which the particle can be at infinity; it may there be regarded as a free 
+particle. Since the eigenvalues of the Hamiltonian of a free particle are ±V(p: + 
+m2), it is clear that the continuous spectrum of energy eigenvalues is in the ranges 
+e^m and e^-m. If -m<e<m, the particle cannot be at infinity, and the 
+motion is therefore finite and the state belongs to the discrete spectrum. 
+As in the case of free particles, the wave functions with “positive frequency” 
+(e >0) and with “negative frequency” (e <0) appear in a definite manner in the 
+second quantization procedure. For particles in an external field, there is a natural 
+generalization of this procedure, the plane waves in formulae (25.1) being replaced 
+by appropriately normalized eigenfunctions i//(n+) and i//(n~} of Dirac’s equation, 
+corresponding to positive and negative frequencies (e(„+) and -e(n_)): 
+ip = 2 {fln'A<„+) e is"M‘ + bt4>(n) 
+n 
+$ = 'Z {atipn+) eie"<+,‘ + bnip 
+n 
+(32.9) 
+However, as the potential well becomes deeper, the energy levels may cross the 
+boundary 8=0, so that positive levels become negative (or vice versa when the 
+potential has the opposite sign). Nevertheless, for the sake of continuity we must 
+still regard these as electron (not positron) levels. That is, the electron states are to 
+be regarded as all those which approach the positive limit of the continuous 
+spectrum (e = m) when the field is removed with infinite slowness. 
+Although Dirac’s equation for an electron in an external field does, as already 
+mentioned, yield solutions for a large class of problems in quantum elec¬ 
+trodynamics, we must at the same time emphasize that the applicability of the 
+concept of an external field in the one-particle problem of relativistic theory is 
+nevertheless restricted, because of the spontaneous formation of electron-positron 
+pairs in sufficiently strong fields (see §§35 and 36). 
+We shall not deal in this book with the inclusion of an external field in the wave 
+equations for particles with spin other than since the topic has no immediate 
+physical significance: actual particles having such spins are hadrons, and their 
+electromagnetic interactions cannot be described by wave equations. 
+PROBLEM 
+Determine the electron energy levels in a constant magnetic field. 
+Solution. The vector potential is Ax = Az = 0, Ay = Hx (the field H being along the z-axis). The 
+components py, pz of the generalized momentum (as well as the energy) are conserved. 
+We use the second-order equation for the auxiliary function <p (see (32.8)), and assume that 4> is an 
+eigenfunction of the operator 2Z (with eigenvalue a = ±1) and of the operators py, pz. The equation for (f> 
+is 
+Py)2-eH(T^4 -(E2-m2-pl)4>. 

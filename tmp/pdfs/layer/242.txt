@@ -1,0 +1,42 @@
+228 
+Scattering of Radiation 
+§59 
+forward scattering amplitude (without change in momentum and polarization) 
+determines the total cross-section crt for all possible elastic and inelastic processes 
+for a given initial state of the photon: 
+o-f = (4irlco) im(co2aikeiet) = 4ir(o(aik - ati)efekl2i. (59.25) 
+Thus the total cross-section is determined by the anti-Hermitian part of the 
+scattering tensor. 
+The formula (59.25) has a simple classical significance. The electric field E does 
+work 2ev • E = E • d on the system of charges per unit time. Expressing the field in 
+the form (59.20), and the dipole moment in the form (59.21), (59.22), and averaging 
+this work with respect to time, we find 
+\o\E\2e^ek(aik - a%)l2i, 
+with E = eE. On the other hand, if E is the incident radiation field, the mean energy 
+flux density in it is |JE|2/8tt, and the energy absorbed by the atom is |E|2o-f/87r. 
+Equating the two expressions, we find (59.25). 
+If the angular momentum J of the ground state of the atom is zero, then by 
+spherical symmetry aik = a8ik, and 
+crt = 4ttq) im a. (59.26) 
+For a system having angular momentum, a similar relation holds for quantities 
+averaged over the spatial directions of the angular momentum (see §60). 
+For photon energies above the ionization threshold of the atom, the principal 
+contribution to the total cross-section crt comes from the ionization process (the 
+absorption of a photon in the photoelectric effect). The scattering cross-section is a 
+quantity of higher order in e2\ compare, for instance, (56.13) and (59.16). 
+If, however, the photon energy is below the ionization threshold (but not too 
+close to resonance, i.e. to any of the discrete excitation frequencies of the atom), 
+then the cross-section (which in this case reduces to the scattering cross-section), 
+and therefore the imaginary part of the amplitude, are of a higher order of 
+smallness than the real part of the amplitude. Neglecting the former, we again 
+obtain (59.19). The situation is different in the neighbourhood of resonance, where 
+the cross-section increases; this case will be discussed in §62. 
+As well as scattering, the two-photon processes which occur in second-order 
+perturbation theory also include double emission, i.e. the simultaneous emission of 
+two quanta by an atom. 
+The expression for the probability of this process differs from (59.5) only by the 
+changes co —o>, e^e* (emission of a photon o>, instead of absorption) and by the 
+extra factor 
+d3k/(2tt)3 - a)2 dw dol(2ir)\ 
+the number of quantum states of the emitted photon in given ranges of the 
+frequency co and the directions of k; the frequency of the second photon is 

@@ -1,0 +1,30 @@
+392 
+Interaction of Electrons with Photons 
+§92 
+In order to integrate with respect to z, we transform the expression in the braces in 
+(92.13) as follows. According to the differential equation of the hypergeometric 
+function (see QM, (e.2)), we have 
+z(l - z)F" + [1 - (1 + iv + iv')z]F' + vv’F = 0, 
+z(l - z)F"* + [1 - (1 - iv ~ iV)z]F'* + vv’F* = 0. 
+Multiplying these equations by F* and F respectively and adding, we obtain 
+0 - z)[f-z z(F’F* + F'*F) - 2z\Ff + l<'vl+_v^)Z (F’*F - F'F*) + |F|2J = 0. 
+Hence the expression in the braces in (92.13) is seen to be 
+{• • •} = -~z(F'F* + FF’*), (92.14) 
+and the integration is immediate. 
+Collecting the above formulae, we find as the final expression for the brems- 
+strahlung emission cross-section in the frequency range dcof 
+A 647T2 2 2 ™2c2 p’ 1 ( d lr?/^i2\d(o ™ 1C. 
+da„ 3 Z “r‘(p_p')2p (l-e-2m')(e2m-l) ( ) (o ’ (92-15') 
+where 
+v = Zamclp = Ze2lhv, v' = Ze2lhv’, p’ = V(p2- 2mftco), 
+F(0 = F(iV, iV, 1, £), £ = ~ 4pp7(p ~ P')2. 
+Let us consider the limiting case where both velocities v and v’ are so large that 
+v < 1, v’ < 1 (but, of course, still with i; 1, so that Za v < 1; this is possible only 
+if Z is small). To calculate the derivative F'(£) in this case, we use the formula 
+F(a> = F(a + 1, /3 + 1, y + 1, z), 
+which is easily obtained by simple differentiation of the hypergeometric series. 
+Then 
+F^)*iV-iVF(l,l,2, 0 
+= (w’li;) log(l - £); 
+the last equation is evident from a direct comparison of the corresponding series. 
+t Formulae (92.15)—(92.25) are given in ordinary units. 

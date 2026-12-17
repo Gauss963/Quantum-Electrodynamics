@@ -1,0 +1,37 @@
+§31 
+The Wave Equation for a Particle with Spin 3/2 
+115 
+For example, using these expressions in the current density 4-vector may be 
+written in the form 
+F = itKl - + y5H 
+= 2«^yM(l + y5)<P- (30.17) 
+In the same way, the four-rowed neutrino density matrix becomes 
+p = i(i + y5)(yp)(i - y5) = ki + y5)(yp)- (30.18) 
+In the spinor representation it reduces, as it should, to the two-rowed matrix (30.13), 
+_ / ° 0\ 
+^ \e - or • p 0/ 
+The corresponding formulae for the antineutrino differ from those given above by 
+a change of the sign of y5. 
+The neutrino is an electrically neutral particle, but, with the properties described 
+above, it is not a strictly neutral particle. Here it must be noted that the “neutrino field” 
+described by a two-component spinor is equivalent, as regards the number of possible 
+particle states (but not, of course, as regards its other physical properties) to a strictly 
+neutral field described by a four-component bispinor. Instead of states of particles and 
+antiparticles with definite helicity, we should here have the same number of states of 
+one particle with two possible values of the helicity, and the property of symmetry 
+with respect to inversion would automatically occur. However, the zero mass of the 
+“four-component” neutrino would be, so to speak, “accidental”, since it would be 
+unrelated to the symmetry properties of the wave equation describing the neutrino 
+(which allows also a non-zero mass). The various interactions of such a particle would 
+therefore necessarily imply the existence of a small but not zero rest mass. 
+§31. The wave equation for a particle with spin 3/2 
+A particle with spin 3/2 is described, in its rest frame, by a three-dimensional 
+symmetrical spinor of rank three (having 25 + 1 = 4 independent components). 
+Correspondingly, in an arbitrary frame of reference, its description may involve the 
+4-spinors £a/3T, r]^y and £aPy, Xd&y, each of which is symmetrical in all the indices of one 
+kind (dotted or undotted). The spinors in each pair are interchanged by inversion. 
+In order that the 4-sponors %afiy and Tjd<37 should become in the rest frame 3-spinors 
+symmetrical in all three indices, they must satisfy the conditions 
+P*priafiy = 0, Pa^ = 0: (31.1) 
+in the rest frame we have 
+p^-tp 08£ = m8%, 

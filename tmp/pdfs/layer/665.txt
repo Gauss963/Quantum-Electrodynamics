@@ -1,0 +1,116 @@
+Index 
+651 
+Observables in the relativistic case 3 
+Occupation numbers 9 
+Optical theorem 280 
+Oscillator expansion of field 6 
+Pair 
+annihilation 368-76 
+production 371, 386-8, 410-9, 443-9 
+Parametrization method 538, 592 
+Parity 
+charge 46 
+internal 44, 99-101 
+orbital 44 
+of photons 17-18 
+of spinors 68-70 
+of term 198 
+total 44 
+Partial polarization 26-9,106-11 
+Particles 
+and antiparticles 38, 93, 99-101 
+in an external field 118-58 
+polarization 252-6, 326-8, 359-68 
+in the relativistic case 33 
+scalar 34 
+strictly neutral 42 
+vector 50, 304, 530 
+Pauli 
+equation 123 
+matrices 66, 74 
+Perturbation theory 283-316 
+Photodisintegration of the deuteron 216-20 
+Photoelectric effect 207-16 
+Photons 11-32, 159-220, 354-455; see also Parti¬ 
+cles 
+angular momentum 17-18 
+electric (Ej) 18 
+equivalent 438^f4 
+finite mass 519, 524, 530 
+magnetic (Mj) 18 
+parity 17-18 
+polarization 24-9, 173-81, 255-6, 359-68, 370-1, 
+405-6 
+propagation function (propagator) 287, 300-4 
+scattering 221-82, 292-5, 354-68, 566-75 
+soft 529-34 
+splitting 585-92 
+wave functions 19-24 
+Physical regions 261 
+Plane waves 84-7, 148-51 
+Polarizability tensor 227 
+Polarization 
+density matrix 26-9, 52, 106, 114 
+moments 178 
+operator 463, 501-4, 508-13 
+partial 26-9, 106-11 
+of particles 252-6, 326-8, 359-68 
+of photons 24-9, 173-81, 255-6, 359-68, 370-1, 
+405-6 
+vacuum 484 
+Pole diagrams 313, 490, 636 
+Positron, see Antiparticles; Electron; Pair 
+Positronium 101, 343-7, 371-6, 552-9 
+Propagation functions (propagators) 287, 294-304 
+bare photon 459 
+exact electron 468-72, 529 
+in external field 481-7 
+renormalization of 488-93 
+exact photon 459-65, 597-601 
+analytical properties of 493-6 
+renormalization of 487-8 
+free electron 469 
+free photon 459 
+of scalar field 299 
+of vector particles 304 
+Proper part of diagram 463 
+Quantization of electromagnetic field 5-32 
+Quasi-momentum 450 
+Radiation, see Photons 
+length 408 
+Radiative 
+corrections 456, 501-96 
+shift of atomic levels 544-52 
+Raman scattering 221 
+induced 229 
+Rarita-Schwinger equation 116 
+Rayleigh scattering 221 
+Reaction channels 257 
+Reducible vertex part 474 
+Regularization of Feynman integral 498, 524 
+Relativistically conjugate function 77 
+Renormalizability 499 
+Renormalization 489-500 
+group method 603 n. 
+Representation 
+Furry 482 
+Heisenberg 10, 284 n., 456-8 
+interaction 283, 456-8 
+Majorana 80, 99, 100 n. 
+Mandelstam 561 
+Schrodinger 456 
+standard 79 
+Resonance fluorescence 244-6 
+Retardation, effective 332 
+Scattering 
+amplitude 247, 265 
+helicity 265-78 
+coherent 225 
+diagram 291 
+of electrons 286-92 
+in external field 317-43, 534-44 
+electron-hadron 629-32, 643-5 
+electron-muon 616-23 
+induced 229 
+matrix, see S-matrix 
+of neutrons 157-8 

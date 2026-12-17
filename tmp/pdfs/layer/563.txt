@@ -1,0 +1,38 @@
+§123 
+Radiative Shift of Atomic Levels 
+549 
+In the expression (123.13), the term in log k can be transformed by replacing the 
+matrix elements of the dipole moment d = er by those of the momentum p = mv 
+and its derivative p: 
+2 |d „<|2(e, - Esy = - 4 2 Ip - es) 
+s' m s' 
+ie2 
+“ 2^2 2 {(^ss' ’ Ps's “ Pss' * (P),J. 
+Now replacing p in accordance with the operator equation of motion of 
+the electron, p = - eVO, we get 
+2 |dss|3(Es. - Esy = - ^2 E • p - pss • (v«p)s.j 
+= ^i(S|p-V4)-V<t»-p|S) 
+= 2^(S|A<D|5>. (123.14) 
+We can therefore write instead of (123.13) 
+SE“’"3^P<s|A'’'|s>l06m + 
++ E - Es)3 log 2|^Z^|- 023.15) 
+The total shift 
+Finally, adding the two parts, we have the following formula for the level shift: 
+5-Es=f^EM2(Es-^)3log 
+19 
+m 
+; + 
++ ^-^(s|A4>|S) = ^(5 
+2|ES - Es 
+3/1 1 d<p 
+37rm2 30 
+a • 1 r dr 
+s); (123.16) 
+as was to be expected, the auxiliary quantity k does not appear.! 
+All the matrix elements in (123.16) are taken with respect to the non-relativistic 
+wave functions of the electron in the atom. For a hydrogen atom or a hydrogen-like 
+ion, these functions depend only on three quantum numbers: the principal quantum 
+number n, the orbital angular momentum l and its component m, but not on the 
+t The determination of the next-order corrections in the level shift involves very complicated 
+calculations. The most complete tabulation and a systematic derivation of the corrections, together with 
+further references, are given by G. W. Erickson and D. R. Yennie, Annals of Physics 35, 271, 447, 1965. 

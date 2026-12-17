@@ -1,0 +1,23 @@
+§90 
+Synchrotron Radiation 
+383 
+Fig. 15. 
+To calculate the total radiation intensity, (90.23) must be integrated with respect 
+to a) from 0 to e. We change to integration with respect to jc, noting that 
+and x therefore varies from 0 to o°. With two integrations by parts in the first term 
+in (90.23), we find 
+I = - e2m2x2 
+2V irfi2 / 
+4 + 5*jc3/2 + 4*2x3 
+(l+*x3'2)4 
+d>'(x)* dx. 
+(90.25) 
+Figure 16 shows a graph of the function I(x)lhi- 
+When x ^ the important region in the integral is jc ~ 1. Expanding the 
+integrand in powers of x and integrating by means of the formula 
+f xp<p'(x) dx = - ^ 3(4-,),6r(jv + l)n]v + ]), 
+0 
+we obtain 
+I = 1cl(1~^~-x+4»x2---j- (90.26) 
+When * >1, the important region is that in which pc3,2 ~ 1, i.e., x <§ 1. In the first 
+approximation, we can therefore replace <E>'(x) by <t>'(0) = - 31,6r(f)/2Vtt, and the 

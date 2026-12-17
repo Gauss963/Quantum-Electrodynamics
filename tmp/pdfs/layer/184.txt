@@ -1,0 +1,37 @@
+170 
+Radiation 
+§46 
+only those values Jf which are in accordance with the angular momentum addition 
+rule (Jf - Jf = j): 
+(46.15) 
+For given values of Ji and Jf9 the same rule (46.15) specifies the possible values 
+of the photon angular momentum j. But, since the probability of emission decreases 
+rapidly with increasing j, the emission occurs principally with the lowest possible 
+multipole order. 
+The components and Mf of the angular momenta J( and Jf, and m of the 
+photon angular momentum, satisfy the relation 
+Mi - Mf - m, (46.16) 
+which is obvious from the same law of addition of angular momenta. 
+The parities P, and Pf of the initial and final states of the radiating system must 
+be such that PfPph = P*, where Pph is the parity of the emitted photon. Since the 
+parities can have only the values ±1, this condition may also be written 
+PiP/-Pph. (46.17) 
+For an electric photon Pph ■= (-l)j, and the parity selection rule for electric multi¬ 
+pole radiation is therefore 
+PiPf = (-\y. (46.18) 
+The selection rules for total angular momentum and for parity are entirely 
+rigorous and must be satisfied in emission by any systems. There may also be 
+other rules which are more restrictive and which arise from certain properties of 
+the structure of particular radiating systems. These latter rules must of necessity be 
+approximate to some extent; they will be discussed in later sections of this chapter. 
+The dependence of the emission probability on the quantum numbers m, M, and 
+Mf is entirely determined by the tensor character of the multipole moments.. The 
+quantities Qjm with a given j form a spherical tensor of rank j. The dependence of 
+its matrix elements on these quantum numbers is given by the formula 
+Kn/J/M/|Qj,_ra|n,JiMi>|2=(^ ^ (46.19) 
+(see QM, (107.6)), where n conventionally denotes all the quantum numbers 
+specifying the state of the system, other than J and M. The reduced matrix 
+elements on the right of (46.19) do not depend on m, M„ Mf. On substituting this 
+formula in (46.9), we obtain the required dependence, which is proportional to 
+( Jf J Ji \2. 
+\Mf m -Mj ’ 

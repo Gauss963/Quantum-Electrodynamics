@@ -1,0 +1,47 @@
+§8 
+be written 
+The Polarization of the Photon 
+27 
+/ 1 + 6 
+V6 + *6 
+6~*6\ 
+1-6 / 
+(8.9) 
+All three parameters take values between -1 and +1. In the unpolarized state, 
+6 = 6=6 = 0; for a completely polarized photon, £i + £2 + £3 = 1. 
+The parameter 6 describes the linear polarization along the £ or tj axis; the 
+probability that the photon is linearly polarized along these axes is respectively 
+2(1 + 6) and 1(1 ~ 6)- The values 6 = +1 and -1 therefore correspond to complete 
+polarization in these directions. 
+The parameter 6 describes the linear polarization along directions at angles 
+<j) = ±47T to the 6axis* The probability that the photon is linearly polarized along 
+these directions is respectively 2(1 + 6) and 2(1 — 6)- This is easily shown by 
+projecting the tensor pap on the directions e = (1, ±1)/V2. 
+Finally, the parameter 6 represents the degree of circular polarization: accord¬ 
+ing to (8.6), the probability that the photon has right-hand or left-hand circular 
+polarization is respectively 2(1 + 6) and 2O “ 6)- Since these two polarizations 
+correspond to helicities A = ± 1, it is clear that 6 is the mean value of the helicity of 
+the photon. Moreover, for a pure state with polarization e, 
+6 = ie x e* • n. (8.10) 
+The quantities 6 and V(^i + ^) are invariant under Lorentz transformations 
+(see Fields, §50). 
+We shall later encounter the problem of the behaviour of the Stokes parameters 
+under the operation of time reversal. It is easily seen that they are invariant. This 
+property is evidently independent of the state of polarization, and therefore need 
+be proved only for a pure state. In quantum mechanics, time reversal corresponds 
+to replacing the wave function by its complex conjugate (QM, §18). For a 
+plane-polarized wave, this implies the changes! 
+k-^-k, e-»—e* 
+(8.11) 
+Under this transformation, the symmetrical part 
+i(eae$ +epe*) 
+of the density matrix is unchanged, and therefore so are 6 and 6- The fact that 6 
+is unchanged by this transformation is seen from (8.10), and is also evident from 
+the fact that 6 is the mean value of the helicity: the helicity is the component of 
+the angular momentum j in the direction of n, i.e. the product j • n, and both these 
+vectors change sign under time reversal. 
+t The change in the sign of e is necessary because time reversal changes the sign of the vector 
+potential of the electromagnetic field. The scalar potential, however, does not change sign, and the effect 
+of time reversal on the 4-vector e is therefore as follows: 
+Oo, e)->(eft, -e*). 
+(8.11a) 

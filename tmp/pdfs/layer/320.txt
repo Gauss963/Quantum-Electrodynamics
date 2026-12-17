@@ -1,0 +1,46 @@
+306 
+Invariant Perturbation Theory 
+§77 
+The expectation value (0|.. 1 .. |0) contains k — 1 pairs, and Wick’s theorem is 
+assumed to be valid for it. If the expectation value (0|.. cc+ .. [0> is expanded by 
+Wick’s theorem, it differs from (0|.. c+c.. |0) by just the term 
+(0|.. 1.. |0)(0|cc+|0) = (0|.. 1 .. |0); 
+in the expansion of (0|.. c+c.. |0), the corresponding term (0|.. 1 .. |0)(0|c+c|0) is 
+zero. Hence it follows from (77.2) that, if Wick’s theorem is valid for a matrix 
+element (0|.. c+c.. |0), it is still valid when c and c+ are interchanged. Since the 
+theorem is known to be valid for one particular order of factors (the normal order), 
+it is therefore true in every case. 
+Since Wick’s theorem is valid for products of operators a, b,..., it is also true 
+for all products which contain the linear combinations ip, ip, A of a, b,..., as well 
+as the latter operators themselves. On applying this theorem to the matrix element 
+(77.1), we bring it to the form of a sum of terms, each term being the product of a 
+number of pairwise expectation values. The latter will include contractions of the 
+operators ip, ip, A with “external” operators—those which create the initial parti¬ 
+cles or annihilate the final particles. These contractions are expressed in terms of 
+the wave functions of the initial and final particles by the formulae 
+(0|ACp|0> = Ap, (0|cpA|0> = A*, 
+(0\ipa;\0) = ipp, <0|ap^> = iPt • (77.3) 
+(0\bpip\0) = ip-p, <0|i//b p |0> = ip-p, 
+where Ap and ipp are the photon and electron wave functions with momentum p 
+(the polarization indices are omitted for brevity, as in §§73 and 74). Contractions of 
+the “internal” operators in the T product will also occur. Since the sequence of 
+factors in each contracted pair is preserved when applying Wick’s theorem, the 
+chronological sequence of operators is preserved in these contractions, and they 
+are therefore replaced by the corresponding propagators.t 
+Each term of the sum obtained from the matrix element by applying Wick’s 
+theorem is represented by a particular Feynman diagram. In the nth-order diagram 
+there are n vertices, each corresponding to one of the variables of integration (the 
+4-vectors xu x2, .. .)• Three lines meet at each vertex, two being continuous 
+(electron lines) and one broken (photon line); these correspond to the electron 
+operators ip and ip and the photon operator A as functions of the same variable Jt. 
+The operator \p corresponds to the incoming line and ip to the outgoing line. 
+By way of illustration, we shall give some examples of the correlation between 
+the terms of the matrix element in the third approximation and the diagrams. 
+t The following comment must be made regarding this last statement. In proving Wick’s theorem, 
+we have made use of the commutation rules for the operators c and c+, which are meaningful only for 
+real (“transverse”) photons. The “external” operators ct, c/ do in fact, of course, correspond to such 
+(initial and final) photons, but the operators A (which appear within the T product) describe, as shown 
+in §76, not only transverse photons. The situation here is similar to that in the calculation of (§76). 
+Owing to the relativistic and gauge invariance, it is sufficient to prove the theorem for those products 
+(i.e. components of the tensors (0|TAMAv... |0)) which are determined by the transverse parts of the 
+potentials. The theorem is then valid for all products. 

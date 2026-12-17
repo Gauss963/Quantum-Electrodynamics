@@ -1,0 +1,45 @@
+508 
+Radiative Corrections 
+§115 
+charge in a region r~ l/m( = ft/mc), where m is the electron mass. Outside this 
+region, the change in the field decreases exponentially. 
+One further general comment may be made. Hitherto we have implicitly 
+assumed that the radiative corrections arise from the interaction between the 
+photon field and the electron-positron field. Thus, by associating the internal closed 
+loops in the photon self-energy diagrams with the electrons, we have taken into 
+account the interaction of the photon with the “electron vacuum”. But the photon 
+also interacts with the fields of other particles; the interaction with the “vacua” of 
+these fields is described by similar self-energy diagrams, in which the internal loops 
+are associated with the appropriate particles. The contributions of these 
+diagrams differ in order of magnitude from those of the electron diagrams by several 
+factors of me/m, where m is the mass of the particle concerned and me the electron 
+mass. 
+The particles whose mass is closest to that of the electron are the muons and 
+the pions. The numerical ratios mjm^ and mjm„ are close to a. The radiative 
+corrections from these particles would therefore have to be taken into account 
+together with the electron corrections of higher orders. For muons, the radiative 
+corrections can in principle be calculated by means of the existing theory, but for 
+pions (which are strongly interacting particles) they cannot. 
+This places a fundamental limitation on exact calculations of specific effects in 
+present-day quantum electrodynamics. The use of arbitrarily high-order corrections 
+from the photon-electron interaction alone would be an invalid exaggeration of the 
+attainable accuracy. 
+The radiative corrections to Coulomb’s law discussed in this section are, as we 
+have seen, valid even at distances 1 \me. We can now add that the formulae 
+obtained cease to be valid at distances r < 1 Im^ (or 1/m^), where polarization of the 
+vacua of other particles becomes significant. 
+§ 115. Calculation of the imaginary part of the polarization 
+operator from the Feynman integral 
+In a direct calculation from the diagram (the loop in (113.1)), the polarization 
+operator in the first approximation of perturbation theory would be given by the 
+integral 
+\op^v ^ f d4n 
+_ e2 J tr y^Gip^Gip-k)^. (115.1) 
+This integral, however, taken over all four-dimensional p-space, is quadratically 
+divergent, and in order to obtain a finite result it would be necessary to regularize 
+the integral by the procedure described in §112. 
+Here, we shall not give the complete derivation, but show how one can use the 
+integral (115.1) to calculate the imaginary part of the polarization operator (which 
+has been determined in §113 by means of the unitarity condition); this derivation 
+includes a number of instructive points. 
+The imaginary part of the integral (115.1) does not diverge and therefore does 

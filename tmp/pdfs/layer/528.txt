@@ -1,0 +1,37 @@
+514 
+Radiative Corrections 
+§116 
+4-vectors: 
+jfi =/i(w2Wi)P^ +f2(u2yflul), 
+where fi and f2 are invariant functions, called the electromagnetic form factors of 
+the electron. 
+Since the 4-momenta p\ and p2 relate to the free electron, p2 = p2=m2, and 
+from the three 4-vectors pu p2 and k (which are related by k=p2-p{) we can 
+construct only one independent scalar variable, which we take as k2. Then the form 
+factors are functions of k2. 
+The expression for the current can also be put in other forms with different 
+choices of the two independent terms. Using the equations (116.4) and the com¬ 
+mutation rules for the matrices y, we can easily show that 
+(u2a^ui)kv = - 2m(u2y^ui) + (u2Ui)P**, (116.5) 
+where atlv = 2(y^yv - yvy*1)- The coefficient of this term will later be seen to have 
+an important physical significance, and we therefore write 
+r*1 = y^f(k2) - ~ g(k2)(r^kv, (116.6) 
+where / and g are two other form factors; the reason for writing the factor 1/2m 
+separately will be explained below.t For brevity, we shall always use the vertex 
+operator instead of the current, the u2 and u\ on either side being understood. 
+In order to determine the properties of the form factors, let us consider the 
+diagram (110.16) for the interaction of an electron with an external field. The 
+corresponding scattering amplitude is 
+Mfi = - ejfisd^Xk), (116.7) 
+where d^ is the effective external field (taking account of the polarization of the 
+vacuum). 
+The amplitude (116.7) describes two reaction channels. In the scattering chan¬ 
+nel, the invariant t is such that 
+t = k2 = (p2~p i)2^0. 
+Putting p- for p2 and - p t for pu we change to the annihilation channel, which 
+corresponds to pair production with 4-momenta p_ and p+. In this channel, 
+t = (p_ + p+)2 ^ 4m2. 
+The range 0 < t < Am2 is non-physical. 
+t To avoid misunderstanding, it may be mentioned that in the definition (116.6) k is assumed to be 
+the 4-momentum of the photon line coming to the vertex; for the outgoing line, the sign of the second 
+term would be reversed. 

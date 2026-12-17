@@ -1,0 +1,38 @@
+§2 
+Quantization of the Free Electromagnetic Field 
+9 
+For, if Aka and Afv belong to different wave vectors, then their product contains a 
+factor e,(k_k) r, which gives zero on integration over the volume; if they differ only 
+in polarization, e(a) • e(a )* = 0, since the two independent directions of polarization 
+are mutually orthogonal. Similar arguments apply to the vectors Eka and Hka. They 
+are conveniently normalized by imposing the condition 
+J (Eka • E£v + Hka • H£v) d3x = ft>5kkS««'. (2.22) 
+Substituting the operators (2.19) in (2.10), and carrying out the integration by 
+means of (2.22), we obtain the field Hamiltonian expressed in terms of the 
+operators c, c+: 
+H 2^^CkaC ka "1" C kc* ^ka )• (2.23) 
+k, a 
+This operator is diagonal in the representation considered (the matrix elements of 
+the operators c and c+ being given by (2.15)), and its eigenvalues are of course 
+(2.12). 
+In the classical theory, the field momentum is defined as the integral 
+P = ExH d3x. 
+In changing to the quantum theory, we replace E and H by the operators (2.19), and 
+thus easily find 
+P = S2(PL + «2QL)n, (2.24) 
+k, a 
+in agreement with the familiar classical relationship between the energy and 
+momentum of plane waves. The eigenvalues of this operator are 
+P=^HNka + k). (2.25) 
+k, a 
+The representation of operators by means of the matrix elements (2.15) is the 
+“occupation number representation”, corresponding to the description of the state 
+of a system (the field) by specifying the quantum numbers Nka (the occupation 
+numbers). In this representation the field operators (2.19), and therefore the 
+Hamiltonian (2.11), act on the wave function of the system, expressed in terms of 
+the numbers Nka; let this be d>(Nka, t). The field operators (2.19) are not explicit 
+functions of the time. This corresponds to the customary Schrodinger represen¬ 
+tation of operators in non-relativistic quantum mechanics. The state of the system, 
+^(Nka, 0, does depend on the time, and this dependence is governed by 
+Schrodinger’s equation, 
+i d&ldt = Hd). 

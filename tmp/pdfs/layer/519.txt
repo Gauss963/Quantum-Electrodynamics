@@ -1,0 +1,30 @@
+§114 
+Radiative Corrections to Coulomb's Law 
+505 
+If corrections are neglected, the field of a fixed centre (with charge ex) is given 
+by the Coulomb scalar potential = A{)] = ejr. The components of its three- 
+dimensional Fourier expansion are 
+<D(k) = AtfX k) = 4Wk2. 
+When the radiative corrections are included, this field is replaced by the “effective 
+field” 
+le) = Aie) + 2J0p ^ Alc) = Aj>e) + ^ 3>2>A|f >; 
+(114.1) 
+cf. (103.15). The second term gives the required change in the scalar potential. In 
+the first approximation of perturbation theory for 8P(k2), we must take the expres¬ 
+sion derived in §113 and replace gJ(k2) by the zero-order approximation: 
+2>(k2) ~ D(k2) = — 47r/k2. 
+Thus the radiative correction to the field potential is 
+S0>(k) = -^^(-k2). (114.2) 
+To determine the form of this correction in the coordinate representation, we 
+must take the inverse Fourier transform: 
+5<D(r) = j eik rS<D(k) d3k/(2ir)3. (114.3) 
+Since 5d>(k) is a function of t = -k2 only, integration over angles gives 
+8<D(r) = Jp j 8€>(t)^-^-~d(-t) 
+0 
+= 4^;im J 8<P(- y2) e^y dy; 
+in the last transformation, we use the fact that the integrand is an even function of 
+y = V - t. The contour of integration can now be moved into the upper half-plane 
+of y, and made to coincide with the cut of the function ^(-y2) (Fig. 20). This cut 
+ill© 
+C J2im 
+Fig. 20. 

@@ -1,0 +1,36 @@
+20 
+Photons 
+§7 
+and therefore 
+ji@k 0i "T ^i)^k ttkli' 
+Consequently 
+j (^ Yjm) al Yjm, jz(aYjm) silzYjm. 
+Since the spherical harmonic Yjm is the eigenfunction of the operators l2 and lz 
+which corresponds to the respective eigenvalues j(j + 1) and m, we arrive at 
+equations (7.1). 
+The three essentially different types of spherical harmonic vectors are obtained 
+by taking as the vector a the three following vectors:t 
+Vn n x V„ 
+V[j(j +1)]’ V[j(j +1)]’ 
+The spherical harmonic vectors are thus defined as 
+Y<™) = nxY$, P=(-l)i+l; 
+Yjm = n Yjm, P =(-1)’. 
+(7.3) 
+(7.4) 
+The parity P is also shown for each vector. The three vectors are orthogonal, Y$ 
+being longitudinal and Yjm and Yjm* transverse with respect to n. 
+The spherical harmonic vectors can be expressed in terms of the scalar 
+spherical harmonics: Yjm* in terms of spherical harmonics of the order l = j only, 
+and Yjm and Yj^ in terms of those of order l = j ± 1. This is immediately evident on 
+comparing the parities shown in (7.4) with the parity (-l)i+1 of a vector field in 
+terms of the order of the spherical harmonics concerned. 
+The spherical harmonic vectors of any one type are orthonormal: 
+/ 
+• Y fmdo = 8jj'8mm 
+(7.5) 
+For the vectors Yjm this is obvious from the normalization condition for the 
+t The operator V„ = |k|Vk, and acts on functions which depend only on the direction of n. In 
+spherical polar coordinates its two components are 
+V„ = 'A _J_L\ 
+Kdd’ sin 6 d(j))' 
+The operator denoted below by An is the angular part of the Laplacian operator: 

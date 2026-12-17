@@ -1,0 +1,40 @@
+438 
+Interaction of Electrons with Photons 
+§99 
+Problem 2. For a collision between two ultra-relativistic electrons, determine (in the centre-of- 
+mass system) the cross-section for simultaneous emission of two soft photons in opposite directions at 
+small angles to the electron momenta. 
+Solution. Photons moving in opposite directions are emitted by different electrons, each in the 
+direction of its motion. The cross-section for simultaneous emission is 
+do- = dcre, • aF({) 4* ■ aF(t) —, } 
+0)1 0)2 l (6) 
+£ = (e/m) sin 20, J 
+where e is the energy of each electron, 0 the scattering angle in the centre-of-mass system; 0 is the 
+same for each electron. No factor \ is needed in the cross-section, since the photons are certainly 
+emitted in different directions. The cross-section for elastic scattering of the electrons through small 
+angles in the centre-of-mass system, in the ultra-relativistic case, is the same as (4); cf. (81.11). Unlike 
+(1), the cross-section (6) behaves as 6d6 when 0~>0, and the integral therefore converges. On the one 
+hand, this enables us to extend the integration to 0=0, without any difficulty that the method might 
+cease to be applicable. On the other hand, the main contribution to the integrated cross-section now 
+comes from the region 0 ~ m/e, not 0 < mfe, and so the exact expression (2) has to be used. The result 
+of integrating the cross-section over scattering angles is 
+do-WlW2 = ~[5 + k(3)]r2e«2 
+7T 0)1 0)2 
+— * Q..2 2 do)i do)2 
+- j.yrea-, 
+the value of the Riemann zeta function being £(3) = 1.202. 
+§99. The method of equivalent photons 
+Let us compare two processes described by the diagrams 
+(99.1) 
+where the circles represent the whole of the internal parts of the diagrams. Diagram 
+(a) represents a collision between a photon k (k2 = 0) and a particle having 4- 
+momentum q (and mass m; q2= m2). The system resulting from the collision is a 
+particle or group of particles having total 4-momentum Q. Diagram (b) represents a 
+collision between the same particle q and another particle having 4-momentum p 
+and mass M (p2 = M2). After the collision, the latter particle has 4-momentum p', 
+and the same system Q is formed. The second process may be regarded as a 
+collision between the particle q and a virtual photon emitted by the particle p and 
+having momentum k = p-p' (k2< 0). If \k\2 is small, the virtual photon is not 
+greatly different from a real photon. Such a situation is evidently possible in 
+collisions of very fast particles: the electromagnetic field of a charged particle 
+moving with v ~ 1 is almost transverse, and therefore has properties similar to 

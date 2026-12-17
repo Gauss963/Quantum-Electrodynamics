@@ -1,0 +1,38 @@
+616 
+Asymptotic Formulae of Quantum Electrodynamics 
+§137 
+Substitution of I) from (135.29) gives the asymptotic form of the vertex operator 
+for real external electron lines: 
+rM(P2, P1; <?) = T'1 exp( - (log2 + 4 log log y)j, (136.8) 
+\q2\>p2 = p2=m2. 
+The factor which distinguishes this from its unperturbed value y* defines also 
+the difference between the amplitude for electron scattering in the external field 
+and its Born value. The scattering cross-section is therefore 
+da = daB exP (log2^ + 4loglogy)}. (136.9) 
+To eliminate the infra-red divergence, we still have to multiply this expression 
+by the sum of the probabilities for the emission of various numbers of soft photons 
+with energy not exceeding some small value comax, i.e. by the quantity (see (122.2)) 
+wmax “max “max “max 
+1+ J dw^ + j| J dwW| j dwU2 + • • • = exp ( J dwvj. (136.10) 
+0 0 0 0 
+The integral in the exponential is given by (120.14) (as the expression which there 
+multiplies dcrei), and the final result is the following asymptotic formula for the 
+cross-section for scattering of an electron with energy e at a high momentum 
+transfer: 
+da = daB exp( — — log log ——(136.11) 
+l v m comaxJ 
+\q2\ > m2, (a/lir) log2(e/m) ~ 1 
+(A. A. Abrikosov, 1956). The first-order term (with respect to a) in the expansion of 
+this expression is, of course, (122.12). 
+Note that, if we put comax~ e, one of the logarithms in (136.11) becomes of the 
+order of unity; that is, the double-logarithmic corrections cancel in the cross- 
+section for simultaneous emission of photons of any energy.! In the approximation 
+used, the exponential factor in (136.11) then becomes unity, and the cross-section 
+has its Born value, in agreement with the general statement at the end of §98. 
+§ 137. Double-logarithmic asymptotic form of the 
+electron-muon scattering amplitude 
+As an example of the second kind, let us consider the scattering of an electron 
+by a negative muon, taking only the case of scattering exactly backwards through an 
+t For scattering through a finite angle, the condition formulated in §98 for the photon to be soft 
+requires only that wmax ^ e, and so the formulae derived here can be used with logarithmic accuracy 
+even when wmax ~ e. 

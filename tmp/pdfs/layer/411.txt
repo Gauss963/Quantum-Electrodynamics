@@ -1,0 +1,58 @@
+§92 
+Electron-Nucleus Bremsstrahlung 
+397 
+The result is 
+derkp = ^4^ (— - —) — ^ (e • q)(e* • q) — dop- dok. 
+77 \mi mi) u q w 
+After summation over polarizations, the angular distribution of the radiation is given by a factor 
+sin2 0, where 0 is the angle between the direction of the photon k and the vector q, which lies in the 
+scattering plane (see (45.4a)). 
+After integration over the directions of the photon we have 
+j _ i6 2 2/0i e2\2 v'dcj sin 6 dd 
+(Two 3eie2ymi m2) v w v2 + v,2 — 2vv' cos 0’ 
+where 0 is the scattering angle. Finally, integration with respect to 6 gives 
+j 15 2 2 ^1 
+d(Ta> = 3 e\e2\- 
+\m i 
+v + v' da) 
+v — v' 0) ’ 
+For radiation in the field of a fixed centre of Coulomb force, this formula is equivalent to (92.16). 
+Problem 2. In the Born approximation, find the bremsstrahlung cross-section for a non-relativistic 
+collision of two electrons.! 
+Solution. In this case there is no dipole radiation, and we must therefore consider quadrupole 
+radiation. In the classical theory, the spectral distribution of the total intensity of quadrupole radiation is 
+given by 
+L = sbKDtt^l2, 
+where D* = 2 e(ixtXk - r2S,k) is the quadrupole moment tensor of a system of charges.$ For two 
+electrons we have, in their centre-of-mass system, 
+Dik = \e(3xiXk - r2Sik), r = n - r2. 
+In the quantum theory, the Fourier components must be replaced by the matrix elements (cf. the 
+discussion of dipole radiation in §45), and, with appropriate normalization of the wave functions (plane 
+waves) and division by the photon energy w, we obtain the cross-section for emission of radiation with 
+scattering of the electrons into the range of states d3p': 
+dcr P' 
+1 
+90 a |(I9ik)p'p| u(27t)3’ 
+where v = 2p/m is the initial velocity of relative motion; the emitted frequency co = (p2-p'2)/m. 
+The operator Dik is calculated by threefold commutation of the operator Dik with the Hamiltonian 
+and is§ 
+Dik = 2e H 
+Xi - „ Xi\ 
+7?Pk + Pk-p) + 6 (Xk * , * Xk\ 
+{7P‘ + Pi7l 
+(XiXkXi A , A XiXkXi\ 
+(-P-P'+P'-?-)- Sik 
+(XI A , A Xi 
+[ppl + pl? )]■ 
+t The collision velocity v satisfies the conditions a<e2fhv< 1. The classical case (e2/hv> 1) is 
+discussed in Fields, §71, Problem. 
+t This formula is obtained from Fields (71.5) in the same way as (67.11) in that book is derived from 
+(67.8). 
+§ This expression is analogous to the classical form 
+Dik = 4e3 
+m2 [<> p Pk + 6 Pi 
+r P 
+which would be obtained on differentiating Dik and using the classical equation of motion: 
+1 2/3 
+imr = e r/r . 
+QE4 - AA 

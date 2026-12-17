@@ -1,0 +1,33 @@
+§109 Electron Propagators in an External Field 483 
+and the function G(e) correspondingly satisfies the equation 
+[yp - eyA(e)(x) - m]G(e)(x, x') = 8(4)(x - x'); (109.6) 
+cf. the derivation of (107.5). 
+The diagram technique, which expresses the exact propagator ^ as a series in 
+powers of e2, is obtained by changing from the Heisenberg to the Furry represen¬ 
+tation, in exactly the same way as the earlier change to the interaction represen¬ 
+tation. The resulting diagrams are of the same form, with the continuous lines now 
+corresponding to factors iG(e) instead of iG. 
+One slight difference in the rules for writing the analytical expressions for the 
+diagrams arises because in the coordinate representation G(e) is not a function of 
+the difference x - x' only. In a constant external field, however, the homogeneity of 
+time is preserved, and so the times t and t' will again appear only as the difference 
+t-t' = t: 
+G(e) - G(e)(r, r, r'). 
+The momentum representation is obtained by a Fourier expansion with respect to 
+each of the arguments of the function: 
+r, = I// ««»• p„ 009.7) 
+Each line corresponding to the factor iG(e)(e, p2, pi) must now be assigned one value 
+of the virtual energy e and two values of the momentum, the initial value pi and the 
+final value p2: 
+iG(e)(e, p2, pO = p2 e pi. (109.8) 
+This leads to the rule for writing the analytical expressions, in which the integration 
+over del2ir is normal, but those over d3pi/(2^r)3 and d3p2/(27r)3 are independent, the 
+conservation of momentum at each vertex being taken into account. For example, 
+e-o) 
+= e2 jjj G<c)(e> P2, p")y*G(e)(e - w, p" — k, p'-k)x 
+X y”G(e>(e, p', pi)D^(o), k) d4k d3p’ d3p" 
+(2tt)4 (2ir)3 (2tt)3' 
+(109.9) 
+It is important to note that in this technique one must also take account of 
+diagrams with “self-closed” electron lines, which in the ordinary technique are 
+rejected as being associated with a “vacuum current”. When an external field is 

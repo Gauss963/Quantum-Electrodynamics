@@ -1,0 +1,36 @@
+§130 
+Photon Splitting in a Magnetic Field 
+587 
+The presence of an external field makes the decay of the photon possible; this 
+decay is represented by diagrams with three photon ends and one or more 
+external-field lines. The possibility is, however, dependent on the nature of the 
+photon polarization. The dependence may be deduced from the conservation laws 
+(130.7) and the change in the photon dispersion relation in a magnetic field. 
+The dispersion relation may be written 
+co = k + 0(k), (130.8) 
+where j3(k) is an increment that is small (in a weak field). Its presence makes 
+possible, in principle, the fulfilment of equations (130.7) for momenta ki and k2 lying 
+in a certain narrow cone near the direction of k. Since the directions of all three 
+vectors k, ki, k2 are close together, they can all be regarded as parallel to k in the 
+small terms j3(k), and we can take ki + k2= k. The law of conservation of energy 
+then becomes 
+P(kk) - fh(Kki) - /32(kk - k/ci) = ki + |k - kt| - k 
+(where K = k/k); since the dispersion relation depends on the polarization of the 
+photon, the functions j3, j3i, j32 may be different. Since 
+|k-k,| = [(k - k,)2 + 2kk|(l - cos fl)]1'2 = k - k, + ^ 
+where d is the small angle between k and ki, we have 
+0(kk) - j3i(KkO - 02(icki) = kkid2/2(k - kx) > 0. (130.9) 
+This inequality specifies the properties of the dispersion relation that are necessary 
+for decay. 
+For frequencies co the dispersion relation is given by (130.5) and (130.6), so 
+that j3(k) ~ - k[n(K) - 1], where the function m(k) depends on the direction of the 
+vector k but not on its magnitude. Then we must have 
+ki/ii(K) + (k - ki)n2(K) - kn(k) > 0. (130.10) 
+Since n± > n\\, this condition immediately excludes the decays 
+71-^711+711, 7±-*7|+ 7±> 
+where y denotes a photon, and _L and || correspond to the two polarizations defined 
+above.! 
+For the decays 
+7i”>7±+ 7±> 711-^711+71* 
+t Numerical calculations show that n± > ny is true not only when oj <§ m and (130.5) and (130.6) are 
+valid, but for all co < 2m, the threshold for pair production by the photon. 

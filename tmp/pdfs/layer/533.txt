@@ -1,0 +1,43 @@
+§117 
+with the 4-vectors 
+Calculation of Electron Form Factors 
+519 
+f = p-p_ = (0, f), P=p_-p+ = (0, 2p_). (117.8) 
+The integration now amounts to the calculation of the three integrals with 
+different numerators 
+I,F,F 
+i ,r,/T dof 
+1 - cos 0 2tt * 
+(117.9) 
+The integral I is logarithmically divergent when 0-^0. If it is written as 
+t-4m2 -(t-4m2) 
+I= f d(f2)/i2 = f d(j2)lf2, 
+0 0 
+we see that the divergence corresponds to small “masses” of the virtual photon, i.e. 
+it is an “infra-red” divergence, which will be further discussed in §122; here we 
+shall merely note that the divergence is fictitious, in the sense that, when all 
+physical effects are correctly taken into account, the divergences of this kind 
+cancel out. We can therefore cut the integral off at any lower limit, and then, in the 
+subsequent calculation of real physical phenomena, make this limit tend to zero. 
+Here it will be simplest to apply the cut-off in a relativistically invariant manner. 
+To do so, we assign to the virtual photon / a small but finite mass A (<^m), i.e. make the 
+change 
+f^f1 
+in the photon propagator D(f2) in (117.2). Then 
+-(t-4m2) 
+/ 
+d(J2) . t-4m2 
+jTfp=i°g—p—, 
+(117.10) 
+(117.11) 
+The integral Itl, in which is a space-like 4-vector, must be expressed in terms 
+of the 4-vector P^, which (unlike k*\ the only other available 4-vector) is space-like 
+for all p+ and p_. Hence I* = AP*. If this equation is multiplied by P^ and the 
+integral P^I^ is calculated in the centre-of-mass system of the pair (with the 
+components of the 4-vectors / and P given by (117.8)), the result is 
+i 
+.1 f f • p d cos 6 
+j 1 - cos 0 
+-l 
+i 
+= -2 J d cos 0 = - 1. 

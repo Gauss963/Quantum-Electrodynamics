@@ -1,0 +1,47 @@
+442 
+Interaction of Electrons with Photons 
+(in ordinary units) 
+ti(<o) d<o = — Za log-^r^-—. (99.16) 
+TT flco (O 
+The approximation used here signifies that the numerical coefficient in the 
+argument of the logarithm remains indeterminate. The inclusion of such a 
+coefficient would mean the addition of a relatively small quantity (~1) to the large 
+logarithm and would be superfluous having regard to the accuracy of the method. 
+PROBLEMS 
+Problem 1. From the photon-electron scattering cross-section, find the bremsstrahlung cross- 
+section in a collision between a fast electron and a nucleus. 
+Solution. In the frame of reference K\ in which the electron is at rest before the collision, the 
+process may be regarded as the scattering by the electron of the equivalent photons of the field of the 
+nucleus.t According to (86.10) the cross-section for scattering of a photon by an electron in the frame 
+K\ is 
+At *\ 2 w do) 
+acrsc(a)i, (0\) = 7TTe-J wrio.+f!>i+/m_m)2_2mn __L)1 
+i Lwi <«)i \<i>i a)i/ \0)i o)i/J 
+(1) 
+where om and o)\ are the initial and final energies of the photon in this frame. The bremsstrahlung 
+cross-section in the frame Ki is 
+dorbr(a){) = J do)i • n(a)i) dcrsc(ft>i, a>5), (2) 
+where n(o)i) is the function (99.16). Since the cross-section is invariant, the change to a frame K in 
+which the nucleus is at rest involves only a change in the frequency o){. The frequencies o)j and o>' in the 
+frames Ki and K are related by the Doppler formula 
+o/= yo)}(l — i> cos 0i), y = 1/V(1 - v2), (3) 
+where 01 is the scattering angle in the frame Ki. The same angle relates o)[ and <oi according to (86.8): 
+0)1 0)1 
+m (1 - cos 61). 
+(4) 
+From (3) and (4) we have 
+o)[ = (oie'le, (5) 
+where e (=my) and e' are the initial and final energies of the electron in the frame K (e-e' = o)'). 
+Substituting (5) in (1), we find 
+dcr sc = 7rr 
+2 m do/ 
+£0)1 
+m2 o)'2 2mo)' 
+72 2"-T 
+£ 0)1 0)1 £ 
+This expression is to be substituted in (2) and the integration over do)i carried out with o/ (i.e. e') fixed, 
+the range being from o)i,min = mo)'/2£' to o)i,max = 2£o)'lm; these values are given by (3) and (4) with 
+0i = 0 and 0i = 77. Because the integral converges rapidly for large o>i, the main contribution to it comes 
+t The scattering of virtual photons by the nucleus (in the rest frame of the nucleus) is excluded by 
+the large mass of the latter: the scattering cross-section tends to zero with increasing mass of the 
+scattering particle. 

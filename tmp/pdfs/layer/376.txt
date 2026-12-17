@@ -1,0 +1,32 @@
+362 
+Interaction of Electrons with Photons 
+§87 
+The tensor trace 
+p{tQ^p%]Qpk 
+is now calculated as the trace of the matrix product of the matrices (87.6)-(87.9), 
+using (33.5). The result is 
+\M„\2 = 8ttV tr{(p(e)'Q0p(c)Qo + P<C)'Q * p(e)Q) + 
++ (I + S') • (p<e)'QopwQ + p(e)’Qp(e>Qo) - i(t - €') • P(e)'Q x P(e)Q + 
++ (t • €')(p<c)'QoP(e,Qo - p(e)'Q • p(c)Q) + 
++ p“’'(S' • Q)p(e)(g • Q) + p(c)'(S • Q )p<e)(r • Q) - 
+- it x t' • (p(e)'Qop<c)Q - P<e)'Qp(e)Qo)}. (87.10) 
+Scattering by unpolarized electrons 
+We shall complete the calculation of the cross-section for the scattering of 
+polarized photons by an unpolarized electron, summed over polarizations of the 
+final electron. To do so, we must put in (87.10) 
+p(e) = kyp + m), p(e)l = kyp' + m), 
+double the result, and substitute it in place of \Mfi\2 in the formula (64.22) for the 
+cross-section: 
+da = 
+1 
+dt d<\> 
+32n (s - m ) 
+2\2 |M„f, 
+where is the azimuth in the centre-of-mass or laboratory system. Some of the 
+terms in (87.10) are identically zero; the calculation of the other terms gives the 
+final result (with the notation (86.15)) 
+da - {da + 2r\ ^ {(6 + 8)[" ~ })] 
+(87.11) 
+Here da is the scattering cross-section for unpolarized photons given by (86.9); the 
+factor 2 appears because there is no summation over the polarizations of the final 
+photon in (87.11). 

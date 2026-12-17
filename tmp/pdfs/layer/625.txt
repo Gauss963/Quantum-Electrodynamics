@@ -1,0 +1,30 @@
+§135 Separation of the Double-logarithmic terms 
+tangential and normal to the pxp2 plane: 
+611 
+f = upl + vp2 + f± 
+= /| + /x, (135.13) 
+fiPi = fiP2 = 0. (135.14) 
+As new variables, we take the coefficients u and v and 
+P = -fl 035.15) 
+It is evident from the conditions (135.7) that the metric in the pxp2 plane is 
+pseudo-Euclidean. The time axis can therefore be taken in this plane, so that /± is a 
+space-like 4-vector and p > 0. 
+Let the indices 0 and x temporarily denote the components of 4-vectors in the 
+Pip2 plane; y and z those in the normal plane. To transform the 4-volume element 
+d4f = d2f±d2f\\ 
+to the new variables, we write 
+d2f± = |f±| d|f±| d<fr 
+= 2 dp d<t> 7T dp 
+(since the integrand in (135.9) is independent of the angle </>). Also 
+d2/»= 9(fo,fx) 
+d(u, v) du dv 
+= \PtoP2x “P20Pu| du dv 
+~ ||q2| du dv. 
+since pi is small, so that plx = plo and 
+(PwPlx — PloPlx)2 ~ (P10P20 — PlxPlx)2 
+= (P1P2)2 = (k2)2- 
+Thus 
+d4f = i\t\ du dv d2/x 
+->2Tr\t\ du dv dp. (135.16) 
+The calculations now depend on the relation between p2, pi and m2; two cases 
+will be considered. 

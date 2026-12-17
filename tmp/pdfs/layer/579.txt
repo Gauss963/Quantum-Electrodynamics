@@ -1,0 +1,41 @@
+§126 
+The Double Dispersion Relation 
+565 
+To include this condition automatically, we must write the dispersion relation 
+“with subtraction” (as in deriving (111.13) from (111.8)). The required relation is 
+obtained in a natural manner by first using an identical transformation: 
+1 
+st 
+, +. t , i 
+(s'-s)(t'-t) (s'- s)(t'- t)s't' (s'-s)s't' (t'-t)s't' s'tr 
+Substitution of this in the integrand (126.8) gives 
+w,c M St f f A2(s',t')ds'dt' . s ( f (s') ds' t (g(t')dt' 
+M(M)_7r2J J (s'-s)(t'-t)s't' + ttJ (s'-s)s' + ttJ (t'-t)t' + c’ 
+where 
+m=±/M±nd,,, M±ods, 
+IT J t IT J S 
+> .yf/'-'.V"--*-- 
+These equations would, however, be meaningful only if all the integrals con¬ 
+verged. If not, the functions /(s), g(t) and the constant C must be assigned 
+specified values in accordance with the renormalization condition, putting 
+C = 0, f(s) = Au(s, 0), g(t) = Au(0,t), 
+where Au is the imaginary part of M(s, t) which appears as t increases for a given 
+small s (just as A}5 is the imaginary part which appears as s increases for a given 
+small t). The first of these equations is obvious: C = M(0,0) = 0. The second (and 
+similarly the third) follows on comparing the equation 
+M(s, 0) = — f 
+TT J 
+f(s’) ds' 
+(s'-s)s' 
+with the single dispersion relation (126.5) written “with subtraction” according to 
+(126.20): 
+Thus the double dispersion relation “with subtraction” is finally 
+A;(s', t') 
+■ds'dt' + 
++ - 
+- s)(t' - t) s't' 
+fAu(s', 0) t fAu(0,n 
+J (s'-s)s' 77 J (t'-t)t' 
+(126.21) 
+(126.22) 
+If s and t are themselves within the region of integration, the integrals (126.21), 

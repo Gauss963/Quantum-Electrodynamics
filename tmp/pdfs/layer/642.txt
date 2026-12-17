@@ -1,0 +1,40 @@
+628 
+Electrodynamics of Hadrons 
+§138 
+is interpreted as the difference between the charge distribution and a point charge. 
+It must be stressed, however, that this interpretation is not to be taken literally. The 
+function p(r) does not relate to any particular frame of reference, since there is a 
+different frame for each value of q. 
+The Breit frame is the same as the rest frame of the particle, and independent of 
+q, only in the non-relativistic limit of small q2 M2, when the change in the particle 
+energy in scattering is negligible. The initial and final states of the particle are the 
+same in this approximation, and so the transition current becomes a diagonal 
+matrix element, with p(r) the actual spatial distribution of charges. For the 
+elementary particles, however, the values of |q| for which the form factors vary 
+considerably are only slightly less than M. In the non-relativistic limit for these 
+particles, we can therefore replace F(-q2) by F(0), i.e. regard the particle as a 
+point. The situation is different for nuclei. The mass M of a nucleus is proportional 
+to the number A of nucleons in it, and the typical value of |q| ~ 1/JR, i.e. is 
+proportional to A-1/3 (JR being the radius of the nucleus). Hence, for sufficiently 
+heavy nuclei, the typical q2<^M2, and so the non-relativistic treatment is per¬ 
+missible throughout the significant range. Thus the concept of the electromagnetic 
+structure of the nucleus becomes a quite definite one. 
+For a spin-2 particle, (138.7) gives in the Breit frame 
+J°fi = (Fe - Fm)™ (a2u,) + Fm(a2y°u,) 
+= Fe(u2y°Ui), (138.10) 
+Jfi = 2^FmiqX(u2Xu,), (138.11) 
+where X is the three-dimensional spin operator (matrix) (21.21), and in (138.10) the 
+equation 
+e(u2y°U\) = M(u2Ui) 
+has been used; this is easily verified by means of Dirac’s equations for u\ and u2 
+with pi = -p2. 
+The time component of the transition current (138.10) differs from the 
+expression for a “point particle” (an electron) by a factor Fe(-q2). We can therefore 
+say that the form factor Fe (called the electric form factor) describes the “spatial 
+distribution of charge” in accordance with (138.9). 
+Similarly, the three-dimensional vector (138.11) can be correlated with the 
+“spatial distribution” of the current density ej(r) = curl p,(r), where 
+Kr) = 2^2jFm(-q2)ei-rd3q 
+is the “magnetic moment density”. Thus the magnetic form factor Fm may be 
+interpreted as the magnetic moment spatial distribution density, of course with the 
+same reservations as were expressed above with regard to the charge distribution. 

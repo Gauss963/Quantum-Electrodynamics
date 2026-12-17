@@ -1,0 +1,38 @@
+§49 
+Radiation from Atoms: The Electric Type 
+183 
+Since the dipole moment is a purely orbital quantity, its operator commutes 
+with the spin operator, i.e. its matrix is diagonal with respect to the number S. For 
+the number L, the dipole moment is subject to the same selection rules as any 
+orbital vector (see QM, §29). Thus transitions between LS-type states are subject 
+to the following selection rules (in addition to (49.1), (49.2)): 
+S'-S = 0, (49.5) 
+\V - L| ^ 1 ^ L + L'. (49.6) 
+It should again be stressed that these rules are approximate, and no longer apply 
+when the spin-orbit interaction is taken into account. 
+The rule (49.5), which forbids transitions between terms of different multi¬ 
+plicity, is valid not only for electric dipole transitions but for all electric transitions: 
+the electric multipole moments of all orders are orbital tensors, and therefore their 
+matrices are diagonal with respect to spin. For instance, for electric quadrupole 
+transitions, in addition to the general rules 
+\J'-J\^2^J + J’, PP'= 1, (49.7) 
+in the case of LS coupling we have the further rules 
+S’-S = 0, \U - L| ^ 2 ^ L + L'. (49.8) 
+The emission probability can be written in explicit form as a function of the 
+numbers S, J, This is done immediately by means of the matrix elements of 
+spherical tensors in the addition of angular momenta. According to QM, (109.3), we 
+havet 
+Kn'L'SJ'||d||nLSJ)|2 = (2J + l)(2/'+l){y £ ^}2|<n'L'||d||nL>|2. (49.9) 
+Substitution of this in (49.4) gives 
+A, C T > T' C 'j 2 
+w(nLSJ-+n'L'SJ’) = ~(2J’+D[j L \j |<n'L'||d||nL>|2, (49.10) 
+with « = a>(nLS -> n'L'S).t 
+A sum rule can be derived for these probabilities. The squares of the 6j-symbols 
+satisfy the summation formula (see QM, (108.7)) 
+2(2i'+l,{y [' <49.11) 
+t The “angular momenta of sub-systems 1 and 2” in the formulae in QM, §109, are here to be taken 
+as the orbital angular momentum and spin of the atom, whose interaction is neglected; the quantities / Vq 
+are represented by the orbital vector dq. 
+t In neglecting the spin-orbit interaction in the calculation of the matrix elements, we also neglect 
+the dependence of the frequencies on J and J\ i.e. the fine structure of the initial and final levels of the 
+atom. 

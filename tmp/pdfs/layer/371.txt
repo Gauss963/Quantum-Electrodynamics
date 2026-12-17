@@ -1,0 +1,38 @@
+§86 Scattering of a Photon by an Electron 
+be expressed in terms of the energy co' of the scattered photon: 
+357 
+, 2m dco f a) , co ' (m m\2 1 1 \1 1A. 
+da = irr2-— — + — + —--2 ml —-, (86.10) 
+CO ICO CO \CO CO / \co CO / J 
+with co' varying in the range 
+r^co. (86.11) 
+CO 
+1 + 2co/ra w* 
+When co < m, we can put co' ~ co in (86.9), and the result is, as it should be, the 
+classical non-relativistic Thomson’s formula 
+da = ir2(l + cos2 #) do'; 
+(86.12) 
+see Fields, (78.7). 
+To calculate the total cross-section, we return to formula (86.6). The invariants 
+s, t, u there take values satisfying the inequalities 
+s^m2, t ^ 0, us^m4. (86.13) 
+These have already been derived in §67; the corresponding physical region is I in 
+Fig. 7 (§67). They are also easily obtained directly from the expressions for the 
+invariants in the centre-of-mass system. Here p + k = 0, and the energies e of the 
+electron and co of the photon are related by e = V(o>2+ m2). The invariants are 
+s = (e + co)2 = m2 + 2 co (co + e), 
+u = m2- 2co(e + co cos 0), 
+t = - 2co2(l - cos 0), 
+(86.14) 
+where 6 is the scattering angle (the angle between p and p' or between k and k'). 
+The three inequalities (86.13) then result from the conditions co ^ 0 and -1 ^ 
+cos 6 ^ 1. 
+For a given s (i.e. a given energy of the particles), the integration with respect 
+to t can be replaced by one with respect to u = 2m2 - s - t over the range 
+m4ls ^ u ^ 2m2- s. 
+Using instead of s and u the quantities 
+x = (s - m2)/m2, y = (m2 - u)lm2, 
+we obtain 
+I [(W),+W+KM)]* 
+*/(*+!) 
+(86.15) 

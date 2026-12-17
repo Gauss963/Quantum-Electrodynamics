@@ -1,0 +1,42 @@
+376 
+Interaction of Electrons with Photons 
+§90 
+frequencies: 
+(J^y 
+m m 
+0 m-(ol 
+(cl) i + Cl>2 — in)2 
+2 2 
+Wi(02 
+dcoi dco2. 
+The value of the integral is (tt2 — 9)/3, and we thus return to formula (89.6). 
+§90. Synchrotron radiation 
+According to the classical theory (Fields, §74), an ultra-relativistic electron 
+moving in a constant magnetic field H emits a quasi-continuous spectrum with a 
+maximum at the frequency 
+a) ~ o)o(slm)3, (90.1) 
+where 
+o>o= t>Mff/|p| 
+His (90.2) 
+is the frequency of revolution of an electron having energy e in a circular orbit (in 
+a plane perpendicular to the field).! We shall assume that the longitudinal velocity 
+of the electron (parallel to H) is zero, as can always be achieved by a suitable choice 
+of the frame of reference. 
+Quantum effects in synchrotron radiation originate in two ways: from the 
+quantization of the motion of the electron, and from the quantum recoil when a 
+photon is emitted. The latter is determined by the ratio hcj/s, and this must be 
+small if the classical theory is applicable. It is therefore convenient to use the 
+parameter 
+— K JpJ _ Hg _ ftcop / S \3 
+* H0 m H0m e \m / ’ 
+(90.3) 
+where H0 = m2l\e\h (= m2c3l\e\h) = 4.4 x 1013 G. In the classical case, x ~ We < 1. 
+In the opposite limit (x > 1), the energy of the emitted photon ha) ~ £, and (as we 
+shall see below) the significant region of the spectrum extends to frequencies at 
+which the electron energy after the emission is 
+e' — mHolH. (90.4) 
+If the electron remains ultra-relativistic, the field must satisfy the condition 
+HIH0<\. (90.5) 
+The quantization of the electron motion itself is expressed by the ratio ftco0/e; 
+hct)o is the interval between adjacent energy levels for motion in a magnetic field. 
+t In this section we shall put c = 1 but retain factors of h. 

@@ -1,0 +1,39 @@
+190 
+Radiation 
+§51 
+(see QM, (106.12)), the emission of all three components is equally probable in this 
+case. 
+The relative intensity of the Zeeman components when observed in a particular 
+direction (relative to the direction of the magnetic field applied to the source) is of 
+greater interest, however. According to (45.5), the probability of emission (and 
+therefore the line strength) in a given direction n is proportional to X |e* - d/*|2, 
+where the summation is over the two independent polarizations e which are 
+possible for a given n. 
+For observation along the field (along the z-axis), this sum is 
+|(dx)/i|2+K)/il2> 
+or, in spherical components, 
+i(d,),ii2+Kd_1),i|2. 
+This means that only the two a components (m = ± 1) are observed in the 
+longitudinal direction (along the field). Their intensities are proportional to 
+(m*1 ±1 —m)' <51-7> 
+These lines have definite values of the component m of the angular momentum in 
+the direction of propagation, and either right-hand (m = 1) or left-hand (m = - 1) 
+circular polarization (see §8). 
+For observation in a direction perpendicular to the field (along the x-axis, say), 
+the intensity is proportional to the sum 
+|(d2)/i|2 + |(d,)„|2 = |(do)/,f + l{|(d1)/i|2 + Kd-O/il2}. 
+Thus two a components and a ir component are observed in the transverse 
+direction, with respective intensities proportional to 
+1 ( r 1 J V a (Jf 1 J \2 
+2\M + 1 ±1 -M) \M 0 -M) ’ 
+(51.8) 
+the intensities of the a components are half as great as in the case of longitudinal 
+observation. The u component is linearly polarized along the z-axis; the a 
+components, as observed in this direction, are linearly polarized along the y-axis. 
+The relative intensities of the Zeeman components are seen to be entirely 
+determined by the initial and final values of J and M, and not by any other 
+properties of the levels. 
+The selection rules forbid electric dipole transitions between Zeeman com¬ 
+ponents of the same level, since all these have the same parity. Such transitions 
+occur as magnetic dipole transitions, for the same reason as was mentioned at the 
+end of §50 in respect of transitions between hyperfine structure components of a 

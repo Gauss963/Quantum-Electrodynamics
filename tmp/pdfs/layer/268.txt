@@ -1,0 +1,39 @@
+254 
+The Scattering Matrix 
+§65 
+polarization of the final electron, we must also put p' = iiyp' + m), and double the 
+result; this operation is equivalent to summation over the polarizations of the 
+electron. Thus we have 
+2 2 |M/i|2 = 2 tr {yp' + m)A(yp + m)A}, (65.7) 
+polar. 
+where the sum is taken over initial and final polarizations, and the factor { converts 
+one summation into an averaging. 
+The density matrix p' in (65.4) is a secondary quantity which essentially 
+represents the properties of the detector as selecting one or the other polarization 
+of the final electron, not the properties of the scattering process as such. There is 
+the question of the polarization state of the electron resulting from the scattering 
+process itself. If pV) is the density matrix of this state, then the probability of 
+detecting an electron in the state p' is obtained by projecting pV) on p', i.e. by taking 
+the trace tr (p^ p'). This will be proportional to the corresponding cross-section, i.e. to 
+|M/i|2. A comparison with (65.4) shows that 
+pW-ApA. (65.8) 
+Since we know that p(/) must have the form (65.5) with some 4-vector a^, we need 
+only determine the latter. This could be done by means of formula (29.14), but it is 
+even simpler to proceed as follows. 
+We have seen in §29 that the components of the 4-vector a can be expressed in 
+terms of those of the 3-vector £ which is (twice) the mean value of the electron spin 
+in its rest frame. The polarization states of the electrons are entirely determined by 
+these vectors, and it is convenient to express the scattering cross-section also in 
+terms of them. The square \Mfi\2 will clearly be linear in each of the vectors £ and 
+which relate to the initial and final electrons, and its form as a function of £' will be 
+\Mfi\2=a + p-£, (65.9) 
+where a and (3 are themselves linear functions of £. 
+The vector £' in (65.9) is the particular polarization of the final electron that is 
+selected by the detector. The vector corresponding to the density matrix p^, is 
+easily found as follows. According to the above argument, 
+|M/i|2~tr(p'p(0). 
+Since this quantity is relativistically invariant, it may be calculated in any frame of 
+reference. In the rest frame of the final electron we have, by (29.20), 
+p'p(f) ~ (1 + <t • £')(! + a • 
+Hence 
+|M„|2~1+£'•£», 

@@ -1,0 +1,43 @@
+§87 
+where 
+Scattering of a Photon by an Electron 
+361 
+a± = 
+1 
+s -m2 
+1 
+w-m2* 
+In the subsequent calculations, it is convenient to apply to Q^v the same formal 
+treatment as has been described in §8 for the photon density matrix: the four 
+components of the tensor (87.3) in the directions e{l\ e(2) are combined to form a 
+two-rowed matrix Q which is then expanded in terms of Pauli matrices. Similarly 
+to (8.18), we obtain 
+Q = Qo + Q • <r, Q = (Qu Q2, Q3). (87.6) 
+The components of the tensor Q^v = y°Qlvy° in (86.5) are easily seen from (87.3), 
+(87.5) and the rules (65.2a) to be obtained from those of Q^ on replacing Q0, Qi,... 
+by Qo, Qu • • • , where 
+Qo = Qo, Qi = - Qu Q2 = -Qi, Qi = Qu (87.7) 
+and simultaneously interchanging the indices p,, v.f In matrix form, 
+Q = Qo + Q-<t. (87.8) 
+Let us now define more precisely the sense of the 4-vectors e(l\ e(2) in relation 
+to the polarization of the photons. For each photon, the independent directions of 
+polarization will be determined by the components of the 3-vectors e(1), e(2) trans¬ 
+verse to the photon momentum k.t It is easily seen that, in both the centre-of-mass 
+system and the laboratory system (in which the initial electron is at rest), the vector 
+P is in the plane of k and k', and N perpendicular to that plane. The direction e(1) is 
+therefore that of the polarization perpendicular to the plane of scattering, and e(2) is 
+that of the polarization in the plane of scattering. It must also be noted that the 
+Stokes parameters £i, £2, 6 are defined with respect to the axes xyz, which form a 
+right-handed set with the z-axis in the direction of k. It is easily seen that for the 
+initial photon the vectors N, P±, k form such a set, and for the final photon the 
+vectors N, -Pi, k' (where P± and Pi are the components of P perpendicular to k and 
+k' respectively). A change of sign e{2) in the photon density matrix (8.17) is 
+equivalent to a change of sign of £i and £2- The density matrices of the initial and 
+final photons, referred to the unit 4-vectors e(l) and e(2), are therefore 
+P(y) = k ! + €•"), € = (!., 6,6); ] /0„m 
+[ (87.9) 
+pM,=ki+$'•<*), so. 
+t For the matrix Q^ in the original form (86.4) we should have simply Q^ This property, 
+however, is lost as a result of transformations such as (87.4). 
+$ The longitudinal components of e, like the time components of the 4-vectors e, can here be simply 
+ignored; this is permissible, owing to gauge invariance. 

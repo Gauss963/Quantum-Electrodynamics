@@ -1,0 +1,33 @@
+§21 
+The Symmetrical Form of Dirac's Equation 
+79 
+equation: in the limit, all four components of ip are non-zero, although only two of 
+them are really independent. A more convenient representation of the wave 
+function ip would be one in which two of its components were zero in the limit. 
+Accordingly, we replace £ and 17 by linear combinations cp and x: 
+<P = + V), x = - v)- 
+(21.17) 
+Then x = 0 for a particle at rest. This will be called the standard representation of 
+ip. On inversion, </> and x are transformed as follows: 
+P: cp i</>, (21.18) 
+The equations for cp and x are obtained by adding and subtracting equations 
+(20.5): 
+Po(p - p * or* = m<p, 
+- PoX + P * <*<P = m\. 
+(21.19) 
+Hence we see that the standard representation corresponds to the matrices 
+y°-/3 
+(21.20) 
+Since the first and second components of £ and 17 are added separately in 
+(21.17), the components 1p\ and ip3 correspond to the spin component eigenvalue +2 
+in both the standard and the spinor representation, and ip2 and 1p4 to In both 
+representations, therefore, the matrix ^2, where 
+^(0 <2i-2i> 
+in a three-dimensional spin operator: when acts on a bispinor containing only 
+the components \pu or ip2, i/q, this bispinor is multiplied by +2 or In an 
+arbitrary representation, (21.21) may be written in the form 
+2= - ay5 = -liaXa; (21.22) 
+the definition of y5 is given in (22.14) below. 
+PROBLEMS 
+Problem 1. Find the formulae giving the transformations of the wave function under an infinitesi¬ 
+mal Lorentz transformation and an infinitesimal three-dimensional rotation. 

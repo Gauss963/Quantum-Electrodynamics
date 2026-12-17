@@ -1,0 +1,40 @@
+§70 
+Invariant Amplitudes 
+Scattering of a particle with spin o by one with spin \ 
+275 
+To find the number of invariants (that is, the number of independent helicity 
+amplitudes), we note that the total number of elements of the matrix SJ (i.e. of 
+different sets Ai, A2, AI, A£) is in this case four: Ai = AJ = 0, A2, k'2 = ±i When the P 
+invariance is taken into account, the number of independent elements is reduced to 
+two, and this is unchanged by the inclusion of T invariance. 
+The two independent invariants may be taken as 
+Fi = u'u, F2 = u'(yK)u, (70.3) 
+where u = u(p),u' = u(p') are the bispinor amplitudes of the initial and final fermions; 
+K = k + k', where k and k' are the 4-momenta of the initial and final bosons.f 
+The T invariance of the quantities (70.3) is evident if we note that under time 
+reversal the products u'u jand u'y^u are transformed according to the same rule (28.6) 
+as the operators 1Jujf and ij/y^fa whose matrix elements they are: u'u is invariant, and 
+the 4-vector u'yu is transformed according to 
+u'y°u -» u'y°u, u'yu -» - u'yu. 
+The 4-momenta are transformed similarly: (K°, K)-»(K°,-K), and the scalar 
+product F2 = K^(u'y^u) is therefore invariant. 
+Elastic scattering of two identical particles with spin \ 
+To find the number of independent helicity amplitudes, it is convenient to start 
+from linear combinations of the helicity states: 
+ty\g = fa+ +fa-, fog = fa+ - fa- 
+fag = fa- + fa+, fa = fa- - fa+, 
+where the suffixes ± denote the values ±\ of the helicities of the two particles. The 
+states lg, 2g, 3g are even, and u is odd, with respect to interchange of the particles. 
+The transitions g++u are forbidden, so that there remain 16 — 6= 10 matrix ele¬ 
+ments, when the interchange symmetry is taken into account. The functions fag 
+and fag, and fag have opposite parities with respect to the inversion P; the 
+prohibition of transitions between them reduces the number of independent am¬ 
+plitudes to six. Lastly, the T invariance equalizes the amplitudes of the transitions 
+lg-n>3g and 3g-»lg, leaving only five independent amplitudes. The five in¬ 
+dependent invariants may be taken as 
+F, = (w!ui)(M2U2), F2 = (u[y5Ui)(u2j5u2), 
+Fj^Hiy^UiXw^WzX F4 = (uiyVwi)(wbvriU2), ’ (70.4) 
+Fs = (a 'tcr^UtXaicr^), 
+t At first sight, there might appear to be another invariant of the form u'a^k^k^u (with the matrices ov. 
+defined by (28.2)), but this is easily seen to reduce to the invariants (70.3) by means of the conservation law 
+k1 = p + k - p' and the equations (yp)u = mu, u'(yp') = mu' satisfied by the bispinor amplitudes. 

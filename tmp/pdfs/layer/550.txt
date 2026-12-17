@@ -1,0 +1,40 @@
+536 
+Radiative Corrections 
+§121 
+time components. Hence 
+/o=e = e', (121.8) 
+where e and e' are the initial and final electron energies, which in elastic scattering 
+are the same. 
+In the purely Coulomb field of a stationary charge Z\e\, 
+d>(q) = 4tt Z\e\lq2. 
+For this potential the integral (121.7) is logarithmically divergent (when f~p and 
+f ~ p'). This divergence is specific to the Coulomb field, and arises from the 
+slowness with which the field decreases at large distances. Its origin is most easily 
+shown for the non-relativistic case. According to QM (135.8), the coefficient of the 
+spherical wave el,p|r/r in the asymptotic expression for the wave function of an 
+electron in a Coulomb field is 
+f(0) exp ( - i log |p| r). 
+This coefficient is also the electron scattering amplitude in the field, and we see that 
+its phase includes a term which diverges as r-*°o. When the scattering amplitude is 
+expanded in powers of Za, this term causes divergence of all the terms in the 
+expansion from the second term onwards (since the function f(0) is proportional to 
+Za). In the relativistic case there is, of course, a similar situation. 
+These arguments also show that the divergent terms must cancel when we 
+calculate the scattering cross-section, in which the phase of the amplitude is 
+unimportant. The simplest procedure for a correct calculation is to consider first 
+the scattering in a screened Coulomb field, putting 
+(D(q) = 47rZ|e|/(q2+52) (121.9) 
+with a small screening constant 8 <1 |p|. This eliminates the divergence in the 
+scattering amplitude, and we can then put 8 = 0 in the final formula for the 
+cross-section. 
+Substituting (121.9) in (121.7), we have 
+Mft = -- ZV«(p')[(y°e + m)J, + y • J] u(p), 
+7T 
+with the notation 
+/k p' 
+/ t(p' 
+Kp' - f)2 + S2][(f - p)2 + S2][p2 - f2 + iO] 
+_tcff 
+Kp' - f)2+s2][(f - p)2+s2][P2 - f2+io] 
+77fv = 2(p + p') 
+(121.10) 

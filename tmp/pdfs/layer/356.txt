@@ -1,0 +1,34 @@
+§83 
+342 Interaction of Electrons 
+not be antisymmetric, the two terms make independent contributions to the 
+interaction operator. 
+The first term (which has the same structure as the amplitude (83.1)) leads, of 
+course, to an operator differing only in sign from (83.17). Let us now consider the 
+transformation of the second term. 
+Here we use the photon propagator in the ordinary gauge: 
+n _ 477 _ 477 
+AV - k2 - w2/c2 _ k2 g^- 
+In the present case k = p+ + p_, and since the particles are “almost non-relativis- 
+tic”, we have 
+co2lc2 = (e+ + e-)2/c2 ~ 4m2c2 > (p+ + p_)2 = k2. (83.19) 
+For the photon propagator it is therefore sufficient to write 
+DpV«(irlm2c2)gll„. 
+This already contains a factor 1/c2. It is therefore sufficient to take the amplitudes 
+u(p) in the zero-order approximation: 
+«(P-) = V(2m) (WJ w(-p+) = V(2m) (w°(0))> 
+where w~\ w(0) are the three-dimensional spinors which appear in (23.12); the index 
+(0) will henceforward be omitted. With these amplitudes we have 
+u(-p+)y°u(p-) = u*(-p+)u(p-) = 0, 
+u(~~P+)yu(P-) = u*(—p+)au(p~) = 2m(w*aw-). 
+On substitution of these expressions, the “annihilation” term in the scattering 
+amplitude becomes 
+(arm) _ _^2 -~p (2m)2(w*aw_)(w_*avv'). (83.20) 
+It is not yet possible, however, to draw from this any immediate conclusions as to 
+the form of the interaction operator. Firstly, the spinors w in terms of which the 
+amplitudes u(-p+) are expressed are not yet literally positron spinors. The positron 
+amplitudes are got from u(-p+) by charge conjugation, and according to (26.6) the 
+corresponding spinors (which we denote by w+) are related to w by vv+ = cryw*, 
+whence 
+w* = cryw+ = -w+cry, w = — cryw* 
+(83.21) 
+Secondly, the scattering amplitude must be brought to a form in which the 

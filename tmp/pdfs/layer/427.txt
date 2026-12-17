@@ -1,0 +1,41 @@
+§95 Exact Theory of Pair Production 
+given by the approximate formula 
+413 
+Vo = p2$2 + (p+ — p_)2/e2 (94.13) 
+valid for vo< 1; here p =2(p+ + P-), e = 2(2+ + £-), and d is the angle between 
+and p_. 
+The correction to the cross-section according to (94.12) and (94.13) causes an 
+anomaly in the correlation between the momenta of the electron and positron 
+formed: it has a narrow maximum at p+ ~ p . 
+§95. Exact theory of pair production in the ultra-relativistic 
+case 
+In §§93 and 94 we have discussed bremsstrahlung and pair production by a 
+photon in the relativistic case, using the Born approximation, for which the 
+condition Za < 1 must always be satisfied. In §§95 and 96 we shall describe a theory 
+of these processes which is not subject to the limitation just mentioned, i.e. is valid 
+even if Za ~ 1 (H. A. Bethe and L. C. Maximon, 1954). We shall assume that both 
+the particles (the initial and final electrons, or the constituents of the pair) are 
+ultra-relativistic, with energy e > m. 
+We have seen that in the ultra-relativistic case both particles move at small 
+angles (0, 6' or 6+, 0_) to the direction of the photon: 6 ^ m/e. This property is 
+preserved in the exact (with respect to Za) theory, and we shall therefore consider 
+just this range of angles. 
+The momentum transfer to the nucleus in this range is q ~ m. This means that in 
+the wave functions the important values of the impact parameter are p ~ IIq ~ 1/m, 
+i.e. “large” distances. At such distances the wave function derived in §39 can be used. 
+The calculations for pair production are as follows. 
+The pair production cross-section is similar in form to the photoelectric effect 
+cross-section (cf. (56.1), (56.2)): 
+da = 2tt eV(47r)vh)Mn 
+8( (O — £+ — £-) 
+d3p+ d3p- 
+(2tt)6 ’ 
+(95.1) 
+where 
+Mfl = f *<:>*_(« • e) eik >(+e)+,-P+ d3x. (95.2) 
+Here il/(eZ]p_ is the wave function of the electron, and iA(-e)+,-P+ the wave function 
+with negative energy -e+ and momentum -p+. 
+The function which pertains to a particle in the final state, must have an 
+asymptotic form which includes (besides the plane wave) an ingoing spherical 
+wave; this is indicated by the superscript (-). According to (39.10), this wave 
+QE4 - BB 

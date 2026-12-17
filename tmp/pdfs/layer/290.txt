@@ -1,0 +1,45 @@
+276 
+The Scattering Matrix 
+§70 
+where uu u2 are the bispinor amplitudes of the initial particles and uJ, u2 those of 
+the final particles. Interchange of the initial (or of the final) particles gives no new 
+invariants: the invariants obtained can be expressed in terms of the previous ones 
+(§28, Problem). But the expression (70.2), with the Fn given by (70.4), does not 
+explicitly take account of the requirement that interchange of two identical fer¬ 
+mions must change the sign of the scattering amplitude. An expression which 
+satisfies this condition may be written 
+Mfi = [(u\u\)(u2u2)f ](t, u) - (u2U\)(u[u2)f i(u, 01 + * * •• (70.5) 
+When p\ and p2 (or pi and p2) are interchanged, the kinematic invariants s -» s, t -»u, 
+u -»t, so that the condition is necessarily satisfied. 
+Elastic scattering of a photon by particles 
+WITH SPIN 0 OR \ 
+The amplitude of this process is conveniently expressed by means of the 
+space-like unit 4-vectors e(1), e(2) which satisfy the conditions 
+eO)2 = ea)2= _h e(1)e(2) = 0, 
+e(1)k = e(2)k = 0, e(1)k' = e(2)k' = 0; 
+(70.6) 
+for each of the two photons, these 4-vectors can be the unit 4-vectors by means of 
+which an invariant description of their polarization properties is obtained (§8). 
+Let k and k’ be the initial and final 4-momenta of the photon; p and p' those of 
+the scattering particle. The 4-vectors 
+where 
+wpK + P'K 
+PA = pA + p'A -Ka 
+NK = e^'P.q.X,, 
+K 
+K = k + kf, q = p - p' = k' - k, 
+(70.7) 
+are evidently orthogonal to one another and also to the 4-vectors K and q, and 
+therefore to k and k'. Being orthogonal to the time-like 4-vector K (K2 = 2kk' > 0), 
+they must themselves be space-like: in a frame of reference for which K = 0, it 
+follows from KP = 0 that P0 = 0 and hence P2< 0. Normalizing P and N by 
+putting 
+e(D* 
+Nx 
+V(-N2y 
+Pk 
+g<2)* = —JL_^ 
+V(-p2)’ 
+(70.8) 
+we obtain a pair of 4-vectors which have all the required properties. It may be 
+noted that e(2) is a true vector and e(1) a pseudovector. 

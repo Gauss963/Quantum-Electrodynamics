@@ -1,0 +1,40 @@
+§44 
+Emission and Absorption 
+163 
+absorption of a photon. Thus the photon emission and absorption probabilities for a 
+given pair of states i,f are related byt 
+We/wa = (Nn + 1 )INn, (44.6) 
+an expression first derived by A. Einstein (1916). 
+The number of photons can be related to the intensity of the external radiation 
+incident on the system. Let 
+Ike da) do (44.7) 
+be the radiation energy incident on unit area per unit time and having polarization 
+e, frequency in the range da) and wave-vector direction in the solid-angle element 
+do. These ranges correspond to k2 dk dol(2rr)3 field oscillators, each having Nke 
+photons of the specified polarization. Hence the same energy (44.7) is given by the 
+product 
+c k2 dk do 
+(2tt)3 Nkeha> = 
+hco3 
+8trV Nke do) do. 
+From this we find the required relation: 
+Nke = 
+87T3C2 t 
+~h^lke' 
+(44.8) 
+Let dWkf be the probability of spontaneous emission of a photon with 
+polarization e into the solid angle do, and let the indices (in) and (a) denote the 
+corresponding probabilities for induced emission and for absorption. According to 
+(44.6) and (44.8), these probabilities are related as follows: 
+dw!£» = dwg' = dwif ■ Ike. (44.9) 
+If the incident radiation is isotropic and unpolarized (Ike independent of the 
+directions of k and e), then the integration of (44.9) with respect to do and 
+summation with respect to e gives similar relations between the total probabilities 
+of radiative transitions (between given states i and f of the system): 
+2 2 
+w(a)=w(in)=w(sp>ZA-I, (44.10) 
+where I = 2 x 47rlke is the total spectral intensity of the incident radiation. 
+If the states i and / of the emitting (or absorbing) system are degenerate, the 
+total probability of emission (or absorption) of the photons concerned is found by 
+summation over all mutually degenerate final states and averaging over all possible 
+t In the rest of this section, ordinary units are used. 

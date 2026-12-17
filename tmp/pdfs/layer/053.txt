@@ -1,0 +1,47 @@
+§11 
+Particles and Antiparticles 
+39 
+The reason for these results can also be examined from the point of view of the 
+requirements of relativistic invariance. 
+The Lorentz transformations are, mathematically, rotations of the four-dimen¬ 
+sional coordinate system which change the direction of the time axis; together with 
+the purely spatial rotations which do not affect the time axis, they form the Lorentz 
+group of transformations.! All the Lorentz transformations have the property that 
+they leave the t axis within the corresponding light cone, and this expresses the 
+physical principle that there exists a maximum possible velocity of propagation of 
+signals. 
+In a purely mathematical sense, the simultaneous change of sign of all four 
+coordinates (four-dimensional inversion) is also a rotation, since the determinant of 
+this transformation is 4-1, like that of any rotational transformation. The time axis 
+is thereby carried from one light cone to the other. Although this means that such a 
+transformation is physically impossible (as a transformation of the frame of 
+reference), the only difference mathematically is that, because the metric is 
+pseudo-Euclidean, such a rotation cannot be effected continuously without allow¬ 
+ing also a complex transformation of the coordinates. 
+It is reasonable to suppose that this difference is unimportant in relation to 
+four-dimensional invariance. Then any expression which is invariant under the 
+Lorentz transformations must be invariant under 4-inversion also. A precise 
+statement of this condition as applied to the scalar ^-operator will be given in §13, 
+but here it may be noted that the condition will certainly make necessary the 
+simultaneous presence in the ^-operators of terms having both signs of e in the 
+exponents, since this sign is changed by the substitution t->— t. 
+Let us return now to equations (11.2) and derive the commutation relations 
+between the operators ap, ap (and hp, hp). For photons (the operators cp, cp), this was 
+done on the basis of the analogy with oscillators, that is, essentially from the 
+properties of the electromagnetic field in the classical limit. Here there is no such 
+analogy. In deriving the (Bose or Fermi) commutation rules between the operators, we 
+can be guided only by the form of the Hamiltonian constructed from these operators. 
+This Hamiltonian is obtained (see QM, §64) by substituting ift and ip+ in place of 
+if and if/* in the integral / Too d3x.$ We then find 
+H = 2 e(&;&p+bpb;). (11.3) 
+p 
+It is easily seen that a reasonable result is obtained for the eigenvalues of this 
+Hamiltonian only if the operators satisfy the Bose commutation rules: 
+{dp, ap}_ - {hp, 6 J}_ = 1 (11.4) 
+f The set of all three-dimensional (spatial) rotations is itself a group, which constitutes a subgroup of 
+the Lorentz group. The set of the Lorentz transformations is not itself a group, since the result of 
+successive Lorentz transformations may be a purely spatial rotation. 
+$ In the non-relativistic theory, the conjugate operator i/L is by convention written to the left of i//. 
+Here, the order is of no importance, since the interchange of ij/ and i//+ would cause only the interchange 
+of the equivalent operators ap and bp. However, once a particular order has been selected, the same 
+order must be used throughout. 

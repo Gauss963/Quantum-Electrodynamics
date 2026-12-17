@@ -1,0 +1,46 @@
+§59 
+The Scattering Tensor 
+223 
+matrix elements dn and d22 are zero). The infinitesimal imaginary increments in the 
+denominators correspond to the usual rule for pole avoidance in perturbation 
+theory (see QM, §43): an infinitesimal negative imaginary part is added to the 
+energies En of the intermediate states over which the summation is carried out. The 
+avoidance rule is important when the poles of (59.5) with respect to the variable En 
+are in the region of the continuous spectrum; for example, if state 1 is the ground 
+state of the atom, this would occur for ho) exceeding the ionization threshold of the 
+atom.f 
+We shall use the notationt (in ordinary units) 
+(C.k )21 = 1 V (dj)2n(dk)n\ j (dk)2n(dj)n\ 1 
+1 h n Lc*Vl — CO — /0 0)n2+0)'— iOj 
+(59.6) 
+where i,k = x,y,z are three-dimensional vector indices. Then formula (59.5) can be 
+written as 
+da = o.(o) + a>nf\(cik)2le'*ek\2 do'lc4. (59.7) 
+The notation (59.6) is justifiable in that this sum can in fact be represented as 
+the matrix element of a certain tensor. This is most easily seen by defining a vector 
+quantity b whose operator satisfies the equation 
+ib + cub = d. 
+Its matrix elements are 
+bn 1 
+dn 1 
+(x) ~ COnl’ 
+b2n — 
+d2n 
+(x) + (x)n2 
+so that 
+(Oc)2i — (bkdi — dibk) 2i- 
+(59.8) 
+The matrix elements (c/fc)21 will be called the radiation scattering tensor. 
+It follows from the above that the selection rules for scattering are the same as 
+the selection rules for the matrix elements of an arbitrary tensor of rank two. We 
+can see immediately that, if the system has a centre of symmetry (so that its states 
+can be classified by parity), transitions are possible only between states of the same 
+parity (including transitions without change of state). This rule is the opposite of 
+the parity selection rule for (electric dipole) emission, and so there is an alternate 
+prohibition: transitions allowed in emission are forbidden in scattering, and vice 
+versa. 
+We can resolve the tensor cik into irreducible parts: 
+cik = c°8ik + cf* + c?*, (59.9) 
+f In a molecule, the threshold for dissociation into atoms here takes the place of the ionization 
+threshold. 
+t Most of the results derived in §§59-61 below are due to G. Placzek (1931-1933). 

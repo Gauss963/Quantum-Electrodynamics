@@ -1,0 +1,42 @@
+§105 The Exact Electron Propagator 469 
+where i and k are bispinor indices, which differs from the definition (75.1) of the 
+free-particle propagator 
+Gik(x - x') = - i(0|Ti/fint(x)i/4nt(*')|0) (105.2) 
+in that the ^-operators in the interaction representation are replaced by Heisenberg 
+operators. 
+The same arguments as were used to derive (103.7) lead to 
+%k(x -x') = -i mrrjxwnxisio) 
+<0|S|0> 
+(105.3) 
+The expansion of this expression in powers of e2 puts the ^ function in the form of 
+a set of diagrams with two external electron lines and various numbers of 
+vertices. The denominator in (105.3) again has the function of retaining only the 
+diagrams which do not have detached “vacuum loops”. For example, as far as the 
+terms in e4, the graphical representation of the propagator (denoted by a thick 
+continuous line) ist 
++ 
++ 
++ 
++ 
++ 
++ 
+<X (105-4> 
+The thick continuous line corresponds to the function i^(p) in the momentum 
+representation, and the sets of continuous and broken lines in the diagrams on the 
+right of the equation correspond to the free-particle propagators iG and -iD 
+respectively. 
+The section between two electron lines is called an electron self-energy part. As 
+with the photon, it is said to be compact if it cannot be further subdivided into two 
+self-energy parts by cutting a single electron line. The sum of all possible compact 
+parts will be denoted by ~iMik; the function Mik(p) is called the mass operator. For 
+example, as far as the terms in e4, 
++ 
++ 
++ 
+(105.5) 
+i . 
+t It has already been shown in §103 that there is also no need to take account of diagrams which 
+contain “self-closed” lines; these would here appear in the second order: 
+0 
+l 
+i , 

@@ -1,0 +1,43 @@
+570 
+Radiative Corrections 
+§127 
+(126.22) we need the value of Aft* only for t = 0. This implies that k = k' and k2 = k4. 
+Then the integral (126.6) becomes 
+An'(s, 0); 
+■V1 
+i 2 ls~4m 
+■4^ ' 
+f Bia) doQ 
+J [(q — k2)2 — m2]2’ 
+(127.17) 
+cf. the derivation of (115.10). With the angle # between q and k, we have 
+(q ~ k2)2 ~ m2 = - 2co(l - |q| cos ) 
+= - Vs[l -2V(s - 4m2) cos #]. 
+The integrals (127.17) can in fact be expressed in terms of elementary functions. 
+The calculation of A[a\s, t) from its definition (126.18) involves no integration; here 
+the expression for B(a) is to be taken for the values of q given by (126.15), which 
+satisfy not only (127.16) but also the conditions (q - k2)2 = m2, (q - k4)2 = m2. 
+When the functions Au, Au and A2 have been calculated, the dispersion relation 
+(126.22) gives the amplitude directly as single and double definite integrals. We 
+shall give the final result for the three invariant amplitudes which, according to the 
+preceding discussion, are sufficient to determine all the other amplitudes:! 
+8a ~2M++++ = - 1 - (2 + y)fl(0- (2 + y)b(u)- 
+-p7!5-']ir«ti. 
++ -(l--)I(s. 
+u V s' 
+,,[2(tz+u2) 16 4 4 8 1r„ , 
+, u)+ ——j—---— I(t,u), 
+’ L S s tutuj 
+g^M+++-= 1 + 4(^ + 7 + ^)[T(s)+T(0 + T(«)]- 
+- 4(l+ s),(s- - 4(t + "> - 4(f+ “>• 
+8? M" - - 1 “ If(s- » - £ j(s, ») - £ J«, «). 
+(127.18) 
+Here, B(s), T(s) and I(s, t) denote the functions 
+B(s) = V(1 - 4/s) sinh-12V - s - 1, s<0, 
+T(s) = (sinh“4V- s)2, s<0, 
+= yQ—y)Z?{s + t)ist 0°8 (1 - i0- sy(1 - y)] + log [1 - iO- ty(1 - y)]}, 
+0 
+(127.19) 
+t Some further details of the transformations of the integrals, various representations of the 
+transcendental functions B, T and I, and some limiting forms are given by B. De Tollis, Nuovo Cimento [10] 
+32, 757, 1964; 35, 1182, 1965; V. Costantini, B. De Tollis and G. Pistoni, ibid. [11] 2A, 733, 1971. 

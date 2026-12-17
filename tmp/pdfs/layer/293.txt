@@ -1,0 +1,37 @@
+§71 The Unitarity Condition 
+probabilities from a given initial state to all final states is unity: 
+279 
+2isni|2=i. 
+Substituting in (71.1) the matrix elements in the form (64.2), we obtain 
+Tfi - Tf, = i(2t7)4 2 S(4)(Pf - Pn)TfnT* 
+n 
+= i(2TT)4 2 8W(Pf - Pn)T*nfTn, (71.2) 
+n 
+The two equivalent forms on the right are obtained by writing the unitarity 
+condition respectively as SS+ = 1 and S+S = 1, with opposite orders of the factors S 
+and S+. 
+It should be noticed that the left-hand side of the equation is linear in the matrix 
+elements of T, but the right-hand side is quadratic. If the interaction contains a 
+small parameter (e.g. the electromagnetic interaction), the left-hand side is there¬ 
+fore of the first order of smallness and the right-hand side is of the second order. 
+The latter may consequently be neglected in a first approximation; then 
+Tfi = T*lf9 (71.3) 
+i.e. the matrix T is Hermitian. 
+In order to make the unitary condition (71.2) more specific, we must understand 
+precisely what is meant by the summation over n. Let us do this for a two-particle 
+collision, assuming that the conservation laws allow only elastic scattering. Then all 
+the intermediate states in (71.2) are likewise “two-particle” states. Summation over 
+these signifies integration over the intermediate momenta pi', pi', and summation 
+over the spin quantum numbers (for example, the helicities) of the two particles, 
+which we denote by A": 
+Y = f V2d3p"d3pf2 y 
+r J (2 it)6 ir 
+Eliminating the delta functions in the same way as in §64, we obtain the “two- 
+particle” unitarity condition in the form 
+Tfi -Tff= 2^f TfnT*ne'le'i do". 
+where p is the momentum and e the total energy in the centre-of-mass system. The 
+normalization volume does not appear after changing from the amplitudes Tf, to Mfi 
+in accordance with (64.10): 
+MSnWndo". 
+Mfi - M*lf = 
+(71.4) 

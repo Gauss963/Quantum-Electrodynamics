@@ -1,0 +1,39 @@
+108 
+Fermions 
+§29 
+with velocity v = p/s are found by a Lorentz transformation from the rest frame, 
+and are 
+■•-Sfc 
+a± = £±, 
+(29.8) 
+where the suffixes || and 1 denote the components of the vectors £ and a parallel and 
+perpendicular to the direction of p.t These formulae may be expressed in vector form: 
+a = £ + p(£ ■ p) 
+m(s + m)' 
+,o a * P _ P * S 
+m 
+(p-p2 
+m2 
+(29.9) 
+Let us first consider the unpolarized state (£ = 0). The density matrix in this case 
+can contain as parameters only the 4-momentum p. The only form for such a 
+matrix which satisfies the equations (29.5) is 
+p—2(yp + m) (29.10) 
+(I. E. Tamm, 1930; H. B. G. Casimir, 1933). The constant coefficient is chosen in 
+accordance with the normalization condition (29.2). 
+In the general case of partial polarization (£ ^ 0), we seek the density matrix in 
+the form 
+P =-^ (JP + m)p’(yp + m), (29.11) 
+which necessarily satisfies the equations (29.5). When £ = 0, the auxiliary matrix p' 
+must become a unit matrix; since (yp + m)2 = 2ra(yp + m), (29.11) is then the same 
+as (29.10). The matrix p' must also contain the 4-vector a linearly as a parameter, 
+i.e. must be of the form 
+p'=l-Ay5(ya); (29.12) 
+the second term includes the “scalar” product of the pseudovector a and the 
+“matrix 4-pseudovector” y5y. To determine the coefficient A, we write the density 
+t As regards their transformation properties, the components of the mean spin vector s (like those of 
+any angular momentum) are, in relativistic mechanics, the space components of an antisymmetric tensor 
+Skfl. The 4-vector ax is related to this tensor by the equations 
+s*,=_L£^VP(j> aA=_le^pp 
+It must be emphasized that, in an arbitrary frame of reference, the spatial part a of the 4-vector aA is not 
+the same as the vector 2s: we easily see that 

@@ -1,0 +1,42 @@
+528 
+Radiative Corrections 
+§119 
+Lastly, let us consider why it is necessary to use a finite “photon mass” A in 
+regularizing the integral (119.2), which is closely related to its behaviour when 
+p2-^m2. Firstly, this integral itself is finite when p2 = m2 and A = 0; to exclude the 
+divergence for large k, which is here unimportant, we assume that the integral is 
+taken over a large but finite region of k-space. The need to use A arises in the 
+subtraction of the renormalization integral, which would otherwise diverge at 
+p2= m2. Let us therefore ascertain how the non-regularized mass operator would 
+behave as p2-^m2. Since this behaviour depends essentially on the choice of gauge, 
+we shall consider the general case of an arbitrary gauge, whereas the integral 
+(119.2) has been written for the specific gauge (119.13). 
+We again apply the transformation (105.14). Writing 
+d«\q) = 8D(l)lq2 
+= ^y8a(q2), (119.14) 
+we assume that 8a is the variation of a function a(q2) which changes appreciably 
+only over intervals q2~ m2 and is finite when q2~m2. In the integrand on the right 
+of (105.14), the two terms in the difference <$(p) - <$(p - q) are almost equal when q 
+is small, and the integral converges. For small q, 
+V(p-q) 
+1 
+p - m -2pq’ 
+and so ^(p - q) may be neglected in comparison with ^(p) when q>(p2~ m2)lm. 
+The integral 
+mP) = ie2np) 
+2-^ d(-q2) 
+diverges logarithmically in the range 
+(p2-m )\. 2 
+—-2—~<q <m. 
+m 
+We therefore have, with logarithmic accuracy, 
+8« 
+8a(m2) log 
+This can be integrated as follows. When a = e2->0, the exact propagator must 
+be the same as the free-particle propagator G, and therefore 
+(S(p) = 
+1 
+yp - m 
+' Y\i2 \a(C-ao )/2ir 
+y^2) 
+(119.15) 

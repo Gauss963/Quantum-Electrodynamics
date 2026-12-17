@@ -1,0 +1,41 @@
+§101 Emission of a Photon by an Electron 
+and, after integration over de+ or de- with a given sum e, 
+449 
+, 32 2 2 e4m2/Z2 
+log ^ log e de 
+m e 
+(100.14) 
+The energy e may be correlated with the impact parameter p — r/e; the pair 
+energy is of the order of the frequency which corresponds to the collision time. 
+Hence the logarithmic divergence on integration over de in (100.14) implies a 
+similar divergence with respect to impact parameters. This means that large values 
+of p are important (and this, incidentally, justifies the use of the cross-section 
+(100.10) for scattering in the purely Coulomb field of the nucleus). Accordingly, the 
+important range of energy is given by m e < v/R. Integration of (100.14) gives the 
+total pair production cross-section; the final result is (in ordinary units) 
+Z2m 
+M2 
+hv 
+mc2R 
+(100.15) 
+(E. M. Lifshitz, 1935).f 
+§ 101. Emission of a photon by an electron in the field of a 
+strong electromagnetic wave 
+The application of perturbation theory to processes of interaction between an 
+electron and a radiation field requires not only that the interaction constant a 
+should be small but also that the field should be sufficiently weak. If a is the 
+amplitude of the classical 4-potential of an electromagnetic wave field, the charac¬ 
+teristic quantity in this respect is the dimensionless invariant ratio 
+£ = eV(-a2)/m. (101.1) 
+In this section we shall consider emission processes occurring in the interaction 
+of an electron with a field of a strong electromagnetic wave, for which £ can have 
+any value. The method used is based on an exact treatment of this interaction; the 
+interaction of the electron with the newly emitted photons can, as before, be 
+regarded as a small perturbation (A. I. Nikishov and V. I. Ritus, 1964). 
+Let us consider a monochromatic plane wave, say a circularly polarized one. Its 
+4-potential may be written in the form 
+A = ai cos </> + a2 sin </>,</> = kx, (101.2) 
+where = (to, k) is the wave 4-vector (k2 = 0), and the 4-amplitudes ax and a2 are 
+equal in magnitude and orthogonal: 
+a2= a\ = a2, aia2 = 0. 
+A numerical error was corrected by L. B. Okun’ (1953). 

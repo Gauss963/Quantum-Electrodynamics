@@ -1,0 +1,36 @@
+603 
+§134 Asymptotic Form of the Scattering Amplitudes 
+dimensionless quantities e?(A2) and All A]: 
+e2c(Al) = e2c(A\) d[e2c(A?), Ai/A?]. (133.6) 
+From this functional relation, we can derive a differential equation, by writing it 
+for infinitesimally close values of A] and A2. Denoting A] by £ and putting 
+Aj = £ + we obtain for ac(£) = e?(A2) the differential equation 
+dac = <Hac)d£l£, (133.7) 
+with 
+<t>(ac) = ac[dd(ac, x)ldx]x=l; (133.8) 
+we have used the fact that d(ac, 1) = 1, from the definition (133.6). Integration of 
+(133.7) from £ = A? to £ = A] gives 
+«2(A3) 
+log(A|/Af) = f da/4>(a). (133.9) 
+Throughout the range of integration, e2 is small. We can therefore use for (f>(a) 
+the expression corresponding to the first approximation of perturbation theory. The 
+correction to the unrenormalized charge e\ is e?k23P(k2). Taking the first ap¬ 
+proximation (132.1) for the polarization operator, we find 
+d(ac, All A]) = 1 + (ac/377) log(Ai/A?), </>(ac) = a?/3ir, 
+and the integration in (133.9) then gives 
+1 i A2 
+1 
+1 
+377 logAi e?(A|) e2c(Aly 
+(133.10) 
+As A2-> ~ m2, the unrenormalized charge ec(A2) tends to the actual charge e, and 
+(133.10) then agrees with (133.3) and (133.4).t 
+§ 134. Asymptotic form of the scattering amplitudes at 
+high energies 
+Let us consider the asymptotic form (at high energies) of the amplitudes and 
+cross-sections for two-particle scattering processes (1 + 2 —> 3 + 4). For the basic 
+electrodynamic processes in the first non-vanishing approximation (with respect to 
+a), this problem can be solved by means of the specific formulae derived in the 
+preceding chapters, which are valid at all energies. Here, however, we shall discuss 
+t The renormalization group method based on the functional properties of propagators and vertex 
+parts is systematically developed in the book by Bogoliubov and Shirkov cited at the end of § 112. 

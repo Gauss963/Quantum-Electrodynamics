@@ -1,0 +1,34 @@
+§93 Electron-Nucleus Bremsstrahlung 401 
+The intermediate 4-momenta are f = p - k, ff = p' + k. We shall use the notation 
+f2-m2 = - 2kp = - 2kg), f2 - m2 = 2kp' = 2k'co. (93.4) 
+is the scalar potential of the external field; for a purely Coulomb field, 
+Ar(q) = 4rrZelq2. (93.5) 
+Substitution in (93.1) gives for the cross-section 
+da = j^^^e*ev(u'Qllu)(uQ',u') dok do' do), (93.6) 
+where 
+Q, 
+Qv 
+Disregarding polarization effects, we average the cross-section over the directions 
+of spin of the initial electron and sum over the polarizations of the final electron 
+and photon. This is equivalent to the substitution 
+e*ev(ufQ*lu)(uQvuf)— 2 tr Q^yp + m)Q/A(yp'+ m). 
+The trace is calculated by means of the standard formulae (§22). The calculations 
+are somewhat simplified by using the equation 
+y°(yp)y° = yp, 
+where p = (e, -p) if p = (e, p). Moreover, the number of terms to be calculated can 
+be reduced by using the symmetry with respect to the change p <-»p', k->-k, 
+q^>- q; this simply interchanges cyclically the factors in the product of matrices, 
+leaving the trace unaltered. 
+The result is the following expression for the differential cross-section for 
+bremsstrahlung in which a photon of a given frequency is emitted in a given 
+direction and the secondary electron travels in a given direction:t 
+t Here and in the rest of §93, p, p' and q denote the magnitudes of the three-dimensional vectors: 
+P = IpI> P' = \P'1, Q = |q|- 
+„yf+2ZL7o_ oyf + m , 
+7 20>k' 7 7 2g>k 7 ’ 
+= y°Q ^+70 
+^ojf + rn 
+= y 
+2 ojk' 
+yjf + m 
+2 (OK 

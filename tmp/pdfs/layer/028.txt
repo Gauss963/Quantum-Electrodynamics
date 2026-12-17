@@ -1,0 +1,47 @@
+14 
+Photons 
+§5 
+It should be noticed that this condition (like the normalization condition 
+ee* = -1) is preserved by the transformation (4.4), since k2 = 0. If the square of the 
+4-momentum of a particle is zero, its mass must also be zero. This demonstrates 
+the relationship between gauge invariance and the zero mass of the photon. Other 
+aspects of the relationship will be discussed in §14. 
+There can be no change in any measurable physical quantities under a gauge 
+transformation of the wave functions of photons concerned in a process. In 
+quantum electrodynamics this requirement of gauge invariance is of even greater 
+importance than in the classical theory. We shall see many examples of the fact 
+that gauge invariance is here, like relativistic invariance, a valuable heuristic 
+principle. 
+Gauge invariance is, in turn, closely related to the law of conservation of 
+electric charge. This aspect will be discussed in §43. 
+It has already been mentioned in §3 that the coordinate wave function of the 
+photon cannot be interpreted as the probability amplitude of its spatial localization. 
+Mathematically, this is shown by the impossibility of constructing from the wave 
+function any quantity which has even the formal properties of a probability 
+density. Such a quantity would have to be expressed as a positive-definite bilinear 
+combination of the wave function and its complex conjugate. Moreover, it 
+would have to satisfy certain conditions of relativistic covariance by being the time 
+component of a 4-vector. This is because the continuity equation, which expresses 
+the conservation of the number of particles, is given in four-dimensional form by 
+the vanishing of tt\e divergence of the current 4-vector. The time component of the 
+current is here the particle localization probability density; see Fields, §29. On the 
+other hand, by the condition of gauge invariance, the 4-vector could appear in the 
+current only as the antisymmetric tensor F^v = d^Av - dvA^ = -i(k^Av - kvAtl). Thus 
+the current 4-vector would have to be a bilinear combination of F^v and F*v (and 
+the components of the 4-vector JqJ. But such a 4-vector cannot be formed, since 
+every expression (such as kkF*vFl) which satisfies the conditions stated is zero by 
+the transversality condition (k\FvX = 0), and in any case could not be positive- 
+definite, since it contains odd powers of the components k^. 
+§5. The electromagnetic field in quantum theory 
+The description of the field as an ensemble of photons is the only description 
+that fully accords with the physical significance of the electromagnetic field in 
+quantum theory. It replaces the classical description in terms of field strengths. 
+These appear in the mathematical formalism of the photon picture as second 
+quantization operators. 
+The properties of a quantum system are known to be similar to the classical 
+properties when the quantum numbers defining the stationary states of the system 
+are large. For a free electromagnetic field (in a given volume) this means that the 
+oscillator quantum numbers, i.e. the photon numbers Nka, must be large. In this 
+respect the fact that photons obey Bose statistics is of great importance. In the 
+mathematical formalism of the theory, the relationship of the Bose statistics to the 
+properties of the classical field is shown by the commutation rules for the operators 

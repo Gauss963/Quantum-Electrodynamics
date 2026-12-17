@@ -1,0 +1,45 @@
+§77 
+305 
+General Rules of the Diagram Technique 
+expectation value of the operator obtained by multiplying S on the right by the 
+creation operators of all the initial particles and on the left by the annihilation 
+operators of all the final particles. 
+This treatment puts the S-matrix element in the following form in the nth order 
+of perturbation theory: 
+</|S(n)|i> = ^|(0|... b2fbif... a,/... Ci/ x 
+x J d4xi... d4xnT{ij/,(-ieyA,)i(/,)... (ipn(-ieyAn)\l/n)}cu ... au ... by,... |0>; 
+(77.1) 
+the suffixes 1 i, 2/,... label the initial particles (positrons, electrons and photons 
+separately), and the suffixes 1/, 2/,... label the final particles. The suffixes 1,2,... 
+to the operators ij/ and A signify that \p\ = ij/(x0 and so on. The operators if/ and A 
+which appear here are linear combinations of the creation and annihilation opera¬ 
+tors of the corresponding particles in various states. Thus we obtain expressions 
+for the matrix elements which are the vacuum expectation values of the products 
+of the particle creation and annihilation operators and of their linear combinations. 
+The calculation of such expectation values is effected by means of the following 
+results, which constitute Wick's theorem (G. C. Wick, 1950). 
+(1) The vacuum expectation value of the product of any number of boson 
+operators c+ and c is equal to the sum of the products of all possible expectation 
+values of these operators taken in pairs (contraction). In each pair, the factors must 
+be placed in the same order as in the original product. 
+(2) For the fermion operators a+, a, b+, b (of the same or different particles), 
+the rule is the same except that each term appears in the sum with positive or 
+negative sign according to the parity of the number of interchanges of fermion 
+operators needed to bring together all the operators that are averaged in pairs. 
+The expectation value must obviously be zero unless the product contains a 
+factor a+, b+, c+ for each factor a, b, c. Then only pairs of operators (d, d+),..., 
+pertaining to the same states are to be contracted, and moreover only those pairs in 
+which a+, etc., is to the right of a, etc.: the particle is first created and then 
+annihilated (whereas (0|a+a|0) = 0, etc.). 
+If each pair (a, a+), etc. appears only once in the product, Wick’s theorem is 
+obviously true, the expectation value then reducing to a single product of pairwise 
+expectation values. Its validity is also evident when all the annihilation operators in 
+the product are to the right of the creation operators; this is called a normal 
+product. The expectation value is then zero. Wick’s theorem is now easily proved 
+by induction for the general case where one pair of operators appears k times in 
+the product, as follows. 
+Let us consider the expectation value (0|.. cc+ .. |0), in which the pair of boson 
+operators appears k times; the argument is entirely similar for fermion operators. If 
+we interchange the factors c and c+ in one pair, the commutation rules give 
+<0|.. cc+ .. |0> = <0|.. c+c .. |0> + <0|.. 1 .. |0>. 
+(77.2) 

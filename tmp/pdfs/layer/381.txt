@@ -1,0 +1,45 @@
+§87 
+Scattering of a Photon by an Electron 
+367 
+is Hermitian in that approximation (§71). Owing to this property, the square of the 
+scattering amplitude (and therefore the cross-section) is unchanged when the initial 
+and final states are interchanged. At the same time the cross-section must be 
+invariant under time reversal, i.e. interchange of the initial and final states together 
+with a change of sign of the momentum and angular momentum vectors of all the 
+particles; the Stokes parameters £i, £2, £3 are then unaltered (see §8). On combining 
+these two requirements, we find that in the approximation considered the cross- 
+section must be unchanged by a change of sign of all the momenta and angular 
+momenta without interchange of the initial and final states, i.e. by the trans¬ 
+formation 
+k-^-k, k'^-k', (87.26) 
+with £ and unaltered. 
+The transformation (87.26) changes the sign of the product £ • v, and such terms 
+therefore cannot appear in the cross-section. It must be emphasized, however, that 
+this prohibition is not a consequence of strict requirements of symmetry, and may 
+therefore no longer apply in higher approximations of perturbation theory. 
+Among the terms of the binary correlation between the polarizations of the 
+photons, only those of the form and £2£3 are forbidden by parity, and none of 
+those of the photon-electron correlation are forbidden. But all terms of the form 
+£i£2, £i£, &£ are forbidden in the first approximation by the requirement of 
+invariance under the transformation (87.26). For instance, terms of the form £i£2 
+and could be formed (so far as parity is concerned) as scalars such as ^Sapk^p 
+and Sapk'aVpt, • k, but such combinations change sign under the transformation 
+(87.26). 
+The allowed correlation terms of'the form £2£ can be formed as products of the 
+type £2£ • k. The electron polarization vectors appear in them only as projections on 
+the scattering plane. 
+Finally, a number of relations between the coefficients in the allowed terms 
+result from the requirements of crossing symmetry. Reaction channels which differ 
+by an interchange of initial and final photons correspond to the same process— 
+scattering of a photon by an electron. The squared modulus of the amplitude, and 
+therefore the scattering cross-section, must consequently be invariant under a 
+transformation which expresses the change from one of these channels to the 
+other: 
+k <->— k\ e <-> e’* 
+with the electron momenta and polarizations unchanged. In three-dimensional 
+form, this transformation is 
+o) <-> — co', k<-> — k', 
+£2<->-£2, £3 <-*£3 
+(87.27) 
+The change in the sign of £2 is evident from the expression £2 = ie x e* • n, in which 
+the vector e x e* changes sign when e and e* are interchanged, while the vector 

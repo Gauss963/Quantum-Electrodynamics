@@ -1,0 +1,23 @@
+Notation 
+xv 
+Electron mass m =9.11 x 10”28g. 
+Planck’s constant h = 1.055 x 10~27 erg. sec. 
+Fine-structure constant a = e2\hc; 1/a = 137.04. 
+Bohr radius h2/me2 = 5.292 x 10~9 cm. 
+Classical electron radius re = e2lmc2 = 2.818 x 10~13 cm. 
+Compton wavelength of the electron hi me = 3.862 x 10 11 cm. 
+Electron rest energy me2 = 0.511 x 106eV. 
+Atomic energy unit me4lh2 = 4.360 x 10~n erg = 27.21 eV. 
+Bohr magneton \e\h/2mc = 9.274 x 10~21 erg/G. 
+Proton mass mp = 1.673 x 10~24g. 
+Compton wavelength of the proton h/mpc = 2.103 x 10~14 cm. 
+Nuclear magneton \e\hl2mpc = 5.051 x 10”24 erg/G. 
+Mass ratio of muon and electron mjm = 2.068 x 102. 
+References to volumes in the Course of Theoretical Physics: 
+Mechanics = Vol. 1 (Mechanics, third English edition, 1976). 
+Fields = Vol. 2 (The Classical Theory of Fields, fourth English edition, 1975). 
+QM or Quantum Mechanics = Vol. 3 (Quantum Mechanics, third English 
+edition, 1977). 
+ECM = Vol. 8 (Electrodynamics of Continuous Media, English edition, 1960). 
+PK = Vol. 10 (Physical Kinetics, English edition, 1981). 
+All are published by Pergamon Press. 

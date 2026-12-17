@@ -1,0 +1,38 @@
+298 
+Invariant Perturbation Theory 
+§75 
+(Since in the vacuum state there are no particles, a particle has to be “created” by 
+the operator dp or bp before it can be “annihilated” by ap or bp.) The result is 
+Gik(x - x') = -i 2 <Mr, t)il>pk(r', t') 
+P 
+= - i 2 e ° (r)(^pk(r') for ( - t' > 0; 
+P 
+Gik(x - x') = i X t')\p-pj(r, t) 
+P 
+= i 2 ek<‘ n 4>-p,i(r)4'-p,k(r') for t-t'<0. 
+P 
+(75.12) 
+For t > t' only the electron terms contribute to G, and for t < t' only the positron 
+terms. 
+If the summation over p is replaced by an integration over d3p, a comparison of 
+(75.12) and (75.11) shows that the integral 
+fe-^G(p)dp0 (75.13) 
+must have a phase‘factor e~l£T for r >0 and el£T for t <0. This can be achieved by 
+passing above the pole p0= e and below p0=-e in the plane of the complex 
+variable p0: 
+o 
++ £ 
+(75.14) 
+For, when r > 0, the path of integration is closed by an infinite semicircle in the 
+lower half-plane, so that the value of the integral (75.13) is given by the residue at 
+the pole p0= + e; when r <0, the path is closed in the upper half-plane, and the 
+integral is given by the residue at the pole p0=-e. The desired result is thus 
+obtained in each case. 
+This rule for avoiding the poles (Feynman9s rule) can be differently stated as 
+follows: the integration is everywhere along the real axis, but the mass m of the 
+particle is given an infinitesimal negative imaginary part: 
+m-^m-i0. (75.15) 
+We then have 
+e V[p2 + (m - iO)2] 
+= V[p2+m2-i0] 
+= e — i 0. 

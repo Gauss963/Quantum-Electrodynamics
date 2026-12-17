@@ -1,0 +1,46 @@
+388 
+Interaction of Electrons with Photons 
+§91 
+where now 
+2 
+x = (m3o)l\e\He+e-y, 
+k = \e\Hcolm3 (= h2\e\Hcolm3c5). 
+(91.9) 
+The total pair production probability per unit time is found by integrating (91.8) 
+with respect to e+; in view of the obvious symmetry in e+ and e = co - e+, it is 
+sufficient to take twice the integral from 0 to iw. Changing variables from e+ to x and 
+integrating by parts in the first term in (91.8), we obtain 
+w 
+±IH 
+mKVTr (4/l213 ^ 
+(X 
+3/2 . -4/k)1/2_ 3(x3/2 
+374 *^00 x H/4^3/2 
+2IkW(x)} 
+41k)112} dx (91.10) 
+(A. I. Nikishov and V. I. Ritus, 1967). 
+In the limit of weak fields (k 1), values of x near the lower limit are important 
+in the integral (91.10). Since these values are large, we can use the asymptotic 
+expression for the Airy function, 
+®(x)~ _1 
+2x 
+174 exp(-ix3/2); 
+see QM, §b. With the variable of integration y = x3/2-4Ik, and putting y = 0 
+wherever possible, we find by calculation 
+w = 
+e-8/3K, 
+K< 1. 
+(91.11) 
+The exponential decrease of the probability as k-^0 corresponds to the im¬ 
+possibility of pair production in the classical limit. 
+In the opposite limit of strong fields (k > 1), only the second term in (91.10) is 
+important, and it is governed by the range of x for which x3/2~ 1 Ik < 1. In that 
+range, 3>'(*) may be replaced by <I>'(0) = - 31/6T(i)/27r2. With the value of the integral 
+J y-v(y -1r-1 dy = - M)r(ft)/r(„), 
+1 
+we find 
+3wx5r2(l) |e|3H 
+W = ; 217rx 7iT1/2r(7/6) niK T73 = 0.38|e|3H/m« 1/3 
+K > 1. 
+(91.12) 
+The function mw(«)/|e|3H has a maximum value of 0.11 at k ~ 11. 

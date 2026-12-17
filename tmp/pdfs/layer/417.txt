@@ -1,0 +1,39 @@
+$93 
+Electron-Nucleus Bremsstrahlung 
+403 
+The permissible values of the frequency in these formulae are limited only by the 
+condition imposed on the final velocity of the electron (Ze2/v'< 1): the electron 
+must not lose almost all its energy. As oj -»0, the emission cross-section diverges as 
+cioj/o) ; this illustrates a general rule which will be discussed in §98. 
+In the non-relativistic limit (p <€m), the photon momentum is small compared 
+with the electron momentum, since 
+<p. 
+2m 
+Hence q2~(p'-p)2. Putting in (93.8) e = e' = m and neglecting p, p' and oj in 
+comparison with m, we find 
+da = — Z2ar2e — ^ m4 sin 0 dd sin 0' ddf dcjj x 
+tr oj pq 
+x (p2 sin2 0 + p'2 sin2 0' - 2pp' sin 0 sin 0' cos (/>), 
+or 
+do- = 
+7r p H q 0) 
+(93.10) 
+in accordance with the Born-approximation formula derived in §92, Problem 1. 
+Correspondingly, the spectral distribution of the radiation is given by the formula 
+(92.16) already derived.t 
+In the ultra-relativistic case, when both the initial and the final energies of the 
+electron are large (e, s'>m), the angular distribution of photons and secondary 
+electrons is very unusual. For small angles 0, 0', the quantities k, k' which appear 
+in the denominators of formula (93.8) are 
+K^28Ce2 +02)’ K'~2£'(jp2+0'2)’ (93.11) 
+and become very small in the range 0 ^ m/e. In this range the magnitude of the 
+vector q is also small (q ~ m). Thus, in the ultra-relativistic case, the photon and 
+the secondary electron move forwards in a narrow cone with aperture angle ~m/e. 
+A quantitative formula for the angular distribution in the ultra-relativistic case is 
+easily obtained from (93.8) by substituting for k, k' from (93.11), replacing p, p' in 
+all other places by e, s', and neglecting q2 in comparison with e2. With the 
+convenient notation 
+8 = 80/m, 8' = e'07m, 
+(93.12) 
+t The derivation of this formula by taking the limit in (93.9) is somewhat laborious, however, 
+because of the cancellation of various terms. 

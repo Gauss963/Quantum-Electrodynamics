@@ -1,0 +1,17 @@
+§67 Physical Regions 261 
+and u = 0 are the asymptotes of the hyperbola. Instead of (67.8) we can write 
+f>0, su > (m2 - fx2)2 
+or 
+t< 0, su < (m2- /lx2)2. 
+Moreover, according to the conditions (67.2) we must apply the inequality s > 
+(m + fi)2 in the s channel and u>(ra + p,)2 in the u channel; the remaining 
+inequalities are then necessarily satisfied. We thus find that channels I, II, III (s, f, 
+u) correspond to the shaded regions in Fig. 6, which are called physical regions. 
+If p = 0 (particles 2 and 4 are photons), the lower branch of the hyperbola 
+touches the* axis t = 0, and the physical regions are as shown in Fig. 7. 
+If m = /x, the boundaries of the region (67.8) degenerate to the coordinate axes, 
+and the physical regions are the three sectors shown in Fig. 8. 
+In the general case of four different masses, the equation 
+stu = as + bt + cu (67.10) 
+defines a third-order curve whose branches are the boundaries of the physical regions 
+Fig. 7. 

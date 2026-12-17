@@ -1,0 +1,42 @@
+56 
+Bosons 
+§16 
+transformations, and the symmetry properties of helicity states can be studied by 
+means of a frame of reference in which the momentum |p| m (in the limit, the rest 
+frame). Then i//pA reduces to a non-relativistic wave function with 2s + 1 components. 
+Let its amplitude be denoted by w(A)(n), the argument being the direction n = p/|p| 
+along which the angular momentum is quantized. The amplitude w(A) is an eigen¬ 
+function of the operator n • s: 
+(n • s)w(A)(n) = Aw(A)(n). (16.1) 
+In the spinor representation, w(A) is a contravariant symmetrical spinor of rank 2s; 
+according to the correspondence formulae (QM, (57.2)), its components can also be 
+enumerated by the corresponding values of the spin component cr along a fixed 
+z-axis.t 
+In the momentum representation, the wave functions of the states considered 
+are essentially the same as the amplitudes w(A)(p): 
+if/px(k) = ua)(k)8(2\v - n) = ua)(p)8(2)(v - n), (16.2) 
+where the momentum as an independent variable is denoted by k, as contrasted 
+with its eigenvalue p, and v =■ k/|k|, as against n = p/|p|.$ In the non-relativistic limit, 
+i//nA(v) = w(a)(v)8(2)(v - n) = w(A)(n)5(2)(v - n). (16.3) 
+This expression should be written in the more explicit form 
+i/'baCv, cr) = w!rA,(v)S'2)(v - n), 
+showing the discrete independent variable cr. 
+The helicity operator s • n commutes with the operators jz and j2, since the 
+angular momentum operator is related to an infinitesimal rotation of the coor¬ 
+dinates, and the scalar product of two vectors is invariant under any rotation. 
+There exist, therefore, stationary states in which the particle simultaneously has 
+definite values of the angular momentum j, its component jz = m, and the helicity A. 
+Such states will be called spherical helicity states. 
+Let us determine the wave functions of these states in the momentum 
+t These arguments, like the possible values shown for A, apply to particles with non-zero mass. For 
+massless particles there is no rest frame, and the helicity can take only the two values A = ± s. This is 
+because of the fact already mentioned in §8, that the states of such a particle are classified by their 
+behaviour with respect to the axial-symmetry group, which allows only twofold degeneracy of levels (as 
+regards the properties of the wave equation, this means that in the limit as m -»0 the set of equations for 
+a particle with spin s separates into independent equations corresponding to massless particles with 
+spins s, s-1,...). For example, the photon has A = ±l, and the corresponding w(A) are the three- 
+dimensional vectors e(±1) (8.2). 
+$ The delta function 5(2) is defined so that 
+J 8<2>(v — n)dov = 1. 
+The delta function which imposes a fixed value of the energy is omitted in (16.2), and similarly in (16.4) 
+below. 

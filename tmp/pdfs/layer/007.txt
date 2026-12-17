@@ -1,0 +1,38 @@
+CONTENTS 
+NOTATION 
+INTRODUCTION l 
+§1. The uncertainty principle in the relativistic case 1 
+I. PHOTONS 
+§2. Quantization of the free electromagnetic field 5 
+§3. Photons 10 
+§4. Gauge invariance 12 
+§5. The electromagnetic field in quantum theory 14 
+§6. The angular momentum and parity of the photon 16 
+§7. Spherical waves of photons 19 
+§8. The polarization of the photon 24 
+§9. A two-photon system 29 
+II. BOSONS 
+§10. The wave equation for particles with spin zero 33 
+§11. Particles and antiparticles 37 
+§12. Strictly neutral particles 41 
+§13. The transformations C, P and T 44 
+§14. The wave equation for a particle with spin one 50 
+§15. The wave equation for particles with higher integral spins 53 
+§16. Helicity states of a particle 55 
+III. FERMIONS 
+§17. Four-dimensional spinors 62 
+§18. The relation between spinors and 4-vectors 64 
+§19. Inversion of spinors 68 
+§20. Dirac’s equation in the spinor representation 73 
+§21. The symmetrical form of Dirac’s equation 75 
+§22. Algebra of Dirac matrices 80 
+§23. Plane waves 84 
+§24. Spherical waves 88 
+§25. The relation between the spin and the statistics 91 
+§26. Charge conjugation and time reversal of spinors 94 
+§27. Internal symmetry of particles and antiparticles 99 
+§28. Bilinear forms 101 
+§29. The polarization density matrix 106 
+§30. Neutrinos 111 
+§31. The wave equation for a particle with spin 3/2 115 
+IX 

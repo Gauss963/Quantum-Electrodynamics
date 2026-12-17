@@ -1,0 +1,36 @@
+§54 
+Radiation from Diatomic Molecules: Vibrational and Rotational Spectra 
+203 
+U (r) 
+motion of the nuclei is quasi-classical, because of their large mass (cf. the discussion 
+of pre-dissociation in QM, §90).t 
+In the integral which determines the matrix element of the transition between 
+vibrational states E and E' of electron terms U(r) and l/'(r), the most important 
+range is the neighbourhood of the point r = r0 where 
+U(r0) — U'(r0) = E — E', (53.16) 
+i.e. the momenta of the relative motion of the nuclei in the two states are the same, 
+p = p'. For a given value of E, the transition probability as a function of the final 
+energy E' increases as each of the differences E - U and E' - U' decreases, and is 
+a maximum when 
+E - E(r0) = E' - Uf(r0) = 0, (53.17) 
+i.e. when the “transition point” r0 (the root of equation (53.16)) coincides with the 
+classical turning point of the nuclei. (Fig. 4 illustrates graphically this relationship 
+between E and the most probable E'.) This can be intuitively expressed by saying 
+that the transition is most probable near the turning point of the nuclei, where they 
+spend a relatively large amount of time. 
+§ 54. Radiation from diatomic molecules: vibrational and 
+rotational spectra 
+The selection rules and formulae for transition probabilities given in §53 remain 
+valid for transitions in which the electronic state of the molecule is unchanged,$ 
+Here we shall discuss only some particular features of these transitions. 
+First of all, the selection rule (53.4) prohibits all (dipole) transitions without 
+change of electronic state in molecules consisting of like atoms, since in such a 
+transition the parity of the electron term would remain unaltered. It follows from 
+the discussion in §53 that such transitions can be allowed only when the interaction 
+between the nuclear spins and the electrons is considered or, for molecules of 
+t Strictly speaking, it is also necessary that the vibrational quantum number should be sufficiently 
+large. 
+t Transitions in which the vibrational (and therefore the rotational) state changes form what is called 
+the vibrational spectrum of the molecule; this lies in the near infra-red (wavelengths <20 pm). 
+Transitions in which only the rotational state changes form the rotational spectrum in the far infra-red 
+(wavelengths >20 ^m). 

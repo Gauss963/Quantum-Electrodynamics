@@ -1,0 +1,42 @@
+§136 Double-logarithmic Asymptotic Form of the Vertex Operator 615 
+etc., in which each photon line joins the two electron lines, and the photon lines 
+themselves may intersect in any manner. 
+Let the photon momenta /i, /2,... be numbered in the sequence of, say, the 
+right-hand ends of their lines. Then the various diagrams of a given order will differ 
+in the sequence of the left-hand ends of the photon lines. In each Feynman integral, 
+we neglect terms in the numerator and denominator as in (135.5), and then treat the 
+numerator in the same way as in the derivation of (135.11). Then the sum of all the 
+diagrams having n photon lines, giving the term ^ an in T, is 
+y»(iatl27T3)nIn, 
+(136.2) 
+In = 
+d4f 1... d4fn 
+2(Pi/l) • 2(p\f, + Plf2) . . • 2(p,/! + • • ■ + Pl/n) • 2(p2/l) . . • 2(p2fl +••'■+ P2fn)fifl . • • fV 
+(136.3) 
+where the sum is taken over all interchanges (permutations) of the subscripts k in 
+the products p2fk; the terms iO and A2 in the denominators are omitted for brevity. 
+It is clear that, if the subscripts k in the products pjk in the sum (136.3) are 
+interchanged in any manner, this is simply equivalent to renaming the momenta and 
+so does not affect the value of In. We can therefore extend the summation in (136.3) 
+to all interchanges of the factors fk in both p2fk and p Jk, and divide the result by n!. 
+We now make use of the important formula 
+2 _i_ 
+d\(a\ 4- a2)... (a 1 + a2 + • • • + an) 1.1 
+a 1 a2 
+On 
+(136.4) 
+where the sum is taken over interchanges of the subscripts 1, 2,... , n.t When this 
+formula is twice applied to the sum of integrals, we obtain a product of n identical 
+integrals of the form (135.19) (or (135.26)), so that 
+T — 1 Jn 
+In ~ n\Il‘ 
+(136.5) 
+Substitution in (136.2) and summation of F(n) over all n = 0, 1,2,... gives finally 
+r^(p2, Pi; q) = exp(ic2ti1/27r3). (136.6) 
+In particular, substitution of 1) from (135.22) gives the double-logarithmic 
+asymptotic form of the vertex operator with virtual external electron lines: 
+r*(P2> Pud) = r exp { ~ log |^| log |S||}, 
+\q2\>\pl\pl\>m> 
+(136.7) 
+(V. V. Sudakov, 1956). 
+t The formula is obviously true for n = 2, and can easily be proved by induction. 

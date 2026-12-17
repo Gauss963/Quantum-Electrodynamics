@@ -1,0 +1,57 @@
+§92 
+Electron-Nucleus Bremsstrahlung 
+399 
+Problem 4. Determine the energy of the radiation resulting from the reflection of a non-relativistic 
+electron from an infinitely high potential barrier. 
+Solution. Let the electron be moving perpendicularly to the barrier. Although the photon may be 
+emitted in any direction, in the non-relativistic case the photon momentum is small compared with the 
+electron momentum, and we may therefore suppose that the reflected electron also is moving per¬ 
+pendicularly to the plane of the barrier. Let the barrier be at x = 0, and the electron be moving on the 
+side where x > 0. The wave functions of the stationary states of one-dimensional motion, normalized by 
+8(pl2ir) (p = px), have the form of stationary waves (see QM, §21): 
+i//i = 2 sin px, ifjf = 2 sin p'x. 
+The matrix element of the operator p = px is 
+Pfi = - 4i J sin p'x sin px dx 
+- Ai PP - 
+- ~4l —2--72, 
+p -p 
+integrals of this form are to be understood as the limit, as 8 + 0, of the values obtained by including a 
+factor e~Sx in the integrand. 
+The energy radiated in a single reflection of the electron is found from (45.8) by multiplying by 
+dp’ = dcj/v' and dividing by v/Itt (the flux density of the wave approaching the barrier in the initial 
+function if/i): 
+dEt 
+4(o2e2 
+3 m1 |P*|2 
+2 77 d(i) 
+vv' 
+° 2 / J 
+= — e vv aw. 
+377 
+(1) 
+At low frequencies (a> < e = 2mv2) we have v' ~ u, and formula (1) becomes the classical formula (Fields 
+(69.5)), which has to be integrated over angles, using the fact that v = iAu, where Au is the change in 
+velocity of the electron on reflection; this is as it should be, since the condition for the collision time to 
+be small (Fields, (69.1)) is always satisfied in reflection from a barrier. The quantum formula (1), 
+however, also gives the total emitted energy (in ordinary units): 
+o 
+16 v2 
+T2- 
+977 C 
+Problem 5. Determine the bremsstrahlung energy in the scattering of a slow electron by an atom. 
+Solution. With the condition pa <1 (where a denotes the atomic dimensions), the scattering by 
+the atom is isotropic and does not depend on the electron energy; see QM, §132. The wave functions of 
+the initial and final states of the electron may be written 
+*ln = eip'r + feipr/r, = eip'r + fe~ip'rlry 
+where / is the constant real scattering amplitude. These expressions pertain to the asymptotic range of 
+distances r> a, which in the present case is the important range: r ~ 1/p > a. The matrix element 
+calculated from these functions is 
+P/i = (277//0))(v- V'); 
+the integrals are calculated as in Problem 3. Substituting this expression in (92.12), we obtain the 
+cross-section for radiation with scattering of the electron in the direction p', in ordinary units, 
+d(Tt 
+2«p; / 
+,p 3irpc2 V 
+V')2 d(Tel do) 
+(1) 
+where dcrc\ = /2 dop- is the differential cross-section for elastic scattering. When ho) < p2/2m, we can take 

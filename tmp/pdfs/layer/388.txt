@@ -1,0 +1,35 @@
+374 
+Interaction of Electrons with Photons 
+§89 
+reversed in each term of the sum. In the limiting case considered, where the 
+electron and positron velocities are small, their 3-momenta p_ and p+ may be taken 
+as zero, putting p- = p+ = (m, 0). Then the electron Green’s functions are 
+r(n yp-yk, + m _ -yk, + m(y° + 1) 
+G(P~ ~ k,) ~ (p~ — ki)1- tni-=2^1 ’ 
+etc., and the density matrices reduce to 
+p+ = l2m( 7°± 1). 
+A large number of terms arise on carrying out the multiplication in (89.11), but 
+the number that need to be calculated can be greatly reduced by making full use of 
+the symmetry with respect to interchanges of photons. For example, it is sufficient 
+to multiply out the six terms in QA^ (89.10) each with only one term in Q^v. In the 
+six traces then remaining, we can again select certain parts which are transformed 
+into one another by various interchanges of photons. The products of the 4-vectors 
+p, ki, k2, k3 which occur when the traces are expanded can all be expressed in terms 
+of the frequencies <ou <x>2, o)3. Since p = (m, 0), we have pkj = ma)h- The 
+products kik2,... are determined from the equation of conservation of 4-momen¬ 
+tum: 2p = ki 4- k2+ k3; for example, writing this equation in the form 2p - k3 = 
+k\ 4- k2 and squaring, we have 
+kxk2 = 2m(m - co3),- (89.12) 
+The result of the calculation, which is still fairly lengthy, is 
+1 2 |Mfl|2 = (4w)V-16f(^^)%(^?^2)V(^^)2l. 
+p£kr. L\ (02(i)3 ) \ CO1CO3 / \ (x)\(02 J J 
+Substituting this expression in (89.8), we obtain the differential cross-section for 
+three-photon annihilation: 
+d°3y=r (m 2+(—^-2)2+(—x 
+7 7T m V l\ (02(03 ) \ (1) 1CO3 / \ (Jt)\(i)2 ) J 
+x 5(ki 4- k2 4- k3)d((0\ 4- (o2 4- ct)3 — 2m) ■ ■ ~. (89.13) 
+The delta functions have still to be eliminated. The first is removed by 
+integrating over d3k3, and we then write 
+d3k 1 d3k2-^47T(o? do)i • 2tto)2 d(cos 0i2) da)2, 
+where 012 is the angle between ki and k2; it is assumed that the integration has 
+already been performed over the directions of ki and the azimuth of k2 relative to 

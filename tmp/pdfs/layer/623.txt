@@ -1,0 +1,39 @@
+§135 
+Separation of the Double-logarithmic Terms 
+609 
+cross-sections always decrease in the asymptotic high-energy range. In such cases, 
+the double-logarithmic corrections are closely associated with the infra-red diver¬ 
+gence. These cases include, in particular, elastic scattering of electrons in an 
+external Coulomb field; the first double-logarithmic correction to the cross-section 
+has been found in §122. The present section and §136 deal with the complete 
+determination of these corrections, under the condition (135.3). 
+The other class of cases includes reaction cross-sections which decrease with 
+increasing energy for a given square of the momentum transfer, i.e. for scattering 
+angles which asymptotically approach zero or rr; as shown in §134, this occurs for 
+processes whose diagrams cannot be cut across internal photon lines in the t or u 
+channel. Here, the double-logarithmic corrections are not connected with the 
+infra-red divergence. As an example of this, we shall discuss in §137 the problem of 
+backward (u = constant) electron-muon scattering. 
+First of all, with the condition (135.3) the single-logarithmic corrections are 
+~(a/7r) log(e2/m2) ^ V(a/7r) 1 and can therefore be omitted. Since the double- 
+logarithmic corrections do not appear in <§ and 3), the latter functions can now be 
+taken as simply equal to their unperturbed values G and D. 
+The calculation of the vertex operator T involves the summation of the 
+double-logarithmic terms which arise from an infinite sequence of diagrams. This 
+problem will be analysed in §136, but first a method will be described for separating 
+the double-logarithmic terms in the various Feynman integrals before actually 
+performing the integrations over all the variables in them (V. V. Sudakov, 1956). 
+Let us consider the first-order correction (with respect to a) to the vertex 
+operator, represented by the diagram (117.1), which is here conveniently taken 
+(with a renaming of the variables) in the form 
+or, analytically, 
+r^\p2,Pl-q) = 
+ie2 f y”(yP2-yf + m)y,1(yp, -yf + m)y„d4f 
+4it3 J [(p2- f)2-m2 + <0][(pi -f)2-m2 + i0][/2 + i0]' 
+(135.5) 
+We shall assume that 
+\q2\>plp22,m2, (135.6) 
+and that the ends pb p2 may be either physical or virtual. From (135.6) it follows 
+that 
+\ptP2\~2\q2\>pi,pi, m2, 
+(135.7) 

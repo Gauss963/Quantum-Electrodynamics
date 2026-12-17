@@ -1,0 +1,38 @@
+350 
+Interaction of Electrons 
+§85 
+We shall find it more convenient to use the propagator Dik(a),r) in the mixed 
+co-r representation, related to Dik(t, r) by 
+Dik(t, r) = J Dik(co, r) e~mt dcollir, 
+with 
+Dfk(t, r) = -i J co2Dik(a>, r) <Tiw' dw/2ir. (85.9) 
+The quantities 
+atik(t i — £2) — i(T(d,(ti)dfc(t2))) 
+(85.10) 
+can be expressed as a Fourier integral 
+auc(t)= J e 0)1 aik(co) dco/lir. 
+—ct> 
+Putting for convenience t2 = 0, t\ = t, and using the definition of the T product, we 
+can write 
+oo 
+aik(a>)= J eMtaik(t) dt 
+— 00 
+0 00 
+= i J eiwt (dk(0)di(t))dt + i J eiw‘(di(t)dk(0))dt. (85.11) 
+-oo 0 
+The mean values (with respect to the ground state of the atom) which appear here 
+can be expressed in terms of the matrix elements of the dipole moment: 
+(dk(0)di(t)) = 'E(dk)on(dXoei^‘, 
+n 
+(di(t)dk(0)) = 2 (ddoMU 
+n 
+For convergence of the integrals in (85.11) it is necessary to take co in the first 
+integral as co - iO, and in the second as co + iO. Carrying out the integrations, we 
+obtain 
+aik(co) 
+Y / (dj)on(dk) 
+n Wo ~ CO ~ 
+n 0 
+iO + (dk)on(dj)no \ 
+cono 4- co — iO/ 
+(85.12) 

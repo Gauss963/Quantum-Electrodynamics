@@ -1,0 +1,42 @@
+486 
+Exact Propagators and Vertex Parts 
+§109 
+continuous spectrum,! and the corresponding poles form two cuts in the e-plane, 
+from -oo to —m and from m to oo. The segment |e| < m contains poles which give 
+the discrete energy levels. 
+For the exact propagator ^(e,r, r') we can obtain a similar expansion by 
+expressing it in terms of the matrix elements of Schrodinger operators; the matrix 
+elements of Heisenberg ^-operators are related to these by 
+(m\ip(t, r)|nl) = (m\ip(r)\n)e~l{En~Em)t. (109.20) 
+Here the En are the exact energy levels (i.e. with all radiative corrections) of the 
+system in the external field. The operator ip increases the charge of the system by 1 
+(i.e. by + |e|), and ip decreases it by one. This means that in the matrix elements 
+(n\ip\0) and (0|i//|n) the states |n) must correspond to a charge of the system of +1, 
+i.e. they can contain, besides a single positron, only a certain number of electron- 
+positron pairs and a certain number of photons; the energies of these states will be 
+denoted by E(n-). Similarly, in the matrix elements (0\ip\n) and (n\ip\0) the states |n) 
+contain one electron and some pairs and photons (energy E(„+)). Instead of (109.18) 
+we now have 
+%k(t-t',r,r') = 
+~i X <0|i//,(r)|n)(n|i|/k(r')|0) exp{-iE(n+)(t - t')}, 
+n 
+i 2 <0|iMr')|n><n|i//i(r)|0) exp{iE(n \t - t')}, 
+n 
+t>t', 
+tct', 
+(109.21) 
+and hence 
+(., r, o - 2 {<0|»^>l"E>j"feW|0) + (109.22) 
+Let e be close to one of the discrete energy levels E(n+) (or -E(n-)). Then only the 
+corresponding pole term need be retained in the sum (109.22). Substitution in 
+(109.17) shows that the factors which depend on the second argument r' (when 
+r r') do not appear in the equation. The result is a homogeneous integro- 
+differential equation for the function (0|i//(r)|ri) (or (n|i//(r)|0)), which we denote for 
+brevity by ^„(r).t Omitting the subscript n, we have 
+[y°e + iy • V - eyAw(r)]tt<Mr) - f Mik(e, r, r,)^k(r,) d3x, = 0 (109.23) 
+(J. Schwinger, 1951). The discrete energy levels En now appear as the eigenvalues 
+of this equation. Thus (109.23) becomes the regular basis for determining these 
+levels. 
+t We assume that the external field is zero at infinity. 
+$ When radiative corrections are neglected, the ^n(r) are the same (for states with one electron or 
+positron) as the wave functions i//n+) or ifjV which are solutions of Dirac’s equation. 

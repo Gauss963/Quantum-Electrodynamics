@@ -1,0 +1,43 @@
+400 
+Interaction of Electrons with Photons 
+§93 
+p « p', and this formula then becomes, as it should, the non-relativistic expression for the emission of soft 
+photons; see §98.t 
+Integrating (1) over the directions of p', we obtain 
+dcraj = 
+2 ap' 
+37TC2p 
+, 2 , ,2\ 
+(V + V' )CTel-, 
+(O 
+(2) 
+where crei = 4irf2 is the total elastic scattering cross-section. Lastly, multiplying by hco and integrating with 
+respect to a) from 0 to p2/2m = e, we obtain the “effective retardation” 
+Krad — 
+h(o dcr<o = -j?— acreie(v/c)2. 
+4j7T 
+(3) 
+§93. Electron-nucleus bremsstrahlung. The relativistic case 
+Let us consider the electron-nucleus bremsstrahlung for the case of relativistic 
+electron velocities.t We shall assume that the condition for the Born approximation 
+to be valid is satisfied for both the initial (v) and the final (V) velocity of the 
+electron: Ze2!hv<\, Ze2/hvf < 1. The charge on the nucleus must be such that 
+Za < 1. 
+As in §92, we shall neglect the recoil of the nucleus, so that the latter acts only 
+as the source of an external field; the justifiability of this treatment is discussed in 
+§97. 
+According to (91.4), the cross-section for bremsstrahlung is given in terms of 
+the amplitude by 
+do- = 7^-75 \Mn|2 W dok do' dco. (93.1) 
+ylTT) |p| 
+In the first non-vanishing approximation, the matrix element Mfi corresponds to 
+two diagrams: 
+The free end q corresponds to the external field, so that q = p' - p + k is the 
+4-vector of momentum transfer to the nucleus. Since the recoil is neglected, the 
+time component q° = 0. 
+According to the diagrams (93.2), 
+M„ = - e2A^(q)V(4ir)e*S'(y T° + 7° ?“)«• (93.3) 
+t The fact that “factorization” of the cross-section (the separation of the factor crei) occurs here for 
+any w is to some extent accidental, arising because the scattering amplitude is independent of the energy. 
+t The majority of the results given below were first derived by H. A. Bethe and W. Heitler (1934) 
+and independently by F. Sauter (1934). 

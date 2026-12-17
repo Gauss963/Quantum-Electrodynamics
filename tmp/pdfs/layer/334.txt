@@ -1,0 +1,39 @@
+320 
+Interaction of Electrons 
+§80 
+where! 
+/ = A + Bv • a, 
+A = (e + m) +(s - m) cos 6, 
+B = - i(s - m) sin 6, 
+v = n x n'/sin 0. 
+(80.12) 
+The two-component quantity (three-dimensional spinor) w is the non-relativistic 
+spin wave function of the electron. The change to the partially polarized states is 
+therefore made by replacing the products waw% (where a, /3 are spinor indices) by 
+the non-relativistic two-rowed density matrix pa(i. Thus we must put 
+\Mfi\2-^ e2\A(0e\q)\2 tr p(A - Bv • <r)p'(A + Bv • a), 
+where 
+P =5( 1 + cr-a p' = kl + «r-£'), 
+and £' are the vectors of the initial polarization and the final polarization selected 
+by the detector. The result of calculating the trace is 
+dcr = d(Joi 1 + (A2- |fi|2)C• £' + 2|B|2(v • Q(v • C) + 2A\B\v • £ x g 
+A2+\B\2 
+1 (80.13) 
+where dcr0 is the scattering cross-section for unpolarized electrons. 
+Expressing the quantity in the braces in (80.13) in the form {1 + £a) • £'}, we find 
+the polarization £a) of the final electron itself, as opposed to the detected 
+polarization £' (see §65):$ 
+rm (A2 - |B|2)£ + 2|fi|2(v • pv + 2A|fi|i> x ^ 
+4 A2+|B|2 
+(80.14) 
+We see that the scattered electrons are polarized only if the incident electrons are 
+polarized. This is a general property of the first Born approximation; cf. QM, §140. 
+In the non-relativistic case (e m), (80.14) gives £a) = £, i.e. the electron retains 
+its polarization on scattering, a natural consequence of the neglect of spin-orbit 
+interaction. 
+In the opposite (ultra-relativistic) case, we have 
+A = e(l + cos 0), B = - is sin 0, 
+in accordance with the general formula (38.2). 
+t The definition of / used here differs by a factor from that in §§37 and 38. 
+$ Formula (80.14) corresponds to that derived in QM, §140, Problem 1, and is obtained from it by 
+taking A real and B imaginary. 

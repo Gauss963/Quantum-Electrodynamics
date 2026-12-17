@@ -1,0 +1,34 @@
+§125 The Relativistic Equation for Bound States 557 
+Then equation (125.12) becomes 
+i[^~l(P-)x(P-, ~ P+W\ - P+)]im 
+= J f ir,sm(P-9 Q-p+- P-\q, - P+)Xsr(q, Q ~ P + ~ P-) dAql(2ir)\ (125.14) 
+where f appears as the kernel of an integral operator. As already mentioned, f may 
+be calculated by perturbation theory, and the same is of course true of (S~X. 
+We shall show that, in the first approximation of perturbation theory (with 
+respect to a), (125.14) reduces, as we should expect, to the non-relativistic 
+Schrodinger’s equation for positronium. 
+In the first non-relativistic approximation, f is determined by the diagram 
+(125.2a) alone; the annihilation-type diagram (125.2b) is zero in this ap¬ 
+proximation. t For a similar reason to that in §83, it is convenient to take the photon 
+propagator in the Coulomb gauge (76.12), (76.13), and only Doo need be retained in 
+it. Then 
+f i,,sm(p-, q-p+- P-; q, -p+) = - e2yly0rmDoo(q - p_) 
+= -l/(q-P-)7°7?m, 
+where 
+U(q) = — 47re2/q2 
+is the Fourier component of the potential energy of the Coulomb interaction 
+between the positron and the electron. Equation (125.14) becomes 
+iXim(P-,-p+) 
+= G(p-)y° j U(q-p^x(q,q-p+-p-)0f-yoG(-p+)] m, (125.15) 
+where we have also replaced the exact propagators <0 by the free-electron pro¬ 
+pagators G. The latter are given by the approximate expression (cf. (125.8)) 
+G(p-) « i(l + y°)g(p-), G( - p+) - i(l - y°)g(p+), 
+where the matrix factors have been separated, and g(p) is the scalar function 
+g(p) = 
+i 
+(125.16) 
+e - m - (p2/2m) + iO' 
+In substituting these expressions in (125.15), we note that all the non-zero matrix 
+t The particle velocities in positronium are such that v/c ~ a. In this sense the expansions in powers 
+of a and of 1/c are interrelated. 
+QE4 - KK 

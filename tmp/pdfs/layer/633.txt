@@ -1,0 +1,42 @@
+§137 
+the inequalities 
+The Electron-Muon Scattering Amplitude 
+619 
+\su\, |su| > p > ml, } 
+2/ | | |^i (137.9) 
+mjs <\u\,\v\< 1, J 
+where p = -fl. The 4-vector fL is defined so that fLpe = f±pfe = 0; in the present case 
+of back-scattering, it follows that fl = 0 in the centre-of-mass system, and so p = fi. 
+In the numerator in (137.7) we can neglect me and m^, as well as all terms 
+containing u or v; the factors u and v there would cancel the corresponding poles 
+in the denominator (see below), and so the required squares of logarithms would 
+not occur. Since 
+(P e /)2 ~ tU « - SU, (pe-f )2^ - SUV-p, 
+we can transform the element of integration d4f in accordance with (135.16) and 
+rewrite (137.7) as 
+-g, / 
+[M(cNy(y/i)yxii(c)][ii(/l)yyA(y/i)yyii(/l)] 
+sw • sv(suv - p + iO)2 
+s du dv d2fL 
+The numerator in the integrand is further transformed by averaging over the 
+directions of f± and replacing yv and yk by yi and yi (on the same principle as in 
+(137.4)). A simple calculation gives 
+Mf = M}p/(1), 
+ia f p du dv dp 
+47r2 J uv (suv - p + iO)2* 
+(137.10) 
+Finally, using in the numerator the identity p = (p - suv) + suv, we can omit the 
+second term, which would cancel simple poles and therefore give no double- 
+logarithmic contribution. Thus 
+ia f du dv dp 
+47r2 J uv (p - suv - iO)' 
+(137.11) 
+This integral has the same form as (135.20), and the integration over dp can 
+therefore be performed in the same manner, but since now p>m\ we have the 
+condition suv > ml instead of suv > 0. The result is 
+wj)_ a f du dv 
+J = 2tt J uv 
+(137.12) 
+the range of integration being defined by the inequalities 
+mils <u,v< 1, suv > ml; 
+in the calculation with logarithmic accuracy, the strong inequalities > are replaced 

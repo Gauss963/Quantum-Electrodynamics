@@ -1,0 +1,48 @@
+134 
+Particles in an External Field 
+§36 
+Let (Zaf<K2. Then y is real, and the positive value must be taken: the 
+corresponding solution either does not diverge at r = 0 or does so less rapidly than 
+the other. The choice may be justified by considering a potential which is “cut off” 
+(see §35) at a certain small r0 and then taking the limit r0^O; cf. the analogous 
+discussion in QM, §35. Thus 
+/ = g = constant x r~x+y, 
+y + K (36.2) 
+y - V(k2 - ZV) - V[(j + \f ~ ZV]. 
+Although the wave function may become infinite at r = 0 (if y < 1), the integral of 
+\if/\2 remains finite, of course. 
+If (Za)2 > k2, both values of y given by (36.2) are imaginary. The corresponding 
+solutions oscillate as r~x cos(|y| log r) when r-» 0, and this again corresponds to a 
+situation which is inadmissible in the relativistic theory, as already shown above. 
+Since k2^ 1, this means that a purely Coulomb field can be discussed in Dirac’s 
+theory only if Za < 1, i.e. Z < 137. 
+Let us now give a qualitative description of the situation which arises when 
+Z > 137. In order to avoid an indeterminacy in the boundary condition at r = 0, we 
+must again consider a potential cut off at a distance r0 (I. Ya. Pomeranchuk and Ya. 
+A. Smorodinskii, 1945). This has a direct physical significance as well as a formal 
+one. The charge Z > 137 can in practice be concentrated only into a “superheavy” 
+nucleus of finite radius. Let us therefore see how the configuration of levels varies 
+as Z increases for a given r0. 
+In the Coulomb field when not cut off, the energy ex of the lowest level tends to 
+zero when Za = 1, and the ex(Z) curve terminates, the level ex becoming imaginary 
+for Za > 1; see (36.10) below. In the cut-off field, for a given ro^O, the level ex 
+passes through zero only for some Za > 1. The value ei = 0 has no physical 
+distinctiveness, and when r0 ^ 0 it also has no formal distinctiveness, the ex(Z) 
+curve not terminating there. When Z increases further, the levels continue to 
+descend, and at a certain “critical” value Z = Zc(r0) the energy ex reaches the 
+bottom (~m) of the lowest continuum of levels. As explained in §35, this means 
+that zero energy is required for the creation of a free positron. The critical value Zc 
+is therefore the maximum charge that the “bare” nucleus can have for a given r0. 
+When Z > Zc, the level ex <-m, and the formation of two electron-positron 
+pairs becomes energetically favourable. The positrons go to infinity, carrying 
+kinetic energy 2(|ei| - m), and the two electrons occupy the level ei. This gives an 
+“ion” with an occupied K shell and a charge Zef[ = Z-2 (S. S. Gershtein and Ya. 
+B. Zel’dovich, 1969). The system is stable for Z > Zc, up to values of Z for which 
+the limit -m reaches the next level.! 
+Lastly, it may be noted that, even for a point charge, the form of the potential at 
+short distances is affected by radiative corrections, but the resulting corrections to 
+Zca are only of the order of a. 
+t For example, if the nuclear charge is uniformly distributed in a sphere with radius r0 = 
+1.2 x l(Tl2cm, the critical value Zc = 170, and the next level reaches the limit -m when Z = 185 (V. S. 
+Popov, 1970). A detailed account of the quantitative theory is in the review article by Ya. B. Zel’dovich 
+and V. S. Popov, Soviet Physics Uspekhi 14, 673, 1972. 

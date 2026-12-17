@@ -1,0 +1,37 @@
+210 
+Radiation 
+§56 
+The integral can be calculated by means of the formula 
+J e~/'2zy~'F(a, y, kz) dz = T(y)ka-y(X - kya; 
+cf. QM, (f.3). Noticing also that 
+we obtain 
+e • v/i = : 
+v-i) 
+2ll27rv3(n • e) e~ 
+fp • m(l + v ) ' v(\ - e y 
+The energy of ionization from the ground level of the hydrogen atom (or a 
+hydrogen-like ion) is I = Z7e4m\2. Hence 
+*=&+i=£<i+vt>- 
+(56.10) 
+Using this relation, we obtain as the final expression for the cross-section for the 
+photoelectric effect with emission of an electron into the solid-angle element do 
+(T \ 4 p~4v cot-1 v 
+f_"-2^(D,c)2 do. 
+(56.11) 
+where a = h2lmZe2= a0/Z (ordinary units are used here and below). The angular 
+distribution of the emitted electrons is governed by the factor (n • e)2. This has 
+maxima in the directions parallel to the direction of polarization of the incident 
+photons, and is zero in directions perpendicular to e, including the direction of 
+incidence. For unpolarized photons, formula (56.11) must be averaged over the 
+directions of e, which is equivalent to substituting 
+(n • e)2 -> 2(n0 x n)2 
+with n0 = k/k; see (45.4b). 
+Integration of formula (56.11) over all angles gives the total cross-section for the 
+photoelectric effect: 
+2V 2 / I \4e-4vcot~'v 
+(56.12) 
+(M. Stobbe, 1930). 
+The limiting value of or as (i.e. as v-»oo) is 
+29772 aal 
+a = = 0.23 a20IZ\ 
+(56.13) 

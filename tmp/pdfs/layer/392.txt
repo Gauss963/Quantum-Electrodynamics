@@ -1,0 +1,37 @@
+378 
+Interaction of Electrons with Photons 
+§90 
+(cf. QM, (41.2)); the summation is over final states of the electron. 
+Using (90.6), we can write the matrix element Vfi(t) for emission of a photon a), 
+k in the operator form 
+vfi(t) = - 
+— _ e V(4tt) 
+vatu 
+f(p) 1 
+V(2H)J 
+l 'r(e* • a) u(p) 
+V(2 H) 
+d3x. 
+where the operators in the square brackets act to the left; the photon field is taken 
+in the three-dimensionally transverse gauge. The factors exp(±iHt/h) convert the 
+Schrodinger operators between them into explicitly time-dependent operators of 
+the Heisenberg representation. We can write Vfi(t) in the form 
+where Q(t) denotes the Heisenberg operator 
+Q(t) = («• e*)e~‘t f(t) Ui(^ , (90.8) 
+V(2H) V(2H) 
+and the matrix element is taken with respect to the functions </>/, 
+The summation in (90.7) is taken over all final wave functions (/>/, and is effected 
+by means of the equation 
+^^Kr')^(r) = 8(r'-r), 
+which expresses the completeness of the set of functions </>/. The result is 
+dw = £ 0 / dh / dtl ‘ <><,'"'2)<l'lQ+(t2)Q((i)|i>- (90-9) 
+If the integration is over a sufficiently long time interval, t\ and t2 can be replaced 
+by new variables 
+t — t2 — ti, t — 2(t\ + t2), 
+and in the integral over t the integrand may be regarded as the probability of 
+emission per unit time. Multiplying by ha), we obtain the intensity 
+dl = j^d3k Je'iwT(i|Q+(t + |T)Q(MT)|i><iT. (90.10) 
+An ultra-relativistic electron radiates into a narrow cone at angles 6 ~ ra/e 
+relative to its velocity v. The emission in a given direction n = k/o> therefore occurs 
+over a section of the path in which v turns through an angle ~ra/e. This section is 
+traversed in a time r such that r|v| ~ tcj0~ m/e This region gives the principal 

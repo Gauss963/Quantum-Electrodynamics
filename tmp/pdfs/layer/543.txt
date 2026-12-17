@@ -1,0 +1,40 @@
+529 
+§120 Emission of Soft Photons with Non-zero Mass 
+where a0 = a(m2) and C is a constant. To determine C, we compare the expression 
+»"'(P) = (yp - m)[l + £ (C - ao) log p], (119.16) 
+which is obtained from (119.15) in the first approximation with respect to a, and the 
+corresponding expression given by the integral (119.2) when A = 0:t 
+^ \p) = (yp -m)^l + ^logpJ. 
+(119.17) 
+According to the definition (119.14), the function a(q2) is equal to the ratio Dil)lD. 
+The gauge (119.13) to which (119.17) belongs therefore corresponds to a = a0= 1. 
+Equating (119.16) and (119.17) for this value of a0, we find C = 3. 
+Thus we have finally as the limiting (infra-red asymptotic) expression for the 
+unrenormalized electron propagator with p2-* m2 
+«(P) = 
+yp + m 
+m 
+a(3-a0)/27T 
+(119.18) 
+(A. A. Abrikosov, 1955). The validity of this formula depends only on the 
+inequalities a < 1, | log p| 1, whereas the formulae of perturbation theory would 
+require also that a \ log p|/2tt 1. The sign of the difference p2- m2 is also unim¬ 
+portant here, since the imaginary part of (119.18) is in any case beyond the limits of 
+its accuracy. 
+The renormalized propagator must have a simple pole when p2 = m2. We see 
+that (119.18) satisfies this condition only in the gauge where 
+D{1) = 3D (119.19) 
+(so that a0 = 3). Then the regularization of the Feynman integral (in order to 
+prevent its divergence at the upper limits) will not require the use of a finite 
+“photon mass”. In other gauges, the zero mass of the photon produces a branch 
+point instead of a simple pole at p2 = m2, and the finite parameter A is needed in 
+order to remove this “defect”. 
+§ 120. Emission of soft photons with non-zero mass 
+In calculating the electron form factors in §117, we encountered a divergence of 
+the integrals when the frequencies of the virtual photons are small. This divergence 
+is closely related to the infra-red catastrophe discussed in §98, where it was pointed 
+out that the cross-section for any process involving charged particles (including the 
+t It is not necessary to repeat the calculations in order to derive (119.17). The term in log p in (119.9) 
+is obtained on the assumption that p > A, which allows the limit A -»0 to be taken. The term in log (A/m) 
+arises from the subtraction of the renormalization integral, and is not present in the original integral 
+(119.2). The subtraction is easily seen to have no effect on the log p terms. 

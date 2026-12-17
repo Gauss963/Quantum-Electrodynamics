@@ -1,0 +1,33 @@
+448 
+Interaction of Electrons with Photons 
+§100 
+logarithms occurring in the integration are assumed large. We shall see that, to this 
+accuracy, pair energies e+, e~> m and angles 6 between p+ and p_ such that 
+mle<6<$ 1 (100.12) 
+are the most important. With the appropriate approximations, the calculation of the 
+trace in (100.11) gives 
+tr{.. ■} = 4^(e+e_-p+ • p_)(q2-) + 
++ 2(p+ • q)(p- • q) + (q • k)2 - (e+q • p- + e_q • p+)l, 
+CO CO 
+where we can also put |p+| = e+, |p_| = e_. In the denominator, 
+2,7 n2 i 2 (c+ £-)2 
+co -k ~ e+e-6 + m --—. 
+8+8- 
+Integration over the directions of p+ and p_, for a given angle between them, gives 
+2x2 /Zi Z2_\ ( 2 , 
+d(J 3tt2 ^ZxZie ^ v2 \M! M2) ^e+ + e-^ de+ de~ x 
+dqy dqz 
+[02+ m2(e+ + e-)2le2+e2-]2 q2 
+(100.13) 
+The form of the dependence on 0 confirms the hypothesis (100.12), and 
+integration with respect to 6 gives log[e+e-/m(e+ + e_)]. Integration of the last 
+factor in (100.13) is from qy = qz = 0 to V(q2 + q2) ~ 1/jR, where jR is a quantity of 
+the order of the radius of the nuclei (corresponding to the smallest impact 
+parameters; see below). This integration gives 
+[tt log(q* + q2y + q2z)]qqftz=oIR * 2ir log ~ 
+The total energy of the pair, equal to the change in the energy of the nuclei, is 
+e =(e++ 8-) = \M(V2- v2) ~ Mv(vx- vx)= vqx, 
+whence qx = e/v. Thus we find 
+(f-7 rj „2\2 e4m2 l Z2 Z\ \2 8+ + 8- , V , 8 + 8- J J 
+-(Z'Z2e) -^(W2-WJ log^ logds.de- 
+2 

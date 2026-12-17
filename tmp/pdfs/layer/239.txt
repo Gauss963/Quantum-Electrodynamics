@@ -1,0 +1,42 @@
+§59 
+The Scattering Tensor 
+225 
+where Z is the total number of electrons in the system, and m the electron mass. 
+Thus, in the limit of high frequencies, there remains in the scattering tensor only 
+the scalar part, and scattering takes place without change in the state of the system, 
+i.e. the scattering is entirely coherent (see below). The scattering cross-section in 
+this case is 
+da = r2Z2|e'* • e|2 do', (59.15) 
+where re = e2lm. After summing over polarizations of the final photon, we have 
+da = r2eZ2{l-(e*n')2} do' 
+= r\Z2 sin2 0 • do', (59.16) 
+which is in fact the same as the classical Thomson’s formula (Fields, (80.7)); 0 is 
+the angle between the direction of scattering and the polarization vector of the 
+incident photon. 
+Let us consider the scattering of radiation by an assembly of N identical atoms 
+situated in a region small compared with the wavelength. The corresponding 
+scattering tensor is equal to the sum of the tensors for scattering by each atom. It 
+must, however, be remembered that the wave functions (which are used to 
+calculate the dipole moment matrix elements) for several identical atoms taken 
+together are not simply equal functions. The wave functions are essentially defined 
+only to within an arbitrary phase factor, which is different for each atom. The 
+scattering cross-section has to be averaged over the phase factor of each atom 
+separately. 
+The scattering tensor (clk)2i of each atom includes a factor eI(</>1_</>2), where and 
+(j)2 are the phases of the wave functions of the initial and final states. For Raman 
+scattering, the states 1 and 2 are different, and this factor is not equal to unity. In 
+the squared modulus 
+\e’j*ek 2 (c,i<)2i|2, 
+where the sum is over all N atoms, the products of terms pertaining to different 
+atoms will include phase factors which vanish on independent averaging over the 
+phases of the atoms, and only the squared modulus of each term remains. This 
+means that the total cross-section for scattering by N atoms is found by taking N 
+times the cross-section for scattering by one atom; the scattering is incoherent. 
+If, however, the initial and final states of the atom are the same, then the factors 
+g»(*i-<te) = j The amplitude for scattering by the assembly of atoms is N times that 
+for scattering by one atom, and the scattering cross-section consequently differs by 
+a factor N2; the scattering is coherent.! If the atomic energy level is not 
+degenerate, Rayleigh scattering is therefore entirely coherent. But if the energy 
+level is degenerate, there will also be incoherent Rayleigh scattering arising from 
+t The factor Z2 in formulae (59.15) and (59.16) has the same origin: the cross-section for scattering 
+by Z electrons in one atom is Z2 times that for scattering by one electron. 

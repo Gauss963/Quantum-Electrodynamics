@@ -1,0 +1,29 @@
+§117 
+Calculation of Electron Form Factors 
+517 
+This expression may be compared with the scattering amplitude in a constant 
+electric field having the scalar potential d>k: 
+Mfi = - e(u2y°ui)<&k ~ - ed>k • 2m(w?wi). 
+We see that an electron in a magnetic field can be regarded as having an additional 
+potential energy 
+2m g(0)a • Hk. 
+This means that the electron has an “anomalous” magnetic moment (in ordinary 
+units) 
+in' = (ehllmc)g(O) (116.15) 
+in addition to its “normal” Dirac magnetic moment efijlmc. 
+§ 117. Calculation of electron form factors 
+Let us now go on to the actual calculation of the electron form factors (J. 
+Schwinger, 1949). In the zero-order approximation of perturbation theory, the 
+vertex operator P* = i.e. the electron form factors are / = 1, g = 0. The first 
+radiative correction to the form factors is given by the vertex diagram 
+k 
+♦ 
+(117.1) 
+with two real external electron lines and one virtual external photon line. We shall 
+first calculate the imaginary parts of the form factors. As has been shown in §116, 
+these differ from zero only in the annihilation channel (Jc2>4m2); accordingly, the 
+4-momenta of the external electron lines in the diagram (117.1) correspond to the 
+production of an electron and a positron, and are denoted by p_ and -p+. The 
+analytical expression of the diagram (117.1) is 
+- iea(p-)r,lu(-p+) = (- iefu(p-)yvi J G(p)y*G(p - k)yvDllp(f) u(-p+) 
+(117.2) 

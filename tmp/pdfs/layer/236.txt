@@ -1,0 +1,48 @@
+222 
+Scattering of Radiation 
+§59 
+The V are the matrix elements for the absorption of the photon k, and the V'. 
+are those for the emission of the photon k'; the initial state is excluded from the 
+summation over n, this being indicated by the prime to the summation sign. The 
+scattering cross-section is 
+da = 2tt\V21\~^-, (59.3) 
+(Z7T) 
+where do' is a solid-angle element for the directions k'. The radiation energy dV 
+scattered into the solid angle do' per unit time is expressed in terms of the intensity 
+(energy flux density) I of the incident radiation by 
+dr = I((o'l(o)da. 
+We shall assume that the wavelengths of the initial and final photons are large 
+compared with the dimensions a of the scattering system. All transitions will 
+therefore be considered in the dipole approximation. If the photon states are 
+described by plane waves, this approximation is equivalent to replacing the factors 
+elk r by unity. Then the wave functions of the photons are (in the three-dimension- 
+ally transverse gauge) 
+A'-- = v<4”>75b‘"“ 
+Under the conditions considered, the electromagnetic interaction operator may 
+be written as 
+V = -d • E, (59.4) 
+where E = - A is the field strength operator and d the dipole moment operator of 
+the atom (similarly to the classical expression for the energy of a small system in 
+an electric field; Fields, §42). The matrix elements are 
+V„, = -iV(2irco)(e • dnl), V'2n = iV(2W)(e'* • d2„). 
+Substituting these expressions in (59.2), (59.3), we find as the scattering cross- 
+section (written in ordinary units)t 
+da 
+V f(^2n • e'*)(dni 
+n 1 Q)ni~(0-i 
+ho)ni 
+iO 
+En-Eu 
+e) (d2n - e)(dni e^)l 
+(x)n2 + Ct)' — iO J 
+W3 , , 
+2 4 do , 
+ft2c4 
+Cl) 
+Cl) 
+0)i2. 
+(59.5) 
+The summation is over all possible states of the atom, including those of the 
+continuous spectrum (states 1 and 2 cannot appear in the sum, since the diagonal 
+f This formula was first derived by H. A. Kramers and W. Heisenberg (1925), before the develop¬ 
+ment of quantum mechanics. 

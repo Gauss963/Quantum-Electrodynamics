@@ -1,0 +1,42 @@
+§89 Annihilation of Positronium 371 
+PROBLEM 
+Find the cross-section for the formation of an electron pair in the collision of two photons (G. Breit 
+and J. A. Wheeler, 1934). 
+Solution. This is the process inverse to the two-photon annihilation of an electron pair. The 
+squared amplitudes are the same for the two processes, and their relationship to the cross-section differs 
+only in that here I2 = (kifo)2 = it2. Hence 
+d(J form d(J ai 
+t -4m 
+1 t 
+In the centre-of-mass system (t =4e2 = 4a>2), 
+d(J form — V d(J ann, 
+where v is the velocity of the components of the pair. In integrating to obtain the total cross-section, the 
+result is not to be divided by 2 (as in the case of annihilation), because the two final particles (electron 
+and positron) are not identical. Hence, in the centre-of-mass system, 
+CTform “ Crann 
+= |irr2(l - t>2){(3 - d4) log -2v(2- »2) J. (1) 
+In an arbitrary frame of reference K, in which the two photons ki and are moving in opposite 
+directions, we have (from the invariance of kifo) 
+2 
+0)1(02 = 0) , 
+where (o is the energy of the photons in the centre-of-mass system. Since this energy is equal to that of 
+the pair components, we have co = e = m/V(l - v2). To change to the frame K, we must therefore put in 
+(1) 
+u = V(1 — m2/a)i(02). 
+§89. Annihilation of positronium 
+Owing to the conservation of momentum, the annihilation of the electron and 
+positron in positronium must be accompanied by the emission of at least two 
+photons. Such a decay is possible (in the ground state), however, only for 
+parapositronium. In §9 we have shown that the total angular momentum of a 
+two-photon system cannot be 1. Hence orthopositronium in the 3Si state cannot 
+decay into two photons. Moreover, since positronium in the 3Si state is a charge- 
+odd system (see §27, Problem), Furry’s theorem (§79) shows that it cannot decay 
+into any even number of photons. In the state, on the other hand, positronium is 
+charge-even, and the decay of parapositronium into any odd number of photons is 
+therefore forbidden. 
+The main process which determines the lifetime of positronium is therefore 
+two-photon annihilation for parapositronium and three-photon annihilation for 
+orthopositronium (I. Ya. Pomeranchuk, 1948). The decay probability can be related 
+to the cross-section for annihilation of a free pair. 
+The electron and positron momenta in positronium are ~me2/ft, i.e. small 
+compared with me. Hence, in calculating the probability of annihilation, we can 

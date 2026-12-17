@@ -1,0 +1,41 @@
+639 
+§ 142 Multipole Moments of Hadrons 
+This condition for the current Jfi = (pfh J/,) is, in three-dimensional form, 
+k • J/i = (opfi, (142.3) 
+and can be satisfied in two ways: 
+Jfi = cov(k, co), pfi = k • v(k, oj) (142.4) 
+or 
+Jfi = kxa(k,o>), pfi = 0. (142.5) 
+Here v is a polar vector and a an axial vector. The current is said to be of the 
+electric and magnetic type respectively. According to (142.2), v and a are finite or 
+zero when k, co -» 0. 
+Let the photon energy co <M\. Then the recoil may be neglected, and the final 
+particle M2 also may be regarded as being at rest (in the rest frame of Mi); 
+a) = M] - M2 is given quantity. The states of the particles Mi and M2 at rest are 
+specified by three-dimensional spinors uq and w2 of ranks 2si and 2s2, where si and 
+s2 are the spins of the particles. The transition current must be a bilinear com¬ 
+bination of Wi and wf. From the products of the components of these spinors, we 
+can form irreducible tensors with ranks l = si + s2,..., \s{ - s2|; for a given /, they 
+are true tensors or pseudotensors according to the internal parities of the particles 
+Mi and M2. Apart from these tensors, we have available only the vector k. In order 
+to obtain the first term in the expansion of the current in powers of k, we must 
+form from these quantities a vector of the lowest possible power of k. This is done 
+by taking the tensor of lowest rank and contracting it / - 1 times with the vector k. 
+This will give the polar vector v or the axial vector a. 
+Let Qim be the spherical components of the tensor formed from the wave 
+amplitudes of the particles. The spherical components of the tensor of rank l - 1 
+formed from the components of k are \k\l~l Yi-i,m(n), where n = klco. From the general 
+rule for the addition of spherical tensors (see QM, (107.3)), the spherical components 
+of the vector v may be written 
+l-l 
+A + m 
+1 
+-A 
+Q/,-m Yj-ix+m (n), 
+where A takes the values 0 and ±1; the choice of the common factor is explained 
+below. Using formulae (7.16), we can express v in terms of spherical harmonic 
+vectors: 
+V = fl (21 -V)MV[IK2|'+ 1)1 ? + l)YK(n) +VlYffi(n)]. (142.6) 
+Substitution in (142.4) gives the El transition current: 
+Jfl = (21 ^ly.lVuai + 1)] ? C-l)'“mQS.e)m[V0 + DYlftn) + VlYffi(n)], (142.7) 
+(142.8) 

@@ -1,0 +1,40 @@
+530 
+Radiative Corrections 
+§120 
+scattering of electrons by an external field, represented by a diagram such as 
+(117.1)) has no significance in itself, but only when the simultaneous emission of 
+any number of soft photons is taken into account. It will be shown in §122 that all 
+the divergences cancel in the total cross-section, which includes the emission of 
+soft quanta. Here, of course, in order to obtain the correct result it is necessary for 
+the initial “cut-off” of the divergent integrals to be taken in the same manner in all 
+the cross-sections in the sum. 
+In §117, this cut-off was applied by means of a fictitious finite mass A of the 
+virtual photon. We must therefore now modify the formulae of §98 in such a way 
+that they describe the emission of soft “photons” with non-zero mass. 
+Formally, such a photon is a “vector” particle with spin 1, whose free field has 
+been discussed in §14. Such particles are described by a 4-vector (//-operator 
+t/V = V(4tt) ^ 
+H V(2oj) (Cka e' 
+ikx + cUrr), a = 1,2, 3; (120.1) 
+the notation and normalization differ from that in (14.16), in order to bring them 
+into line with the photon case. 
+The interaction of the “photons” (120.1) with electrons is to be described by a 
+Lagrangian of the same form as for true photons: 
+-ej^, (120.2) 
+the potential A^ being replaced by ij/^. Then the amplitudes for the processes of 
+emission of photons with finite mass will be given by the usual rules of the diagram 
+technique, the only differences being that 
+k2 = A2 (120.3) 
+and that the summation over the polarizations of the emitted photon must be taken 
+over three independent polarizations (two transverse and one longitudinal) instead 
+of two as for the ordinary photon.This is equivalent to averaging with respect to 
+the density matrix of unpolarized particles 
+Pup = — 3 (?(!>< — —j^T") (120.4) 
+(cf. (14.15)), followed by multiplication by 3. 
+The propagator for “photons with non-zero mass” is 
+n - 47t ( kakA 
+k2- A2 A2/ 
+(cf. (76.18)), but in the case of gauge invariance the amplitudes of real scattering 
+processes do not depend on the longitudinal part of the photon propagator, and this 
+property is not the result of the specific form of its transverse part. The second 
+term in the parentheses can therefore be omitted, leaving an expression of the same 

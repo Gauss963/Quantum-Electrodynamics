@@ -1,0 +1,39 @@
+516 
+Radiative Corrections 
+§116 
+In order to include this condition automatically (when calculating f(t) from its 
+imaginary part), we must apply a dispersion relation of the form (111.8) not to the 
+function f(t) itself but to (/- 1 )/f. Then we get the dispersion relation “with one 
+subtraction”: 
+m-i=i 
+7T 
+00 
+im /((') 
+t'(t'-t-iO) dt'. 
+(116.11) 
+No values for the form factor g(() are prescribed by physical conditions. Its 
+dispersion relation will therefore be written “without subtractions”: 
+g(0 = j 
+7T J t'-t-iO 
+(116.12) 
+The value of g(0) has an important physical significance, as it specifies the 
+correction to the magnetic moment of the electron. In order to see this, let us 
+consider the scattering of a non-relativistic electron in a constant magnetic field 
+which is almost uniform in space. 
+The term in the scattering amplitude (116.7) which depends on the form factor 
+g(k2) is 
+SMfi=^g(k2)(a2a^udkvAi\k). (116.13) 
+For a purely magnetic field, A(e)(l = (0, A); since the field is constant in time, the 
+4-vector k* = (0, k), and since it varies only slowly in space, k is small. With a view 
+to subsequently taking the limit k->0, we have already replaced the effective s£(e) 
+by A(e) in (116.13). Expanding (116.13) and expressing it in terms of three- 
+dimensional quantities, we find 
+SM/f = g( - k2)(u2Xui)ik x Ak, 
+where X is the matrix (21.21). The product ik x Ak is replaced by the magnetic field 
+Hk, and we can then take the limit k->0. Finally, with the non-relativistic spinor 
+amplitudes wi, w2 given by (23.12): 
+Q2 = V(2m)(w?0), 
+U1 = V(2m)^‘), 
+we have 
+mn = 2^- g(0) Hk • 2m(M’f<nt'i). 
+(116.14) 

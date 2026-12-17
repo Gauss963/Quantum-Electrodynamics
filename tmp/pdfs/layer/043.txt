@@ -1,0 +1,39 @@
+§9 
+A Two-photon System 
+29 
+The convenience of any specific choice of the 4-vectors e(1\ e(2) depends on the 
+conditions of the problem concerned. 
+It must be noted that the conditions (8.16) do not uniquely define the choice of 
+e(1) and e(2). If a 4-vector e^ satisfies these conditions, then so does any 4-vector 
++ xK, since k2 = 0. This non-uniqueness occurs because the density matrix is not 
+invariant under gauge transformations. 
+The first term in (8.17) corresponds to the unpolarized state. According to (8.15), 
+it can therefore be replaced by g^- This change is again equivalent to a certain 
+gauge transformation. 
+The following formal device is useful in calculations with 4-tensors of the form 
+(8.17) expressed in terms of two independent 4-vectors. We write the tensor (8.17) 
+in the form 
+P^= 2 P(ab)e(?eib\ 
+a, b = l 
+and the coefficients p(ab) as a two-rowed matrix: 
+This, like any two-rowed Hermitian matrix, can be written in terms of four 
+independent two-rowed matrices: the Pauli matrices crx, cry, crz and the unit matrix 1. 
+The result is 
+p=\{ 1 + ^-gt), £ = (£,,£2,6), (8.18) 
+as is easily seen by direct comparison with (8.17), using the expressions (18.5) for 
+the Pauli matrices. The combination of the three quantities £1, 6 into a “vector” 
+£ is, of course, purely formal and is done only for convenience of notation. 
+PROBLEM 
+Write the photon density matrix for the case where the coordinate “axes” are the circular unit 
+vectors (8.2). 
+Solution. The components p'a/3 of the tensor relative to the new axes (a, /3 = ±1) are obtained by 
+projecting the tensor (8.9) on the unit vectors (8.2): 
+P 11 — Pa0e(a+1)*C/3+1), 
+p'1,-1 — Pa/3C(a+1)*Cp 1), . . . ; 
+n'=-( 1 + ^2 “£3+l£1\ 
+l“f2 / 
+§9. A two-photon system 
+By arguments similar to those in §6, we can calculate the number of possible 
+states in a more complicated case, that of a system of two photons (L. Landau, 
+1948). 
+QE4 - D 

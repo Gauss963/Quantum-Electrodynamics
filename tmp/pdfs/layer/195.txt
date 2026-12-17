@@ -1,0 +1,39 @@
+§49 
+Radiation from Atoms: The Electric Type 
+181 
+primary nucleus). Other correlation effects (of polarization, etc), in cascade emis¬ 
+sion can be treated similarly.! 
+PROBLEM 
+Find the relation between the polarization moments 0^, and the mean values of the angular 
+momentum vector J and the quadrupole moment tensor Qik. 
+Solution. The reduced elements of the vector J and the tensor Qik are determined from 
+Jj = (/||/||J)2/(2/+1), 
+Ol = <J||Q||J>2/(2J + 1); 
+cf. QM, (107.10), (107.11). The operator Qik is expressed in terms of the angular momentum operators as 
+in QM (75.2): 
+Qik = 2J0^\)+ Skii “ 3J28.-k). 
+Hence we find the mean value 
+Qik - 
+3Q 
+2J (2J - 1) J2(4J2 - 3) = 
+2T3(J + 1)(2J + 3)1 
+V L 2J(2J - 1) J' 
+The reduced matrix elements are 
+<J||/||/) = V[/(/ + l)(2J + l)], 
+From (48.14) we now see that the polarization moments 0^ are equal to the spherical components of 
+the vector 
+VwTB5' 
+and the moments are equal to the spherical components of the tensor 
+r 10J(2J-1) V7& 
+[3(J + 1)(2J + 3)J Q* 
+§49. Radiation from atoms: the electric typet 
+The energies of the outer electrons of an atom (which take part in optical 
+radiative transitions) have, as a rough estimate, the order of magnitude E ~ me41 ft2, 
+so that the radiated wavelengths A ~ ftc/E ~ ft2lame2. The dimension of the atom is 
+a ~ ft2lme2. Thus, in the optical spectra of atoms, we generally have the inequality 
+a/A ~ a < 1. The ratio v/c ~ a, where v is the velocity of the optical electrons, has 
+a similar order of magnitude. 
+Thus, in the optical spectra of atoms, a condition is satisfied which means that 
+t A detailed account of these problems is given in the paper by A. Z. Dolginov, in: L. A. Sliv, ed., 
+Gamma-luchi (Gamma Rays), USSR Academy of Sciences, Moscow 1961, pp. 523-681. 
+$ In §§49-51 and 53-55, ordinary units are used. 

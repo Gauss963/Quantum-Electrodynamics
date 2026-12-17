@@ -1,0 +1,42 @@
+10 
+Photons 
+§3 
+This description of the field is, by its nature, relativistically invariant, since it is 
+based on the invariant Maxwell’s equations. But this invariance is not explicitly 
+shown, primarily because the space coordinates and the time appear in the 
+description in a highly asymmetric manner. 
+In relativistic theory, it is convenient to put the description in a form which is 
+more obviously invariant. To do so, we must use what is called the Heisenberg 
+representation, in which the explicit time dependence is transferred to the opera¬ 
+tors themselves (see QM, §13). Then the time and the coordinates will appear on an 
+equal footing in the expressions for the field operators, and the state of the system, 
+d>, will depend only on the occupation numbers. 
+For the operator A, the change to the Heisenberg representation amounts to 
+replacing the factor elk r in each term of the sum (2.17) by el(k'r~a,°, i.e. to regarding 
+the Aka as the time-dependent functions 
+Ak« = V(4ir) (2.26) 
+This is easily proved by noticing that the matrix element of the Heisenberg 
+operator for the transition i->f must include a factor exp {-i(E, - Ef)t}, where E, 
+and Ef are the energies of the initial and final states (see QM, §13). For a transition 
+in which Nk decreases or increases by 1, this factor becomes e~l0)t or euot respec¬ 
+tively, a condition which is satisfied by effecting the change mentioned above. 
+Henceforward, in discussing both the electromagnetic field and particle fields, 
+we shall always assume that the Heisenberg representation of operators is used. 
+§3. Photons 
+We shall now further analyse the field quantization formulae obtained in §2. 
+First of all, formula (2.12) for the field energy raises the following difficulty. The 
+lowest energy level of the field corresponds to the case where the quantum 
+numbers Nka of all the oscillators are zero; this is called the electromagnetic field 
+vacuum state. But, even in that state, each oscillator has a non-zero “zero-point 
+energy” equal to iw. Summation over an infinite number of oscillators then gives an 
+infinite result. Thus we meet with one of the “divergences” which are due to the 
+fact that the present theory is not logically complete and consistent. 
+So long as only the field energy eigenvalues are under discussion, we can 
+remove this difficulty by simply striking out the zero-point oscillation energy, i.e. 
+by writing the field energy and momentum ast 
+E = ^Nka(i)y P = ^Nkak. (3.1) 
+k, a k, a 
+t This procedure can be formally carried out without contradiction if we agree to regard the 
+products of operators in (2.10) as “normal” products, that is, as products in which the operators c+ are 
+always placed to the left of the operators c. Then formula (2.23) becomes 
+H = £ wcLc\... 

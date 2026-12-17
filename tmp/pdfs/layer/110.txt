@@ -1,0 +1,31 @@
+96 
+Fermions 
+§26 
+therefore determined apart from a phase factor. We shall take rjc = 1; thus 
+Uc = y2y°=~ay. (26.5) 
+Noting also that ip = ip*y° = y°\p* = y°i/r*, we may write the effect of the operator C 
+as 
+Cip = y2y°ip = 72ip*. (26.6) 
+The explicit form of the transformation (26.6) for the spinor representation is 
+C: Va->-i£t, (26.7a) 
+or, equivalently, 
+C: ta-t-h*, (26.7b) 
+The charge-conjugation transformation for the plane waves \p±p(J is easily 
+carried out by using the explicit expressions (23.9) for the plane waves and the 
+matrix Uc in the standard representation: 
+'«’)• (26-8) 
+Since 
+(TyCT* = — aC7y, 
+we have, if w((T)f is defined as in (23.16), 
+UcU-p-v = wpo-, UcU-p-a = up<J. (26.9) 
+Thus 
+Ctp-p-cr = ipp<ji (26.10) 
+so that the functions ip-p -a which appear with the operators bp(T in the i/f-operators 
+(25.1) do in fact correspond to states of a particle having momentum p and 
+polarization a. We see also that the electron and positron states are described by 
+the same functions: 
+typl = *Ppv = tPpCT- 
+This is to be expected, since the functions \ppu embody information only as to the 
+momentum and polarization of the particle. 
+The operation of time reversal may be treated similarly. When the sign of the 
+time is changed, the wave function must change to the complex conjugate. In order 

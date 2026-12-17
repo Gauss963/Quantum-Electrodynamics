@@ -1,0 +1,27 @@
+214 
+Radiation 
+§57 
+usual integration by parts in the terms containing A and V, gives 
+(p2 - k2)i//(k1) = - Zez(y°s - y • k 4- m)(y V)(| 
+■ Zez(2ey° - y • (k - p))(y V) (k-p)2 
+In the last line we have used the fact that the amplitude u' satisfies the equation 
+(ey° - p • y - m)u' = 0, or (ey° + p • y - m)y°u' = 0. 
+Hence 
+^(■) = = 47TZe2a, 2ey° + y^(kJ) /. (57 
+Substituting (57.6) and (57.7) in the matrix element (57.5), we can write it as 
+„ 47r1,2(Ze2m)5'2 „ 
+M»-(«-»)'»(k-p)!"A“’ 
+where 
+A = a(y * e) + (y • e)y°(y • b) + (y • c)y°(y • e), 
+1 £ 1 h k-p k-p 
+a (k-p)2 m k2-p2’ 2m(k-p)2’ C 2m(k2-p2)* 
+The cross-section is 
+da = ^6 mu ^ (U'Au)(UAu') do, 
+co(k - p)m 
+where A = y°A+y°; see §65. This expression has to be summed over final directions 
+and averaged over initial directions of the electron spin, using the rules given in §65 
+below and the polarization density matrices of the initial and final states: 
+P = 2m(y° + 1), p' = i(y°e - y • p + m); 
+in the initial state, p = 0 and e = m. The resulting expression is 
+d-i^Xmp)r'uwA‘iA>do- 
+The calculation of the trace by means of the formulae (22.22) is purely algebraic, 

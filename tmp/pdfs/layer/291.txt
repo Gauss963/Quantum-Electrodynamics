@@ -1,0 +1,38 @@
+§70 Invariant Amplitudes 277 
+The photon scattering amplitude may be written 
+Mfi = FA^rV (70.9) 
+in terms of the polarization 4-vectors e and e’ of the initial and final photons. 
+The photon helicity has only two values, ±1. Hence, for the scattering of a 
+photon by a particle with spin zero, the number of independent helicity amplitudes 
+is the same as for the mutual scattering of particles with spin 0 and namely two. 
+The tensor FA^ in (70.9) has to be constructed from the particle 4-momenta only. It 
+can be written 
++/2e(2V2V, (70.10) 
+where fi and f2 are invariant amplitudes. It should be noted that no term containing 
+a product e(1)V2^ can appear in FA*\ since this product is a pseudotensor and 
+would give a pseudoscalar on substitution in (70.9). 
+Lastly, let us consider the scattering of a photon by a particle with spin 2. To 
+find the number of independent helicity amplitudes, we note that the total number 
+of elements of the matrix SJ in this case is sixteen; the helicity of each of two 
+initial and two final particles has two values. The condition of P invariance reduces 
+this number to eight, and that of T invariance brings it down to six. 
+Here, we write the tensor FAjLl in the form 
+F* = <2> + 4M") + 
++ GMV ~ eiM1*) + GMV - e{2)el\ (70.11) 
+where G0 and G3 are true scalars, Gj and G2 are pseudoscalars, and all four are 
+bilinear in the bispinor fermion amplitudes u(p') and u(p), being of the form 
+Gn - u(p')Qnu(p). 
+(70.12) 
+The general form of the matrices (with respect to the bispinor indices) Qn is 
+Qo = /i + fi(yK), Q, - y5(f3 + f4(yK)), 
+Qi = y5(fs + fe(yK)), Q3 = f7+ f8(yK), 
+(70.13) 
+where K = k + k’. The coefficients fu ... ,/8 are invariant amplitudes, in this case 
+eight in number (instead of the correct value of six), because the condition of T 
+invariance has not yet been imposed. 
+Time reversal interchanges the initial and final 4-momenta of the particles, and 
+also changes the sign of their space components: 
+(k0, k)«*(ko, - k'), (p o, p)<-*(Po, - p'). (70.14) 
+The photon polarization 4-vectors are transformed according to 
+(e0, e)<-*(eo*,-e'*) 
+(70.15) 

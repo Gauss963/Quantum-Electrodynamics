@@ -1,0 +1,44 @@
+§87 
+Scattering of a Photon by an Electron 
+359 
+section doldo'~r2e, reaching the value r2 as #-*0. Outside this cone, the cross- 
+section decreases, and in the range -d2>mlo» (where o>' = m/(l - cos #)) we have 
+do _ 1 2 m 
+do'~2rea>( 1-cos #)’ 
+i.e. the cross-section is reduced by a factor ~m/ra. 
+In the centre-of-mass system, on the other hand, the differential cross-section 
+has a peak in the backward direction. For it - 0 < 1 we have from (86.14) 
+s - m2 _ 4w2 
+m2 ~ m2’ 
+m2- u i,o), ^2 
+—— ^ i + —2 (7r - ey. 
+m m 
+The largest term in the cross-section (86.6) is 
+whence 
+da ~ 87rr2 _m2 dt_ 
+4(s - m2){m2 - u)’ 
+da = \r\ _do_ 
+1 + (it - 0)2co2/m2* 
+(86.20) 
+The cross-section dal do' ~ r2 in a narrow cone it - 0 ^ m/w; outside this cone it is 
+reduced by a factor of the order of ~co2/m2. 
+§87. Scattering of a photon by an electron. Polarization effects 
+We shall now go back to the original formulae of §86 and show how the 
+calculations must be made in order to take account of the polarization of the initial 
+and final photons and electrons. 
+The density matrix of the photon can be expressed, according to (8.17), by 
+means of a pair of unit 4-vectors e(1), e(2) which satisfy the conditions (8.16). In the 
+present case, these vectors can be taken to be, for both photons, the 4-vectors 
+defined in §70f 
+e(1) = N/V(-N2), e(2) - P/V(-P2), 
+where 
+(p* + p'k) - K\pK + p'K)IK2, 
+Nk = e^P^qJCp, 
+Kx = kk + k'k, 
+^ = p ^ _ p 
+(87.1) 
+(87.2) 
+t An alternative procedure is to consider from the start a specified frame of reference (say the 
+laboratory system) and take for each photon as e(1\ e(2) purely spatial unit vectors e = (0, e) which are 
+orthogonal to the photon momenta and to each other. In that case, however, the calculations will be 
+entirely in three-dimensional form, and the result will not be invariant. 

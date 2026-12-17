@@ -1,0 +1,36 @@
+§56 
+The Photoelectric Effect: Non-relativistic Case 
+207 
+The following remark is necessary concerning these formulae. They include 
+matrix elements calculated with wave functions of the form 
+ipjnM = constant x xnDfthin), 
+where xn is the wave function of the internal state of the nucleus. These functions 
+correspond to values of the ^-component of the angular momentum which are 
+definite in both magnitude and sign. In nuclei, however, states have only a definite 
+parity and a definite magnitude of the angular-momentum component (usually 
+taken as ft). Hence, if ft ^ 0, the initial and final wave functions would have to be 
+taken as combinations of the form 
+± -a M'). 
+The products of the first terms and of the second terms will give the same value as 
+above for the quadrupole moment matrix elements, but the cross-products will lead 
+to non-vanishing integrals if 2ft ^2.1* Hence formula (55.3) is not strictly valid if 
+ft = 2 or 1. In these cases the transition probability contains an additional term 
+which cannot be expressed in terms of the mean value of the quadrupole moment.$ 
+In a similar manner to the derivation of (55.3), we obtain for the Ml transition 
+probability 
+_ 4o>3 2 J2-fl2 
+3ftc3^ J(2J + 1)’ 
+(55.4) 
+where /x is the magnetic moment of the nucleus. This formula is not valid if fl = i 
+§ 56. The photoelectric effect: non-relativistic case 
+In §49-52 we have discussed radiative transitions (with emission or absorption 
+of a photon) between atomic levels of the discrete spectrum. The photoelectric 
+effect differs from such a photon absorption process only in that the final state 
+belongs to the continuous spectrum. 
+The cross-section for the photoelectric effect can be calculated in an exact 
+t For the matrix elements of 2'-pole moments, the integrands will include products of the form 
+D~S*m'D% Dfth. 
+The angle integral will not be zero if q' = - 2ft, and the range of values of q' is only from -/ to +/; thus 
+we must have 2fl ^ l. 
+$ This term in fact gives a significant correction only in the case fl = 2, when the coupling between 
+the rotation and the internal state of the nucleus is especially large (see QM, §119). 

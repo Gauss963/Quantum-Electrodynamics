@@ -1,0 +1,49 @@
+286 
+Invariant Perturbation Theory 
+§73 
+time-ordering necessarily follows. But if (x2~xi)2<0 (a space-like interval), we 
+may have both t2> 11 and t2< t{ in different frames of reference.t Now two such 
+points correspond to events between which there can be no causal connection. It is 
+therefore evident that the operators of two physical quantities relating to such 
+points must commute, since the non-commutativity of operators signifies, physic¬ 
+ally, that the corresponding quantities cannot be measured simultaneously, and this 
+presupposes a physical connection between the two measurements. Thus the 
+time-ordering of the product remains invariant in this case also: though a Lorentz 
+transformation may reverse the sequence of time instants, the factors commute and 
+can therefore be restored to their chronological order.t 
+It is easy to see that the definition of the S-matrix given in this section 
+necessarily satisfies the unitarity condition. Writing S as the chronological product 
+in (72.6) and using the fact that V is Hermitian, we find that S+ is given by the 
+product of similar factors, exp[i8ta • V(ta)] (with the opposite sign of the exponent), 
+in the reverse of the chronological order. Thus all the factors cancel in pairs when 
+S is multiplied by S+. 
+It should be noted that the unitarity of the operator S is ensured in this case 
+because the Hamiltonian is Hermitian. The unitarity condition is actually more 
+general than the assumptions on which the theory given here is based. It must be 
+satisfied even in a quantum-mechanical description which makes no use of the 
+concepts of the Hamiltonian and the wave functions. 
+§73. Feynman diagrams for electron scattering 
+We shall show by means of specific examples how the scattering matrix 
+elements are calculated. These examples will facilitate the subsequent formulation 
+of the general rules of invariant perturbation theory. 
+The current operator j contains the product of two electron (//-operators. Hence 
+processes might occur in the first order of perturbation theory which involve (in the 
+initial and final states) only three particles: two electrons (the operator j) and one 
+photon (the operator A). It is easily seen, however, that such processes cannot 
+occur between free particles, being forbidden by the laws of conservation of 
+energy and momentum. If pi and p2 are the 4-momenta of the electrons, and k that 
+of the photon, the conservation of 4-momentum would be represented by k = 
+p2 Pi or k — p2 + p\. But such equations are impossible, since for a photon k2 = 0, 
+whereas the square (p2±pi)2 is certainly not zero: if we calculate this invariant in 
+t Instead of using the terms “time-like” and “space-like”, we often refer briefly to regions 
+respectively inside and outside the light cone: all points x separated from a point x' by an interval such 
+that (x - x')2 > 0 lie within a double cone having its vertex at x'; points for which (x - x')2 < 0 lie outside 
+this cone. 
+t This statement needs refinement to avoid misunderstanding in its application to the product 
+V(f,)V(f2) Since the operator V itself is not gauge-invariant (it varies with A), the factors V(fi), 
+V(f2), • • •, though commuting in one gauge of the potential, may be non-commutative in some other 
+gauge. The statements made above must therefore be formulated as asserting the possibility of choosing 
+a gauge for the potential in which V(fi) and V(f2) commute outside the light cone. This reservation 
+clearly has no effect on the invariance of the S-matrix: the scattering amplitudes, which are actual 
+physical quantities, cannot depend on the gauge of the potential, a result which formally follows from 
+the gauge invariance of the action integral (§43). 

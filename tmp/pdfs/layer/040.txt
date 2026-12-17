@@ -1,0 +1,38 @@
+26 
+Photons 
+§8 
+Let us consider a state of the photon which is mixed as regards its polarization, 
+but corresponds to a definite value of the momentum k. In such a state (called a 
+state of partial polarization), a “coordinate” wave function exists. 
+The polarization density matrix of the photon is a tensor pafi of rank two, in a 
+plane perpendicular to the vector n (the -plane; the suffixes a, /3 take only two 
+values). This tensor is Hermitian: 
+Pa/3 Pi3a ? 
+(8.3) 
+and is normalized by the condition 
+paa = Pll + P22 = L (8.4) 
+From (8.3), the diagonal components pu and P22 are real, and either is given in terms 
+of the other by (8.4). The component pu is complex, and P2i = pf2- The density 
+matrix therefore involves three real parameters. 
+If the polarization density matrix is known, we can find the probability that the 
+photon has any given polarization e. This probability is determined by the “pro¬ 
+jection” of the tensor pa/3 on the direction of the vector e, i.e. by the quantity 
+Pa/3 ^ a e^. (8.5) 
+For example, the components pu and p22 are the probabilities of linear polarizations 
+along the £ and tj axes. The probability of the two circular polarizations is given by 
+taking the projections along the vectors (8.2): 
+2[1 ± i(pi2— P2l)]« (8.6) 
+The properties of the tensor pafi are essentially the same as those of the tensor 
+Jaj3 which describes partially polarized light in the classical theory (see Fields, §50). 
+Some of these properties are the following. 
+For a pure state with a definite polarization e, the tensor paf3 reduces to products 
+of components of the vector e: 
+Pai3 — £a£*> (8.7) 
+and the determinant |pa/3| = 0. In the opposite case of an unpolarized photon, all 
+directions of polarization are equally probable, i.e. 
+Pa/3 — 2 5, ’a/3> 
+(8.8) 
+and |pa(5| = i 
+In the general case, it is convenient to describe the partial polarization by means 
+of three real Stokes parameters £1, ij2, &,t in terms of which the density matrix can 
+t These are not to be confused with the £-axis. 

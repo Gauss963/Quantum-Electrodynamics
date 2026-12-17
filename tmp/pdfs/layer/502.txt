@@ -1,0 +1,32 @@
+488 Exact Propagators and Vertex Parts 
+in the amplitude arises from a diagram of the form (79.1): 
+§110 
+p 
+(110.1) 
+and when radiative corrections are taken into account the two parts of the diagram 
+must be joined by a thick broken line (the exact photon propagator). This means 
+that the function Q)(k2) must have a pole at k2 = 0, i.e. must be such that 
+^->47rZ/k2 when k2^> 0, (110.2) 
+Z being a constant. Hence, for the polarization operator 8P(k2), (103.21) gives 
+<?(0) = 0. (110.3) 
+The coefficient in (110.2) is given by 
+l=r1_^(k2)] 
+z L ~F~W 
+Further restrictions on the function 8P(k2) can be derived from an analysis of 
+the physical definition of the particle’s electric charge: two classical (i.e. infinitely 
+heavy) particles at rest at a large distance apart must interact in accordance with 
+Coulomb’s law, U = e2\r. (These are distances much greater than 1/m, where m is 
+the electron mass.) This interaction can also be represented by the diagram 
+(ck >> 
+Jlc (110.4) 
+in which the upper and lower lines correspond to classical particles. The photon 
+self-energy corrections are taken into account in the virtual photon line. All other 
+corrections, affecting the heavy-particle lines, would make the diagram equal to 
+zero: the addition of any further internal lines in the diagram (110.4), for example a 
+photon line joining the lines a and c or a and b, would produce lines of virtual 
+heavy particles, with corresponding propagators. But the propagator of a particle 
+has its mass M in the denominator, and tends to zero as M -> oo. 
+The form of the diagram (110.4) makes it clear (cf. §83) that the factor e2Q)(k2) 
+in it must be (apart from the sign) the Fourier transform of the particle interaction 
+potential. Since the interaction is steady, the virtual-photon frequency to = 0, and 
+large distances correspond to small wave vectors k. The Fourier transform of the 

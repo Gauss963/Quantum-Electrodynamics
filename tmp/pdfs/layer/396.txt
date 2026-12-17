@@ -1,0 +1,44 @@
+382 Interaction of Electrons with Photons §90 
+This formula shows the frequency and angular distribution of the radiation in¬ 
+tensity. 
+To find the frequency distribution, we integrate over don. If the direction of v is 
+taken as the polar axis, with an angle # between n and v, then 
+n • v = v cos ft, don = sin ft dft d4i>, 
+and 
+/ 
+(icore 
+}, 2778' f /icore \ / icore \1 
+d°■=rxn~) ■ expr 
+When this is substituted in (90.22), only the first term need be retained, since the 
+second term yields a faster varying exponential (with a factor 1 + v ~ 2 instead of the 
+small 1 - v « m2l2e2). Hence 
+dl 
+dco 
+ie2co 
+2rr 
+e2+e'2 
+2ee' 
+icore 
+e' {l~v+ha,0) dr. 
+According to the integral representation of the Airy function d> (see QM, §b), the 
+first term reduces to the integral of the Airy function, and the second term to its 
+derivative. The final result is 
+£=- {/ «+(f+v * <90 23) 
+x 
+x = (hco/e'x)2/3 “ (m2le2)(ecole'coo)213 (90.24) 
+(A. I. Nikishov and V. I. Ritus, 1967). The frequency distribution has a maximum 
+when x ~ 1; for * 1 we find (90.1), and for * > 1 (90.4). In the classical limit, 
+hco < ef ~ e, x ~ (co/cooHm/e)2; the second term in the round brackets is small, and 
+(90.23) becomes the classical formula (Fields, (74.13)). 
+Figure 15 shows diagrams of the frequency distribution for various values of x- 
+The quantity 
+1 dl 
+3Jci/2 d(colcoc) 
+is plotted against colcoc, where 
+hco _ £X 
+C — I 
+3 + X’ 
+r _ 2e2m Y 2eAH2e2 
+d 3ft2 3m4 - 
+The quantity Ici is the classical value of the total radiation intensity; cf. Fields, 
+(74.2). 

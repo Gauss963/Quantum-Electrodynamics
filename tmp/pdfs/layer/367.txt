@@ -1,0 +1,13 @@
+§85 
+The Interaction of Atoms at Large Distances 
+353 
+factor exp 2icor. We can therefore replace the polarizabilities «i(w) and a2(co) by 
+their static values «i(0) and a2(0). The integration is then elementary. (To ensure 
+convergence, r in the exponential is to be replaced by r + i0.) The final result is (in 
+ordinary units) 
+U(r) = 
+23 hcai(0)a2(0) 
+4 rr r7 
+(H. B. G. Casimir and D. Polder, 1948).f 
+(85.20) 
+t The derivation given here is due to I. E. Dzyaloshinskii. 

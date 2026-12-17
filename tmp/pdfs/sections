@@ -1,0 +1,144 @@
+15 §1. The uncertainty principle in the relativistic case
+19 §2. Quantization of the free electromagnetic field
+24 §3. Photons
+26 §4. Gauge invariance
+28 §5. The electromagnetic field in quantum theory
+30 §6. The angular momentum and parity of the photon
+33 §7. Spherical waves of photons
+38 §8. The polarization of the photon
+43 §9. A two-photon system
+47 §10. The wave equation for particles with spin zero
+51 §11. Particles and antiparticles
+55 §12. Strictly neutral particles
+58 §13. The transformations C, P and T
+64 §14. The wave equation for a particle with spin one
+67 §15. The wave equation for particles with higher integral spins
+69 §16. Helicity states of a particle
+76 §17. Four-dimensional spinors
+78 §18. The relation between spinors and 4-vectors
+82 §19. Inversion of spinors
+87 §20. Dirac's equation in the spinor representation
+89 §21. The symmetrical form of Dirac's equation
+94 §22. Algebra of Dirac matrices
+98 §23. Plane waves
+102 §24. Spherical waves
+105 §25. The relation between the spin and the statistics
+108 §26. Charge conjugation and time reversal of spinors
+113 §27. Internal symmetry of particles and antiparticles
+115 §28. Bilinear forms
+120 §29. The polarization density matrix
+125 §30. Neutrinos
+129 §31. The wave equation for a particle with spin 3/2
+132 §32. Dirac's equation for an electron in an external field
+136 §33. Expansion in powers of 1/c
+140 §34. Fine structure of levels of the hydrogen atom
+142 §35. Motion in a centrally symmetric field
+147 §36. Motion in a Coulomb field
+154 §37. Scattering in a centrally symmetric field
+156 §38. Scattering in the ultra-relativistic case
+158 §39. The continuous-spectrum wave functions for scattering in a Coulomb field
+162 §40. An electron in the field of an electromagnetic plane wave
+165 §41. Motion of spin in an external field
+171 §42. Neutron scattering in an electric field
+173 §43. The electromagnetic interaction operator
+175 §44. Emission and absorption
+178 §45. Dipole radiation
+180 §46. Electric multipole radiation
+185 §47. Magnetic multipole radiation
+187 §48. Angular distribution and polarization of the radiation
+195 §49. Radiation from atoms: the electric type
+200 §50. Radiation from atoms: the magnetic type
+203 §51. Radiation from atoms: the Zeeman and Stark effects
+206 §52. Radiation from atoms: the hydrogen atom
+211 §53. Radiation from diatomic molecules: electronic spectra
+217 §54. Radiation from diatomic molecules: vibrational and rotational spectra
+219 §55. Radiation from nuclei
+221 §56. The photoelectric effect: non-relativistic case
+226 §57. The photoelectric effect: relativistic case
+230 §58. Photodisintegration of the deuteron
+235 §59. The scattering tensor
+245 §60. Scattering by freely oriented systems
+251 §61. Scattering by molecules
+254 §62. Natural width of spectral lines
+258 §63. Resonance fluorescence
+261 §64. The scattering amplitude
+266 §65. Reactions involving polarized particles
+270 §66. Kinematic invariants
+272 §67. Physical regions
+278 §68. Expansion in partial amplitudes
+282 §69. Symmetry of helicity scattering amplitudes
+288 §70. Invariant amplitudes
+292 §71. The unitarity condition
+297 §72. The chronological product
+300 §73. Feynman diagrams for electron scattering
+306 §74. Feynman diagrams for photon scattering
+309 §75. The electron propagator
+314 §76. The photon propagator
+318 §77. General rules of the diagram technique
+325 §78. Crossing invariance
+326 §79. Virtual particles
+331 §80. Scattering of an electron in an external field
+335 §81. Scattering of electrons and positrons by an electron
+344 §82. Ionization losses of fast particles
+350 §83. Breit's equation
+357 §84. Positronium
+361 §85. The interaction of atoms at large distances
+368 §86. Scattering of a photon by an electron
+373 §87. Scattering of a photon by an electron. Polarization effects
+382 §88. Two-photon annihilation of an electron pair
+385 §89. Annihilation of positronium
+390 §90. Synchrotron radiation
+400 §91. Pair production by a photon in a magnetic field
+403 §92. Electron-nucleus bremsstrahlung. The non-relativistic case
+414 §93. Electron-nucleus bremsstrahlung. The relativistic case
+424 §94. Pair production by a photon in the field of a nucleus
+427 §95. Exact theory of pair production in the ultra-relativistic case
+433 §96. Exact theory of bremsstrahlung in the ultra-relativistic case
+440 §97. Electron-electron bremsstrahlung in the ultra-relativistic case
+445 §98. Emission of soft photons in collisions
+452 §99. The method of equivalent photons
+458 §100. Pair production in collisions between particles
+463 §101. Emission of a photon by an electron in the field of a strong electromagnetic wave
+470 §102. Field operators in the Heisenberg representation
+473 §103. The exact photon propagator
+479 §104. The self-energy function of the photon
+482 §105. The exact electron propagator
+486 §106. Vertex parts
+490 §107. Dyson's equations
+492 §108. Ward's identity
+495 §109. Electron propagators in an external field
+501 §110. Physical conditions for renormalization
+507 §111. Analytical properties of photon propagators
+510 §112. Regularization of Feynman integrals
+515 §113. Calculation of the polarization operator
+518 §114. Radiative corrections to Coulomb's law
+522 §115. Calculation of the imaginary part of the polarization operator from the Feynman integral
+527 §116. Electromagnetic form factors of the electron
+531 §117. Calculation of electron form factors
+535 §118. Anomalous magnetic moment of the electron
+538 §119. Calculation of the mass operator
+543 §120. Emission of soft photons with non-zero mass
+548 §121. Electron scattering in an external field in the second Born approximation
+554 §122. Radiative corrections to electron scattering in an external field
+558 §123. Radiative shift of atomic levels
+565 §124. Radiative shift of mesic-atom levels
+566 §125. The relativistic equation for bound states
+573 §126. The double dispersion relation
+580 §127. Photon-photon scattering
+587 §128. Coherent scattering of a photon in the field of a nucleus
+589 §129. Radiative corrections to the electromagnetic field equations
+599 §130. Photon splitting in a magnetic field
+606 §131. Calculation of integrals over four-dimensional regions
+611 §132. Asymptotic form of the photon propagator for large momenta
+615 §133. The relation between unrenormalized and actual charges
+617 §134. Asymptotic form of the scattering amplitudes at high energies
+622 §135. Separation of the double-logarithmic terms in the vertex operator
+628 §136. Double-logarithmic asymptotic form of the vertex operator
+630 §137. Double-logarithmic asymptotic form of the electron-muon scattering amplitude
+638 §138. Electromagnetic form factors of hadrons
+643 §139. Electron-hadron scattering
+646 §140. The low-energy theorem for bremsstrahlung
+649 §141. The low-energy theorem for photon-hadron scattering
+652 §142. Multipole moments of hadrons
+657 §143. Inelastic electron-hadron scattering
+659 §144. Hadron formation from an electron-positron pair

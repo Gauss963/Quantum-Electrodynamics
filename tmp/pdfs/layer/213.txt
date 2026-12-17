@@ -1,0 +1,39 @@
+§53 
+Radiation from Diatomic Molecules: Electronic Spectra 
+199 
+and S therefore exist, these being respectively the component of the orbital angular 
+momentum of the electrons along the axis of the molecule and the total spin of the 
+electrons. The operator of an orbital quantity, the electron orbital angular momen¬ 
+tum, commutes with the spin operator, so that 
+S' - S = 0 (cases a and b). (53.5) 
+The change in A must satisfy the selection rule 
+A' - A = 0, ±1 (cases a and b), (53.6) 
+and for transitions between states with A = 0 (X terms) there is a further rule 
+2+-»2+, (cases a and b). (53.7) 
+(The states X+ and X~ differ as regards behaviour under reflection in a plane 
+through the axis of the molecule.) The rules (53.6), (53.7) are obtained by consider¬ 
+ing the molecule in a system of coordinates fixed to the nuclei (see QM, §87); the 
+rule (53.6) is analogous to the selection rule for the magnetic quantum number in 
+atoms. 
+The coupling types a and b differ as regards the relation between the spin-axis 
+interaction energy and the rotation energy (the intervals between rotational levels). 
+In case a the former is greater, in case b it is much smaller. We shall now examine 
+these cases separately. 
+Case a. Here the quantum number X exists, which is the component of the total 
+spin along the axis of the molecule (and therefore so does the number H = X + A, 
+the component of the total angular momentum). If both the initial state and the final 
+state belong to case a, then we have the rule 
+X'-X = 0 (case a), (53.8) 
+which follows from the fact, already mentioned, that the dipole moment commutes 
+with the spin. From (53.6) and (53.8) it follows thatf 
+IT — fl = 0, ±1. (53.9) 
+If O = O' = 0, then in addition to the general rule (53.1) the transitions with J' = J 
+are forbidden: $ 
+J' — J = ± 1 when Cl = O' = 0 (case a). (53.10) 
+t This rule remains valid in case c also (where the coupling of the orbital angular momentum with 
+the axis is small compared with the spin-orbit coupling) although the numbers A and X do not separately 
+exist. 
+t This rule is analogous to the prohibition of atomic transitions with J = J' when M = M' = 0 (see 
+§51), but that rule was of possible interest only in the presence of an external field. Here the rule follows 
+immediately from formula (53.12) below; the 3j-symbol ^ ^ is zero if J' = J, since the sum 
+J' + J + 1 is odd. 

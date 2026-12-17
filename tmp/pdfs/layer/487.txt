@@ -1,0 +1,36 @@
+§106 Vertex Parts 
+where the momenta are related by the conservation law 
+473 
+Pi + k = p2. (106.5) 
+The zero-order term in the expansion of this function is zero; the first-order 
+term is 
+K^(xi, x2, x3) = e J G(x2 ~ x)yvG(x - x3) • Dv^(x{ - x) d4x 
+in the coordinate representation, and 
+K^(p2, Pl; k) = eG(p2)yvG(Pi) • D^(k) (106.6) 
+in the momentum representation (omitting the bispinor indices); the corresponding 
+diagram is 
+I 
+fk 
+(106.7) 
+P2 P, 
+In the subsequent approximations, the diagrams are complicated by the addition 
+of new vertices, but not all such diagrams provide essentially new information. For 
+instance, in the third order we have the diagrams 
+0 
+I 
+I 
+I 
+I 
+(106.8) 
+The first three of these can be cut (across one photon or electron line) into a simple 
+vertex (106.7) and a second-order self-energy part; the fourth diagram cannot be 
+thus treated. This is a general situation. The corrections of the first kind simply 
+replace the factors G and D in (106.6) by the exact propagators and 3). The 
+remaining terms in the expansion give a new quantity to replace the factor y^ in 
+(106.6). Denoting this quantity by T^, we thus have by definition 
+K»(p2, pu k) = mP2)[-ierv(P2, Pu k)]mPl)}[~i^(k)l (106.9) 
+A section joined to other parts of the diagram by one photon line and two 
+electron lines is called a vertex part if it cannot be divided into parts joined by only 
+one (electron or photon) line. The quantity T^ is the sum of an infinity of vertex 
+parts, including the simple vertex y^, and is called a vertex operator or vertex 
+function. 

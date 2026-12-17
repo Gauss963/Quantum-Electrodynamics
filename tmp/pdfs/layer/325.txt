@@ -1,0 +1,47 @@
+§78 
+§78. Crossing invariance 
+Crossing Invariance 
+311 
+The representation of the scattering amplitudes Mfi by Feynman integrals 
+reveals the following noteworthy symmetry property of these amplitudes. 
+Any of the incoming external lines in a Feynman diagram may be regarded 
+(without changing the direction of its arrow) as either an initial particle or a final 
+antiparticle, and any outgoing line as either a final particle or an initial antiparticle. 
+When the change is made from particle to antiparticle, the significance of the 
+4-momentum p assigned to the line also changes: p = pe for the electron (say), and 
+p = -pP for the positron. The polarization assigned to the particle is also changed. 
+Since an incoming external line must correspond to an amplitude u and an outgoing 
+one to w*, we have u = ue for the electron and u = u% for the positron; and the 
+change from u to w* signifies a change in the sign of the spin component (or the 
+helicity) of the particle. 
+For the photon, a strictly neutral particle, this is simply a change from emission 
+to absorption or vice versa: an external photon line with momentum k corresponds 
+either to the absorption of a photon with momentum ka = k, or to the emission of a 
+photon with momentum ke = -k and the opposite helicity. 
+This change in the significance of the external lines is equivalent to a change 
+from one cross-channel of the reaction to others. Hence it follows that the same 
+amplitude, as a function of the momenta of the free ends of the diagrams, describes 
+every channel of the reaction.! Only the meaning of the arguments of the function 
+varies with the channel: the change from particle to antiparticle implies 
+where px is the 4-momentum of the initial particle (in one channel) and pf the 
+4-momentum of the final particle (in the other channel). This property of the 
+scattering amplitude is called crossing symmetry or crossing invariance. 
+In terms of the invariant amplitudes defined in §70 as functions of the kinematic 
+invariants, we can say that these functions will be the same for all channels, but for 
+each channel their arguments will take values in the corresponding physical region. 
+Thus the Feynman integrals determine the invariant amplitudes as analytic func¬ 
+tions; their values in the various physical regions are the analytical continuation of 
+a function specified in one region. Since the integrands in the Feynman integrals 
+have singularities, so do the invariant amplitudes, and their singularities can be 
+determined from the expressions for the integrals, using the rule of pole avoidance. 
+If the invariant amplitudes are calculated for any one channel from the Feynman 
+integrals, their analytical continuation to the other channels will necessarily take 
+account of these singularities. 
+It should be emphasized that crossing invariance goes beyond the properties of 
+the scattering matrix which follow from the general requirements of space-time 
+symmetry. The latter imply the equality of amplitudes for processes which differ by 
+the interchange of initial and final states and the replacement of all particles by 
+antiparticles (with the momenta p of all particles unchanged and the signs of their 
+angular momentum components reversed). This is the condition of CPT in- 
+f If a particular channel is forbidden by the conservation of 4-momentum, the transition probability 
+is necessarily zero because of the delta function which appears as a factor in (64.5). 

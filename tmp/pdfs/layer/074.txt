@@ -1,0 +1,35 @@
+60 
+Bosons 
+§16 
+see QM, §57, Problem 2. Thus equation (16.1) becomes 
+in X e(A) = Xe(A). (16.20) 
+The solutions of this equation (in coordinates with the £-axis hr the direction of 
+n) are the same as the spherical unit vectors (7.14):f 
+e(0) = i(0,0,1), e(±1)=+y2(l,±i,0). (16.21) 
+In a frame of reference in which the particle has momentum p, the helicity state 
+amplitudes are the 4-vectors 
+u 
+(0)/x _ 
+JPl _Le(0) 
+m ’ m 
+.(±0/* : (0,e(±1>). 
+(16.22) 
+If e is a polar vector, then tj = -1, and the functions (16.17), which are 
+three-dimensional vectors when s = 1, have the following parities: 
+l/'&kP =(-iy, 
+^mVi:P=(-l)i+1, 
+ipimo-.p =(-iy. 
+On comparing with the definition of the spherical harmonic vectors (7.4), we see 
+that these functions are identical (apart from phase factors) with Y$, Yffi, Yjm 
+respectively. After ascertaining the phase factors (by comparing values for 0 = 0, 
+say), we obtain the equations 
+Y'™= i'"1 V^!r (e'"D':+e(~')D-i»). 
+Y^) = yj-^ (e(,,,D^ + e,-'yD(i], m). 
+(16.23) 
+where j is an integer; e(A) =nXe(A) are spherical unit vectors along axes 17', f 
+which are obtained from £, rj, £ by a rotation of 90° about the £-axis. 
+The last formula (16.23) is equivalent to the expression QM (58.23) for djj^(6). 
+The first or second formula (16.23) leads to a simple expression for the functions 
+t The choice of phase factors is determined by the condition that the spin operator matrix elements 
+calculated with the eigenfunctions (16.21) must be in accordance with the general definitions in QM, 
+§§27 and 107. 

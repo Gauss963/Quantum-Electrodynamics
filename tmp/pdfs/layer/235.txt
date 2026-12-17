@@ -1,0 +1,36 @@
+CHAPTER VI 
+SCATTERING OF RADIATION 
+§ 59. The scattering tensor 
+The scattering of a photon by a system of electrons (which will be referred to 
+below as an atom) consists of the absorption of the initial photon k and the 
+simultaneous emission of another photon k\ The atom may be left either at its 
+initial energy level or at some other discrete energy level. In the former case the 
+photon frequency is unchanged (Rayleigh scattering); in the latter case the 
+frequency changes by 
+(o'— a) = E\ — E2, (59.1) 
+where Ex and E2 are the initial and final energies of the atom (Raman scattering).f 
+If the initial state of the atom is the ground state, then E2 > Ex in Raman scattering, 
+and so co'Cco: the frequency is decreased by the scattering (the Stokes case). In 
+scattering by an excited atom, either the Stokes case or the anti-Stokes case 
+(cof > co) may occur. 
+Since the electromagnetic perturbation operator has no matrix elements for 
+transitions in which two photon occupation numbers simultaneously change, the 
+scattering effect appears only in the second approximation of perturbation theory. 
+It must be regarded as taking place via certain intermediate states, which may be of 
+one of two types: 
+(I) The photon k is absorbed and the atom enters one of its possible states En; 
+in the subsequent transition to the final state, the photon k' is emitted; 
+(II) The photon k' is emitted and the atom enters the state En; in the transition 
+to the final state, the photon k is absorbed. 
+In this process, the matrix element is represented by the sum 
+V21 = WVi«Vnl,Mk\ 
+jLj \ eg cp\ ' cc co II I 
+n \ex— en ex— en / 
+(59.2) 
+(see QM (43.7)), where the initial energy of the atom + photons system is %x = 
+Ex + co, and the energies of the intermediate states are 
+— En, — En + CO + CO'. 
+t In this chapter, the suffixes 1 and 2 will denote quantities pertaining respectively to the initial and 
+final states of a scattering system. 
+QE4 - P 
+221 

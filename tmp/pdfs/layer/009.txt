@@ -1,0 +1,54 @@
+Contents 
+xi 
+§77. General rules of the diagram technique 304 
+§78. Crossing invariance 311 
+§79. Virtual particles 312 
+IX. INTERACTION OF ELECTRONS 
+§80. Scattering of an electron in an external field 317 
+§81. Scattering of electrons and positrons by an electron 321 
+§82. Ionization losses of fast particles 330 
+§83. Breit’s equation 336 
+§84. Positronium 343 
+§85. The interaction of atoms at large distances 347 
+X. INTERACTION OF ELECTRONS WITH PHOTONS 
+§86. Scattering of a photon by an electron 354 
+§87. Scattering of a photon by an electron. Polarization effects 359 
+§88. Two-photon annihilation of an electron pair 368 
+§89. Annihilation of positronium 371 
+§90. Synchrotron radiation 376 
+§91. Pair production by a photon in a magnetic field 386 
+§92. Electron-nucleus bremsstrahlung. The non-relativistic case 389 
+§93. Electron-nucleus bremsstrahlung. The relativistic case 400 
+§94. Pair production by a photon in the field of a nucleus 410 
+§95. Exact theory of pair production in the ultra-relativistic case 413 
+§96. Exact theory of bremsstrahlung in the ultra-relativistic case 419 
+§97. Electron-electron bremsstrahlung in the ultra-relativistic case 426 
+§98. Emission of soft photons in collisions 431 
+§99. The method of equivalent photons 438 
+§100. Pair production in collisions between particles 444 
+§101. Emission of a photon by an electron in the field of a strong electromagnetic wave 449 
+XI. EXACT PROPAGATORS AND VERTEX PARTS 
+§102. Field operators in the Heisenberg representation 456 
+§103. The exact photon propagator 459 
+§104. The self-energy function of the photon 465 
+§105. The exact electron propagator 468 
+§106. Vertex parts 472 
+§107. Dyson’s equations 476 
+§108. Ward’s identity 478 
+§109. Electron propagators in an external field 481 
+§110. Physical conditions for renormalization 487 
+§111. Analytical properties of photon propagators 493 
+§112. Regularization of Feynman integrals 496 
+XII. RADIATIVE CORRECTIONS 
+§113. Calculation of the polarization operator 501 
+§114. Radiative corrections to Coulomb’s law 504 
+§115. Calculation of the imaginary part of the polarization operator from the Feynman integral 508 
+§116. Electromagnetic form factors of the electron 513 
+§117. Calculation of electron form factors 517 
+§118. Anomalous magnetic moment of the electron 521 
+§119. Calculation of the mass operator 524 
+§120. Emission of soft photons with non-zero mass 529 
+§121. Electron scattering in an external field in the second Born approximation 534 
+§122. Radiative corrections to electron scattering in an external field 540 
+§123. Radiative shift of atomic levels 544 
+§124. Radiative shift of mesic-atom levels 551 

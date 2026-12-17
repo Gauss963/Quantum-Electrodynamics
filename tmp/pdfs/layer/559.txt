@@ -1,0 +1,42 @@
+§123 
+Radiative Shift of Atomic Levels 
+545 
+k is small, and the free ends p and p' are non-relativistic, the important values of 
+the virtual-electron momenta / are those close to the pole of the propagator G(f). 
+The small denominator which thus occurs cancels the extra small factor Za. The 
+same evidently applies to the corrections of all orders with respect to the external 
+field. Thus, at low frequencies of the virtual photons, the external field must be 
+taken into account exactly. 
+We can divide the required level shiftt 8ES into two parts: 
+8ES = 8E<P+8E?I), (123.3) 
+which originate from the interaction with virtual photons having frequencies in the 
+ranges (I) k0> k and (II) k0< k; k is chosen so that 
+(Za)2m <K<m, (123.4) 
+where Z2a2m is of the same order as the binding energy of the electron in the 
+atom. Then, in region I, it is sufficient to take account of the nuclear field in the first 
+approximation. In region II, the nuclear field must be treated exactly, but on the 
+other hand, since k <m, we can solve the problem in the non-relativistic ap¬ 
+proximation—not only as regards the electron itself, but for all the intermediate 
+states. With the condition (123.4), the ranges of validity of the two methods of 
+calculation overlap, and it is therefore possible to make an exact “joining” of the 
+two parts of the level correction. 
+The high-frequency part of the shift 
+Let us first consider region I. Here it is possible to use the correction (122.1) to 
+the scattering amplitude, after removing the contribution of the virtual photons 
+which pertain to region II. These make only a small contribution to the form factor 
+g, which therefore can be left unaltered. The low-frequency virtual photons make a 
+large contribution to /, however, because of the infra-red divergence. Thus f in 
+(122.1) must be taken as a function fK from which the region k0<K has been 
+excluded. 
+This could be done directly by subtracting from f the integral over the region 
+fc0 < k, but the required result can be obtained without fresh calculations by using 
+the results of §122. To do so, we note that the exclusion of frequencies k0< k can 
+be regarded as one possible type of infra-red cut-off. The result for the correction 
+to the scattering cross-section must, of course, be independent of the cut-off used, 
+provided that the real soft photon emission probability is cut off in the same way, 
+i.e. the concept of “elastic” scattering includes the emission only of photons with 
+frequencies from k to the specified comax. If we take comax - k, there is no need to 
+take explicit account of the photon emission. Hence we see that fK is obtained from 
+the /Wmax determined in §122 by simply replacing wmax by k. In particular, in the 
+t In this section, Es denotes the energy of an electron in an atom, not including its rest energy. The 
+suffix s stands for all the quantum numbers which define the state of the atom. 

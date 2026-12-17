@@ -1,0 +1,41 @@
+§2 
+Quantization of the Free Electromagnetic Field 
+1 
+Let us now consider the quantization of the free electromagnetic field. The 
+classical description of the field given above makes the manner of transition to the 
+quantum theory obvious. We have now to use canonical variables (generalized 
+coordinates Qka and generalized momenta Pka) as operators, with the commutation 
+rule 
+PkaQka ~ QkaPka ~ ~ L (2-9) 
+operators with different values of k and a always commute. The potential A and, 
+according to (2.2), the fields E and H likewise become (Hermitian) operators. 
+The consistent determination of the Hamiltonian requires the calculation of the 
+integral 
+H = ~ f (E2 + H2)d3x, (2.10) 
+O 71 J 
+in which E and H are expressed in terms of Pka and Qka. However, the fact that the 
+latter do not commute is actually unimportant, since the products QkaPka appear 
+multiplied by cos k • r sin k • r, which becomes zero on integration over the whole 
+volume. The resulting expression for the Hamiltonian is therefore 
+H = Si(PL + c2QL), (2.11) 
+k, a 
+which is, as we might have expected, exactly the same in form as the classical 
+Hamiltonian. 
+The determination of the eigenvalues of this Hamiltonian involves no further 
+calculation, since it is equivalent to the familiar problem of the energy levels of 
+linear oscillators (QM, §23). We can therefore immediately write down the field 
+energy levels: 
+E = 2(Nka+|)<o, 
+k, a 
+(2.12) 
+where the Nka are integers. 
+The further discussion of this formula will be left until §3; here we shall write 
+out the matrix elements of the quantities Qka, which can be done at once by means 
+of the known formulae for the matrix elements of the coordinates of an oscillator 
+(see QM, §23). The non-zero matrix elements are 
+<Nka|Qka|Nka - 1) - (Nka - l\Qka\Nka) 
+= V(Nka/2«). (2.13) 
+The matrix elements of the quantities Pka = Qka differ from those of Qka only by a 
+factor ±iw. 
+In subsequent calculations, however, it will be more convenient to replace the 
+quantities Qka and Pka by the linear combinations o)Qka ± iPka, which have non-zero 

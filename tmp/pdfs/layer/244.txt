@@ -1,0 +1,39 @@
+230 Scattering of Radiation §59 
+The calculation of the tensors (cfk)i2 or (bik)i2 for specific atoms requires that of 
+sums of the form 
+= I (59-30) 
+with E taking the values E\±hw or E\ ± hco'. To simplify the notation, let us 
+discuss a hydrogen atom. We write the sum (59.30) as the integral 
+= J <//f(r) diG(r, r') d'^,(r') d3x dV, (59.31) 
+where 
+G(r,r';E) = 2 
+n 
+jjjn(rWn(r') 
+En — E — i0‘ 
+(59.32) 
+Let the operator H - E, where H is the Hamiltonian of the atom, act on the 
+function G. Since Hif/n = E„i//n, we obtain 
+(H-E)G = 2 ^(r)^(r')- 
+n 
+The sum is the delta function S(r-r'), since the set of functions i\tn is complete. 
+Thus the function G satisfies the equation 
+(H - E)G(r, r'; E) = 8(r - r'), (59.33) 
+i.e. it is the Green’s function of Schrodinger’s equation; the avoidance rule in 
+(59.32) decides which solution of this equation is to be taken. Thus the problem of 
+calculating the sum (59.30) reduces to finding the Green’s function of the atom. An 
+exact solution of equation (59.33) is, however, possible only if we know the exact 
+solutions of the homogeneous Schrodinger’s equation, i.e. in practice only for the 
+hydrogen atom.t 
+PROBLEM 
+Calculate the probability of elastic scattering of a (non-relativistic) electron by an almost mono¬ 
+chromatic standing light wave (P. L. Kapitza and P. A. M. Dirac, 1933). 
+Solution. The standing wave may be regarded as a combination of photons with momenta k and 
+-k (and equal polarizations). The scattering of the electron may be regarded as the absorption of a 
+photon k and induced emission of a photon -k, so that the electron momentum p is changed by 2hk and 
+rotated (without change of magnitude) through an angle 6 such that |p| sin jd = ha)lc. The probability of 
+this process can be obtained from the Thomson scattering cross-section (59.15), 
+da = r2e\e’* • e|2 do' 
+T e do , 
+t See L. Hostler, Journal of Mathematical Physics 5, 591, 1964. The application of this Green’s 
+function to calculate the scattering amplitude for the hydrogen atom is given by Ya. I. Granovskii, 
+Soviet Physics JETP 29, 333, 1969. 

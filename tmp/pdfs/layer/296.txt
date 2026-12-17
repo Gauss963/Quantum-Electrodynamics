@@ -1,0 +1,32 @@
+282 The Scattering Matrix §71 
+components if spherical waves are used). In particular, for the diagonal elements, 
+Tu = Txx. 
+It therefore follows from (71.8) and (71.9) that the total cross-section for all 
+possible processes (with a given initial state) is the same for reactions of particles 
+and of antiparticles. 
+In particular, the total disintegration probabilities (i.e. the lifetimes) of the 
+particle and the antiparticle are equal. These results, together with the equality of 
+particle and anti-particle masses (§11), are most important consequences of the 
+CPT invariance of the interactions. A similar statement for each possible disin¬ 
+tegration channel separately would require CP invariance also (see the end of §69). 
+PROBLEM 
+From the unitarity condition, find the relation between the phases of the partial amplitudes for 
+photoproduction of pions from nucleons (y + N -» it + N) and elastic scattering of pions by nucleons 
+(77 + N -»77 + N), using the fact that 77N scattering depends on strong interactions but photoproduction 
+and yN scattering depend on an electromagnetic interaction. 
+Solution. Let the partial amplitudes be denoted by 
+<77N|S|yN> = Svy, (yN\S\yN) = Syy, (ttN\S\7tN) - S™, 
+the suffix J and the helicity suffixes being omitted. Photoproduction is a first-order process with respect 
+to the charge e, and yN scattering a second-order process; hence S^y ~ e, Syy - 1 ~ e2. The amplitude S™ 
+is not small. The conditions (71.1) give, as far as terms in e, 
+S.yS^yy + - Svy + = 0, (1) 
+SnySty + - S^SU = 1; (2) 
+on the right-hand side of (2), 1 denotes a unit matrix in the spin variables. Because of T invariance the 
+matrix S™ is symmetric, and S71T = S^y. Let us take the matrix S™ in diagonal form, i.e. with respect to 
+pion states having definite parities; then it follows from (2) that the diagonal elements have the form e2'K 
+with various constants 8^. Then (1) gives for each element of the matrix S^y 
+S„ylS*y = - e2i\ 
+whence 
+Sr, = ±|S„|ieis'. 
+Thus the phase of the partial amplitude for photoproduction (in a state having a definite parity) is 
+determined by the phase of elastic ttN scattering. 

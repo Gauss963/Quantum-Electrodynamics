@@ -1,0 +1,37 @@
+152 
+Particles in an External Field 
+§41 
+Thus the influence of the magnetic moment of the electron on its motion is always 
+of the same order of magnitude as the quantum corrections. This is to be expected, 
+since the spin is a purely quantum property and its magnitude is proportional to ft. 
+We can therefore reasonably formulate the question of how the electron spin 
+will behave when the electron is executing a given quasi-classical motion in an 
+external field. The answer to this question is contained in the next approximation 
+with respect to ft in Dirac’s equation. We shall, however, use another method 
+whose significance is more obvious and which does not directly involve Dirac’s 
+equation. It has the advantage of allowing a treatment of the motion of any particle, 
+including a particle which has an “anomalous” gyromagnetic ratio not describable 
+by Dirac’s equation. 
+The objective is to derive an “equation of motion” for the spin when the 
+particle moves in any (given) manner. Let us first take the non-relativistic case. 
+The non-relativistic Hamiltonian of a particle in an external field is 
+H = H' — jita • H, (41.1) 
+where Hf includes all terms independent of the spin (see QM, §111), and /x is the 
+magnetic moment of the particle. This form of the Hamiltonian relates to any kind 
+of particle. For electrons, /x = efi/2mc (the electron charge being e = — \e\), and for 
+nucleons /x also contains the “anomalous” partf 
+lx' = fi — ehl2mc. (41.2) 
+According to the general rules of quantum mechanics, the operator equation of 
+motion for the spin is obtained from the formula 
+s = = (41.3) 
+Substitution of (41.1) gives 
+Si 
+ELk{crk(ji - di(jk) 
+i£ 
+ft eikiHkdi, 
+or 
+s = ^sxH. (41.4) 
+We average this operator equation over the state of the quasi-classical wave 
+packet moving in a given path. This is equivalent to replacing the spin operator by 
+t When radiative corrections are taken into account the magnetic moment of the electron also 
+contains a very small “anomalous” part. 

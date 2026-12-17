@@ -1,0 +1,38 @@
+Electrodynamics of Hadrons 
+634 
+§140 
+The replacement of px by px - k not only changes s into (px - k + p2)2 but also brings 
+in a dependence on a further variable, 
+(px- k)2 - M2 = - 2pxk, 
+which represents the “non-physicalness” of the momentum px-k. But the first 
+term in the expansion in powers of this new variable (a small quantity) already 
+eliminates the singularity in the amplitude (140.4), and therefore can yield in this 
+amplitude only terms independent of k, which according to the foregoing discussion 
+are not yet relevant. Thus we reach the important conclusion that T in (140.4) can 
+be replaced by the physical amplitude M}f}(s, t) with the change 
+s ->■ (Pi + P2- k2) = s - 2k(pi + p2). 
+(140.7) 
+The first terms in its expansion are given by 
+r -> M}f(s, t) - 2(kpx + kp2)(dMflds)t. 
+For a similar reason, it is unimportant that the electromagnetic form factor F 
+here relates to a vertex at which only one of the two external hadron lines (pi and 
+Pi - k) is physical. The form factor can therefore be replaced by the one described 
+in §138, for a vertex with two physical external lines; since the photon k is then a 
+real photon, we have F(k2) = F(0) = Zu where eZ\ is the hadron charge. 
+Thus (140.4) gives 
+Mf = Z,eV(4ir) - Z,eV(4ir) 2 (e*p,) 2 (p2k) +■■■, (140.8) 
+where the dots represent terms independent of k (whereas the second term in 
+(140.8) depends on the direction of k). Similarly, we find that the contribution to Mfi 
+from the diagram (140.2b) differs from (140.8) in that pu p2 and k are replaced by 
+pi, p2 and -k. The leading term in the expansion is the already familiar expression 
+(cf. (98.5)) 
+Mjf1} = Zxe 
+(140.9) 
+The terms independent of k can be found from the condition for the amplitude 
+as a whole to be gauge-invariant: it must be unaffected by the change e*->e* + 
+constant x k, i.e. must have the form Mfi = with kj* =0. It is easy to see 
+that, for this to be so, we must add to (140.8) the term independent of k 
+-2ZieV(47r)(p2e*), 
+and similarly for the diagram (140.2b). The final result is 
+M(? - 2ZieV(4n)e* [pf p! +„!' Pi'] 
+(140.10) 

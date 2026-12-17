@@ -1,0 +1,39 @@
+§110 
+Physical Conditions for Renormalization 
+491 
+because there is an indeterminacy; the result depends on the order in which the 
+limits of the various factors in (110.12) are taken. 
+It is, however, possible to avoid the problem of the correct method of taking the 
+limit, by using instead the unitarity condition for the reaction shown by the diagram 
+(110.8). The unitarity relation generally applies to amplitudes of processes as a 
+whole, not to individual diagrams. But when p2-» m2 the pole diagram (110.8) gives 
+the main contribution to the corresponding amplitude Mfi, so that the other 
+diagrams which pertain to the same reaction can be ignored. 
+As has been shown in §79, the unitary conditions require that a one-particle 
+intermediate state should produce in the reaction amplitude an imaginary part with 
+a delta function: 
+iir8(p2-m2) 2 MlnM?n, (110.14) 
+polar. 
+where the subscript n refers to a state having one real electron, and the summation 
+is over the latter’s polarizations; to avoid additional complications we assume, as in 
+§79, that both sides of the unitarity relation are symmetrized with respect to the 
+helicities of the initial and final particles, so that Mfi = Mif. The amplitude Mfn 
+corresponds to a process represented by the diagram 
+Pf 
+* 
+and is 
+Mfn=(M'fH<U) = Z'(M'fnu)9 
+whereMfn is a factor with one free bispinor index.t Similarly, the structure of the 
+amplitude Af* is 
+M* = = Z'(uM'*). 
+Summation over the polarizations of the electron replaces the product (Mfnu) x 
+(UM'in) by Mfn(yp + and so the term (110.14) in the amplitude Mfi becomes 
+Z'2iir8(p2- m2){Mf„(yp + 
+Using this term in the imaginary part, we can reconstruct the entire pole term in the 
+scattering amplitude; from (79.5), 
+Z'2{M'fn(yP + m)M’*} 2 2 
+Mn~ pW+iQ ’ P^m‘ 
+t One point should be clarified here. The electron, a stable particle, cannot really be transformed 
+into an assembly of real particles, but we may formally take as the latter certain fictitious particles 
+whose masses are such as to allow this transformation. The resulting relationship is then to be taken as 
+an analytical continuation to real masses. 

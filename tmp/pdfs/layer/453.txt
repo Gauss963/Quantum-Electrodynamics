@@ -1,0 +1,39 @@
+§99 
+The Method of Equivalent Photons 
+439 
+those of the field of a light wave. Under these conditions, the cross-section for 
+process (b) can be expressed in terms of that for process (a).t 
+We shall thus suppose that the particle M is ultra-relativistic, with energy (in 
+the rest frame of the particle m) e>M. If the masses of the colliding particles m 
+and M are different, we shall take the case where m <M. 
+The amplitude of process (a), which involves a real photon, can be written 
+Mj? = - eV(4tt)(vP), (99.2) 
+where e^ is the photon polarization 4-vector and J* the transition current cor¬ 
+responding to the vertex (the circle) in the diagram. The amplitude of process (b) is 
+Mfi = Ze2^p- (jV-P), (99.3) 
+where is the transition current of the particle m (the lower vertex in the diagram), 
+and Ze is the charge on this particle. The current J is a function of k = Q - q, and 
+is therefore not the same in the two cases, since k2 = 0 in (99.2) and k2 ^ 0 in (99.3). 
+But if, in the second case, 
+|k2| m2, 
+(99.4) 
+we can here also take J for k2 = 0. 
+The change in the momentum of the particle M when a virtual photon is 
+emitted, p - p' = k, is small in comparison with its initial momentum |p| ~ e; we can 
+therefore put p = p' in the transition current j. That is, the motion of the particle M 
+may be regarded as uniform motion in a straight line. Since such a motion is 
+quasi-classical, the corresponding current is independent of the spin of the par¬ 
+ticle :t 
+jfl = 2pfl. (99.5) 
+The condition for the current to be transverse (jk = 0) now gives eco - pxkx = 0, 
+the x-axis being taken in the direction of p. Hence 
+(o = vkX9 
+(99.6) 
+where v = px/e is the velocity of the particle M. Since 
+- k2 = - (o2 + k2 + k]_ ~ <o2(l - v2) + ki, (99.7) 
+where k± is the component of the vector k transverse to the x-axis, the condition 
+t The method given below is due to C. F. von Weizsacker and E. J. Williams (1934); the basic idea 
+had been stated earlier by E. Fermi (1924). 
+$ When the wave functions are normalized to one particle in unit volume, the current jM =(l,v), 
+where v is the velocity. We have, however, decided (§64) to omit the normalization factor 1/V(2e) in the 
+wave functions. Accordingly, jfl must include a further factor 2e, and this gives the expression (99.5). 

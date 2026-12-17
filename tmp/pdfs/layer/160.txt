@@ -1,0 +1,33 @@
+146 
+Particles in an External Field 
+§39 
+In applications, the next approximation for ip is also needed, which has a spinor 
+structure different from (39.8) (the latter reducing to the factor wep). To calculate 
+this approximation, we write ip in the form 
+*=vfee'p'r("-’F+*)- 
+On the right-hand side of (39.4) we now retain the term linear in 17, obtaining for </> 
+the equation 
+(A + 2ip • V - 2eU)(p = -iuepa • VU. (39.9) 
+The solution of this may be found by noticing that the function F satisfies the 
+equation 
+(A + 2ip • V - 2sU)F = 0, 
+as may be seen by substituting (39.6) in (39.5). Applying the operator V to this 
+equation, we obtain 
+(A + 2ip • V - 2eU)VF = 2eFVU. 
+A comparison with (39.9) shows that 
+= “2^-(a ■ V)wepF. 
+The final expressions for ip{+) and for a similar function ip{~] whose asymptotic 
+form contains an ingoing spherical wave are 
+eip r(l -j-e a • v)F(iZa, 1, i(pr ~ p • r))uep, 
+eip-r(1 - ^ a • v)f(-iZa, 1, -i(pr + p • r))uep, ' (39'10) 
+c = e lrZai2r( 1 - iZa) 
+(W. H. Furry, 1934). We shall also write out the corresponding functions (ip-e,_p) 
+with “negative frequency”, which are needed when dealing with processes which 
+involve positrons. These can be derived from the functions ipep by the substitutions 
+p->-p, 8->-s, with p = |p| unchanged; the parameter iZa of the hypergeometric 
+function therefore changes sign, as will be seen from the original expression (39.6), 
+where this parameter occurs in the form iZaelp. Thus we have 
+4>-l-P = V(^~e) e ^ r(1 +7ea ’ 1. i(pr + p • r))M_e,-p, 
+4>-l-p = yf(2e) e iP'r(l + ^ « ' V^F(iZa, 1, ~i(pr — p • r))u-e,-p, 
+(39.11) 
+C = e-”Zal2m + iZa). 

@@ -1,0 +1,35 @@
+§86 
+Scattering of a Photon by an Electron 
+355 
+Let us consider the scattering of an unpolarized photon by an unpolarized 
+electron, without regard to their polarizations after the scattering. The averaging 
+with respect to the polarizations of all particles is given by the density matrices: 
+pZ! = pit = - igxp., pM = i(yp + m), p(e>' = i(yp' + m); 
+the change to summation over the polarizations of the final particles involves a 
+further multiplication by 2 x 2 = 4. 
+From formula (64.23), in which we must now put I2 = - m2)2 (see (64.15a)), 
+we find the cross-section 
+rrr fit — 
+do- = (7~^2)2 M(yp' + m)Q^(yp + m)QX(l}. 
+From (65.2a), Q^ = Q^. Separating the terms which differ only by the changes 
+k <r> — kf (and accordingly s **u), we can put the cross-section in the form 
+ire^ 
+do = dt —y [f(s, u) + g(s, u) + f(u, s) + g(u, s)]. 
+with the notation 
+f(s, “) = 4(s -m2)2 tr{(yp'+ mjy^Cyp + yk + m)y',(yp + m)yv(yP + yk + m)y„}, 
+S(s, u) = 4(s-mi)(n_m^)tr{(TP' + m)y,l(yp + yk + m)yv(yp + m)yli X 
+x(yp-yk’ + m)yv}; 
+this notation takes account of the fact that the result will depend only on the 
+invariant quantities. 
+The summation over p, and v is effected by means of formulae (22.6); then, 
+omitting terms which contain an odd number of factors y, we obtain 
+f(s, u) = ■ tr{(yp')(yp + yk)(yp)(yp + yk) + 4m\yp + yk)(yk - yp')+ 
++ m2(yp)(yp') + 4m4}. 
+The trace is calculated by means of formulae (22.13); expressing all quantities in 
+terms of the invariants s and u, we easily obtain 
+/(s, u) = {4m4- (s - m2)(u - m2) + 2m2(s - m2)}. 
+Similarly, 
+g(s, m) = 
+2 m2 
+(s - m )(u - m ) 
+27 {4m + (s - m ) + (m - m2)}. 

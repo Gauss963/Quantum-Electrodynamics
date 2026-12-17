@@ -1,0 +1,40 @@
+334 
+Interaction of Electrons 
+§82 
+first term, the summation is carried out by means of the formula 
+2 |(<ri<| r)„o|2a>„o = (Z/2m)q2 (82.19) 
+n 
+(see QM, (149.5)), and the integral ist 
+2 jrZ(ze2)2 
+mv2 
+The integral of the second term in (82.12) over this part of the range makes a 
+negligible contribution to k. 
+Adding the last formula to (82.17), we find as the contribution to k from the 
+whole range of small momentum transfers 
+2 jrZ(ze2)2 
+mv2 
+k>gM^-u2] 
+(82.20) 
+Large momentum transfer 
+Let us now consider collisions with a momentum transfer which is large 
+compared with the momentum of the atomic electrons (q2 > ml). Here we can 
+evidently neglect the binding of the electrons in the atom, regarding them as free. 
+Accordingly, the collision between the fast particle and the atom may be taken as 
+an elastic collision with each of the Z atomic electrons. Because of the high speed 
+of the particle, the atomic electrons may be assumed to be originally at rest. 
+Let m A denote the energy transferred from the fast particle to an atomic 
+electron, and let dcrA be the cross-section for elastic scattering with this energy 
+transfer. The differential effective retardation by the whole atom is then 
+cIk = ZmkdcrA. (82.21) 
+The maximum energy which can be transferred to an electron at rest by the impact 
+of a particle with mass M > m is 
+. _ 2mp2 2mp2 
+m mm~ m2 + M2 + 2me~ M2 + 2me, 
+where e and p are the energy and momentum of the incident particle; see Fields, 
+(13.13). We shall also suppose that the energy e, though ultra-relativistic (e > M), is 
+nevertheless such that 
+e M2/m. 
+t The logarithmic divergence of the integral at the upper limit is the reason why e~lq r 
+expanded in powers of q in the first term in (82.12). 
+(82.22) 
+cannot be 

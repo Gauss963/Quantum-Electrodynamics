@@ -1,0 +1,40 @@
+50 
+Bosons 
+§14 
+The spatial parity P of the system is the product of the orbital parity and the internal parities of the two 
+particles. Since the particle and the antiparticle have the same internal parity, in this case P is equal to 
+the orbital parity: 
+P=(~ 1)' 
+§ 14. The wave equation for a particle with spin one 
+A particle with spin one is described in its rest frame by a three-component 
+wave function, a three-dimensional vector; such a particle is often called a vector 
+particle. The four-dimensional origin of this vector may be as the three spatial 
+components of the space-like 4-vector or the mixed components of the 
+antisymmetric 4-tensor of rank two; the time component i//° and the space 
+components if/lk are zero in the rest frame.t 
+The wave equation is a differential relation between the quantities I//*" and 
+and will be written as the equations 
+ifav = PV*' “PAi, (14.1) 
+imVn = P (14.2) 
+with p = id (A. Proca, 1936). Applying the operator p^ to both sides of equation 
+(14.2), we have 
+pVh = o, 
+(14.3) 
+since iis antisymmetric. 
+By substituting (14.1) in (14.2) to eliminate i//^, and using (14.3), we obtain 
+(p2-m2)^= 0, (14.4) 
+whence it is again evident (cf. §10) that m is the mass of the particle. Thus a free 
+particle with spin one can be described by a single 4-vector I//**, whose components 
+satisfy the second-order equation (14.4), and also the further condition (14.3), 
+which eliminates from ift* the part pertaining to spin zero. 
+In the rest frame, where is independent of the spatial coordinates, we find 
+that p Vo = 0.- Since also p Vo = mi//0, it is seen that in the rest frame i//o = 0, as it 
+should be, and the if/ik are likewise zero. 
+A particle with spin one can have different internal parities, according as ^ is a 
+true vector or a pseudovector. In the former case 
+Pr = v°, 
+and in the latter case 
+Pr = (-•/A 
+f Anticipating, we may mention that the ensemble of the 4-vector ^ and the 4-tensor 
+corresponds to that of the 4-dimensional spinors of rank two £afi, rjap, £afi, where £afi and rjdp are 
+symmetrical spinors changed into each other on inversion (§19). 

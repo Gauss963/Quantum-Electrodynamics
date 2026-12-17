@@ -1,0 +1,21 @@
+32 
+Photons 
+§9 
+simultaneously have definite polarizations ei and e2 is proportional to 
+Aikefiefk. 
+Thus, if the polarization ei of one photon is given, the polarization e2 of the other is 
+e2k<xAikefi. (9.6) 
+In odd states of the system, Aik is equal to the antisymmetric tensor aik, and 
+e2*et * aikefiefk = 0, 
+so that the polarizations of the two photons are orthogonal. For linear polarization 
+this means that the directions of polarization are perpendicular; for circular 
+polarization, that the directions of rotation are opposite. 
+An even state with J = 0 corresponds to a symmetric tensor which reduces to a 
+scalar, 
+Siic = constant x (8ik - nink). 
+From (9.6), therefore, we have ei = e?. For linear polarization this means that the 
+directions of polarization are parallel; for circular polarization, that the directions 
+of rotation are again opposite. The latter result is obvious, since when J = 0 the 
+sum of the components of the photon angular momenta in the same direction k 
+must always be zero, because the components in opposite directions ki and k2, i.e. 
+the helicities, are equal. 

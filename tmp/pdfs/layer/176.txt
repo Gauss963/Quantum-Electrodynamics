@@ -1,0 +1,38 @@
+162 
+Radiation 
+§44 
+of a photon is 
+dw = 2ir\Vfi\28(Ei -Ef-co) dv, (44.1) 
+where dv arbitrarily denotes the ensemble of quantities describing the state of the 
+photon and taking a continuous sequence of values; the photon wave function* is 
+assumed normalized by the delta function “on the v scale”. 
+If a photon having a definite angular momentum is emitted, the only continuous 
+variable is the frequency co. Integration of (44.1) with respect to dv = dco eliminates 
+the delta function, co being replaced by E* - Ef, and the transition probability is 
+w — 2771 V/i|2. (44.2) 
+If, however, we consider the emission of a photon having a given momentum k, 
+then dv = d3kl(2rr)3 = co2 do) do/(2rr)3. Here it is presupposed that the photon wave 
+function (plane wave) is “normalized to one photon in the volume V = 1”, as 
+always in this book; dv is the number of states in the phase volume V d3k. Thus the 
+probability of emission of a photon with a given momentum is 
+dw = 2ir\Vfi\28(Ei - Ef - a>) d3k/(2tt)3, (44.3) 
+or, after integration over dco. 
+dw =t^-i I V/i|2w2 do. (44.4) 
+477 
+In this we must substitute the matrix element Vfi from (43.10). 
+In subsequent sections we shall use these formulae to calculate the probability 
+of emission in various specific cases. Here we shall consider certain general 
+relations between radiative processes of various kinds. 
+If in the initial state of the field there is already a non-zero number Nn of the 
+photons in question, the matrix element for the transition is multiplied by 
+(N„ + l|cit|N„) = V(N„ + 1), (44.5) 
+i.e. the transition probability is multiplied by Nn + 1. The 1 in this factor cor¬ 
+responds to the spontaneous emission wdiich occurs even if Nn = 0. The term Nn 
+represents the stimulated or induced emission: we see that the presence of 
+photons in the initial state of the field stimulates the further emission of photons of 
+the same kind. 
+The matrix element Vtf for the transition with the opposite change of state of 
+the system (/ —> f) differs from Vfi in that (44.5) is replaced by 
+(N„-l|c„|N„) = VN„ 
+(and the other quantities are replaced by their complex conjugates). This opposite 
+transition is a transition of the system from the level Ef to the level E; with 

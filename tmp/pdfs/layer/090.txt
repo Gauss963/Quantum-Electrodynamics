@@ -1,0 +1,32 @@
+76 
+Fermions 
+§21 
+where 7^ (/x = 0, 1, 2, 3) are certain four-rowed matrices (Dirac matrices). We shall 
+usually write this equation in a symbolic form, omitting the matrix indices: 
+(yp — m)if/ = 0, (21.2) 
+where 
+yp = = P o7° - p • y 
+= iy°£ + iyv, 
+y = (y',y\ y3)- 
+For example, the spinor form of the equation with the components of 1ft as in 
+(21.1) corresponds to the matricest 
+7 
+0 
+(21.3) 
+as is easily seen by writing the equations (20.5) as 
+(. 0 
+\po p * cr fc+.*'X)- 
+and comparing with (21.2). 
+In the general case, the matrices 7 need satisfy only conditions ensuring that 
+p2= m2. To find these conditions, we multiply equation (21.2) on the left by 7p: 
+(yl"P^(y',PvH = = m2ip. 
+Since p^pv is a symmetrical tensor (all the operators p^ commute), this equation 
+may be rewritten 
+2 PnPAyliy‘’ + y^y^H = m24>, 
+and we must therefore have 
+7V + 7V = 2glxv. (21.4) 
+Thus all the pairs of different matrices 7^ anticommute, and their squares are 
+(71)2 = (72)2 = (73)2 = -1, (7°)2-l. (21.5) 
+Under an arbitrary unitary transformation of the components if/: 1ft' = Uif/, where 
+t Here and below, we use a compact two-rowed notation for four-rowed matrices. Each symbol in 
+(21.3) represents a two-rowed matrix. 

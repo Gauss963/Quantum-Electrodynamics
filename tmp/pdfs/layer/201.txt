@@ -1,0 +1,37 @@
+§50 
+Radiation from Atoms: The Magnetic Type 
+187 
+For LS coupling, there are additional selection rules, which are even more 
+restrictive than in the electric case. This is because of a particular property of the 
+magnetic moment of the atom, which arises from the fact that all the particles 
+(electrons) in the system are identical: the magnetic moment operator of the atom 
+can be expressed in terms of the total orbital and spin angular momentum 
+operators: 
+|JL = /Jto (L + 2S) = - jLi0(J + S), (50.4) 
+where fx0 = \e\h\2mc is the Bohr magneton (see QM, §113). Owing to the con¬ 
+servation of total angular momentum, the operator J has only matrix elements 
+which are diagonal with respect to the energy, and in considering radiative tran¬ 
+sitions it is therefore sufficient to put ji = - ju,0S.f 
+The angular momenta L and S are separately conserved when the spin-orbit 
+interaction is neglected. The spin operator is therefore diagonal in all the quantum 
+numbers n, S, L which belong to the unsplit term. In order for a transition to occur 
+at all, the number J must change. The selection rules are consequently 
+n' = n, S' = S, L' = L, J'-J = ±l, (50.5) 
+i.e. transitions are possible only between fine structure components of a single 
+term. 
+The emission probability can be calculated exactly in this case. By an ap¬ 
+propriate change of notation in formula (49.10), we obtain 
+w(nLSJ^nLSJ') = l^(2J’+l){j £ ^}2|<S||S||S>|2. 
+The reduced spin matrix element with respect to the spin eigenfunctions is 
+(S||S||S> = V[S(S + 1)(2S + 1)]; (50.6) 
+see QM, (29.13). The 6j-symbol is 
+[S J-1 LI2 (L + S + J + 1)(L + S-J + 1)(L-S + J)(S-L + J) 
+[J S 1J S(2S + 1)(2S + 2)(2J-1)2J(2J + 1) ’ 
+(50.7) 
+see QM, §108, Table 10. The result is then 
+w(nLSJ -*• nLS, J - 1) = w(nLS, J - 1 -> nLSJ) 
+= 3hc^-l)/(L + S + J + 1)(L + S-J + 1)X 
+x (J + S -L)(J + L-S). (50.8) 
+t An exception occurs in cases where the electronic angular momentum J of the atom is not 
+conserved: when the hyperfine structure is taken into account, when an external field is present, and so 
+on (see the Problems). 

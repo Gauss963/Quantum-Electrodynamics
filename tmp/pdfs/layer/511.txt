@@ -1,0 +1,37 @@
+§112 
+Regularization of Feynman Integrals 
+497 
+therefore n ~2Ne. One photon line comes to each vertex: at Ny vertices the photon 
+line is external, and at the other n — Ny it is internal. Since each internal photon line 
+joins two vertices, the total number of such lines is l(n - Ny). 
+Each internal photon line is associated with a factor D(k), which contains k to 
+the power -2. Each internal electron line is associated with a factor G(p), which 
+contains p to the power -1 (when p2> m2). Thus the total power of the 4-momenta 
+in the denominator of the diagram is 2n - - Ny. 
+The number of integrations (over d4p or d4k) in the diagram is equal to the 
+number of internal lines minus the number (n — 1) of additional conditions imposed 
+on the virtual momenta (of the n conservation laws at the vertices, one relates the 
+momenta at the free ends of the diagram). Multiplying by 4, we obtain the number 
+of integrations over all the 4-momentum components, 2(n - Ne — Ny + 2). 
+Lastly, the difference r between the number of integrations and the power of 
+the momenta in the denominator of the integrand is 
+r = 4-lNe-Ny, (112.1) 
+and is independent of the order n of the diagram. 
+The condition r < 0 for the diagram as a whole is not in general sufficient for 
+convergence of the integral: the corresponding numbers r' for the internal sections 
+which can be taken from the diagram must also be negative. The existence of 
+sections having r' > 0 would make them divergent although the other integrals in 
+the diagram would converge “with something to spare”. The condition r <0 is, 
+however, sufficient for the convergence of the simplest diagrams, in which n = 
+Ne + Ny and there is only one integration over d4p. 
+If r 52= 0, the integral always diverges. The order of divergence is at least r if r is 
+even, and at least r - 1 if r is odd; the decrease by one in the latter case is due to 
+the vanishing of the integrals over all 4-space of products of an odd number of 
+4-vectors. The order of divergence may be higher if there are internal sections with 
+r' > 0. 
+Since Ne and Ny are positive integers, we see from (112.1) that there exist only 
+a few pairs of values of Ne and Ny for which r ^ 0. The simplest diagrams of each 
+such type may be enumerated, omitting the cases Ne = Ny = 0 (vacuum loops) and 
+Ne = 0, Ny = 1 (mean value of the vacuum current), since they have no physical 
+meaning and the corresponding diagrams must be rejected, as already shown in 
+§103. The remaining cases are: 

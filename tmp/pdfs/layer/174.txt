@@ -1,0 +1,34 @@
+160 
+Radiation 
+§43 
+the interaction Hamiltonian density) has the form 
+V = e j (jA) d3x. (43.3) 
+The free electromagnetic field operator is the sum 
+A = 2[c„A„(x) + c;A*(x)], (43.4) 
+n 
+which contains the operators of photon creation and annihilation in various states 
+labelled by the suffix n. Each operator has matrix elements only for an increase or 
+decrease of the corresponding occupation number Nn by 1 (the other occupation 
+numbers remaining unchanged). The operator A therefore also has matrix elements 
+only for transitions in which the number of photons changes by 1. That is, only 
+processes of the emission or absorption of a single photon occur in the first 
+approximation of perturbation theory. 
+According to (2.15), the matrix elements are 
+(Nn - l|c„|N„> = (Nn\c+n\Nn - 1) = VN„. (43.5) 
+If there are no photons (of type n) in the initial state of the field, then (l|cJ|0) = 1. 
+The matrix element of the operator (43.3) for photon emission is 
+Vfi(t) = e f(jfiA*)d3x, (43.6) 
+where A„(x) is the wave function of the emitted photon and jfi the matrix element 
+of the operator j for a transition of the emitter from the initial state i to the final 
+state /.f The 4-vector j# = (pfh j/f) is called the transition current. 
+Similarly, we obtain the matrix element for photon absorption: 
+V/,(f) = e f (jnA„) d3x. (43.7) 
+This differs from (43.6) only by having An(x) in place of AJ(x). 
+The argument t of V/,- is shown in order to emphasize that the matrix element is 
+time-dependent. By separating the time factors in the wave functions, we can 
+change in the usual way to time-independent matrix elements: 
+V/i(t)= Vfieri(ErEf:fa))t, (43.8) 
+where E„ Ef are the initial and final energies of the emitting system, and the sign + 
+is for emission and absorption respectively of a photon co. 
+t The notation in (43.6) is slightly inconsistent. The suffixes in V/« refer to states of the whole system 
+“emitter + field”, those in jfi to states of the emitter only. 

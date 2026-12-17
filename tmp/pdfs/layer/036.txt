@@ -1,0 +1,41 @@
+22 
+Photons 
+§7 
+and with 
+A„jra(r) = f A„JJm(k) eik r0^3, 
+A*rm<r) = f A*rm-(k')e 'v" ^~ 
+(7.9) 
+the integral over d3x gives the delta function (27r)38(k' - k). This is eliminated by 
+integrating over d3k, and the integral reduces to (7.7). 
+So far, we have assumed that the potentials are in the transverse gauge, for 
+which the scalar potential = 0. In certain applications, however, other gauges of 
+the spherical wave may be more convenient. 
+The transformation of the potentials that can be conducted in the momentum 
+representation is 
+A^A + n/(k), <P -»<P 4- /(k), 
+where f(k) is an arbitrary function. In the present case we shall choose it so that 
+the new potentials are expressed in terms of the same spherical harmonics and 
+again have a definite parity. For an electric photon, these conditions limit the 
+choice of potentials to the following: 
+A(J/m(k) = ^ 5(|k| - <o)(Y% + CnYjm), 
+(0 
+<Uk) = ^8(|k|-a>)CYim, 
+0) 
+(7.10) 
+where C is an arbitrary constant. For a magnetic photon, this addition to A(m)(k) 
+would leave it without a definite parity, and (7.6) is therefore the only possible 
+choice under these conditions. 
+The probability that a photon having a definite angular momentum and parity 
+will be recorded as moving in a direction n which lies in the solid-angle element do 
+is, according to (3.5) and (7.6), 
+w(n) do = |Yj^(n)|2 do. (7.11) 
+This is the expression for an E photon, but, since |Y^}|2 = |Y$|2, the probability 
+distribution w(n) is the same for both types of photon. 
+The squared modulus |Yj^|2 is independent of the azimuthal angle (/>, since the 
+factors e±im<t> in the spherical harmonic functions cancel. The probability dis¬ 
+tribution w(n) is therefore symmetrical about the z-axis. Moreover, since each of 
+the spherical harmonic vectors has a definite parity, their squared moduli are 
+unaffected by inversion, i.e. by the change of polar angle 6 -» it - 6; this means that 
+the expansion of the function w(0) in Legendre polynomials will contain only those 
+of even order. The determination of the expansion coefficients is equivalent to a 
+calculation of the integrals of products of three spherical harmonic functions, 

@@ -1,0 +1,38 @@
+INTRODUCTION 
+§ 1. The uncertainty principle in the relativistic case 
+The quantum theory described in Volume 3 (Quantum Mechanics) is essentially 
+non-relativistic throughout, and is not applicable to phenomena involving motion at 
+velocities comparable with that of light. At first sight, one might expect that the 
+change to a relativistic theory is possible by a fairly direct generalization of the 
+formalism of non-relativistic quantum mechanics. But further consideration shows 
+that a logically complete relativistic theory cannot be constructed without invoking 
+new physical principles. 
+Let us recall some of the physical concepts forming the basis of non-relativistic 
+quantum mechanics (QM, §1). We saw that one fundamental concept is that of 
+measurement, by which is meant the process of interaction between a quantum 
+system and a classical object or apparatus, causing the quantum system to acquire 
+definite values of some particular dynamical variables (coordinates, velocities, 
+etc.). We saw also that quantum mechanics greatly restricts the possibility that an 
+electron! simultaneously possesses values of different dynamical variables. For 
+example, the uncertainties Aq and Ap in simultaneously existing values of the 
+coordinate and the momentum are related by the expression! AqAp~h; the 
+greater the accuracy with which one of these quantities is measured, the less the 
+accuracy with which the other can be measured at the same time. 
+It is important to note, however, that any of the dynamical variables of the 
+electron can individually be measured with arbitrarily high accuracy, and in an 
+arbitrarily short period of time. This fact is of fundamental importance throughout 
+non-relativistic quantum mechanics. It is the only justification for using the concept 
+of the wave function, which is a basic part of the formalism. The physical 
+significance of the wave function ifj(q) is that the square of its modulus gives the 
+probability of finding a particular value of the electron coordinate as the result of a 
+measurement made at a given instant. The concept of such a probability clearly 
+requires that the coordinate can in principle be measured with any specified 
+accuracy and rapidity, since otherwise this concept would be purposeless and 
+devoid of physical significance. 
+The existence of a limiting velocity (the velocity of light, denoted by c) leads to 
+new fundamental limitations on the possible measurements of various physical 
+quantities (L. D. Landau and R. E. Peierls, 1930). 
+t As in QM, §1, we shall, for brevity, speak of an “electron”, meaning any quantum system. 
+t In this section, ordinary units are used. 
+QE4 - B 
+1 

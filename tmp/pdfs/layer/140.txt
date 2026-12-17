@@ -1,0 +1,45 @@
+126 
+Particles in an External Field 
+§34 
+interaction of the moving magnetic moment with the electric field.! The last is zero 
+except at points where there are charges creating the external field (for instance, in 
+the Coulomb field of a point charge Ze, Ad> = -47rZeS(r)) (C. G. Darwin, 1928). 
+If the electric field is centrally symmetric, then 
+and the spin-orbit interaction operator can be put in the form 
+eh 
+2~~2Z°',rxP 
+4m c r 
+d<&_ h2 dU 
+dr 2m2c2r dr 
+1 • s, 
+(33.13) 
+where 1 is the orbital angular momentum operator, s = Ut is the electron spin 
+operator, and U = e$> is the potential energy of the electron in the field. 
+§ 34. Fine structure of levels of the hydrogen atom 
+Let us determine the relativistic corrections to the energy levels of the 
+hydrogen atom—an electron in the Coulomb field of a fixed nucleus.! The velocity 
+of the electron in the hydrogen atom is v/c ~ a < 1. The required corrections can 
+therefore be calculated by the use of perturbation theory, averaging over the 
+unperturbed state (i.e. over the non-relativistic wave function) the relativistic terms 
+in the approximate Hamiltonian (33.12). For somewhat greater generality we shall 
+take the charge of the nucleus as Ze, assuming, however, that Za < 1. 
+The field of the nucleus is E = Zer/r3, and its potential satisfies the equation 
+Ad> = -AirZeb{r). Substituting this in the last three terms in (33.12) and using the 
+fact that the electron charge is negative, we obtain the perturbation operator 
+V = 
+8m3 
+Za - Za7r , . 
+^■s+j^tSW. 
+2 r3m 
+(34.1) 
+Since, according to the non-relativistic Schrodinger’s equation, 
+p2iff — 2m ^80 + 
+(where e0 = -mZ2a2lln2 is the unperturbed level and n the principal quantum 
+t With the magnetic moment (33.8) and the velocity v = p/m, this energy becomes -p - Ex v/2c. At 
+first sight this result may appear unlikely, because on changing to a frame of reference fixed to the 
+particle there arises a magnetic field H = Ex v/c, in which the energy of the magnetic moment should be 
+-pH. The occurrence of the factor 2 (the “Thomas half”; L. H. Thomas, 1926) is due to the general 
+requirements of relativistic invariance together with the particular properties of the electron as a 
+“spinor” particle with the corresponding value of the gyromagnetic ratio (see §41). 
+t The effect of the motion of the nucleus on these corrections is a quantity of a higher order of 
+smallness, which will not be considered here. 

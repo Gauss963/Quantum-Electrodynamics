@@ -1,0 +1,35 @@
+332 
+Interaction of Electrons 
+§82 
+where f = e Iq r (see QAf, §149), the matrix element of this operator is 2i(f)n0:=: 
+2conofnQ. In the second term, e~'qr can be taken as unity, since q is small. Then 
+M/"> = - ^{8(e-'n,o-ipTrta 
+The squared modulus is 
+W|2 = 2)2 {e2|(e-‘«• r)„o|2 + 2(q • r„0)(p rn0)econo + (p • rn0) cuno}? (82.9) 
+here, in the second term, we have put e_,q r~ 1 - iq • r, but this cannot be done in 
+the first term, for a reason explained in the next footnote but two. 
+The energy lost by the fast particle in its inelastic collisions with atomst is given 
+by 
+K = 2 | o)„odo-„ = 2 f cojMtff do’, (82.10) 
+where the summation is over all possible final states of the atom, and the 
+integration is over the directions of the scattered particle; this quantity will be 
+called the effective retardation (k/e is known as the energy loss cross-section). 
+The integration in (82.10) can be carried out in two stages, by averaging over the 
+azimuth of the direction of p' relative to p and then integrating over do' ~ 2irfi d$, 
+where d is the small scattering angle. The first stage makes the change 
+q * rn0^ q\\Xno = — ((*>nolv)xno, 
+where xn0 is the matrix element of one of the Cartesian coordinates of the atomic 
+electrons.$ The integration over dd can be replaced by integration with respect to 
+q2, since 
+2 2,2.. 2 - ^n0 . n2a2 __ CoIqM2 2 a.2 in 
+- q - - con0 + q ~ - wn0+“^2" + p tr - ^2 hP # toz.llj 
+and therefore 2ddd = d|q2|/p2, M being the mass of the fast particle. The result is 
+K =47T(ze2)22 J {|(e---)„o|2^-^oW2(^ + l)}^l. (82.12) 
+The lower limit of the integration with respect to q2 is 
+|q2|min = (M2/p2)o)20. 
+(82.13) 
+t These are often called ionization losses, although they are due to excitation as well as ionization of 
+atoms. 
+$ It does not matter which coordinate: after the summation over the directions of the angular 
+momentum of the atom in the final state, which is implied below, the matrix element does not depend on 
+the direction of the jc-axis. 

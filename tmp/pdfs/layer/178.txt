@@ -1,0 +1,36 @@
+164 
+Radiation 
+§45 
+initial states. Let the degrees of degeneracy (statistical weights) of states i and / be 
+gi and gf. For processes of spontaneous or induced emission, the states i are the 
+initial states, and for absorption the states /. Assuming in each case that all g, or gf 
+initial states are equally probable, we obviously have instead of (44.10) the relations 
+gfw(a> = g;Wiin) = g,w<sp) j-jp- I. (44.11) 
+In the literature one frequently meets the Einstein coefficients, defined as 
+Aif = wisp\ Bif = wiin)dl Bfi = w(a)c/I, (44.12) 
+where J/c is the spatial spectral density of radiation energy. They are related by the 
+equations 
+gfBfi = giBif = giAif7r2c3/h(o3. 
+(44.13) 
+§45. Dipole radiation 
+Let us apply the formulae derived above to the emission of a photon by an 
+electron (in general, a relativistic electron) moving in a given external field. In this 
+case the transition current is the matrix element of the operator 
+J = 
+in which the ^-operators are assumed expanded in terms of the wave functions of 
+stationary states of the electron in a given field (§32). The matrix element 
+(0jl/|j|lj0/) corresponds to a transition of the electron from state i to state /. This 
+change in the occupation numbers is brought about by the operator d/d;, and the 
+transition current is 
+ifi = (45.i) 
+where i//; and ifo are the wave functions of the initial and final states of the electron. 
+Let the wave function of the photon be chosen in the three-dimensionally 
+transverse gauge (the polarization 4-vector e = (0, e)). Then the product j/,e* = 
+— j/i • e* in (43.10). Substituting Vfi in (44.4), we obtain the following expression for 
+the probability (per unit time) of emission of a photon with polarization e into the 
+solid-angle element do: 
+dwen = e2(co/27r)|e* • j^k)!2 do, 
+(45.2) 
+where 
+j/i(k) = J if/faif/i • e lk r d3x. 
+(45.3) 

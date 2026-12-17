@@ -1,0 +1,35 @@
+§47 
+Magnetic Multipole Radiation 
+171 
+here it is, of course, assumed that the emitter is not in an external field, and that the 
+transition frequency co is thus independent of Mf and Mf. 
+Summing the probability over all values of Mf (for a given Mj), we have the 
+total probability of emission of a photon of a given frequency from the initial level 
+Mi, Ji of the system. It is obvious from the isotropy of space that this quantity must 
+also be independent of the initial value M(. The summation is carried out by means 
+of the formula 
+2 \(nfJfMf|Qj, |«fJ,-M,-)|2 
+Mf 
+2jT^T Kn/J/IIQjlM>l2 
+(see QM, (107.11)). 
+(46.20) 
+§47. Magnetic multipole radiation 
+The wave function of a magnetic photon is A* = (0, A), where A is given by (7.6). 
+Substitution in (46.1) gives for the transition matrix element 
+Vfi = ~ejfl d'X 'j/i(r) / d°n ‘ eHkrY!-,*(n)- (47.1) 
+The components of the vector can be expressed in terms of the spherical 
+harmonics of order j, as shown in (7.16). Again using the expansion (46.3), we 
+obtain for the inner integral 
+J e~ik'rYjm>*(n) don = 4irr'g,(kr)Y$)*(r/r), 
+and, on substituting g, from (46.5),t 
+vfi = - er‘ (2jrry!! Ij/i(r)ri' Yl'r*(r/r) dh- 
+Here we must substitute, in accordance with the definition (7.4), 
+V':'<r,r) = ViKrTijirxV'''-; 
+we then transform the integrand by means of the formula 
+r’ifi • r x V Yfm = - r x j/( • V(r'Yfm), 
+obtaining 
+= n .-V21 
++ i)(i + D » i+2 
+irj (2j + 1)!! eiQT’mk, 
+(47.2) 
+t The current j must not be confused with the angular momentum j. 

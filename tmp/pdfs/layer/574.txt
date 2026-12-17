@@ -1,0 +1,45 @@
+Radiative Corrections 
+560 
+§126 
+The 4-momenta k\, k2, k3, k4 correspond to real photons, and their squares are 
+therefore zero. 
+If the dependence on the photon polarizations is written separately, the am¬ 
+plitude Mfi which corresponds to the diagram (126.2) can be expressed in terms of 
+various scalar functions of the photon 4-momenta. These are the invariant am¬ 
+plitudes discussed in §70; they will be derived in §127 for the specific case of 
+photon-photon scattering. Being scalars, they depend only on scalar variables, 
+which may be taken as, for example, any two of the quantities 
+s = (ki + k2)2, t = (k\ — k3)2, u = (k\ — k4)2, s + t + u = 0; (126.3) 
+in what follows we shall take s and t as independent variables. 
+Each of the invariant amplitudes, which will be denoted here by the same letter 
+M, can be written as an integral: 
+M 
+~/[q2- 
+iB d4q 
+[q2 - m2][(q - k4)2 - m2][(q -kx- k2f - m2][(q - k2f - m2]’ 
+m 
+m 
+£0, 
+(126.4) 
+where B is some function of all the 4-momenta; the factors in the denominator 
+arise from the propagators of the four virtual electrons. 
+When s and t are sufficiently small, the amplitudes M are real (more precisely, 
+they can be made real by a suitable choice of the phase factor), since if s is small 
+the photons cannot generate real particles (an electron-positron pair) in the s 
+channel, and if t is small the same applies to the t channel.t Thus neither channel 
+has real intermediate states which could, according to the unitarity condition, lead 
+to an imaginary part of the amplitude. 
+Now let s increase while t remains at a fixed small value. When s sMm2, the 
+amplitude M has an imaginary part due to the possibility of pair production by two 
+photons in the s channel. We can therefore write for M a dispersion relation in the 
+variable s: 
+M(s, t) = - 
+IT I 
+4 m2 
+s - s - 10 
+(126.5) 
+where Ais(s, t) denotes the imaginary part of M(s, t). 
+As in any diagram having the form 
+the t channel, lines 1 and 3 are incoming, and so the 4-momenta of the initial photons are ki and - lc3- 
+The physical regions for photon-photon scattering in the variables s, t, u are the shaded sectors in Fig. 8 
+(§67). For example, the s channel corresponds to the region s > 0, t < 0, u < 0. 

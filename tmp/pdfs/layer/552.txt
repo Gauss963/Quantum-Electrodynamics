@@ -1,0 +1,40 @@
+538 
+Radiative Corrections 
+§121 
+§140. For example, the scattering cross-section for unpolarized electrons is 
+da = (|A|2+ |B|2) do' 
+» daw + 2(A(,) re A(2) - iBa) im B(2)) do’. 
+Substitution of (121.12) and (121.13) and straightforward calculation gives 
+dcr<2) = - do’ 
+[0 - V2 sin2id) re (J, + J2) + (mV) re (J, - J2)], 
+7T p Sin 2 V 
+(121.14) 
+where v= p/e is the electron velocity and 6 the scattering angle. The electrons are 
+polarized by scattering, and the polarization vector of the final electrons is 
+2 re (AB*) 
+* ~ |A|2+|B|2 v 
+2(A(1)re B(2)- iB(1) im A(2)) 
+|Al,f + |B(,,|4 * 
+or, substituting (121.12) and (121.13), 
+4Zamp4sin35 0cosj0 . ,T „„ ,n 
+c= ™ ~ J«> (12U5> 
+Let us now calculate the integrals Jx and J2. This is more easily done by using 
+the parametrization method (131.2). The integral J\ then becomes 
+Ji 2 / / / / {[(P'-f)'+ 
+3/dg, dfcdfe8(l-6-fc-fc) 
+82Ui + [(p - f)2 + S2]6 + [f2 - P2 - i0]6} 
+3—zr 
+The integration over d£3 eliminates the delta function, and reduction of the 
+denominator then gives 
+j|=-2i / / 
+d3/d& d6 
+{S2(£. + 6) + P2(2£i + 26 - 1) - 2f • (6p' + 6p) + f2 - <0}3‘ 
+Using in place of f a new variable k = f - 6p'- 6p> we can reduce the integration 
+over d3f to the form 
+so that 
+Ji 
+f d3k . tt2 
+) (k’-a’-iO)s '??' 
+— ii.’/ j’- 
+1 1-fe 
+{p2(W 2f, -26 + 1) + 2f 6p • P'- 82({i + &)- >0}: 372- 

@@ -1,0 +1,35 @@
+§111 Analytical Properties of Photon Propagators 493 
+that arises from divergences in the calculation of T, we can simply require that 
+w(p)P*(p, p;0)M(p) = u(p)y*u(p) when p2=m2, (110.19) 
+i.e. put Z\ = 1. 
+The convenience of this definition lies in the fact that there is no need to apply 
+corrections to the external electron lines: we have simply 
+%(p) = w(p). 
+This can also be deduced directly by noticing that for Z\ = 1 the mass operator (110.11) 
+is 
+M — (7p - m)g(yp - m) (110.20) 
+and the second term in (110.12) obviously vanishes. Thus there is no need to 
+“renormalize” the external lines of any real particles, either photons or electrons.! 
+§111. Analytical properties of photon propagators 
+It is convenient to begin the study of the analytical properties of the photon 
+propagator with the function II(k2). The reason is that the direct use of the 
+definition (103.1) for this purpose is difficult because the operators A^{x) are 
+gauge-ambiguous and their properties are therefore indeterminate. 
+The integral representation of the function II(k2) (104.11) was derived from the 
+expression for the photon self-energy function in terms of the matrix elements of 
+the gauge-invariant current operator. Denoting the variable k2 byt t, let us consider 
+the properties of the function 11(0 in the complex f-plane. 
+From the integral representation 
+■«»>-/££& «*>•« 
+o 
+we see that 11(0 is real on the negative real axis, and elsewhere in the plane 
+satisfies the symmetry relation 
+n(t*) = n*(0. (111.2) 
+The function 11(0 can have singularities only at singular points of p(t). These 
+are at values of t = k2 which are threshold values for the creation of various groups 
+t In renormalizing the photon propagator, the condition Z = 1 arose as a necessary physical 
+condition, after which the corrections to the external photon lines disappear automatically. Formally, 
+however, the situation is similar for both photon and electron external lines: when Zt* 1, the wave 
+amplitude e^ of a real photon, with corrections, would be multiplied by VZ. 
+$ Not to be confused with the symbol for the time. 
+QE4 - GG 

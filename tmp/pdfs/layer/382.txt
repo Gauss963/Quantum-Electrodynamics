@@ -1,0 +1,42 @@
+368 
+Interaction of Electrons with Photons 
+§88 
+n = k/o) is unchanged when k<-> - k, ax-> - co. The transformation (87.27) does not 
+affect the electron momenta and therefore leaves the laboratory system unaltered. 
+Hence the cross-section (87.22) cannot change its form under this transformation, 
+and in fact the formulae (87.12), (87.22), (87.23) comply with this requirement. 
+§88. Two-photon annihilation of an electron pair 
+The annihilation of an electron and a positron (with 4-momenta p_ and p+) to 
+form two photons (k{ and k2) corresponds to two diagrams 
+- P- 
+-p+ 
+. p_ 
+■”P+ 
+(88.1) 
+These differ from the diagrams for scattering of a photon by an electron as follows: 
+p->P-, p'->-p+, k-^-k i, k'-^k2. (88.2) 
+The two processes are two cross-channels of the same (generalized) reaction. After 
+the changes (88.2), the kinematic invariants (86.2) become 
+S = (p- - ki)2, 
+t = (p- + p+)2 = (kt + k2)2, 
+w = (p- - k2)2. 
+(88.3) 
+If the photon scattering is the s channel, then the annihilation is the t channel. 
+The quantity \Mfi\2 for annihilation (averaged over polarizations of the electrons 
+and summed over those of the photons), when expressed in terms of the invariants 
+s and w, is the same as corresponding quantity for scattering, only the meaning of 
+the invariants being changed.! In the formula (64.23) for the cross-section, the 
+change s <-> t is needed in the coefficients of |M/,|2, and I2 is now, according to 
+(64.15a), equal to \t{t -4m2). Making the appropriate alterations in formula (86.6), 
+we find the annihilation cross-section 
+da = Sirrl 
+m2 ds (7 m2 [ m2 \2 [ 
+t(t -4m2) l\s - m2 u-m2) 
+( m2 i+-j«L.) _ 1 /s - +u - 
+\s-m u-m I 4 \u-m s-m /) 
+(88.4) 
+The physical region of the annihilation channel is region II in Fig. 7 (§67). For 
+given t (given energy in the centre-of-mass system), the range of variation of s is 
+t This takes account of the fact that the photons and the electrons have the same number of 
+independent polarizations (two), and it is therefore immaterial which correspond to the averaging of 
+|M/ip and which to the summation. 

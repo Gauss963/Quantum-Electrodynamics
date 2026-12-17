@@ -1,0 +1,38 @@
+68 
+Fermions 
+§19 
+The matrices B of the Lorentz transformations are Hermitian: B = B + 
+Let us now consider an infinitesimal rotation of the space coordinates. The 
+three-dimensional vector a is transformed as follows: 
+a' = a — 60 x a, (18.15) 
+where 60 is the vector of the infinitesimal angle of rotation. The corresponding 
+transformation of a spinor may be found similarly. There is no need to do so, 
+however, since the behaviour of 4-spinors under spatial rotations is the same as 
+that of 3-spinors, and the transformation of the latter is known from the general 
+relationship between the spin operator and the operator of an infinitesimal rotation: 
+B = 1 +2for • 80. (18.16) 
+The change to a rotation through a finite angle 0 is made in the same way as that 
+from (18.12) to (18.14): 
+B = exp (|i0n • or) = cos 20 + in • or sin 20, (18.17) 
+where n is a unit vector along the axis of rotation. This matrix is unitary (B+ = B l), 
+as it should be fot* a spatial rotation. 
+§ 19. Inversion of spinors 
+The discussion (in QM) of the three-dimensional theory of spinors did not 
+consider their behaviour under the operation of spatial inversion, since in the non- 
+relativistic theory this would not have led to any new physical results. Here we 
+shall examine the point, however, in order to make clearer the subsequent analysis 
+of the inversion properties of 4-spinors. 
+The operation of inversion does not alter the sign of the spin vector, or of any 
+axial vector, and the spin component sz is therefore also unchanged in value. 
+Hence it follows that inversion can change each component of the spinor i//“ only 
+into a multiple of itself: 
+(19.1) 
+where P is a constant factor. On repeating the inversion, we return to the original 
+coordinates. For a spinor, however, a return to the original position can be 
+regarded in two different ways, as a rotation through 0° or 360°. These two 
+definitions are not equivalent with respect to spinors, since if/a changes sign on 
+rotation through 360°. Thus two alternative views of inversion are possible: one 
+where 
+P2= 1, 
+P=± 1, 
+(19.2) 

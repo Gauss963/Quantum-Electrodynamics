@@ -1,0 +1,35 @@
+§84 
+Positronium 
+343 
+electron spinors (vv_ and vv_) are contracted, and likewise the positron spinors (w+ 
+and vv|). This is achieved by means of the formula 
+(w*aw-)(w-*<rw') = i(w-*w-)(w*w') - 5(w-*aw-)(w*crw'), (83.22) 
+which follows from (28.17) 
+Finally, expressing w and w' in terms of w+ and by (83.21), we easily find 
+(w*w') = (wi*w+), 
+(w*crw') = -(w+*crw+). 
+(83.23) 
+Substituting (83.23) in (83.22) and then in (83.20), we obtain the final expression 
+for the annihilation part of the scattering amplitude: 
+MJT0 = - 4m2 (wL*wl* , (3 + cf+ • <r_)] w_w+), 
+the matrices a- and or+ acting on vv_ and w+ respectively. The expression in the 
+square brackets is the interaction operator in the momentum representation. The 
+corresponding coordinate operator is 
+U<ann)(r) = |^p(3 + CF+-a-)8(r), r = r_ — r+ (83.24) 
+(J. Pirenne, 1947; V. B. Berestetskii and L. D. Landau, 1949). The total electron- 
+positron interaction operator is — U" + 0(ann), with 0 given by (83.17). 
+§84. Positronium 
+The results obtained in §83 can be applied to positronium, a hydrogen-like 
+system consisting of an electron and a positron. 
+In the centre-of-mass system, the electron and positron momentum operators in 
+positronium are p = -p+ = p, where p = —iftV is the operator of the momentum of 
+relative motion corresponding to the relative position vector r = r_ - r+. The total 
+Hamiltonian for positronium ist 
+/v 2 2 
+£=£---+ v,+ v2+ v3, 
+m r 
+Vi = - 4m c + 47r/ao6(r) ■ 2m c r t r 
+v2=6ni-pi-s. 
+Vs = 6tilA{(^ ' r)f--T)- |S2} + 4tt(x^S2-2)S(r). 
+(84.1) 
+t In ordinary units. 

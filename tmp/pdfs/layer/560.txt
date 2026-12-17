@@ -1,0 +1,32 @@
+546 
+Radiative Corrections 
+§123 
+non-relativistic case 
+'--, = -5i(l°8§ + s)- <123-5> 
+Let us now transform the correction (122.1) to the scattering amplitude by 
+representing it as the result of a corresponding correction to the elfective potential 
+energy of the electron in the field. Comparing the amplitude (122.1) 
+- e(w'*Qrad<l>M) 
+with the Born scattering amplitude (121.6) 
+- e(w'*<l>M), 
+we see that the correction is given (in the momentum representation) by the 
+function 
+e8®(q) = eQUqWq). (123.6) 
+In the non-relativistic case, taking 9 and g from (113.14) and (117.20), and 
+substituting fK from (123.5) for /, we get 
+~ {- S (“* £ •+ M4) ■+ 4= ’ ■• <,23 J» 
+The corresponding function 85>(r) in the coordinate representation ist 
+- » (“* t¥ T4 ~ s) A®"-> - 11 <l23 8> 
+The level shift 8E{P is found by averaging e6d>(r) over the wave function of the 
+unperturbed state of the electron in the atom, i.e. as the corresponding diagonal 
+matrix element: t 
+s£?> = 3^(|08S + 53-5>s'a'1,'s>- 
+_i4^<s|Y‘V<I)|s)- (123‘9) 
+In the first term, the non-relativistic electron function suffices for the averaging. 
+t Note that this correction to the potential is not the same as the one discussed in §114, which 
+included only the effect of the vacuum polarization (diagram (121.2a)) on the Coulomb field as such. The 
+correction (123.8) relates to the interaction of the field with the electron, and includes also the effect of a 
+change in the motion of the electron (diagram (121.2b)). 
+$ Strictly speaking, the form factors determined in §117 related to the vertex operator with two 
+external electron lines (p2 = p'2 = m2). For an electron in an atom, the energy Es is a level which is 
+unrelated to p. The distinction may, however, be neglected in region I. 

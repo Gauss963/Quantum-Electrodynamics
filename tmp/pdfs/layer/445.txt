@@ -1,0 +1,44 @@
+§98 
+cross-section is 
+Emission of Soft Photons in Collisions 
+431 
+da = 2 ar^~(ftmax (97.17) 
+m ax 
+In electron-positron scattering, a logarithmically large contribution to the emis¬ 
+sion cross-section comes from the squares of annihilation diagrams, in which there 
+is emission by the initial particles: 
+i 
+-p —*-L 
+-p; —■ 
+p. 
+p: 
+- p 
+i 
+-p'+ —-—1—-—— p! 
+(97.18) 
+The squares of other diagrams are significant when the accuracy is not logarithmic, 
+but the interference terms are small. The final result is 
+da = 2 ar2e [£((lmax-(l)p 
+m 
+(97.19) 
+Thus the emission in electron-positron scattering is logarithmically large in com¬ 
+parison with that in electron-electron scattering. 
+§98. Emission of soft photons in collisions 
+Let dao be the cross-section for a given process of scattering of charged 
+particles, which may be accompanied by the emission of a certain number of 
+photons. Together with this process, we shall consider another which differs from it 
+only in that one extra photon is emitted. If the frequency co of this photon is 
+sufficiently small (the necessary conditions will be formulated below), the cross- 
+section da for the second process is related in a simple manner to dao. 
+When o) is small, we can neglect the influence of the emission of this quantum 
+on the scattering process. The cross-section da can therefore be represented as a 
+product of two independent factors, the cross-section da0 and the probability dw of 
+emission of a single photon in the collision. The emission of a soft photon is a 
+quasi-classical process; the probability is therefore the same as the classically 
+calculated number of quanta emitted in the collision, i.e. the same as the classical 
+intensity (total energy) of emission dl, divided by o) (= hco). Thus 
+da = dao dll a). (98.1) 
+We shall show how this formula can be derived from the general rules of the 
+diagram technique (J. M. Jauch and F. Rohrlich, 1954). 
+The diagrams for the process involving an additional photon are obtained from 
+those for the original process by adding an external photon line which “branches 

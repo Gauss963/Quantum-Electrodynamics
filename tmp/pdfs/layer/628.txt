@@ -1,0 +1,29 @@
+614 Asymptotic Formulae of Quantum Electrodynamics §136 
+v <0 again make equal contributions, and the result of the integration over du is 
+’•-Thin 
+du 
+— TV)(V ~ TU) 
+t8 - v2 dv 
+’ (8 - tv2)(t — v) v 9 
+(135.28) 
+where 8 = A2t, |8| \t\, and we have used the inequality |t| 1. 
+In the integral (135.28), three ranges of v lead to double-logarithmic 
+expressions: (I) |t|<^i;<^1, (II) V(8/r) v <€ |r|, (III) V(r8) < v <\/(8It). (We 
+take the specific case \/(8/t)< |t|; the result does not depend on this assumption.) 
+With the appropriate approximations in each range, we find 
+Il=2Fllo8^+41og^lo8I 
+(135.29) 
+Finally, substituting in (135.11), we have 
+rft(1)(p2,Pi;q): 
+si''(lo8'lS+4lo8Sloe? 
+(135.30) 
+\q2\>P2i = Pi = m2, 
+in agreement with (117.21). 
+§ 136. Double-logarithmic asymptotic form of the vertex 
+operator 
+When the corrections T(1) calculated in §135 become of the order of unity, the 
+vertex operator has to be found by summation of the infinite sequence of double- 
+logarithmic terms of all orders in a. This problem can be solved because such terms 
+arise only from diagrams of a particular type, and the contributions from diagrams 
+of different orders are related in a simple manner. As we shall see below, the 
+double-logarithmic terms arise from all the diagrams that have the form 

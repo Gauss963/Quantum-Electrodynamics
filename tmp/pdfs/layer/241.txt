@@ -1,0 +1,43 @@
+227 
+§59 The Scattering Tensor 
+then the first-order correction to the diagonal matrix elements of a quantity / is 
+n IL^ni 
+■ + 
+f(nlFin 
+— i 0 (on\ + co + 
+l e-i*t + r_j 
+jOJ Lo)nl 
+/ln-Ffn , f(n\F*\ 
++ to — iO con i — to + ioW' 
+The perturbation V must be regarded as being applied with infinite slowness from 
+t = —oo, so that in the first term to is to be interpreted as co + iO, and in the second 
+term as to - iO; the imaginary increments in the denominators have been written 
+accordingly. 
+In the present case 
+F = -|d • E, 
+and the correction to the diagonal matrix element of the dipole moment is found to 
+be 
+dff = 5(d <ria" + d* eia'), (59.21) 
+where d is a vector whose components are 
+di = aWEk. (59.22) 
+The expression for the tensor a^co) differs from (59.17) for aik by a change in the 
+sign of the imaginary part in the denominator of the second term. By definition, 
+a^}(o>) is the polarizability tensor of the atom in a field of frequency to. For 
+frequencies such that the imaginary parts in the denominators can be omitted and 
+the tensor aik is Hermitian, aik and are identical. In particular, when to = 0 the 
+formula (59.22) becomes QM, (76.4), and the expression QM, (76.5) for the static 
+polarizability tensor is the same as «*(()) from (59.17). Note also that, if state 1 is 
+the ground state,! all ton\ > 0 and the avoidance rule in the first and second terms in 
+(59.17) is important only when to >0 and to <0 respectively. In that case, 
+**(<») = ajftM). (59.23) 
+The formulae of scattering theory implicitly have co > 0; the tensor aik is then the same 
+as the polarizability tensor. 
+We shall need not only the cross-section but also the photon scattering am¬ 
+plitude /. As usual in perturbation theory, this is equal, apart from a normalization 
+factor, to minus the matrix element (59.2). Choosing this factor so as to express the 
+cross-section (59.7) in the form da - \f\2 do\ we have as the elastic scattering 
+amplitude 
+/ = (o2aike'i*ek. (59.24) 
+According to the optical theorem (see (71.10) below), the imaginary part of the 
+t Only this case (which will be assumed henceforward) allows a completely rigorous treatment, 
+because of the finite lifetime of the excited states; see §62 below. 

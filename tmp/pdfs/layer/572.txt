@@ -1,0 +1,32 @@
+558 
+Radiative Corrections 
+§125 
+elements 
+[id + y Vxy0 • id - y0)]- = [i(y° + \)x • i(y° - Dim 
+are equal to the elements — xim- The matrix equation (125.15) is therefore equivalent 
+to one for the scalar function 
+i*(P-,-P+) = -g(P-)g(P+) J U(q-p-)x(q,q-p+-P-)d4ql(2ir)4. (125.17) 
+We now replace p+ and p_ by the variables 
+p =(e,p) = 2(p--p+), P=P- + P+; 
+these are the 4-momentum of the relative motion of the particles and that of the 
+positronium as a whole. In the centre-of-mass system, P = (E 4- 2m, 0), where 
+E + 2m is the total energy, and E therefore the energy level relative to the rest 
+mass. In terms of these variables, (125.17) becomes 
+J>(p,P) = -g(p+|P)g(-p+|P) f U(q-p-)x(q-iP,P)d4q/(2ir)4 
+= -g(p + 12P)g(-p+i2P)f U(q' - p)X(q’, P) dY/(2t7)4. 
+In this equation, P occurs only as a parameter, and \ figures on the right-hand side 
+only as the integral 
+<Mq)= J x(q,p)dqo- 
+— 00 
+Integrating both sides of the equation over de, we get an equation for i// in a closed 
+form: 
+*(P) = ~2h f g(P+lP)g(~P+lP)de f U(q-p)4>(q)0p, 
+— CO 
+where 
+g(±P+-2P)= ±£ +IE_(p2/2m)+iO' 
+If the path of integration over de is closed by a contour in the upper half-plane 
+(say) of the complex variable 8, we can evaluate the integral from the residue at the 
+corresponding pole, obtaining 
+(£-E),Mp) + J U(p-q)^(q)^3 = 0. (125.18) 
+This is Schrodinger’s equation for positronium in the momentum representation; 
+see QM, (130.4). 

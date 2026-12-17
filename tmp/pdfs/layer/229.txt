@@ -1,0 +1,37 @@
+§57 
+and the result is 
+The Photoelectric Effect: Relativistic Case 
+215 
+tr(p'ApA) = Up - (b-c)(e + m)]2 + 4m(b • e)[(e + m)(c • e) + a(p * e)]. 
+the vector e is assumed real, i.e. the photon is assumed to be linearly polarized. 
+The formula for the photoelectric effect cross-section will be put in its final 
+form by using the polar angle 0 and the azimuth </> of the direction of p when the 
+direction of k is the z-axis and the plane of k and e is the xz plane (so that 
+p • e = |p| cos </> sin 0). When o) > I, the conservation of energy may be written in 
+the form e - m = co instead of e — m = <o — I. We then easily see that 
+k2- p2 = - 2m(e - m), (k - p)2 = 2e(e - m)( 1 - v cos 0), 
+where v = p/e is the velocity of the photoelectron. A simple calculation gives finally 
+da = Z5a4r2 - 
+v3(l - v2)3 sin2 0 
+[1 - V(1 - u2)]5(l - v cos 0)4 
+1 2(1 -1;2)3'2 (1 ®cos0)+|_2 l-»2 
+J cos2 4> J do, 
+(57.8) 
+where re = e2/m. 
+In the ultra-relativistic case (s > m), the photoelectric effect cross-section has a 
+sharp peak at small angles 0~V(l-i;2), i.e. the electrons are emitted pre¬ 
+dominantly in the direction of incidence of the photon. Near the maximum 
+1 - v cos 6 ~ ^[(1 - i;2) + 02], 
+and the leading terms in (57.8) give 
+da - 4Z Vr2 dd d</>. 
+(57.9) 
+The integration of (57.8) over angles is elementary but lengthy, and leads to the 
+following expression for the total cross-section (F. Sauter, 1931): 
+. i~z5 4 2 (72 -l)3/2 f4 , y(y-2)/, 1 , y + V(y2-l)\] 
+<, = 2^Z « r. |5 + (l - 2 W(v, _ log y _ Viy. _ J). 
+(t-i r 
+where the “Lorentz factor” y is used for brevity: 
+(57.10) 
+1 e m + (o 
+^ V(1 - v2) m m 
+(57.11) 

@@ -1,0 +1,45 @@
+§131 Calculation of Integrals over Four-dimensional Regions 
+Putting k'2 = z, we have finally 
+5Y5 
+f F(k2) d4k 2 f 
+J(k2-a2r~( 1)177 J 
+F(- z)z dz 
+(z + a2)n • 
+In particular, 
+f d4k ^ (-l)niV 
+J (k2 — a2)n a2(n~2\n — l)(n — 2)' 
+(131.13) 
+(131.14) 
+The logarithmically divergent part of the integrals (131.7) can be separated as 
+d4k 
+J [(k-l)2-a2f 
+(131.15) 
+It is easily seen that in an integral of this type we can replace k by k + Z: the 
+difference is 
+/{[(k-l)2-«2]2 (k2-a2)2}d4k 
+and is a convergent integral, so that the change k k +1 is certainly permissible in 
+this integral. On doing so and also changing the sign of k, we get the same quantity 
+with the opposite sign, and it must therefore be zero. 
+A linearly divergent integral would have to have the form 
+f k^d4k 
+J [(k — 1) — a2]2’ (13M6) 
+but in fact such an integral is only logarithmically divergent: the integrand tends 
+asymptotically to k^/(k2)2 as k and gives zero on averaging over directions. The 
+change of origin, however, adds a constant to the integral (131.16). This can be 
+shown for the infinitesimal change k -»k + 81, by calculating the difference 
+= f k* 
+. l[(k — 8l)2— a2]2 
+k^ + sr i 
+(k2-«2)2J d4k. 
+(131.17) 
+As far as the first order in 81, 
+= f f4kfi(k SI) 
+J i(k2 — a2)3 
+81" 
+(k2 — a2) 
+d k. 
+In the first term, averaging over directions replaces the numerator by k281" (cf. 
+(131.9)), and hencet 
+8V /(k2-a2)3_ 2'7r28P‘ 
+(131.18) 
+t The corresponding result for finite l can be obtained by more laborious calculations. 

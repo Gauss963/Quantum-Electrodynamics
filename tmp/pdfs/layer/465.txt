@@ -1,0 +1,29 @@
+§101 Emission of a Photon by an Electron 451 
+expansion coefficients by Bs, Bu, B2s respectively; for example, 
+^-icq sin </> + ia2 cos </> _ ^-iV(a?+a2) sin(4>-4>0) 
+= 2 B, 
+S-—co 
+These coefficients can be expressed in terms of Bessel functions by the formulae 
+Bs = J,(z) e is*\ 
+By - -2[/s+i(z) ei(s+1)*° + Js-t(z) (101.7) 
+b2s = fi tWz) ei(s+1)*° - J.-i(z) e‘(*_w#], 
+where 
+z = V(a? + a2), cos = ai/z, sin c^0 = cl2\z. 
+The functions Bs, Bis, B2s are related by 
+aiBis + a2B2s — sBs, (101.8) 
+which follows from the familiar relation 
+Js-i(z) + Js+i(z) = 2 sJs(z)lz 
+between the Bessel functions. 
+The matrix element (101.5) then becomes 
+S/i = (2o’-.2q0.2qi)ia ? M^)4*8<4>(sk + ~ q' - k'); (101-9) 
+we shall not give here the fairly complicated expressions for the amplitudes Mjf\ 
+Thus S/i is an infinite sum of terms, each corresponding to a conservation law 
+sk + q = q' + k'. (101.10) 
+Since 
+q2= q'2 = m2(l + ^2) = ml (101.11) 
+(cf. (40.15)), and k2 = k'2 = 0, the equation (101.10) can be satisfied only if s ^ 1. The 
+sth term of the sum describes the emission of a photon k' by the absorption from 
+the wave of s photons with 4-momenta k. The form (101.10) shows that all the 
+kinematic relationships which occur for the Compton effect will apply to the proces¬ 
+ses considered here if the electron momenta are replaced by the quasi-momenta q 
+and the incident photon momentum by the 4-vector sk. In particular, the frequency 

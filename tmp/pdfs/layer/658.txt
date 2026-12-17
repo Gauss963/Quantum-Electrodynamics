@@ -1,0 +1,38 @@
+644 
+Electrodynamics of Hadrons 
+§143 
+case of elastic scattering, p'h2, the “mass” of the final hadron state, is now 
+unspecified. Instead of it, however, another invariant is more convenient, namely 
+v = qph. (143.4) 
+The relation between v and p'h2 follows from p'h = ph + q: 
+Ph= M2 + t + 2v. (143.5) 
+If the initial hadron is stable (for instance, a proton), the rest energy of the final 
+state exceeds M, i.e. p'h2^M2, and from (143.5), since t < 0, we have 
+(143.6) 
+the equality occurring for elastic scattering. 
+The kinematic invariants can be expressed in terms of the electron energies se 
+and s'e in the initial and final states and the scattering angle 6. We shall assume the 
+electron to be ultra-relativistic (ee > m, e'e> m), and neglect its mass. Then, in the 
+rest frame of the initial hadron (the laboratory system), 
+t = -4ee£e sin2 ^ 0, v = M(ee - e'e), s - M2 = 2Me. (143.7) 
+Substituting (143.1) in (143.2) and summing as usual over the electron polariza¬ 
+tions, we obtain the scattering cross-section for unpolarized electrons, which we 
+write as 
+or 
+where 
+dcr = 
+d3p’e 
+(q )2 (2tt) • 8Mece 
+(143.8) 
+_ a2 dtdv 
+~W)24(phPey 
+(143.9) 
+wv„ = 4p^p’e, - 2{petlqv + pc,q„) + qzg)lv, (143.10) 
+W^ = ^(2rr)4Sw(p'h-ph-q)JfiJh*- (143.11) 
+The tensor W^v of course depends essentially on the properties of the hadron 
+currents, and in general we can only pose the problem of its phenomenological 
+structure, similarly to the problem of hadron form factors. We first use the fact that 
+the tensor structure of W*v must be determined only by the 4-vectors relating to 
+the lower vertex of the diagram (139.2), i.e. ph and q. From these (and the metric 
+tensor g^v) five independent tensors can be constructed. The requirement of 
+invariance under time reversal means that the tensor must be symmetrical, and 

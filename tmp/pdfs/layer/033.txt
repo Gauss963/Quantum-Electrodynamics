@@ -1,0 +1,42 @@
+§7 Spherical Waves of Photons 19 
+§7. Spherical waves of photons 
+Having ascertained the possible values of the photon angular momentum, we 
+must now determine the corresponding wave functions.! 
+Let us first consider the formal problem of determining vector functions which 
+are eigenfunctions of the operators j2 and jz, without deciding as yet which of these 
+functions will appear in the desired photon wave functions, and without taking 
+account of the transversality condition. 
+We shall look for the functions in the momentum representation. In this 
+representation, the coordinate operator is r = id/dk (see QM, (15.12)). The orbital 
+angular momentum operator is 
+i = r x k = -ik x d/dk, 
+and therefore differs from the angular momentum operator in the coordinate 
+representation only in that r is replaced by k. The solution of the problem is thus 
+formally identical in the two representations. 
+Let the required eigenfunctions be denoted by Yjm and referred to as spherical 
+harmonic vectors. They must satisfy the conditions 
+j2Yjm = j(j + l)Yjm, JzYjm = mYjm, (7.1) 
+the z-axis being in a specified direction in space. We shall show that these 
+conditions are satisfied by any function of the form aYjm, where a is any vector 
+formed from the unit vector n = k/co, and Yjm are the ordinary (scalar) spherical 
+harmonic functions. The latter will everywhere be defined as in QM, §28: 
+Ylm( n) = (- 
+(2t + l)(i-|m|>! 
+4-7r(l + |m |)! 
+P',m|(cos 0) eim*. 
+(7.2) 
+where 0 and <f> are the spherical polar angles of the direction n.t 
+The proof is based on the commutation rule 
+{f, ak} = ieik,a, 
+(QM, (29.4)). The right-hand side may be written as -Sidk, where s is the operator of 
+spin 1; the effect of this operator on a vector function is in fact given by 
+Sidk = -ieiWa( (see QM, §57, Problem 2). Hence 
+Uak - aJi = - s,ak, 
+t This problem was first discussed by W. Heitler (1936). The solution given here is due to V. B. 
+Berestetskif (1947). 
+t For future reference, the value of the function when 6 = 0 (n is along the z-axis) is 
+Yim( nz) = i 
+121 + 1 
+V 4tr 
+8m 0- 
+(7.2a) 

@@ -1,0 +1,40 @@
+242 
+Scattering of Radiation 
+§62 
+In our present case, where times comparable with 1/ri are considered, the 
+function ai(f) decreases in time according to 
+ai(t) - (62.6) 
+The functions av(t) for states \vf) which can result from emission by the atom 
+increase with time, however. If the transition from a given level Ex can occur to 
+various atomic levels (as well as to E2), there will be many increasing functions 
+av (0, each corresponding to a state in which the atom is at a certain level and there 
+is one photon with the appropriate energy. Nevertheless, there still remains on the 
+right of (62.3) only the term with \v') = \l): since the matrix elements are zero 
+except for transitions in which the number of photons with some one energy 
+changes by 1, they are certainly zero for transitions between states containing one 
+photon each, with different energies. 
+Thus we have for aw2(f) the equation 
+= 2|V|1>ei<E2+a,“E,)'a1 
+= <a»2| V|l)exp{i(« - <on)t (62.7) 
+where q)12 = Ex- E2. Integration, with the condition aw2(0) = 0, gives 
+a«2 = MV|l> 
+1 - exp{i(cu - Co12)t - \Txt} 
+co — cuj2 + 2iFj 
+(62.8) 
+Hence the probability dw (62.5) is 
+dw - |(co2| V|l)2 _doj 
+(co — coi2)2 + \T\ 
+Since the width Ti<^coi2, we can put co = coi2 in the factor |(co2|V|l)|2. Then the 
+quantity 2tt|<co2| V| 1>|2 is the ordinary probability (per unit time) for the emission of 
+a photon with frequency cox2 and other properties besides the frequency, such as 
+the direction of motion and the polarization, whose existence has so far been 
+ignored in order to simplify the notation. The dependence of the probability on 
+these characteristics is entirely determined by the factor |<co2|V|l)|2. Thus the 
+allowance for the level width does not affect the polarization properties or the 
+angular distribution of the radiation. 
+The sum 
+r^2 = 277 ^ |(co2| V|l)|2, 
+(62.9) 
+taken over the polarizations and directions of motion of the photon, is the usual 
+total probability of emission. It is also the part of the width of the level Ex (the 
+partial width) which is due to the transition 1 2, as distinct from the total width 

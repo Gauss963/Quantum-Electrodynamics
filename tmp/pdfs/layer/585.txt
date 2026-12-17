@@ -1,0 +1,41 @@
+§127 
+Photon-Photon Scattering 
+571 
+and the expressions in the ranges 0 < s < 4 and s > 4 are obtained from (127.19) by 
+analytical continuation with the rule s s + iO, i.e. through the upper half-plane of 
+these variables. To simplify the notation, s and t denote s/m2 and f/m2, in (127.18) 
+and (127.19) only. 
+Scattering cross-section 
+The limiting case of low frequencies (co m) corresponds to small values of the 
+variables s, t and u. The first terms in the expansion of the invariant amplitudes in 
+powers of these variables are 
+M++++— lle4s2/45m4, M+—+ ~ lle4f2/45m4, 
+M+-+- - lleV/45m4, M++__ - - e4(s2+ t2+ u2)/15m4, 
+M+++- ~ 0. 
+(127.20) 
+Substituting these values in (127.3), we find the cross-sections for the scattering of 
+polarized photons. The differential scattering cross-section for unpolarized pho¬ 
+tons, calculated from (127.13), is (in ordinary units) 
+dcr = ° + C°S2 6) d°' 
+fh<a 
+4i72(90)2 
+and the total cross-section ist 
+973 
+10125 
+2 2 / ^6* \ 
+»ar‘Ui) 
+0.031a2r2(^j , ha> < me2. 
+(127.21) 
+(127.22) 
+In the opposite (ultra-relativistic) case, the total scattering cross-section for 
+unpolarized. photons is$ 
+a = 4.1a\cl(o)2, ftco > me2. (127.23) 
+Finally, the differential cross-section for small-angle scattering in the ultra- 
+relativistic case is 
+da = a^ 2log44 do, mc2lh(o<Q< 1. (127.24) 
+77 CO u 
+This expression is valid with logarithmic accuracy (the next term in the expansion 
+contains a power of the large logarithm lower by one unit). In the limit 0=0 
+t In going from dcr to a, a factor \ has to be included to take account of the identity of the two final 
+photons. 
+t The origin of this dependence of ir on w will be further discussed at the end of §134. 

@@ -1,0 +1,37 @@
+§93 Electron-Nucleus Bremsstrahlung 407 
+possible value for given initial and final energies of the electron. In the ultra- 
+relativistic case, 
+{Jmin p p (O 
+= V(e2 - m2) - V(e'2 - m2) - (e - e') 
+«m2o)/2eef. (93.20) 
+Screening is important if qmin ^ 1/a, or 
+ee'lmoj ^ am. (93.21) 
+This condition is always satisfied for sufficiently large energies of the incident 
+electron. 
+If ^min^ 1/a (“total screening”) we can immediately write down, with logarith¬ 
+mic accuracy, the spectral distribution of the radiation. The argument of the 
+logarithm in (93.17) is just the left-hand side of the inequality ee'lmco > am. When 
+the inequality is satisfied, the integral over q which leads to this logarithm is cut off 
+at a quantity of the order of the right-hand side of the inequality. According to the 
+Thomas-Fermi model a ~ a0Z~1/3, where a0~l/me2 is the Bohr radius (see QM, 
+§70); then am ~ l/aZ1/3. Thus, when there is total screening, the logarithm in (93.17) 
+should be replaced by log(l/aZ1/3). 
+Energy loss 
+The energy lost as radiation by the electron is expressed by the “effective 
+retardation” 
+Krad = J 60 d<Tco- 
+(93.22) 
+The calculation of the integral, with da^ from (93.17), givest 
+Krad Z OLXeE [T2e2 + 4m21 e + p 
+3 ep 
+log- m 
+(8e+6p)m2 2e+p 4 | 2m2 p /2p(e + p)\ j 
+g m 3 ep \ m2 )y 
+3 ep2 
+(93.23) 
+where the function F(£) is Spence’s function (131.19). 
+In the non-relativistic case, (93.23) becomes 
+Krad = 16Z2ar2m/3, 
+(93.24) 
+t Although formula (93.17) is inapplicable near the upper limit, this fact is unimportant, since the 
+integral converges. 

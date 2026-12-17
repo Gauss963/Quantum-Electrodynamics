@@ -1,0 +1,43 @@
+380 
+Interaction of Electrons with Photons 
+§90 
+time-shift operator, we havet 
+dL/dr = (i/ft) exp{/(H - fto))r/ft}[H -hco- H(pi - ftk)] x 
+x exp{-/H(pi - ftk)r/ft} = (i/ft)[H - hco - H(p2- ftk)]L(r). (90.16) 
+Having thus made use of the non-commutativity of the operators, we can 
+replace all the operators by the corresponding classical quantities (the Hamiltonian 
+H by the electron energy e). We have identically 
+e(p2-/tk) = [(p2-ftk)2 + m2]1/2 
+= [(e - ftw)2 + 2h((oe - k • p2)]l/2. 
+The difference 
+we - k • p2 = (oe(l - n • V2) 
+is small, since from the above analysis 1 — v • n ~ (m/e)2. As far as the first order in 
+this difference, 
+e(p2- ftk) ~ e' + (e/e')ft(w - k • v2), 
+where e' = e - hco. From (90.16), we now find the differential equation for L(r): 
+ihdLldr = (ele')h(co -k • v2)L. (90.17) 
+This equation is to be solved with the obvious initial condition L(0) = 1. Since 
+T 
+J v2 dr = r2~r,, 
+0 
+we have 
+L(r) = exp{/(e/e')(k • r2 -k • n - wr)}. (90.18) 
+So far, no use has been made of the specific form of the electron trajectory. 
+Now expressing r2-ri in (90.18) in terms of pi by means of the equation of motion 
+of the electron in the plane perpendicular to the field H (see Fields, §21): 
+r2 - ri: 
+pi . eHr pi x H 
+■ - cm-\- —-*— 
+sin 
+eH e 
+^1 - COS eHr\ 
+e / 
+and expanding in powers of r gives 
+k * (r2 - r0 - cot * 
+o)r|(n - vi — 1) + r en • pi x H 2 e2H: 
+6ez 1 
+(90.19) 
+where in the last term we have put n • vi« 1. 
+t Because of the conservation of energy, the Heisenberg operators H(pi) and H(p2> are the same; we 
+therefore omit the arguments of H in such cases. However, H(pi —ftk) is of course not the same as 
+HCpz-ftk). 

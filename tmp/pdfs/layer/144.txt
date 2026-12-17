@@ -1,0 +1,33 @@
+130 
+Particles in an External Field 
+§35 
+convenient to write 
+k = -O' + i) = -Cl + 1) for j = I + 2, | 
+, . (35.3) 
+= +0' + 2) = i for j = 1-1. J 
+The number k takes all integral values except zero, the positive numbers cor¬ 
+responding to the case ] = l— \, and the negative numbers to the case j = i + i Then 
+1 • a = -(1 + k), and 
+(<T • p)x = - (g' + -y-^ 
+When this expression is substituted in the first equation (35.2), the spherical 
+harmonic spinor (1 jtm cancels from the two sides. Proceeding similarly with the 
+second equation, we finally obtain the following equations for the radial functions: 
+f' + ^yLf-(e + m-U)g=0, 
+g' + ^g + (e-m-L/)/ = 0, 
+(35.4) 
+or 
+(fr)' + j(fr)-(e + m-U)gr = 0, 
+(35.5) 
+(gr)'- ~ (gf) + (e - m - U)fr = 0. j 
+Let us examine the behaviour of / and g at small distances, assuming that the 
+field U(r) increases more rapidly than 1/r as r->0. Then, for small r, equations 
+(35.4) become 
+f'+Ug= 0, g'~ Uf = 0. 
+These have real solutions, of the form 
+/ = constant x sin^J U dr + 
+g = constant x cos (J Udr + dJ, 
+(35.6) 
+where 8 is an arbitrary constant. These functions oscillate as r->0, but tend to no 
+limit. It is easy to see that this situation corresponds, in the non-relativistic theory, 
+to the “fall” of a particle to the centre. 
+First of all, we note that the smallness of r here places no restrictions on the 

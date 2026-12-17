@@ -1,0 +1,30 @@
+556 
+Radiative Corrections 
+§125 
+called a “ladder” series. To sum the series, we “multiply” it on the left by a further 
+f:t 
++ ..., 
+Comparison with the original series (125.9) shows that 
+This graphical equation corresponds to the integral equation 
+iTikM(p-, - p+; p_, - pi) = if iUm(p -, - p+; p_, - p +) + 
++ |fjr,sm(pi, q-pl-p-, q,-pi)%,(q)%r(q-pi~pL) x 
+x T ,k,h(q, -p+',p-,q-pl-pL) d4q/(2ir)4. (125.11) 
+The functions f and ^ are calculated by perturbation theory, and equation (125.11) 
+then allows, in principle, the determination of T with any desired accuracy. 
+To find the energy levels, we need to know only the positions of the poles of T. 
+Near the poles, T> f, and so the first term on the right of (125.11) (the second 
+diagram from the right in (125.10)) may be neglected, the equation then becoming 
+homogeneous in T. The variables p+, p_ and the indices k and l become parameters, 
+the dependence on which is arbitrary and is not defined by the equation itself. 
+Omitting these parameters and also the primes in the remaining variables pi, p_, we 
+have 
+il\m(p_; - p+) = J f iMm(p_, q~P+~ p-; q, ~ p+)%t(q) x 
+x %r(q - p+ - P-)Tt,n(q ;q-p+-p~) d4ql(27r)4 (125.12) 
+(E. E. Salpeter and H. A. Bethe, 1951). 
+Equation (125.12), written in the centre-of-mass system (p+ + p_ = 0), has solu¬ 
+tions only for certain values of e+ 4- e_, and these give the positronium energy 
+levels. The function Tijn plays only an auxiliary role. Another function is more 
+convenient in practice: 
+Xsr(Pl, Pi) = %t(P\)T,,n(Pu Pl^nriPl). (125.13) 
+t That is, we multiply each term in the series by f and two % and integrate appropriately over the 
+4-momenta of the new internal bonds. 

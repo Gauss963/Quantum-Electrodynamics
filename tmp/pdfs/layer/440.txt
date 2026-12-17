@@ -1,0 +1,32 @@
+426 
+Interaction of Electrons with Photons 
+§97 
+This integral is easily seen to be the same as (Mff)* if the parameters of the wave 
+functions in the latter are changed as follows: 
+p+,p+, e+->-p, -p, - e; p ,p , 6--*p',p', s'; k->-k 
+and the sign of the integration variables is reversed: r->-r. 
+Hence it is clear that the bremsstrahlung cross-section integrated over angles 
+can be obtained from the integral pair production cross-section (95.20), on multi¬ 
+plication by 
+co2 dco co2 dco 
+plde+ el de+ 
+(cf. (91.6)) and replacement of e+ by -e, s- by s'. Thus we have 
+- 4Z!-’ 7 (l+ H)b t£t - 5 - ««z»] 77 (%-24> 
+We see that the corrections to the Born formulae for the integral bremsstrahlung 
+and pair production cross-sections are given by the same function f(aZ). 
+Formula (96.24), which does not depend on any limitations on the value of Za, 
+allows a passage to the classical limit (ft ->0, Za -»<»). In this limit, we must also put 
+e ~ 8f. Bearing in mind the asymptotic expression T(z) ~ log z as |z|-»°o and the 
+value T'(l) = - C (where C is Euler’s constant), we find the effective retardation 
+b—ip-HK (%-25) 
+This expression, which does not contain ft, is the classical frequency distribution of 
+the bremsstrahlung intensity. 
+§97. Electron-electron bremsstrahlung in the 
+ultra-relativistic case 
+Electron-electron bremsstrahlung is represented by eight Feynman diagrams: 
+four diagrams 
+l k 
+p; 
+(97.1a) 
+(97.1b) 
+k 

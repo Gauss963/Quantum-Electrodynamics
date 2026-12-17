@@ -1,0 +1,51 @@
+§131 
+Calculation of Integrals over Four-dimensional Regions 
+593 
+we get as an equivalent form of (131.2) 
+---= (n - 1)1 [ dx i f dx2... [ 
+axa2... an J J J 
+1 X, xn-2 
+dx2... [ dxn-1 x 
+0 0 0 
+1 
+[a1xn_1 + a2(xn-2-xn-i)+- • - + an(l-xi)]n* 
+When n = 2, this formula becomes 
+1 _ f_dx_ 
+a{a2 J [axx + a2(l - x)]2’ 
+o 
+(131.3) 
+(131.4) 
+as can be easily verified. For any value of n, the formula can be proved by 
+induction: on carrying out the integration over dxn~i in (131.3), we get on the 
+right-hand side the difference of two (n - 2)-fold integrals of the same form. If the 
+formula is assumed valid for these, we have 
+l r l 
+ai — a2 _a2a3... an 
+1 
+axa3... any 
+which is equal to the left-hand side of (131.3). 
+By differentiating (131.3) with respect to a\, a2, etc., we can derive similar 
+formulae which can be used for the parametrization of integrals whose denomina¬ 
+tors contain any of the polynomials in powers above the first. 
+The divergent integrals are regularized by subtracting from them other integrals 
+of similar form. To determine the difference, it may be convenient first to 
+transform the difference of the integrands (each of which is already transformed by 
+means of (131.2)) as follows: 
+J_1_ 
+an bn 
+1 
+/ 
+n(a - b) dz 
+[(a-b)z + b]"+1- 
+(131.5) 
+After the application of (131.3), the four-dimensional integration in (131.1) becomes 
+[ m d4k 
+J [(k — l)2 — a2] 
+(131.6) 
+where / is a 4-vector and a2 is a scalar, both of these depending on the parameters 
+xn-\\ the scalar a2 will be assumed positive. 
+If the integral (131.6) converges, we can make the change of variables k - l->k 
+(a shift of the origin), which gives (with a different function f(k)) 
+f(k) d4k 
+(ki-air 
+(131.7) 

@@ -1,0 +1,40 @@
+104 
+Fermions 
+§28 
+Substituting here 
+$t=Ut$, $T = -U+Tip, (28.5) 
+we obtain 
+(ifja*pb)T ~ —iffbUjU T^a 
+= ifib UrUj^a 
+= Ma- 
+Treating the other forms in the same way, we obtian 
+T: Sab^Sba, Pab^-Pba, (V°,V)ab^(V°,-V)ba, 
+(A0, A)ab -* (~A° A)ba, T£b = (p, a)ab -> (p, - a)ba, 
+where p and a are three-dimensional vectors equivalent to the components of tpv 
+as shown in (19.15). 
+Under spatial inversion we have, in accordance with the tensor properties,! 
+P: Sab^Sab, Pab^-Pab, (V°,V)ab^(V°,-V)ab, 
+(28 7) 
+(A°, A)ab ->(-A0, A)ba, til = (p, a)ab -»• (-p, a)ab. 
+Finally, the simultaneous application of all three operations leaves all the Sab, Pab 
+and unchanged, and changes the sign of all the V%b and AS*,, in agreement with 
+the fact that this transformation is a 4-inversion: since 4-inversion is equivalent to a 
+rotation of the 4-coordinates, it creates no difference between true tensors and 
+pseudotensors of any rank. 
+Let us now consider products of pairs of bilinear forms constructed from four 
+different functions i//a, i//b, i//c, ipd. The result depends on which pairs of functions 
+are multiplied together. It is possible, however, to reduce any such product to 
+products of bilinear forms with specified pairs of factors (W. Pauli and M. Fierz, 
+1936). We shall derive the relationship on which this reduction is based. 
+If we take the set of four-rowed matrices 
+1,75,7"AtVao-^ (28.8) 
+where 1 is the unit matrix, arrange these 16 (=1 + 1 + 4 + 4 + 6) matrices in any 
+definite order and denote them by yA (A = 1,..., 16), and also denote the same 
+matrices with lowered 4-tensor indices (ja, v) by yA, then they will have the 
+following properties: 
+tryA = 0 (yA^l), 
+,V=1, 4tr yAyB = Sb. I <28'9) 
+t To avoid any misunderstanding, it should be mentioned that the transformations T and P also 
+involve a change in the arguments of the functions; the right-hand (transformed) sides in (28.6)-(28.7) 
+are respectively functions of xT = (-t, r), xp = (t, -r), when the left-hand sides are functions of 
+x=(t,r). 

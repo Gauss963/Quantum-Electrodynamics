@@ -1,0 +1,42 @@
+102 
+Fermions 
+§28 
+Since ip and (//* have four components each, a total of 4x4=16 independent 
+bilinear combinations can be formed from them. The classification of the trans¬ 
+formation properties of these is evident from the ways listed in §19 of multiplying 
+any two bispinors (in this case ip and i//*). We can form a scalar (denoted by S), a 
+pseudoscalar (P), a mixed spinor of rank two equivalent to a true 4-vector V* (four 
+independent quantities), a mixed spinor of rank two equivalent to a 4-pseudovector A* 
+(four quantities), and a bispinor of rank two equivalent to an antisymmetric 4-tensor 
+T^v (six quantities). 
+In a symmetrical form (for any representation of (//), these combinations may be 
+written 
+S = ipip, P = iipy5ip, 
+(28.1) 
+= ipy^ip, A* = ipy^ip, = tycr^i/r, 
+where 
+(T^ = '1(y^y‘’-y^) = (a,iX); (28.2) 
+the components in (28.2) are stated as in (19.15).t All the expressions given above 
+are real. 
+The fact that S is a scalar and P a pseudoscalar is evident from their spinor 
+representations: 
+8 = ^ T)+T)*f, P = i(t*V~V*0, 
+which agree with (19.7) and (19.8). The fact that the V* form a vector is then evident 
+from Dirac’s equation: multiplying the equation p^y^ip = mip on the left by i//, we 
+obtain 
+= mipip. 
+Since the right-hand side is a scalar, so is the left-hand side. 
+The rule whereby the quantities (28.1) are obtained is obvious: they are 
+constructed as if the matrices y* formed a 4-vector, y5 were a pseudoscalar, and 
+the ip and ip on either side together formed a scalar.$ The non-existence of bilinear 
+forms which are symmetrical 4-tensors is seen from the spinor representation and 
+also from this rule: since the symmetrical combination of matrices is y^yv + yvy*L = 
+2g^", any such form would reduce to a scalar. 
+The second-quantized bilinear forms are obtained by replacing the (//-functions 
+in (28.1) by (//-operators. For greater generality, we shall assume that the two 
+(//-operators relate to fields of different particles, denoted by suffixes a and b. Let 
+f_For a unitary transformation of ijj (change of representation), we have y -» UyU~\ 
+i//-mj/U~\ and the invariance of the bilinear forms under such transformations is obvious. 
+$ The “pseudoscalar” nature of y5 is itself in accordance with these rules, since 
+5 ^ \ U. V p 
+7 =24«wy y 77- 

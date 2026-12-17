@@ -1,0 +1,40 @@
+§125 
+The Relativistic Equation for Bound States 
+small, and the electron propagators are 
+n(a)- yqo-yq+m i, o ■ n_1_' 
+W (<?o + m)(q0 - m) - q2+ /0 ^ ' q0- m - (q2/2m) + /O’ 
+(125.8) 
+G(q-p--p+)~kv°-l) q0 ~ e-~ e+ + m + (q2/2m) - /O' 
+The poles of these two expressions are on opposite sides of the real axis of the 
+complex variable q0; closing the path of integration along this axis by a contour in the 
+upper half-plane (say), we can calculate the integral over dq0 from the residue at the 
+corresponding pole.t The result is 
+p(4fl) ^ 
+(q ~P-)2(P- ~ q)2(2m -£_-£+ + q2/m)’ 
+and so, using (125.6), we have in order of magnitude 
+r(4a) ^ 2 (ma) _ 1 
+1 OL , .4 2 — 2 
+(ma) ma m a 
+The contribution to T from the second-order diagram (125.2a) (the first term in 
+(125.3)) is of the same order, and this proves the statement made above about the 
+order of smallness of the diagram (125.4a). A similar situation occurs in all higher 
+approximations of perturbation theory. 
+Thus the calculation of the relevant vertex part near its poles calls for the 
+summation of an infinite succession of “anomalously large” diagrams with inter¬ 
+mediate states resembling the internal lines of (125.4a). A typical property of these 
+diagrams is that they can be cut between the ends p_, -p+ and pL,-pi into parts 
+joined only by two electron lines.$ The set of all diagrams which do not satisfy this 
+condition will be called a “compact” vertex part and denoted by since it does 
+not include the anomalously large diagrams, such quantities can be calculated by 
+ordinary perturbation theory. For example, in the first approximation f is given by 
+the two second-order diagrams (125.2), and in the second approximation by the 
+eight fourth-order diagrams in (125.4), excluding diagrams (a) and (b). 
+If the non-compact vertex parts are classified according to the number of 
+“double bonds”, we can represent the total T as an infinite series: 
+(125.9) 
+where the continuous thick internal lines are exact propagators <S; this is often 
+t For the diagram (125.4c), which differs from (125.4a) only as regards the relative direction of the 
+electron lines, both poles would be on the same side of the real axis, and so the integral would be zero in 
+the approximation considered. 
+t This definition includes all the anomalously large diagrams and also some “normal” diagrams such 
+as (125.4b). 

@@ -1,0 +1,35 @@
+§84 Positronium 
+The spin magnetic moment operator is 
+345 
+jxs = ja0(cr+ - ct-); (84.3) 
+it is not proportional to the total spin operator S = 2(0 + + a-), and the operators S2 
+and jjl2 do not commute. The states with definite values of the total spin S and its 
+component Sz are therefore not, in general, eigenstates for the magnetic moment. 
+States with given S kand Sz are described by spin functions xssz having the form 
+Xu = a+a-, xu-i = P+P-> 
+Xio = V2 + a-P+)> 
+Xoo = V2 ~~ a~P+ 
+(84.4) 
+where a and j3 are the spin functions of one particle corresponding to spin 
+projections +2 and the suffixes + and - indicate that the function belongs to 
+the positron and the electron respectively. The first two spin functions, xn and 
+Xi-u are also eigenfunctions of the operator jxz, corresponding to the eigenvalue 
+zero. The functions x\o and ^0o are not eigenfunctions of p,2, but the following 
+combinations are eigenfunctions: 
+^2 (*10 + *°o) = a+Py/2 ^10 = a-P+• (84.5) 
+It is easy to see that the only non-zero matrix elements (S'Sz|p,2|SS2) calculated 
+from the functions (84.4) are 
+<00|ja2|10) = (10|/jl2|00> = 2jut0. (84.6) 
+In weak magnetic fields (when jaoH A, where A is the difference between the 
+level energies with S = 0 and S = 1) the initial approximation for the calculation of 
+the Zeeman splitting is formed by states with definite values of the total spin. In the 
+first approximation, this splitting is given by the mean value of the perturbation 
+energy operator 
+VH - -jizff. 
+But all the diagonal matrix elements of the operator /i2, and therefore Vh, as 
+calculated from the functions (84.4), are zero. Thus, in weak fields, there is no 
+linear Zeeman effect in positronium. 
+In the opposite limiting case of strong fields (ix0H > A), we can neglect the spin 
+interaction which brings about definite values of S. The components of the split 
+level will then correspond to states with definite values of |a2 = ±2/x0 (described by 
+the functions (84.5)), and the displacement of these components will be ±2jtx0H. 

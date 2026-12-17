@@ -1,0 +1,38 @@
+40 
+Bosons 
+§11 
+(all other pairs of operators commute, including each particle operator ap, ap with 
+each antiparticle operator bp, bp). For, in this case, 
+H = 2 e(flpap+ bpbp+ 1). 
+P 
+The eigenvalues of the products apap and bpbp are positive integers Np and Np, the 
+numbers of particles and antiparticles. The infinite additive constant 2 e (the 
+“energy of the vacuum”) may again be simply omitted: 
+E = 2e(Np + Np); (11.5) 
+P 
+cf. formula (3.1) and the footnote to it. This expression is essentially positive, and 
+corresponds to the idea of two types of actual particles. Similarly, we have for the 
+total momentum of the system 
+P = 2p(Np + Np). (11.6) 
+P 
+If, instead of (11.4), we used the Fermi commutation rules (anticommutators 
+instead of commutators), we should obtain 
+H = 2 e(dpap- bpbp-h 1), 
+p 
+and instead of (11.5) the physically meaningless expression 2 s(Np~ Np), which is 
+not positive-definite and hence cannot represent the energy of a system of free 
+particles. 
+Particles with spin zero are therefore bosons. 
+Next, let us consider the integral Q (10.19). Replacing the functions ijj and I/,* in 
+j° by the operators ijj and i//+, and carrying out the integration, we obtain 
+Q = 2 («p«p - Wt) = 2 - W, -1). (i i.7) 
+p p 
+The eigenvalues of this operator are (omitting the unimportant additive constant 
+2 1) 
+Q = 2(Np-Np), (11.8) 
+P 
+and are therefore equal to the differences between the total numbers of particles 
+and antiparticles. 
+So long as we are discussing free particles and ignoring any interaction between 
+them, the law of conservation of the quantity Q is, of course, largely conventional 
+(like those of total energy (11.5) and total momentum (11.6)): what is actually 

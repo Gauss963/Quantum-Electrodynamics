@@ -1,0 +1,42 @@
+232 
+Scattering of Radiation 
+§60 
+where 
+C Mm — 9 t , i X (Cik)2\(Clm)f\ 
+ZJl~r L MhM2 
+= (2Jr2+l)(cik)2i(cfm)?11; (60.2) 
+the bar with index 1 signifies averaging over Mi. 
+For Rayleigh scattering, states 1 and 2 belong to the same energy level (con = 0). 
+If only coherent scattering is considered, then states 1 and 2 must coincide 
+completely, so that Mi = M2. In that case the summation over M2, and hence the 
+factor 2J2 + 1 in (60.2), no longer appear: 
+CiMm “ (Qc)ll(Cfm)tl 
+(60.3) 
+The result of the averaging can be written down without further calculation by 
+using the fact that averaging over Mi is equivalent to averaging over all orientations 
+of the system, after which the mean value can only be expressed in terms of the 
+unit tensor 8ik, and the only non-zero mean values are those of products of 
+components of either the scalar, the symmetric or the antisymmetric part of the 
+scattering tensor; it is clear that the unit tensor cannot yield expressions with the 
+symmetry properties of cross-products. Thus 
+C$!m ~ G 21 Sikkim + C$im + cftlm, 
+where 
+G®, = (2J2+ l)|(c°)2i|51, 
+c2 = (2J2 + l)(c-khi(cL)ii\ 
+cSL° = (2 h + 1 Xc&McWf,1. 
+(60.4) 
+(60.5) 
+The scattering cross-section (and therefore the scattering intensity) for a freely 
+oriented system is therefore a sum of three independent parts, which will be 
+referred to as scalar, symmetric and antisymmetric scattering. 
+Each of the three terms in (60.4) can be expressed in terms of one independent 
+quantity: the scalar scattering is expressed in terms of G®i, and for the symmetric 
+and antisymmetric scattering we have 
+clklm — wG2l(8i[8km + 8im8kl —l8ik8im), 
+Gh = (2J2+l)(c\)2i(cikhr, 
+(60.6) 
+c\klm = 6G2l(8ii8km ~ 8im8kl)9 
+GSi = (2J2+l)(ci)2i(ci)2i1; 
+the combinations of unit tensors are derived from the symmetry properties, and the 
+common factor is then found by contracting with respect to the pairs of indices i, l 
+and k, m. 

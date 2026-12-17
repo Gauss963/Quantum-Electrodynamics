@@ -1,0 +1,45 @@
+§55 
+§55. Radiation from nuclei 
+Radiation from Nuclei 
+205 
+For y radiation from nuclei it is usually true that the dimensions of the system 
+(the radius R of the nucleus) are small compared with the wavelength of the 
+photon. But the intervals between the nuclear levels, and therefore the energy of 
+the y quantum, are generally small compared with the energy per nucleon in the 
+nucleus. The quantity Rl\ is thus not directly related to the velocity vie of the 
+nucleons in the nucleus, and is in general considerably less than v/c. Accordingly, 
+the probability of Ml radiation is usually greater than that of E, l + 1 radiation (cf. 
+the beginning of §50). 
+The general selection rules for the total angular momentum (the “spin”) of the 
+nucleus and for the parity are the same as for radiation from any system. The 
+characteristic feature of nuclear radiation is that transitions of high multipole order 
+commonly occur. Unlike atoms, whose radiation is usually of the electric dipole 
+type, nuclei undergo such transitions comparatively rarely at low energies, on 
+account of the selection rules. 
+If a radiative transition of a nucleus can be regarded as a single-particle 
+transition (a change of state of one nucleon while the state of the rest of the 
+nucleus remains unchanged), then there are additional selection rules regarding the 
+angular momentum of that nucleon, but in practice such “single-particle” selection 
+rules are found to be only approximately obeyed. 
+The selection rules for the isotopic spin are peculiar to nuclei. The component 
+T3 of the isotopic spin is determined by the atomic weight and atomic number of 
+the nucleus: 
+Ti = \(Z-N) = Z-\A. 
+When the value of T3 is specified, the absolute magnitude of the isotopic spin can 
+take any value T ^ |T3|. The selection rule for the number T in radiative transitions 
+arises because the electric and magnetic moment operators of the nucleus, ex¬ 
+pressed in terms of the isotopic spin operators of the nucleons, are the sums of a scalar 
+and the x3-component of a vector in isotopic space; see QM, §116. Their matrix 
+elements are therefore zero unless 
+T'—T = 0, ±1. (55.1) 
+This rule itself, however, imposes no special restrictions on transitions in light nuclei 
+(the only ones for which the isotopic spin can be said with reasonable accuracy to be 
+conserved); the low levels of these nuclei in fact include none with T > 1. 
+For El transitions, however, there is a further rule which arises because there 
+is no isotopic-scalar part for the electric dipole moment, and the operator of this 
+moment is simply the x3-component of the isotopic vector (see QM, §116). Hence, 
+if T3 = 0, transitions with AT = 0 are also forbidden, and so, in nuclei having equal 
+numbers of neutrons and protons (N = Z, A = 2Z), E1 transitions are possible only 
+if 
+T-T = ± 1 (T3 = 0). (55.2) 
+QE4 - O 

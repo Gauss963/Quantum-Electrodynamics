@@ -1,0 +1,35 @@
+151 
+§41 Motion of Spin in an External Field 
+momentum operator is the difference p - eA = id - eA. A direct calculation gives 
+rP(r - eA*)*, = *Py V'1 - eA^„ 
+= D* — eA*1 + k^(e^PA) — —\ ———Fx (u*aXyu) 
+p eA +K y (kp) 2(kp)/ 8(kp)p0 kA 
+The time-average value of this 4-vector, denoted by qis 
+e^A1 
+q»=p»- 
+2 (kp) k». 
+(40.13) 
+(40.14) 
+Its square is 
+q2=ml, m* = m)/(l_^Aj’ 
+(40.15) 
+where m* acts as an “effective mass” of the electron in the field. A comparison of 
+(40.14) with (40.12) shows that 
+j^q^lpo. (40.16) 
+The normalization condition (40.10), expressed in terms of the vector q, is 
+f = (2tt)3 f S(q' - q); (40.17) 
+J P 0 
+this is most simply proved in the particular frame of reference mentioned above. 
+§41. Motion of spin in an external field 
+The quasi-classical approximation in Dirac’s equation is reached in the same 
+way as in the non-relativistic theory. In the second-order equation (32.7a) we 
+substitutet 
+i\f — u e(lltl)S, 
+where S is a scalar and u a slowly varying bispinor. The usual condition of the 
+quasi-classical case is assumed to be satisfied: the momentum of the particle must 
+vary only slightly over distances of the order of the wavelength ft/|p|. 
+In the zero-order approximation with respect to ft, we obtain the usual classi¬ 
+cal relativistic Hamilton-Jacobi equation for the action S. All the terms which 
+contain the spin (and are proportional to ft) are absent from the equations of 
+motion. The spin would appear only in the next approximation with respect to ft. 
+t Ordinary units will be used at first. 

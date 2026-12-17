@@ -1,0 +1,44 @@
+§139 
+Electron-Hadron Scattering 
+631 
+scattering angle. This formula corresponds to the scattering of an electron by a 
+point magnetic moment at rest. 
+Finally, we shall give the cross-section for the scattering of an ultra-relativistic 
+electron by a nucleon, with |q| > m. As before, q2 denotes the square of the 
+momentum transfer in the centre-of-mass system, and hence the invariant t = -q2. 
+In the rest frame of the original nucleon (the laboratory system), we have 
+- t ^2(pePe) = 2eeee(l - cos d), 
+where ee and e'e are the initial and final energies of the electron, and d is the 
+scattering angle in this system. In the ultra-relativistic case, e'e is related to d by the 
+same formula as in the scattering of a photon (cf. (86.8)): 
+e'e z=s<1-cos®>- 
+Hence 
+4e2 sin2 yd 
+1 + (2eJM) sin* id’ 
+(139.7) 
+Trd\t\ = _e2edo'e 
+[1 + (2eJM) sin2 \ xl]2’ 
+(139.8) 
+where do'e = 2tt sin ddd. In formula (139.4), we can everywhere omit the electron 
+mass m; expressing all quantities in terms of t and s - M2 = 2Meg, we have 
+(4 Mee +1)2 
+4M2- t 
++ t 
+1 f(4Mse + Q2 
+4 M2-t 
+4 M ?Fm(t) P 
+-']}• 
+(139.9) 
+or, using (139.7) and (139.8), 
+, , , a2 cos2| -d 
+da = do- 
+1 
+4e2 sin4 1 + (2eJM) sinT^ 
+F2-(t/4M2)F2 t 
+t/4M2 
+2M' F ™ tan2 
+(139.10) 
+(M. N. Rosenbluth, 1950). 
+Note that the form factors Fe and Fm contribute independently to the cross- 
+section, and there are no interference terms between them. This shows that the 
+form factors have been appropriately chosen. 

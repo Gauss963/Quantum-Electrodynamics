@@ -1,0 +1,36 @@
+§15 The Wave Equation for Particles with Higher Integral Spins 53 
+As in the scalar case, Bose quantization is necessary because the expression 
+(14.9) for Too is positive definite and the expression (14.11) for j° is not. 
+There is a close connection between the properties of strictly neutral vector and 
+electromagnetic fields. The neutral vector field is described by an Hermitian 
+(//-operator: 
+4=s V(k) (^a) e~ipx+e>PX)• (14-17) 
+The Lagrangian of this field is 
+L = - \Vr(B^v - + im1^. (14.18) 
+The electromagnetic field corresponds to m = 0. The 4-vector ift* then becomes 
+the 4-potential A*, and the 4-tensor \p*v becomes the field tensor F*v, which is 
+related to the potential by the definition (14.1). Equation (14.2) becomes dvip^v = 0, 
+corresponding to the second pair of Maxwell’s equations. This does not imply the 
+condition (14.3), which therefore is no longer obligatory. Since the extra condition 
+has disappeared, there is no need to regard ^ and i//^ as independent “coor¬ 
+dinates” in the Lagrangian, and (14.18) becomes 
+E = (14.19) 
+in agreement with the familiar classical expression for the Lagrangian of the 
+electromagnetic field. This Lagrangian, like the tensor is invariant under any 
+gauge transformation of the “potentials” There is an evident connection 
+between this property and the zero mass: the Lagrangian (14.18) does not possess 
+the property, because of the term m2^^. 
+§ 15. The wave equation for particles with higher integral spins 
+Since the wave equations (14.3), (14.4) follow immediately when the particle 
+mass and spin are given, the practical utilization of the Lagrangian involves not so 
+much the derivation of these equations as the establishment of expressions for the 
+field energy, momentum and charge. 
+To do so we can, as already mentioned, use in place of (14.5) the expression 
+(14.7), and the latter can be further transformed as follows. From (14.1), it can be 
+rewritten as 
+l = - +(wtxd'r)+ 
+= - (d^*)(d^r) + 
+The last term is zero, by (14.3), and the one preceding it is a total derivative. 
+Omitting this, we obtain the Lagrangian 
+L' = - (d^Xd^) + 
+(15.1) 

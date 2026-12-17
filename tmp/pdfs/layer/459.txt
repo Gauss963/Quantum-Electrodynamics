@@ -1,0 +1,46 @@
+§100 Pair Production in Collisions 
+velocity v satisfies the equations 
+445 
+□A0 = - 4irZeb(r - vt - r0)? 
+□A = - 4irZev8(r - vt — r0). 
+Its Fourier components are 
+Ao(o), k) — 
+87T2Ze 
+co2-k2e 
+8(a) - k • v), 
+and similarly for A(co, k). In four-dimensional form, 
+*~27p 
+A*(q) = -^^eup«U'l8(Uq), 
+where U is the 4-velocity of the particle, and the 4-vector x0 = (0, r0). If nucleus 1 is 
+at rest at the origin (rjjI} = 0), then p = rip is the impact parameter vector (in a plane 
+perpendicular to the direction of motion of nucleus 2). This expression for A^(q) is 
+to be used in writing analytically the diagrams (100.2). 
+There is, however, no need to use this method for the actual calculations in the 
+present case. The pair production cross-section may be determined by the method 
+of equivalent photons, using the already known photon-nucleus pair production 
+cross-section. The replacement of the field of one particle (the first, say) by a 
+spectrum of equivalent photons implies that in the diagrams (100.2) the lines qil) are 
+regarded as real-photon lines. The two diagrams then become identical with the 
+diagrams corresponding to pair production by a photon at nucleus 2. When e+, 
+e- > m, the cross-section for the latter process is given by (94.5). Multiplying this 
+cross-section by the spectrum (99.16) of equivalent photons of the first nucleus, we 
+obtain (with logarithmic accuracy) for the differential cross-section for pah- 
+production in a collision between particles 
+da = — rl(Z\Z2a)2 
+7r 
+de+ de- 
+(e+ + e-)4 (el + s2- + 3C] e~) log 
+£+£- 
+m(e+ + e) log 
+my 
+£+ + £- 
+(100.3) 
+where y = 1/V(1 - v2) > 1. 
+Here it is assumed that 
+m < £+, £- my; (100.4) 
+the right-hand inequality is the condition for the method of equivalent photons to 
+be applicable. The range defined by the inequalities (100.4) is the same as the 
+electron and positron energy range which is important in the integration of (100.3). 
+On integration over de+ or de- for a given sum £ = £+ + £_ (>m), the important 
+range is the one near the upper limit; omitting terms which do not contain the large 
+QE4 - DD 

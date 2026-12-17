@@ -1,0 +1,41 @@
+70 
+Fermions 
+§19 
+and (17.9)).t If, however, inversion is taken in the sense such that P2 = -1, its 
+effect is given by 
+Va -> (19.5) 
+or, equivalently, 
+rjd->-i£a. (19.5a) 
+There is a certain difference between the two definitions of inversion in that 
+with the second definition complex-conjugate spinors are transformed in the same 
+manner: if Ha = rj*,Ha = £a*,then by (19.5) H« -ZHa, Ha ->-iHa, i.e. the rule is the 
+same as for ga, rja. According to the definition (19.4), however, we should obtain 
+Ha ^ H01, Ha->Ha, which is opposite in sign to the transformation of the spinors £a, 
+r)a. We shall return in §27 to some possible physical consequences of this 
+difference. 
+In the following, the definition (19.5) will be used. 
+The spinors and r)d are, as we know, transformed in the same way by the 
+rotation subgroup. On taking the combinations 
+r ± Va (19.6) 
+we obtain quantities which are transformed under inversion according to (19.1) 
+with P = ± i. These combinations, however, do not behave as spinors under all the 
+transformations of the Lorentz group. 
+Thus the inclusion of inversion in the symmetry group makes necessary the 
+simultaneous treatment of a pair of spinors (£“, rja); this is called a bispinor (of 
+rank one). The four components of a bispinor form a realization of one of the 
+irreducible representations of the extended Lorentz group. 
+The scalar product of two bispinors (£“, rja) and (H“, H«) can be formed in two 
+ways. The quantity 
+faSa + T?«Hd (19.7) 
+is unchanged by inversion, i.e. it is a true scalar. The quantity 
+ZaBa-VaH* (19.8) 
+is also invariant under rotations of the 4-coordinates, but changes sign under 
+inversion, i.e. it is a pseudoscalar. 
+A spinor of rank two, £a/3, may also be defined in two ways. If it is defined by 
+the transformation rule 
+£a*~£“H* + HV, (19.9) 
+t The definition (19.4) is, of course, to some extent arbitrary, since the quantities and r]a are 
+independent. For instance, if rja is replaced by a new spinor rj« = elSrja, (19.4) is replaced by the equivalent 
+definition 
+pa —iS f 
+£ ~+e rja 

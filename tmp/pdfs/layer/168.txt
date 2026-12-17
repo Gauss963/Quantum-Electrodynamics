@@ -1,0 +1,42 @@
+154 
+Particles in an External Field 
+§41 
+To determine /3, we use the fact that a^u^ = 0. Differentiating this with respect 
+to t and using the classical equation of motion of a charge in a field, 
+m du^ldr = eF^Uy, 
+(see Fields, §23), we obtain 
+da** _ _ du** _ 
+dj - a» dr 
+m 
+■ F^Uy = — F^av. 
+m * 
+Hence, on multiplying both sides of equation (41.6) by using the equation 
+= 1 and cancelling the common factor F^u^a^ we have 
+Thus the final relativistic equation of motion for the spin is 
+= 2[LF^vav - 2^u^FvKUya, (41.7) 
+(V. Bargmann, L. Michel and V. L. Telegdi, 1959).t 
+We can change from the 4-vector a to the quantity £ which directly represents 
+the polarization of the particle in its “instantaneous” rest frame. The relation 
+between a and £ is given by formulae (29.7)-(29.9). First of all, from (41.7) we 
+necessarily have afXda^ldr = 0, and therefore a^a* = constant. Since a^alx = -t>2, 
+this is equivalent to the obvious result that the polarization £ of the particle remains 
+unchanged in magnitude during its motion. 
+The equation which shows the change in direction of the polarization is 
+obtained by using three-dimensional notation in (41.7). The space components of 
+this equation are, in explicit form, 
+^ = iML a x H + iHUL (a . y)E - v(a . E) + v(v . a XH) + 
+dt e emm 
++ 2iL£v(a. V)(V.E). 
+P 
+Here we must substitute (29.9), using in the differentiation the equations p = ev, 
+e2 = p2+ m2, and the equations of motion 
+dp/dt — eE + e\ x H, deldt — e\’ E. 
+(41.8) 
+A lengthy but elementary calculation leads to the result^ 
+t This equation was first derived, in another form, by Ya. I. Frenkel’ (1926). 
+t If the gyromagnetic ratio (Lande factor) g is used (as is often done) for charged particles, with 
+Ijl = g(e/2m) • \ (= g(el2mc) • \h), this equation becomes 
+dt 2m V -2+2”)txH+s;(s-2,7T^«v',I|’i<t+s;(8 
+2e 
+e + m )Ex(Exv). 
+(41.9a) 

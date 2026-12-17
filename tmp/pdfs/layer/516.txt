@@ -1,0 +1,33 @@
+502 
+Radiative Corrections 
+§113 
+The amplitude Mni corresponds to the diagram for the decay of the boson into 
+an electron-positron pair: 
+fk 
+P- ~P+ 
+The corresponding expression is 
+Mm = - eV(4v)eJ^, j" = uip^y^ui-p+). (113.4) 
+Substitution of (113.3) and (113.4) in (113.2) gives 
+2e*e„ im SP'11' = j—^ 2 f J “j'efado. (113.5) 
+477 8 polar J 
+Here p = p- = - p+ and s = e+ + s = 2e+ are the momenta and total energy of the pair 
+in its centre-of-mass system; the integration is over the directions of p, and the 
+summation is over the polarizations of the two particles. 
+Let us now average both sides of (113.5) over the polarizations of the boson. 
+This is done by means of the formula (14.15): 
+ete^-\{g^). 
+Since the tensor and the vector are transverse (8^% = 0, = 0), we have 
+as the result 
+2 im 3P 
+J_1p1 y f 
+12v S polar. J an do. 
+(113.6) 
+where 9 — 
+The summation over the polarizations is effected in the usual manner, the 
+integration over do reduces to a multiplication by 4ir, and so 
+2im = e2^tr7(i(yp_ + m)yM(7p+-m) 
+= - e2^ (p+p- + 2m2). 
+In terms of the variable 
+t = k2 = (p+ + p-)2 
+= 2(m2 + p+p-), 
+(113.7) 

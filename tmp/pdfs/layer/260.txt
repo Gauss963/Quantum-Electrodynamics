@@ -1,0 +1,32 @@
+246 
+Scattering of Radiation 
+§63 
+is just the total cross-section at for all possible scattering processes.! On the other 
+hand, according to the optical theorem (59.25), the cross-section can be expressed in 
+terms of the anti-Hermitian part of the polarizability tensor. 
+Substituting in (59.25) the tensor aik from (63.5), we find the following formula 
+for the cross-section for absorption of a photon with frequency w close to (on\: 
+(Ta = 47t2 2 |d nl 
+• e|2co 7r[(cU 
+(Onlf + lp2 
+TIY 
+(63.6) 
+In the limit as Tn -»0, the last factor tends to the delta function 6(co - coni), in 
+accordance with the fact that in this case only a photon having one particular 
+frequency can be absorbed. Let radiation with a spectral and angular energy flux 
+density Ike (cf. (44.7)) be incident on the atom. Then the flux density of number of 
+photons is (Ike/co) da) do, and the probability of absorption is 
+dwa = ^(Ifce/cu) d(0 do. 
+(63.7) 
+If the function Ike(co) varies only slightly over the width Tn, then we have after the 
+integration over frequencies 
+dwa = 47r2 2 |d„i • e|2Ike(cuni) do. 
+According to (45.5), 
+dws , = ^E|dn. 
+27T m 
+p*|2 do 
+is the probability of spontaneous emission of a photon having the frequency conu 
+thus we return to formula (44.9). 
+f This discussion, it must be emphasized, refers to absorption by a system in its stable ground state. 
+The problem would have to be stated differently for an excited state, because of the finite duration of 
+the experiment. 

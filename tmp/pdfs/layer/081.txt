@@ -1,0 +1,33 @@
+§18 The Relation Between Spinors and 4-Vectors 67 
+We now make use of formulae (18.7). The transformation of a0 may be represen¬ 
+ted, firstly, as 
+a0' = a0 - a • 8 V = a0 - \ tr (£or • 8 V); 
+secondly, as 
+a°' = hr £' = a° + i tr (A£ + £A+) 
+= u° + 2 tr £(A + A+). 
+These two expressions must be identically equal (i.e. equal for all values of f). 
+Hence 
+A + A+ = — a • SV. 
+Treating the transformation of a in the same way, we find 
+crA + A+cr = - 8\. 
+These equations, as equations for A, have the solution 
+A = A+ = -50T-SV. 
+Thus an infinitesimal Lorentz transformation of the spinor has the matrix 
+B = 1-^a-nfiV, (18.12) 
+where n is a unit vector in the direction of the velocity 8V. From this we 
+can easily find the transformation for a finite velocity V. To do so, we recall 
+that a Lorentz transformation signifies (geometrically) a rotation of the 4-coor- 
+dinates in the plane of t and n through an angle </> which is related to the velocity V 
+byt tanh <j> = V. An angle 8(j) = 8V corresponds to an infinitesimal transformation, 
+and a rotation through a finite angle </> is carried out by a 4>l84>-fold repetition of a 
+rotation through 5</>. Raising the operator (18.12) to the power </>/5</> and taking the 
+limit 8(j) -> 0, we obtain 
+B = e~^na. (18.13) 
+The mathematical significance of this operator is seen by noticing that, from the 
+properties of the Pauli matrices, all even powers of n • a are equal to 1, and all odd 
+powers are equal to n • a. Since the expansions of the hyperbolic sine and cosine 
+contain respectively odd and even powers of the argument, we have finally 
+B = cosh \<f> - n • a sinh 
+(18.14) 
+tanh cf) = V. J 
+t The metric is pseudo-Euclidean in planes containing the time axis. 

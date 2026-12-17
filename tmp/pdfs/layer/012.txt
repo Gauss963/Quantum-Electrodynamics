@@ -1,0 +1,36 @@
+XIV 
+Notation 
+The notation \i) is used as an abstract symbol for a state independently of any 
+specific representation in which its wave function may be expressed. The notation 
+(/| denotes a final (“complex conjugate”) state.f 
+Correspondingly, (s\r) denotes the coefficients in the expression of a set of 
+states with quantum numbers r as superpositions of states with quantum numbers 
+s: |r) = ^ |s)(s|r). 
+The reduced matrix elements of spherical tensors are (f||F||i). 
+Dirac's equation 
+The Dirac matrices are y^, with (y0)2 = 1, (y1)2 = (y2)2 = (y3)2 - -1. The matrix 
+a = y°y, /3 = y°. The expressions in the spinor and standard representations are 
+(21.3), (21.16) and (21.20). 
+y5 = -iy°yly2y\ (y5)2= 1; see (22.18). 
+(T^ = 5(y V - y V); see (28.2). 
+Dirac conjugation is expressed by i/j = i//*y°. 
+The Pauli matrices are cr = (crx, cry, oy), defined in §20. 
+The 4-spinor indices are a, j3,.. . and d, /3,..., taking the values 1, 2 and i, 2. 
+The bispinor indices are i, k, /,. .., taking the values 1, 2, 3, 4. 
+Fourier expansion 
+Three-dimensional: 
+/(r) = J/(k)eikr^3, /(k) = J f(r)e-ikrd3x, 
+and similarly for the four-dimensional expansion. 
+Units 
+Except where otherwise specified, relativistic units are used, with h = 1, c = 1. 
+In these units, the square of the unit charge is e2 = 1/137. 
+Atomic units have e = l,ft = l,m = l. In these units, c = 137. The atomic units 
+of length, time and energy are h2/me2, h3lme4 and me4/h2; the quantity Ry = 
+me4/2h2 is called a rydberg. 
+Ordinary units are given in the absolute (Gaussian) system. 
+Constants 
+Velocity of light c = 2.998 x 1010 cm/sec. 
+Unit charge# |e|=4.803xl0_1° CGS electrostatic units. 
+t This notation is due to Dirac. 
+t Throughout the book (except in Chapter XIV), e denotes the charge with the appropriate sign, so 
+that e = - \e\ for an electron. 

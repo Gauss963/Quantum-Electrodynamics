@@ -1,0 +1,26 @@
+CHAPTER XIII 
+ASYMPTOTIC FORMULAE OF QUANTUM 
+ELECTRODYNAMICS 
+§ 132. Asymptotic form of the photon propagator for large momenta 
+The first-order term (with respect to a) in the expansion of the polarization 
+operator SP(k2) has been calculated in §113, and it was found that for |k2| > m2 this 
+term is, with logarithmic accuracy, 
+9{k2) = f^k2 log^L (132.1) 
+It was also mentioned that the derivation of this formula (as a first-approximation 
+correction to the propagator 4ttD~1 = k2) assumed the condition 
+^'ogEUl, <132.2) 
+which placed an upper limit on the permissible values of |k2|. We shall now show 
+that the expression (132.1) is in fact valid also with the much weaker condition 
+The proof is as follows.! We first note that, although in principle the condition 
+(132.3) allows contributions to 3?(k2) from the terms of all orders (in a) in the 
+perturbation-theory series, in every order n only the terms ~an logn(|k|2/m2) need 
+be considered, which contain the large logarithm in the same power as a; the terms 
+containing lower powers of the logarithm are certainly small, since a < 1. 
+The analysis of the perturbation-theory series for SP can be reduced to that of 
+the series ^ and T^, using Dyson’s equation 
+®(k2) = i • tr f y^(p + k)r»(p + k, p; k)<S(p) (132.4) 
+see (107.4). Since the function 3?(k2) is gauge-invariant, it can be calculated with 
+any gauge for ^ and T. The most convenient here is the Landau gauge, in which the 
+t This formulation and conclusions are due to L. D. Landau, A. A. Abrikosov and I. M. Khalatnikov 
+(1954). 
+597 

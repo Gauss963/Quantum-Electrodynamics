@@ -1,0 +1,39 @@
+436 
+Interaction of Electrons with Photons 
+§98 
+see that the cross-section for emission of all possible soft quanta is infinite. Let us 
+investigate the significance of this “infra-red catastrophe” (F. Bloch and A. 
+Nordsieck, 1937). 
+When 
+alogieM&l, (98.16) 
+we have da ^ dcrei. This, however, means that perturbation theory is inapplicable, 
+and da cannot be calculated as a quantity of a higher order of smallness than daei. 
+Thus in this case the small parameter must be taken as a log(e/coi), not a. 
+The derivation of formulae (98.5) and (98.6) from perturbation theory is there¬ 
+fore invalid at sufficiently low frequencies. The classical formula for the intensity 
+dl (Fields (69.4)), on the other hand, becomes more nearly correct as o) decreases. 
+Hence formula (98.1) remains valid if its meaning is made somewhat more classical. 
+In this formula it has been assumed that one photon is emitted. Then the energy 
+lost by the particle as radiation is equal to co and the “relative energy loss 
+cross-section” is coder/e or 
+daeldlle. (98.17) 
+In reality, for sufficiently small co, the emission probability is not small, and the 
+probability of emission of two or more photons is greater, not less, than the 
+probability for one photon. Under these conditions, the expression (98.17) remains 
+valid but the classical intensity dl determines, instead of the probability of 
+emission of one photon, the mean number of emitted photons 
+dn = dIlco, (98.18) 
+or, in a finite range of frequencies, 
+w2 
+n = j dl/co. (98.19) 
+0) = 0)| 
+Since the soft photons are emitted in a statistically independent manner (this 
+being true in every approximation of perturbation theory), Poisson’s formula can 
+be applied to the process of multiple emission: the probability w(n) that n photons 
+are emitted is given in terms of the mean number h by 
+w(n) = nne-nlnl (98.20) 
+The cross-section for a process of scattering with emission of photons may be 
+written 
+da = daei • w(n). 
+(98.21) 
+Since 2 w(n) = 1, dcrei is the total cross-section for scattering accompanied by the 

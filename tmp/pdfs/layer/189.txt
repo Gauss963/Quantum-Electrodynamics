@@ -1,0 +1,38 @@
+§48 
+Angular Distribution and Polarization of the Radiation 
+175 
+where p(0, p^, p(7) are the density matrices of the initial nucleus, the final nucleus 
+and the emitted photon; the symbol (m) beneath the summation sign indicates that 
+the sum is taken over all the m-type quantities which occur twice (M„ M\, Mf, M}, 
+A,A'). Then (48.3) is to be substituted in (48.4). 
+Let w(n) do denote the probability of emission of a photon into the solid angle 
+do. The total probability of emission, in any direction and with any polarizations of 
+the photon and the final nucleus, is evidently independent of the initial polarization 
+state of the nucleus, is given by formulae already known, and is of no interest here. 
+We shall therefore arbitrarily normalize the probability w(n) to unity. The result ist 
+vv(n) = (2} + ^(2J| + 1} 2 x 
+077 <m\ 
+x( Jf 1 V '/ ^ ^ x 
+\-Mf -m Mi)\-M’f -m' M\) 
+x (M(|p0)|M5)(M/|p(/)|M/>(A'|p(7)|A); 
+it will be seen below that the normalization is correct. This formula can be 
+transformed by using the series expansion QM (110.2) for the product of the two D 
+functions: 
+= (-l)”"X(2L+l)(' 4, _La)(' jm, 4)dB, 
+where A = A - A', p, = m - m' and L takes integral values ^2j. Thus we have finally 
+w(n) = (2} + ^(2J‘ + ]) 2 2 (-l)2J‘~Mi~M'+m+,(2L + 1) x 
+L (m) 
+(i J L \(j j L \/ J, j JA/ Jf j J, \ 
+U -A' -A }\m -m' -jtA - M, -m - m' M’J 
+m - fij 
+xD^(nKMi|p(i)|Mi)<M}|p(/)|M/>(A'|pw|A>. 
+(48.5) 
+and its square is 
+|</|V|i>|2= 2 VmnV%n'anat'bm'b*. 
+The case of mixed states is obtained by making the changes 
+a„af'-^p(„‘L pm'm, 
+so that 
+I(/|V|«)|2- 2 v^vsvpK-pSP,.. 
+n, n\ m, m' 
+f In transforming the sign factor note that the numbers 2/j, 2Jf, 2M„ 2M/ have the same parity; j and 
+m are integers, and A = ± 1. 

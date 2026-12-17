@@ -1,0 +1,43 @@
+§61 
+Scattering by Molecules 
+239 
+This means that the total intensity of scattering with transitions from a given 
+vibrational-rotational level vu n to all rotational levels of the vibrational state v2 is 
+independent of r}. 
+For molecules of the symmetrical-top type, we can go further and derive a 
+relation between the scattering intensity and the rotational quantum numbers for 
+every transition Viri-> v2r2. In this case the numbers r are the angular momentum J 
+and its component k along the axis of the molecule. We replace the Cartesian 
+components of a?k by the corresponding spherical tensor of rank two, denoting its 
+components by aA (A = 0, ±1, ±2). According to QM, (110.7), the squared moduli of 
+its matrix elements are 
+|<i>2J2fc2m2|ax|v1J1k1mi}|2 
+= (2/1 + lX2J!+l)(_£ 2 £)’(_£ l ''j’ltek'K)!’, 
+where aA(q) is the spherical polarization tensor relative to axes fixed in the 
+molecule, and A' = k2 - k\. Summing over m2 and A = m2 — mx (with m fixed), we 
+obtain (cf. QM, (110.8)) 
+2 \{v2J2k2m2\ax\vJlklmy)\2 = (2J2+l)^ ^1J|<t)2|aA’|tJi)|2. (61.5) 
+This quantity determines the intensity of scattering with the vibrational-rotational 
+transition VyJ\k\-> v2J2k2. Since the matrix elements (v2\ak]v\) do not depend on the 
+rotation of the molecule, this also defines the dependence of the intensity on Ju J2 
+and on ku k2. The right-hand side of (61.5), it may be noted, involves only one 
+spherical component of the polarizability tensor. 
+Summation of (61.5) over J2 and k2 gives! 
+2 2 |<t>2J2fc2m2|aA|t>iJ1fcim1>|2 = 2 IHaA-M2, 
+A J2,k2,ni2 A' 
+and we return to the sum rule (61.4). 
+A special case of the symmetrical top is the rotator, a linear molecule (or, as a 
+particular instance, a diatomic molecule). The angular momentum component along 
+the axis of such a molecule is zero (in a non-degenerate electronic state with zero 
+electronic orbital angular momentum).! In this case, therefore, we must put 
+ky = k2 = Oin (61.5). 
+Finally, let us consider the question of the selection rules in vibrational Raman 
+t In the summation over J2 with given k\, A' (and k2 = k\ + A'), we have 
+£(2j2+1)(-£ 
+2 
+A' 
+= 1 
+according to QM, (106.13). The summation over k2 (or, equivalently, over A' = k2-ki) is then effected 
+for given k i. 
+$ Here we do not include effects due to the interaction between the vibrations and the rotation of the 
+molecule (see QM, §104). 

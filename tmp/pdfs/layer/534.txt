@@ -1,0 +1,36 @@
+520 
+Radiative Corrections 
+§117 
+Thus 
+= _ p V 
+(117.12) 
+We can similarly calculate the integral 
++ (117.13) 
+to determine the coefficients in this expression, we have only to evaluate the 
+integrals and 
+The calculation continues as follows: (117.11)—(117.13) are substituted in (117.7) 
+to obtain a series of terms between w(p_) and w(-p+). In each term we use the 
+commutation rules for the matrices y* to “propel” the factor yp+ to the right and 
+yp- to the left; then we can make the replacements yp_-» m, yp+->- m, since 
+w(p-)yp- = mw(p-), yp+u( - p+) = - mu( - p+). 
+In the resulting sum 
+- 4(p+p-)Iy* + 2mP^ - 3P2y*\ 
+we can then replace by 2my^ + which is equivalent to it when between 
+the u and u factors; cf. (116.5). Finally, all quantities are expressed in terms of the 
+invariant t = k2 (2p+p_ = t - 2m2, P2 = 4m2-f) and the two sides of (117.7) are 
+compared; this yields the following expressions for the imaginary parts of the form 
+factors: 
+im =VffFS)]’ (11714> 
+im m °4V[«<-4m‘)][~ 31 + 8m! + 2<' “ 2m‘> '»8 017-15) 
+The infra-red divergence occurs only in im /(f). 
+The functions /(f) and g(f) themselves are obtained from their imaginary parts 
+by means of (116.11) and (116.12), in which the integrations are effected by the 
+same substitutions as were used in §113 to calculate 0>(f). The form factors are 
+given in terms of the variable £ (113.11) by 
+(117.16) 
+3(1 + £2) + 2£, 
+1 ° ^ {2(‘+T^|0S logT- '^(T-VP1081 + 
+[Itt2 - i log2 Z - 2F(0 + 2 log f log (1 + £)]}, 
++ 
+(117.17) 
+where F(£) is Spence’s function (131.19). 

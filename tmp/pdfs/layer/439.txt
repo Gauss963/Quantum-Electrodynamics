@@ -1,0 +1,38 @@
+§96 
+where 
+Bremsstrahlung in the Ultra-relativistic Case 
+425 
+Z = 1 - 4^72 (1 + s2)2, 8 = e elm; (96.20) 
+here we have used the fact that, in region II (see (96.2)), the component of the 
+vector q parallel to p is 
+qi=q2-ql~^2(l + 82)2. (96.21) 
+This is easily proved, since in that region the angles between the momenta p, p' and 
+k satisfy the conditions (93.15). 
+The hypergeometric function in (96.19) can be reduced to the function F(z) in 
+(95.15) by means of the formula 
+F(a, b + 1, c + 1, z) = - 
+F(a, b, c, z) + c(l-z) 
+b(a - c) F'(a, b, c, z). 
+The final result is then 
+da = daB ^[f2(z) + F'2(z)]( (96.22) 
+where dvB is the Born cross-section (93.13) (H. A. Bethe and L. C. Maximon, 
+1954). When q >m2le, we have z~ 1, and the whole coefficient of dorB tends to 
+unity; in this sense formula (96.22), which has been derived for region II, is 
+automatically satisfied for all q^m. When q^m2ls and the correction factor in 
+(96.22) is different from unity, the vectors p, p' and k are almost coplanar, and the 
+quantities 8 and 8' are almost equal; this has already been taken into account in 
+(96.22) . Thus q2 in the expression (96.20) for z can be written as 
+2 2 2 
+~~^~2= 82 + 8'2 — 288' cos 4> + —2—7i (1 F S2)2, (96.23) 
+ffl 4£ £ 
+i.e. we can put 8 = 8' in the second term in (93.14), but not in the first term, which 
+does not contain a small coefficient (~m2/e2). 
+To find the cross-section integrated over angles, there is no need to repeat the 
+integration: we can proceed as follows (H. Olsen, 1955). Various directions of p' 
+(for a given energy e') correspond to degeneracy of the final state of the electron. It 
+is evident that the result of summing over states which belong to one degenerate 
+level is independent of how the complete set of these states is chosen. We can 
+therefore use, in summing over directions of p', the set of functions instead of 
+the which are needed in calculating the differential cross-section, i.e. we can 
+define the bremsstrahlung matrix element as 
+M)l = | i//ey*(a • e*)e~ik r^ d3x. 

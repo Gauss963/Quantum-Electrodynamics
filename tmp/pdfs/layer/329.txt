@@ -1,0 +1,34 @@
+§79 Virtual Particles 
+p2 = M2. According to (75.18) the pole part is 
+315 
+Real transitions to a one-particle state are possible only for one value of P ■ = P2, 
+namely M2. Thus we in fact obtain the scattering amplitude structure correspond¬ 
+ing to a diagram of the form (79.1). 
+Finally, let us consider an important property of diagrams containing closed 
+electron loops. This property is easily derived by applying the concept of charge 
+parity to a virtual photon: a virtual photon, like a real photon, must be assigned a 
+definite (negative) charge parity.! 
+If a diagram contains a closed loop (with number of vertices N > 2), the 
+amplitude for the process concerned must include not only that diagram but also 
+another which differs only in the direction of traversal of the loop (if N = 2, there 
+is evidently no distinguishable “direction of traversal”)- If these loops are “cut 
+out” along the broken lines which come to them, we obtain two loops, fli and nn: 
+which may be regarded as diagrams determining the amplitude for the process of 
+conversion of one set of photons (real or virtual) into another; the number N is the 
+sum of the numbers of initial and final photons. But the conservation of charge 
+parity forbids the conversion of an even number of photons into an odd number. 
+When N is odd, therefore, the sum of the expressions corresponding to the loops 
+(79.6) must be zero. The total contribution to the scattering amplitude from two 
+diagrams containing these loops as constituent parts is consequently zero also, a 
+result known as Furry's theorem (W. H. Furry, 1937). 
+Thus, in constructing the amplitude for a given process, we can ignore diagrams 
+containing loops with an odd number of vertices. 
+This cancellation of diagrams occurs for the following reason. A closed electron 
+loop corresponds to an expression (with given momenta ku k2,..., kN of the 
+photon lines) 
+f d4p ■ tT[(yel)G(p)(ye2)G(p + k,)...], (79.7) 
+where p, p + ki,... are the momenta of the electron lines (which are not completely 
+determined after the conservation laws have been applied at the vertices). Let the 
+operation of charge conjugation be applied to all matrices y* and G, replacing them 
+f This follows from the same arguments as were given at the end of §13 for a real photon, 
+concerning the electromagnetic interaction operator acting at each vertex. 

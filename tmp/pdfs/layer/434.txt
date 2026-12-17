@@ -1,0 +1,44 @@
+420 
+Interaction of Electrons with Photons 
+§96 
+the wave functions of the initial electron (e, p) and the final electron (e', p') include 
+respectively outgoing and ingoing spherical waves in their asymptotic forms. The 
+calculation of this integral is similar to that of the matrix element (95.2), but will not 
+be given here. Instead, we shall describe another way of calculating the brems- 
+strahlung cross-section, based on the fact that the process is quasi-classical, and 
+not using the explicit form of the wave functions of the electron in the field of the 
+nucleus (and in this sense independent of the precise form of the field potential)(V. 
+N. Baler and V. M. Katkov, 1968). 
+In the bremsstrahlung process, the nucleus transfers to the electron and the 
+photon a momentum q = p' + k-p. As in the pair production problem, we must 
+distinguish two ranges of values of the transfer q± which is transverse relative to p: 
+(I) m ^ qL > com2Is2, (II) q± ~ (om2/e2 <m. (96.2) 
+It is evident that ill region I the emission cross-section is equal to the Born value: 
+for these values of q±, the recoil momentum of the nucleus is unimportant, as will 
+be shown in §98 (see the derivation of the condition (98.10)). In region I, the 
+cross-section for the process is therefore the product of the exact cross-section for 
+electron scattering in the field of the nucleus at rest and an emission probability 
+which is independent of the form of the field. But since, according to (80.10), the 
+exact cross-section for scattering at small angles in a Coulomb field is equal to the 
+Born value, so is the cross-section for the whole process in region I. 
+Thus only region II need be considered. Small momentum transfers correspond 
+to the passage of the electron at large distances from the nucleus: p ~ llq± ~ elm2. 
+But, at these distances, the motion of the electron is certainly quasi-classical, as is 
+easily seen by direct application of the usual quasi-classical condition, QM (46.7), to 
+the ultra-relativistic equation (39.5). 
+Since the motion is quasi-classical, we can use the method already applied in 
+§90 for synchrotron radiation. The expression (90.7) is in this case the probability of 
+emission when the electron passes the nucleus once. 
+Formula (90.18) remains valid for the function L used in §90; the only 
+difference is in the form of the quasi-classical electron path r = r(t), which is used 
+to calculate the difference r2-r!. 
+At large impact parameters, the field of the nucleus may be regarded as weak. 
+In the zero-order approximation, the path is a straight line passing at a distance p 
+from the centre. In the next approximation, we have as the equation of motion (cf. 
+Mechanics, §20) 
+dp _ p dU 
+dt r dr ’ 
+where p is a vector lying in the xy-plane and perpendicular to the initial momentum 
+of the electron, and r on the right-hand side is to be taken as the zero-order 
+function: 
+r = V(p2 + v2t2) = V(p2 + t2). 

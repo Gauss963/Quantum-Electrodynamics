@@ -1,0 +1,41 @@
+§41 
+Motion of Spin in an External Field 
+153 
+its mean value s, and the vector H by the function H(t), which represents the 
+change in the magnetic field at the position of the particle (or wave packet) as the 
+latter moves along its path. In the non-relativistic approximation (i.e. in terms of 
+Pauli’s equation), s = \<j is the spin operator of the particle in its rest frame, whose 
+mean value was denoted in §29 by Thus we obtain the equation 
+f = ^{xH(D. (41.5) 
+This form of the equation is, in essence purely classical. It signifies that the 
+magnetic moment vector precesses about the direction of the field with angular 
+velocity -2pH/ft, remaining constant in magnitude.! 
+Again in the non-relativistic case, the velocity v of the particle varies in 
+accordance with the equation 
+d\/dt = e\ x H/me, 
+i.e. the vector v rotates about the direction of H with angular velocity -eH I me. If 
+p' = 0, then p = eh/lmc, and this angular velocity is the same as the angular 
+velocity -2pH/fi with which the vector £ rotates; thus the polarization vector is at 
+a constant angle to the direction of motion. We shall see below that this result 
+remains valid in the relativistic case. 
+Let us now proceed to the relativistic generalization of equation (41.5). For a 
+covariant description of the polarization it is necessary to use the 4-vector a 
+defined in §29, and the equation of motion of the spin will determine its derivative 
+with respect to the proper time r.t 
+The form of this equation is given by considerations of relativistic invariance: 
+its right-hand side must be linear and homogeneous in the electromagnetic field 
+tensor F^ and in the 4-vector a*, and apart from these can include only the 
+4-velocity = p^lm. The only form of equation satisfying these conditions is 
+da^ldr = aF»vav + pu»Fvkuva^ (41.6) 
+where a and /3 are constant coefficients. It is easily seen, from the condition 
+a^u^ = 0 and the antisymmetry of the tensor F*v (whence F^vu^uv = 0), that no 
+other expressions with the required properties can be constructed. 
+As u-»0, this equation must become the same as (41.5). Putting afi = (0,Q, 
+= (1, 0), t = t, we have 
+dildt = a£xH. 
+A comparison with (41.5) shows that a = 2p. 
+t The classical equation (41.5) can be derived directly from the equation 
+dMldt = jjixH, 
+where M is the angular momentum and p. the magnetic moment of the system; p. x H is the torque acting 
+on the system. Putting M = p. = (ja/2s)£ = we have (41.5). 
+t From here onwards we again take c = 1, h = 1. 

@@ -1,0 +1,45 @@
+584 
+Radiative Corrections 
+§129 
+The condition (129.30) does not arise, however, in the problem of photon- 
+photon scattering considered in the last part of §128. There, we are concerned from 
+the start with a four-photon process only, described by the fourth-order terms in 
+the Lagrangian, and the relative magnitude of the other terms in L' is irrelevant. It 
+is therefore sufficient if the condition (129.29) is satisfied. 
+PROBLEMS 
+Problem 1. Determine the correction to the field of a small stationary charge e\ due to the non-linearity 
+of Maxwell’s equations. 
+Solution. For H = 0, (129.21) gives 
+P= dL'IdE 
+= (c*2/907r2m4) E2E. (1) 
+In the case of central symmetry, (129.27) gives 
+(E + 47rP)r2 = constant = ei, (2) 
+the value of the constant being obtained from the condition that as r-^>oo the field is the Coulomb field of 
+the charge e\. An approximate solution of (2) is 
+E = (e,/r2)(l - la2e\!45irmArA), 
+or 
+<t> = (e,/r)(l - 2a2e?/2257rm V). (3) 
+The correction in (3) that is non-linear in e\ is to be distinguished from the linear correction in 
+(114.6), due ultimately to the non-uniformity of the Coulomb field. The correction (3) is of a higher order 
+in a, but decreases more slowly with increasing distance and increases more rapidly with e\. 
+Problem 2. Estimate directly the probability of pair production in a weak uniform constant electric 
+field in the quasi-classical approximation, to exponential accuracy (F. Sauter, 1931). 
+Solution. The motion is quasi-classical in a weak field E (which has a slowly varying potential 
+4> = - E • r = - Ez). Since the reaction amplitude contains the wave function of the final positron as the 
+initial “negative-frequency” function, pair production may be regarded as a transition of an electron 
+from a “negative-frequency” to a “positive-frequency” state. In the former state, with the field present, 
+the quasi-classical momentum is determined by the equation 
+e = ~V[p2(z) + m2] + \e\Ez, (1) 
+and in the latter state by 
+e = + V[p2(z) + m2] + |e| Ez. (2) 
+The change from the first to the second state implies a passage through a potential barrier (the region of 
+imaginary p(z)), which separates the regions where the functions (1) and (2) apply with real p(z) for a 
+given e. The boundaries z\ and zi of this barrier occur at p(z) = 0, i.e. 
+e = — m + \e\ Ezi, e = + m T \e\ Ezi. 
+The probability of passage through a quasi-classical barrier is 
+Zl 
+w oc exp ^ - 2 J |p(z)| dz'j 
+*2 
+1 
+= exp(-4^ J V(l-|2) d^), 
+0 

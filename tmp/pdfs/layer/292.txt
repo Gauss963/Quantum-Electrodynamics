@@ -1,0 +1,32 @@
+278 
+The Scattering Matrix 
+§71 
+(cf. (8.11a)); hence 
+(eo*eQ, e'i*e0, e’i*ek)-+(eo*eo, - e’^eh ek*e{). 
+By virtue of the last transformation, the condition of invariance of the scattering 
+amplitude (70.9) is equivalent to 
+(Fqo, Ffo, Fik) -> (JFoo, —FQi, Fki). 
+On the other hand, the changes (70.14) imply 
+(X0, K)-> (X0, — K), (qo, q) -> (—qo, q), 
+(Po, P) -> (P0, - P), (No, N) -> (No, - N), 
+so that 
+(eV'2>, e(1,2))-» (e^'2), - e(1,2)). (70.16) 
+Hence, from (70.11), we must have 
+Go, 1,3 Go, 1,3, G2 G2. 
+Under time reversal, 
+u’y5u -> - u'y5u, Wy\yK)u -> Wy5(yK)u, 
+as is evident from the transformation laws for pseudoscalar and pseudovector 
+bilinear forms (28.6). From (70.12), (70.13) it is now evident that, because of the T 
+invariance of the scattering amplitude, 
+/3 = /6 = 0. (70.17) 
+§71. The unitarity condition 
+The scattering matrix must be unitary: SS+ = 1, or in terms of matrix elements, 
+(SS+)r,. = 2 SfnS1„ = 8fi, 
+n 
+(71.1) 
+where the suffix n labels the possible intermediate states.t This is the most general 
+property of the S-matrix, which ensures that the orthonormality of the states is 
+preserved in the reaction; cf. QM, §§125 and 144. In particular, the diagonal 
+elements of equation (71.1) simply express the fact that the sum of the transition 
+t The actual meaning of 5/,- in (71.1) depends, of course, on the specific choice of quantum numbers 
+and on the normalization of the wave functions of the system. It must be defined so that If 8if = 1. 

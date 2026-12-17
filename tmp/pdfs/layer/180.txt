@@ -1,0 +1,38 @@
+166 
+Radiation 
+§46 
+The intensity I is found by multiplying the probability by hco: 
+I = (4o)4/3c3)|d/,|2. (45.8) 
+This is directly analogous to the classical formula (see Fields, (67.11)) for the 
+intensity of dipole radiation from a system of periodically moving particles: the 
+intensity of radiation at frequency cos = stu (where co is the frequency of the 
+particle motion and s an integer) is 
+Is=(4o>i/3c3)|di|2, (45.9) 
+where ds are the Fourier components of the dipole moment, i.e. the coefficients in 
+the expansion 
+d(0= 2 (45.10) 
+S =-oo 
+The quantum formula (45.8) is got from (45.9) by replacing these Fourier com¬ 
+ponents by the matrix elements of the corresponding transitions. This rule (which is 
+an expression of Bohr’s correspondence principle) is a particular case of a general 
+relation between the Fourier components of classical quantities and the quantum 
+matrix elements in the quasi-classical case (see QM, §48). The radiation is quasi- 
+classical for transitions between states having large quantum numbers; the tran¬ 
+sition energy hco = E,- - Ef is then small in comparison with the energies E* and Ef 
+of the radiator. This, however, would not lead to any change in the form of (45.8), 
+which isT valid for all transitions. This explains the fact (which is something of an 
+accident) that the correspondence principle for the radiation intensity is valid not 
+only in the quasi-classical but in the general quantum case. 
+§ 46. Electric multipole radiation 
+Instead of considering the emission of a photon in a given direction (i.e. with a 
+given momentum), let us now consider the emission of a photon with definite 
+values of the angular momentum j and its component m in some chosen direction z. 
+We have seen in §6 that such photons can be of two kinds, electric and magnetic. 
+Let us take first the emission of electric photons, and again assume that the 
+dimensions of the radiating system are small in comparison with the wavelength. 
+The calculations are conveniently carried out by means of the photon wave 
+functions in the momentum representation, i.e. by expressing the 4-vector A^(r) as 
+a Fourier integral. Then the matrix element is 
+Vf, = e f jfi(r)A*(r) d3x 
+= e J d3x ■ jjti(r) j"A*(k) e~ikr; (46.1) 
+for simplicity, we omit the suffixes cojm to the photon wave functions. 

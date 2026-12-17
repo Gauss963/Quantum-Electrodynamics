@@ -1,0 +1,39 @@
+§133 
+The Relation Between Unrenormalized and Actual Charges 
+601 
+(cf. (106.11)), do not in any gauge contain terms involving the necessary power of 
+the logarithm; there is no range of the variables in which the integral reduces to 
+several successive logarithmic integrations. 
+These arguments, and similar ones for the subsequent terms in the expansion of 
+T in powers of k, confirm that in the Landau gauge there are no corrections to ^ 
+and T involving the necessary powers of the logarithm; thus the expression (132.1) 
+is in fact valid even if the condition (132.3) applies. 
+The function 3)(k2) which corresponds to the polarization operator (132.1) is 
+3)(k ) 
+2\ = 4tt 
+1 
+k2 1-(a/37r)log(|k2|/m2)* 
+(132.14) 
+Because of the condition (132.3), there is no need to expand this expression in 
+powers of a. 
+§133. The relation between unrenormalized and actual charges 
+The applicability of (132.14) is, however, limited on the side of large |k2|, 
+because the denominator decreases. The derivation of that formula was based on 
+neglecting the diagram (132.13), and others with even more intersecting thick photon 
+lines, in comparison with (132.12). But each such added line brings into the diagram a 
+factor e23), with 3) the exact propagator. The small parameter is then not a = e2 but 
+1 — (a/3ir) log(|k2|/m2) ^ 1- (133'1} 
+When |k2| increases and this quantity becomes comparable with unity, the small 
+parameter essentially disappears from the theory. 
+The resulting situation can be more clearly understood if the renormalization in 
+the derivation of (132.14) is made not “en route” but through the use of an 
+“intrinsic” electron charge eC9 which will here be chosen so as to give the correct 
+value of the observed physical charge e (§110). If the integral is “cut off”, as was 
+done previously, at some upper limit A2, the intrinsic charge is a function ec(A2) and 
+the limit A -> o° must finally be taken. 
+With this treatment, the polarization operator is 
+(the expression (132.8) with ec in place of e), and therefore 
+®(k2) k2 l + (e?/3ir)log(A2/|k2|)' 
+Now determining the physical charge e from the condition 
+e2c3)(k2)->4Tre2lk2 when k2-»~m2, 
+(133.2) 

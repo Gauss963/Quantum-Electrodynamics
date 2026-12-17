@@ -1,0 +1,40 @@
+CHAPTER II 
+BOSONS 
+§ 10. The wave equation for particles with spin zero 
+It has been shown in Chapter I how a quantum description of the free elec¬ 
+tromagnetic field can be constructed on the basis of the known properties of the 
+field in the classical limit and the concepts of ordinary quantum mechanics. The 
+resulting scheme for describing the field as a system of photons contains many 
+features which occur also in the relativistic quantum theory description of parti¬ 
+cles. 
+The electromagnetic field is a system having an infinite number of degrees of 
+freedom. For this system there is no law of conservation of number of particles 
+(photons), and its possible states include states with an arbitrary number of 
+particles.t In the relativistic theory, systems composed of any particles must in 
+general share this property. The conservation of number of particles in the 
+non-relativistic theory depends on the law of conservation of mass: the sum of the 
+(rest) masses of the particles is unaffected by their interactions, and the constancy 
+of the total mass in a system of electrons, say, implies that the number of electrons 
+is also unchanged. In relativistic mechanics, however, there is no law of con¬ 
+servation of mass; only the total energy of the system is conserved, which includes 
+the rest energy of the particles. The number of particles therefore need not be 
+conserved, and consequently every relativistic theory of particles must be a theory 
+of systems having an infinite number of degrees of freedom. That is to say, any 
+such theory of particles must be a field theory. 
+The second quantization formalism (QM, §§64, 65) is a satisfactory means of 
+describing systems with a variable number of particles. In the quantum description 
+of the electromagnetic field, the second quantization operator is the 4-potential A. 
+This is expressed in terms of the (coordinate) wave functions of the individual 
+particles (photons) and their creation and annihilation operators. The quantized 
+wave function operator has a similar role in the description of a system of particles. 
+To derive this operator, we must first know the form of the wave function of a 
+single free particle and the equation satisfied by this function. 
+The concept of a field of free particles is, it must be emphasized, only an aid to 
+the theory. Actual particles interact, and the task of the theory is to consider these 
+interactions. But any interaction is equivalent to a collision, before and after which 
+the system may be regarded as an ensemble of free particles. It has been remarked 
+in §1 that the only measurable objects are of this kind. We therefore use the fields 
+of free particles as a means of describing the initial and final states. 
+fin reality, of course, the number of photons changes only as a result of various interaction 
+processes. 
+33 

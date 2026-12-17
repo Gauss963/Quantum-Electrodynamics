@@ -1,0 +1,25 @@
+§114 Radiative Corrections to Coulomb's Law 
+In I2, on the other hand, unity may be omitted from £2- 1: 
+507 
+oo 
+Ci 
+= - log £i • e 2mrCl 4- 2mr J e 2mrC log £ d£. 
+In the exponential and the lower limit, it is permissible to put £i = 0. Then, with the 
+change of variable 2mr£ = x, we have 
+I2= ~ log 2£i 4- log 4- J e x log x dx 
+o 
+= - log 2£, + log — - C, 
+where C = 0.577 ... is Euler’s constant. 
+In the integral of the second term in (114.5) we can immediately put r = 0: 
+fV(g2-i) l 
+13 2 J f4 dC~6‘ 
+1 
+When the three integrals are added, £i disappears, leaving 
+When mr > 1, the range £ - 1 ~ 1/mr 1 is important in the integral. The change 
+of variable £ = 1 4- £ and appropriate transformations reduce it to 
+In this case, therefore,! 
+*<r) = 7(,+4V7(S>) <IR7) 
+We see that the polarization of the vacuum alters the Coulomb field of a point 
+t The origin of the factor e~2mr in 8<t>(r) is evident from the form of the initial integral (114.4): when 
+r is large, the important values of t are those near the lower limit. Thus the exponent is determined by 
+the position of the first singularity of the function 5d>(f). 

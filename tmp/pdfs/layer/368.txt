@@ -1,0 +1,29 @@
+CHAPTER X 
+INTERACTION OF ELECTRONS WITH PHOTONS 
+§ 86. Scattering of a photon by an electron 
+The conservation of 4-momentum in the scattering of a photon by a free electron 
+(the Compton effect ) is expressed by the equation 
+p + k = p' + k', (86.1) 
+where p and k are the 4-momenta of the electron and the photon before the 
+collision, and p' and k' their 4-momenta after the collision. The kinematic in¬ 
+variants defined in §66 are 
+s = (p + k)2 = (p' + k')2 = m2 + 2pk = m2 + 2p'k\ 
+t = (p -p1)1 = (k’-k)2 = 2(m2-pp') = -2kk', 
+u = (p - k')2 = (p'-k)2 = m2-2pk' = m2-2p'k, 
+s +1 + u = 2m2. 
+The process in question is represented by the two Feynman diagrams (74.14), 
+and its amplitude is 
+Mfl = -4ire2e'IJ*ev(u'Q,"''u), 
+(86.3) 
+where 
+Q*v = y^iyp +yk + m)y’' + u y^iyp - yk’ + m)y>l. (86.4) 
+Here e, e' are the polarization 4-vectors of the initial and final photons; m, u' the 
+bispinor amplitudes of the initial and final electrons. 
+According to the rules given in §65, for arbitrary polarization states of the 
+particles \Mfi\2 is replaced by 
+iM/^lbTrV^ (86.5) 
+where p(e), p(e)' are the density matrices of the initial and final electrons, p(7), p(7)/ 
+those of the photons. The photon (tensor) indices are written explicitly, but the 
+electron (bispinor) indices are not. The trace symbol refers to the latter indices, as 
+does the superscript plus in the definiton Q^ = y°Q^y°. 
+354 

@@ -1,0 +1,45 @@
+34 
+Bosons 
+§10 
+Let us first consider the relativistic description of free particles having spin 
+zero. This case is mathematically simple, and illustrates most clearly the basic ideas 
+and typical features of the description. 
+The state of a free particle (with spin zero) can be completely defined by 
+specifying its momentum p only. The energy e of the particlet is given by 
+e2 = p2+ m2 (where m is the mass of the particle) or, in four-dimensional form, 
+p2 = m2. (10.1) 
+The laws of conservation of momentum and energy are well known to be 
+related to the homogeneity of space and time, i.e. to the symmetry with respect to 
+any parallel displacement of the 4-coordinate system. In the quantum description, 
+this requirement of symmetry means that, under such a transformation of the 
+4-coordinates, the wave function of a particle having a given 4-momentum must be 
+multiplied by a phase factor (of unit modulus). This can be true only for an 
+exponential function, with the exponent linear in the 4-coordinates. Thus the wave 
+function of the state of a free particle with a given 4-momentum pfl = (s, p) must be 
+a plane wave: 
+constant x e~ipx, px = et - p • r; (10.2) 
+the choice of sign of the exponent in the relativistic theory itself is arbitrary, and is 
+here made in accordance with the non-relativistic case. 
+The wave equation must have the functions (10.2) as particular solutions for 
+any 4-vector p which satisfies the condition (10.1). It must be linear, on account of 
+the principle of superposition: any linear combination of the functions (10.2) also 
+describes a possible state of the particle, and must therefore also be a solution. 
+Finally, the equation must be of the lowest possible order; any higher order would 
+bring in redundant solutions. 
+The spin is the angular momentum of the particle in a frame of reference in 
+which the particle is at rest. If the spin of the particle is s, its wave function in the 
+rest frame is a three-dimensional spinor of rank 2s. To describe the particle in an 
+arbitrary frame of reference, its wave function must be expressed in terms of 
+four-dimensional quantities. 
+A particle with spin zero is described in the rest frame by a three-dimensional 
+scalar. This scalar, however, can have more than one four-dimensional “origin”: 
+either a four-dimensional scalar ip, or as the fourth component of a (time-like) 
+4-vector ip^ of which only the component ip0 is non-zero in the rest frame.t 
+For a free particle, the only operator that can appear in the wave equation is the 
+4-momentum operator p. Its components are the operators of differentiation with 
+respect to coordinates and time: 
+(10.3) 
+fWe denote the energy of a single particle by e, to distinguish it from the energy E of a system of 
+particles. 
+$Or, similarly, as the time component of a 4-tensor of higher order; but this would lead to 
+higher-order equations. 

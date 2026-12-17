@@ -1,0 +1,38 @@
+6 
+Photons 
+§2 
+wave vector (i.e. of its components kx, ky, kz). The change to an integral over a 
+continuous distribution may be made by means of the expression d3k/(27r)3 for the 
+number of possible values of k belonging to the volume element d3k = dkxdkydkz in 
+k-space. 
+If the vectors ak are specified, the field in the volume considered is completely 
+determined. Thus these quantities may be regarded as a discrete set of classical 
+“field variables”. In order to explain the transition to the quantum theory, however, 
+a further transformation of these variables is needed, whereby the field equations 
+take a form analogous to the canonical equations (Hamilton’s equations) of 
+classical mechanics. The canonical field variables are defined by 
+Qk V(47r) (ak + a*)’ 
+Pk = V(fe(a^a*) = ^’ 
+(2.6) 
+and are evidently real. The vector potential is expressed in terms of the canonical 
+variables by 
+A = V(47r) ^ (qr cos k • r - — Pk sin k • rV (2.7) 
+k \ (x) / 
+To find the Hamiltonian H, we must calculate the total energy of the field, 
+J (E2 + H2) d3x, 
+and express it in terms of the Qk and Pk. When A is written as the expansion (2.7), 
+and E and H are found from (2.2), the result of the integration is 
+H=!2(Pk + <o2Q£). 
+k 
+Each of the vectors Pk and Qk is perpendicular to the wave vector k, and 
+therefore has two independent components. The direction of these vectors deter¬ 
+mines the direction of polarization of the corresponding wave. Denoting the two 
+components of the vectors Qk and Pk (in the plane perpendicular to k) by Qka, Pka 
+(a = 1, 2), we can write the Hamiltonian as 
+H = Zi(PL + co2QL). (2.8) 
+k, a 
+Thus the Hamiltonian is the sum of independent terms, each of which contains 
+only one pair of quantities Qka, Pka. Each such term corresponds to a travelling 
+wave with a definite wave vector and polarization, and has the form of the 
+Hamiltonian for a one-dimensional harmonic oscillator. This expansion is therefore 
+often referred to as an oscillator expansion of the field. 

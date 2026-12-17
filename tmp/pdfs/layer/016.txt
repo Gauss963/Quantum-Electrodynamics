@@ -1,0 +1,45 @@
+2 
+Introduction 
+§1 
+In QM, §44, the following relationship has been derived: 
+(v' - v)ApAt — ft, (1.1) 
+relating the uncertainty Ap in the measurement of the electron momentum and the 
+duration At of the measurement process itself; v and v' are the velocities of the 
+electron before and after the measurement. From this relationship it follows that a 
+momentum measurement of high accuracy made during a short time (i.e. with Ap 
+and At both small) can occur only if there is a large change in the velocity as a 
+result of the measurement process itself. In the non-relativistic theory, this showed 
+that the measurement of momentum cannot be repeated at short intervals of time, 
+but it did not at all diminish the possibility, in principle, of making a single 
+measurement of the momentum with arbitrarily high accuracy, since the difference 
+v’ - v could take any value, no matter how large. 
+The existence of a limiting velocity, however, radically alters the situation. The 
+difference vf - v, like the velocities themselves, cannot now exceed c (or rather 2c). 
+Replacing vf - v in (1.1) by c, we obtain 
+Ap At-file, (1.2) 
+which determines the highest accuracy theoretically attainable when the momen¬ 
+tum is measured by a process occupying a given time At. In the relativistic theory, 
+therefore, it is in principle impossible to make an arbitrarily accurate and rapid 
+measurement of the momentum. An exact measurement (Ap -^0) is possible only in 
+the limit as the duration of the measurement tends to infinity. 
+There is reason to suppose that the concept of measurability of the electron 
+coordinate itself must also undergo modification. In the mathematical formalism of 
+the theory, this situation is shown by the fact that an accurate measurement of the 
+coordinate is incompatible with the assertion that the energy of a free particle is 
+positive. It will be seen later that the complete set of eigenfunctions of the 
+relativistic wave equation of a free particle includes, as well as solutions having the 
+“correct” time dependence, also solutions having a “negative frequency”. These 
+functions will in general appear in the expansion of the wave packet corresponding 
+to an electron localized in a small region of space. 
+It will be shown that the wave functions having a “negative frequency” 
+correspond to the existence of antiparticles (positrons). The appearance of these 
+functions in the expansion of the wave packet expresses the (in general) inevitable 
+production of electron-positron pairs in the process of measuring the coordinates 
+of an electron. This formation of new particles in a way which cannot be detected 
+by the process itself renders meaningless the measurement of the electron coor¬ 
+dinates. 
+In the rest frame of the electron, the least possible error in the measurement of 
+its coordinates is 
+Aq — hlmc. 
+(1.3) 
+This value (which purely dimensional arguments show to be the only possible one) 

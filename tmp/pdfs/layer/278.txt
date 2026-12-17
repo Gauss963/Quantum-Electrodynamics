@@ -1,0 +1,28 @@
+264 The Scattering Matrix §68 
+Problem 2. The same as Problem 1, but for the case m i = m, m2 = ju,, m3 = ni4 = 0, m> p (for example, 
+the reaction p + v -> e + v). 
+Solution. The condition (67.5) becomes 
+stu 22 m2p2s, 
+with s + t + u = m2 + p2. The physical regions are bounded by the axis s = 0 ?nd the two branches of the 
+hyperbola tu = m2p2 (Fig. 11). 
+Problem 3. The same as Problem 1, but for the case mi = m3 = m, m2 = 0, ni4 = p, with m>2p (for 
+example, the reaction p + y p + 71°). 
+Solution. The boundary equation (67.10) becomes 
+stu = a(s + u) + bt, 
+ah-m2ja4, bh - m4(2m2 - ja2), h = 2m2 + ja2. 
+Elimination of u gives 
+2 lb - a . \ A ah 
+r + (•—j— +s-h)t + ~Y = o. 
+For a given value of s, this is a quadratic in t. If s > (m + ja)2 (the region of the s channel), there are two 
+negative values of t for each value of s. If s = (m + pf, these two roots of the quadratic coincide at 
+t = -mja2/(m + ja). The boundary of the s channel region is then as shown in Fig. 12. The lower branch of the 
+boundary tends asymptotically to the axis u = 0, and the upper branch crosses this axis at the point 
+t = ja4/(ja2- m2). 
+The u channel region is symmetrical with the s channel region; the t channel region is situated as shown 
+in Fig. 12. 
+§68. Expansion in partial amplitudes 
+An important step in the analysis of a reaction of the form 
+a + b->c + d (68.1) 
+is the expansion of the scattering amplitude in partial amplitudes, each of which 
+u=0 t=0 
+Fig. 11. 

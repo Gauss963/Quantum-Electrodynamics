@@ -1,0 +1,37 @@
+622 
+Asymptotic Formulae of Quantum Electrodynamics 
+§137 
+and a further differentiation with respect to £ gives the differential equation 
+d2A 
+dr) d£ 
+a 
+2tt A = 0. 
+This has to be solved with the boundary conditions 
+(137.25) 
+A(g, 0)=1, [dAldr) = 0, 137.26) 
+which follow immediately from (137.23) and (137.24). 
+The solution can be found by means of a Laplace transformation with respect 
+to 
+A(g, T,) = 2L | Q(p, V) dp, (137.27) 
+c 
+where the contour C in the complex p-plane is a closed curve around the point 
+p = 0. Substituting (137.27) in (137.25) and equating the integrand to zero, we have 
+pf^ = ^Q, Q = <t>(p)eari,2”p, 
+with 4>(p) an arbitrary function. The first boundary condition (137.26) now gives 
+<Mp) = ^ + 'Mp), 
+with if/(p) an analytic function, having no singularity within C. The second 
+condition (137.26) can be satisfied by putting if/(p) = -lirpla: then 
+d_ 
+dp 
+et(p+al2?rp) dp = Q 
+Combination of these expressions with £ = r) = a gives 
+A(cr, a) = 
+i 2tt r 
+2rri aa J P 
+d_ 
+dp 
+e*(p+al2TTp) dp 
+c 
+Finally, integrating by parts and using the familiar formula 
+c 
+(where Ji(z) = -iJi(iz) is the Bessel function with imaginary argument), we find the 

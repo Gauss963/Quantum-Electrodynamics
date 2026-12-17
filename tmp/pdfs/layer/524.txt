@@ -1,0 +1,52 @@
+510 
+Radiative Corrections 
+§115 
+We shall first show how the position of the cut may be established from the 
+form of the integral. Let I(p, k0) denote the inner integral (over dp0) in (115.3). So 
+long as the upper and lower poles in Fig. 21 are at finite distances apart, the path of 
+integration over p0 can be taken far from the poles, as shown by the broken line. It 
+is therefore evident that in this case the integral I(p, k0) is unaltered by an 
+infinitesimal upward or downward movement of the poles b and b' respectively 
+away from the real axis, i.e. by the change k0->k0± id, 8 ->0. Thus, where k0 tends 
+to its real value from above or from below, the value of I(p, k0) is the same, and 
+therefore makes no contribution to the discontinuity ASP. The situation is different 
+only if two poles (which may be a and b when k0 > 0) are exactly one beneath the 
+other, so that the contour of integration is “trapped” between them and cannot be 
+moved to a great distance. Thus the discontinuity ASP^ 0 only if the condition 
+k0 - e = e, i.e. k0 = 2e = 2V(p2 + m2), can be satisfied somewhere in the region of 
+integration over d3p. For this to be so, we must evidently have k0^2m, i.e. 
+t 2= 4m2.f 
+The integral I(p, k0) can be written in the form 
+icf)(po, p) dpo 
+(Po-e2)[(Po-ko)2-e2]’ 
+(115.5) 
+with the terms i0 omitted from the denominator and the integration contour C 
+correspondingly modified, as shown in Fig. 22. We see that the discontinuity ASP(t) 
+is due to the impossibility of bringing the contour away from the pole a when it is 
+trapped between a and b. The contour C is therefore replaced by C', which passes 
+c 
+a' b 
+V/-W 
+/Tv 
+a 
+/T> 
+b 
+C' 
+a' 
+V/ 
+Fig. 22. 
+/TV 
+b' 
+beneath a, and the integral around a small circle C" centred at a is added. Then C' can 
+always be moved away from the poles without any difficulty, and the integration along 
+it therefore contributes only to the regular part of SP(t). To determine the required 
+discontinuity, we need only consider the integral along the circle C", which is done by 
+calculating the residue at the pole a. This calculation can be made by substituting in the 
+integrand 
+(115.6) 
+P o £ 
+t It can be shown similarly that there is no cut when t = k2 <0. Taking in this case a frame of 
+reference where k = (0, k), we find that the poles of the integrand are at 
+p0 = ± (e - iO), po = ± (V[(p - k)2 + m2] - iO). 
+The two lower poles are always in the right half-plane of po, and the two upper ones in the left 
+half-plane, so that no pair can be vertically aligned. 

@@ -1,0 +1,35 @@
+§141 
+The Low-energy Theorem for Photon-Hadron Scattering 
+635 
+The problem can be solved by means of this formula, which may be more 
+compactly written by using the identity 
+2p2”fc)t = (aFr)Pi.P2.Pi 
+and similarly for d/dpj, and the differential operators 
+a _ Ply uv d_d_ 
+(ptk) dp \ dpt 
+and similarly for d[^ Then 
+Mf = Zi«V(4ir) e*(dt + df) Mf 
+The cross-section is given by |M/i|2; to the appropriate accuracy, 
+|M/,-|2 = + 2 re (140.13) 
+The second term gives the required correction to the emission cross-section. 
+Summation over the polarizations of the photon gives as the value of this cor¬ 
+rection 
+(140.11) 
+(140.12) 
+-4ir(Zie)2 (dl + lWMf |2. (140.14) 
+Thus the correction to the emission cross-section is expressed in terms of the 
+cross-section for the elastic process and its derivative with respect to s. 
+If the charged hadron has spin i the calculations are unchanged in principle; 
+only the specific form of the vertices and propagators is altered. It is found that 
+formula (140.14) remains valid after averaging over the polarizations of the hadrons 
+and the photon (T. H. Burnett and N. M. Kroll, 1968). 
+§141. The low-energy theorem for photon-hadron scattering 
+In the limit of low frequencies, the cross-section for the scattering of a photon 
+by any charged particle at rest tends to its classical value given by Thomson’s 
+formula. This limit corresponds to an amplitude independent of the photon 
+frequency w, which we denote by It is found, however, that not only the first 
+term in the expansion of the amplitude in powers of co, 
+Mfi = Mf + M?i). (141.1) 
+but also the next term (M(1) ~ co), are independent of the specific electromagnetic 
+structure of the hadron for photon scattering, as well as for the bremsstrahlung 
+discussed in §140 (F. E. Low, 1954; M. Gell-Mann and M. L. Goldberger, 1954). 

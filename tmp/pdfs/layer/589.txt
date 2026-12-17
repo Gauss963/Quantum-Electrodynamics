@@ -1,0 +1,38 @@
+§129 
+Radiative Corrections to the Electromagnetic Field Equations 
+575 
+When (o 2> m, the important values in the integral are co' ~ co 2> m, so that we can 
+use the expression (128.3) for f"(co'); the lower limit of integration may then be 
+replaced by zero. The principal value of the integral can be represented as half the 
+sum of the integrals along paths on the upper and lower edges of the positive real 
+axis in the complex a)'-plane; these paths may then in turn be rotated in the 
+co'-plane to lie along the positive and negative imaginary axes respectively. Then 
+•(iO+n-ift 
+£(£2+o>2) 
+= -J— (Za)2 — a)2 [ 
+9it m J 
+dt 
+^+co2 
+and the final result is 
+re /(co, 0) = -— (Za)2 reo)lm. (128.5) 
+Note that the real part of the amplitude, unlike the imaginary part, does not contain 
+a large logarithm. 
+The sum of the squares of (128.3) and (128.5) gives the cross-section for 
+scattering through an angle of zero as 
+d(re=o = ~2 (Zaf r2g-)2{log2 (^) + V} do (128.6) 
+(F. Rohrlich and R. L. Gluckstern, 1952). 
+The result (128.6) derived for scattering exactly forwards is valid also over a 
+certain range of small angles. The condition for its validity can be shown to be 
+6 < (m/co)2. This range, however, makes only a small contribution to the total 
+scattering cross-section. The main contribution to the latter comes from angles 
+6 ^ m/co, as is easily seen from the general (not only for angle zero) unitarity 
+relation between the amplitudes for photon-photon scattering and photon pair 
+production. In that range, however, the logarithmic term is absent, and the total 
+scattering cross-section is thus 
+a - (Za)4 r2((o/m)202 ~ (Za)4 r2 (128.7) 
+(H. A. Bethe and F. Rohrlich, 1952). For large co, therefore, the coherent scattering 
+cross-section tends to a constant limit. 
+§ 129. Radiative corrections to the electromagnetic field 
+equations 
+In the quantization of the electron-positron field (§25) it has been shown that 
+the expression for the vacuum energy contains an infinite constant, which may be 

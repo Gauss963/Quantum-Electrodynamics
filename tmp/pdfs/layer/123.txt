@@ -1,0 +1,35 @@
+§29 
+The Polarization Density Matrix 
+109 
+matrix in the rest frame: 
+p = |m(l + 7°)(1 + Ay5y • 0(1 + y°) 
+= 2m(l + y0)(l + Ay5y • 0 
+and calculate the mean spin by (29.4). Using the rules given in §22, we easily find that 
+the only non-zero term in the trace is 
+Is^^tTipy^y) 
+= -Utr[(7-07l 
+= A0 
+Equating this to £, we have A = 1. The final expression for p is obtained by 
+substituting (29.12) in (29.11) and interchanging the factors p' and yp + m; since a 
+and p are orthogonal, the product yp anticommutes with ya: 
+(ya)(yp) = lap - (yp)(ya) = - (yp)(ya), 
+and therefore commutes with y5(ya). 
+Thus the density matrix of a partially polarized electron is given by the 
+expression 
+P = 2.(yp + m)(l - ys(ya)) (29.13) 
+(L. Michel and A. S. Wightman, 1955). If the matrix p is known, the 4-vector a 
+which describes the state can be found from 
+a* =2m tr (PT5TM), (29.14) 
+and the vector £ is therefore also known. 
+The formulae for the density matrix of the positron are entirely analogous to 
+those of the electron. If the positron (with 4-momentum p) were described by a 
+positron amplitude w(ppos) and by a density matrix p(pos) defined on the basis of this 
+amplitude, then there would be no difference from the case of the electron, and the 
+matrix p(pos) would be given by the same formula (29.13). But, in actual calculations 
+of cross-sections of scattering processes involving positrons, it is necessary (as we 
+shall see below) to deal not with mJ,pos) but with the “negative frequency” amplitudes 
+u~p. Accordingly, the polarization density matrix (which we denote by p( )) must be 
+defined so as to reduce to M_p>iM_p>k for a pure state. 
+According to (26.1), the positron amplitude i4pos) = UCU-P. Conversely, 
+u-p = Ucu<r\ u-p = U cw ppos) = u(pos)U$; 
+QE4 - 

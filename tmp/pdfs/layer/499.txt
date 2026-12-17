@@ -1,0 +1,38 @@
+§109 
+Electron Propagators in an External Field 
+485 
+This can be put in a more natural form by returning to the coordinate 
+representation in terms of the spatial variables, using the function 
+«(e,r,r') = JJ g(e, p2, p,)e“» r~Pl r) (109.15) 
+and similarly for the other quantities. Taking the inverse Fourier transform of 
+(109.14), we obtain 
+«(e, r, r') - G<c)(e, r, r') 
+= JJ G<e>(e, r, r2)J((e, r2, rO^e, ri, r') d3x, d3x2. 
+Next we apply to both sides the operator 
+y°e-yp-ey^A(;}(x), 
+where e is a number, and p = —iV is the operator of differentiation with respect to 
+the coordinates r. Here it must be noted that, by (109.6), 
+[y°e - y • p - eyA{e)(x)]G{e)(e, r, r') = 8(r - r'). (109.16) 
+The resulting equation is 
+[y°e - y • p - eyA(e\xW{e, r, r') - J M(e, r, r,)«(e, rb r') d3x, = 5(r - r'). 
+(109.17) 
+The function ^(e, r, r') has the especially valuable property that its poles 
+determine the energy levels of the electron in the external field. We shall prove this 
+first for the approximate function G(e)(e, r, r'). Substituting the operators (109.2) in 
+the definition of the propagator (109.4), we obtain, in exact analogy to formulae 
+(75.12) for the free-particle propagator, 
+-i 2 </'<nt)(r)^(„kV) exp{-ie(„+)(r - f')}, t > t', 
+n 
+(109.18) 
+i 2 ¥ni} (r)iAV(r') exp{ie(„ \t - 1')}, t < t', 
+n 
+and the Fourier time component is 
+Glk\e, r, r') = 
+W„V(r') 
+-e(„+,+ i 0 
+tV) 
+e + eSr* — i 0 
+(109.19) 
+We see that GM(e, r,r'), as an analytic function of e, has poles on the positive real 
+axis which coincide with the electron energy levels, and poles on the negative real 
+axis which coincide with the positron energy levels. The values form a 

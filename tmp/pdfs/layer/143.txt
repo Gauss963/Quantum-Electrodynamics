@@ -1,0 +1,34 @@
+§35 
+Motion in a Centrally Symmetric Field 
+129 
+standard representation) in the form 
+* = 
+, f(r)fl,im 
+(-lf'+l-ng(r)nirm )■ 
+(35.1) 
+where l=j±\, J' = 2j-Z, and the power of -1 is chosen for subsequent con¬ 
+venience. 
+Dirac’s equation in the standard representation yields the following equations 
+for </> and x: 
+(e-m - U)(f> = a • p*, 
+(e + m - U)x = a • p 
+(35.2) 
+where U(r) = e<&(r) is the potential energy of the electron in the field. The result of 
+substituting the expressions (35.1) is calculated by evaluating the right-hand sides 
+of these equations. 
+Expressing the spherical harmonic spinor njrm in terms of by 
+(Ijrm = il 
+n jlm 
+(see (24.8)), we can write 
+(<r • p)x = - Ho- • p)(<T • r) ^ 
+Now transforming the product (a • p)(a • r) by means of the formula (33.5), and 
+expanding the vector operators, we have 
+(<r • p)* = -i{p • r + itr • p x r} ^ 0,jlm 
+= {-div r - (r • V) - a • r x p}^ tljlm 
+where 1 = r x p is the orbital angular momentum operator; the prime denotes 
+differentiation with respect to r. The eigenvalues of the product cr • I = 21 • s are 
+21 • s = j2 -12 - s2 
+= j(j + l)-l(l + l)-t 
+r j-i if i=j-2, 
+l-i-1 if 1 = J + i 
+In order to be able to use the same formulae for both cases (I = j ± 2), it is 

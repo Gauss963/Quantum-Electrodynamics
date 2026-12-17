@@ -1,0 +1,39 @@
+184 
+Radiation 
+§49 
+Using this, we obtain from (49.10) 
+2 w(nLSJ -> n'L'SJ') = \(n'L'\\d\\nL)\2. (49.12) 
+This quantity is thus found to be independent of the initial value of J. 
+For radiation from a gas whose temperature is much greater than the fine- 
+structure intervals in the atomic term nSL, the states with different J are uniformly 
+occupied, i.e. all values of J are equally probable. The probability that the atom is 
+at a level with some definite value of J is then 
+2J + 1 
+(2L+1)(2S + 1)’ 
+(49.13) 
+i.e. is equal to the ratio of the statistical weight of the level to the total statistical 
+weight of the term nSL. Averaging the expressions (49.10) or their sums (49.12) 
+with respect to these probabilities is equivalent to multiplying by the factor (49.13). 
+This averaging will be denoted by a bar over the letter w. The total probability of 
+emission of all the lines in a spectral multiplet (formed by all possible transitions 
+between the fine-structure components of the two terms nSL and n’SL') is the sum 
+w(nLS -* n'L'S) = 22 w(nLSJn’L’SJ’). (49.14) 
+J J' 
+Since, of course, 
+2 (2J + 1) = (2S + 1)(2L + 1), 
+J 
+the result obtained for the total probability agrees with (49.12). Thus the relative 
+probability (which is the same thing as the relative intensity) of a single line is 
+w(nLSJ n'L’SJ') (2J + 1)(2J'+ 1) fL' J' S]2 
+w(nLS-+n'L'S) 2S +1 [j L lj' ( 
+The analysis of the numerical values given by this formula shows that the 
+strongest lines in the multiplet are those for which A J = A L (called main lines, 
+while the remaining components of the multiplet are called satellites). The intensity 
+of the main lines increases with the initial value of J. 
+Summation of the quantities (49.15) with respect to J' and J gives respectively 
+2 HnLSJ-> n’L’SJ’) 1 
+_r__ _ _T 1_ 
+w(nLS-+ n’L’S) ~ (2L + 1)(2S + 1)’ 
+2 w(nLSJ n’L’SJ’) 2/,+ J 
+w(nLS-+n’L’S) = (2L + 1)(2S + 1)'. 
+(49.16) 

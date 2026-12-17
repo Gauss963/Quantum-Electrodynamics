@@ -1,0 +1,38 @@
+394 
+Interaction of Electrons with Photons 
+§92 
+tinuous and the discrete spectrum is not essentially a physically distinctive point. 
+Let us now consider the case where both parameters v, v’>\. The motion of 
+both the initial and the final electrons is then quasi-classical. If the condition 
+h(o<p2l2m is also satisfied, the matrix element too is quasi-classical. Then the 
+formula of quantum mechanics must become the result given by the classical 
+theory (see Fields, §70). We shall, however, suppose that p2/2m ~ ftco, so that we 
+need an asymptotic expression for the function F(£) when v, v'-^co and 1; a 
+more exact condition will be stated below, (92.24). 
+To derive this expression, we start from the integral representation of the 
+hypergeometric function, QM, (e.3), writing it as 
+-Trpv' r 
+F(ipvr, iV, 1, £) = f tipv'-\l ~ tyipv'( 1 - t£rv dt\ (92.19) 
+c 
+where 
+p = v\v\ 0 < p < 1, 
+so that 
+£ - — 4p/(l - p)2. (92.20) 
+The contour of integration is taken as shown in Fig. 17, passing along part of the 
+real axis and avoiding the points t = 0 and t = l.t 
+When v, v’> 1, the value of the integrand is small on the lower part of this 
+contour, and may be neglected. On passing downwards round the point t = 0, the 
+integrand is multiplied by the small factor exp(-27rpv’), and on passing upwards 
+round t = 1 it is multiplied by expilrrpv'). The integral 
+-irpi/ r fP 
+F = «l)=ik*<i-,nv-«r <92'2,) 
+may be calculated by the saddle-point method. The saddle point to is given by the 
+condition /'(to) = 0, whence t0 = |(1 - p). At this point, however, the derivative /"(to) 
+is also zero, so that we must write 
+f(t) = /(to) + aiar3, t = t - t0, 
+t-o +--i 
+Fig. 17. 
+t For the hypergeometric function F(a, (3, y, £), the contour is to be chosen so that the function 
+V{t) = etta~y+\t- l)1'0 
+returns to its initial value on passing round the contour. When y is integral (here, y = 1), the contour 
+chosen satisfies this condition. 

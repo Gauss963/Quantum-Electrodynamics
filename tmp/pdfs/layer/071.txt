@@ -1,0 +1,38 @@
+§16 
+Helicity States of a Particle 
+57 
+representation. This may be done by direct analogy with the formulae derived in 
+QM, §103 for the wave functions of a symmetrical top. They were obtained there 
+on the basis of the formulae for the transformation of wave functions under finite 
+rotations (QM, §58). These in turn were based solely on the symmetry properties 
+with respect to rotation, and are therefore applicable to functions in the momentum 
+representation just as much as to coordinate functions. 
+In addition to the coordinates x, y, z fixed in space (with respect to which the 
+functions il/jmK are written), we shall also use “moving” coordinates £, tj, f, with the 
+£-axis in the direction of v. Without repeating the argument (cf. the derivation of 
+QM, (103.8)), we can write 
+«Jw(k) = i) 
+where is the wave function in the moving coordinates, describing the state of a 
+particle with a definite value of the ^-component of the angular momentum, ]} = A; 
+in the momentum representation, of course, this function is the same as the 
+amplitude u(x). The normalized wave function (see below) is 
+fc(k) = V"4^ D(iUv)u,k>(k). (16.4) 
+Here, however, there is a question of the choice of phases, because of the 
+following non-uniqueness: a rotation of the coordinates £, rj, f relative to x, y, z is 
+defined by three Eulerian angles a, ]8, y, whereas the direction of v, on which the 
+particle wave function can alone depend, is defined by the two spherical angles a = <\> 
+and = 6. It is thus necessary to agree on some definite choice of the angle y. We shall 
+take y=0, defining D^m(v) as. 
+D&W = D&(<fc 6, 0) = d&W. (16.5) 
+From QM, (58.21), the functions (16.5) are seen to satisfy the orthonormality 
+conditions: 
+I Di% *(v)Dj&,2(v) ~ Shh K’n2, (16.6) 
+where dov = sin 6 dO d<f>. The orthogonality of the functions with respect to the 
+suffix A is ensured by the factor w(A). Thus the functions are orthogonal in all 
+three suffixes, as they should be, and with the coefficient chosen in (16.4) they are 
+normalized by the condition* 
+I |«ten*|2 do, = 1. (16.7) 
+Here we assume that the amplitudes w(A) are normalized to unity: w(A)w(A)* = 1. 
+Let us now consider the behaviour of the wave functions of helicity states 
+under inversion of the coordinates. The product of the polar vector v and the axial 
+vector j is a pseudoscalar. It is therefore obvious that inversion will change a state 

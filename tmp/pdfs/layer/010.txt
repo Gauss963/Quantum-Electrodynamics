@@ -1,0 +1,27 @@
+Contents 
+xii 
+§125. The relativistic equation for bound states 552 
+§126. The double dispersion relation 559 
+§127. Photon-photon scattering 566 
+§128. Coherent scattering of a photon in the field of a nucleus 573 
+§129. Radiative corrections to the electromagnetic field equations 575 
+§130. Photon splitting in a magnetic field 585 
+§131. Calculation of integrals over four-dimensional regions 592 
+XIII. ASYMPTOTIC FORMULAE OF QUANTUM 
+ELECTRODYNAMICS 
+§132. Asymptotic form of the photon propagator for large momenta 597 
+§133. The relation between unrenormalized and actual charges 601 
+§134. Asymptotic form of the scattering amplitudes at high energies 603 
+§135. Separation of the double-logarithmic terms in the vertex operator 608 
+§136. Double-logarithmic asymptotic form of the vertex operator 614 
+§137. Double-logarithmic asymptotic form of the electron-muon scattering amplitude 616 
+XIV. ELECTRODYNAMICS OF HADRONS 
+§138. Electromagnetic form factors of hadrons 624 
+§139. Electron-hadron scattering 629 
+§140. The low-energy theorem for bremsstrahlung 632 
+§141. The low-energy theorem for photon-hadron scattering 635 
+§142. Multipole moments of hadrons 638 
+§143. Inelastic electron-hadron scattering 643 
+§144. Hadron formation from an electron-positron pair 645 
+INDEX 
+649 

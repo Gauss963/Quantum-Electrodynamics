@@ -1,0 +1,42 @@
+§62 
+Natural Width of Spectral Lines 
+241 
+over a range Aco ~ T (= T/ft). But, in order to measure the frequency distribution of 
+the photons with this accuracy, the time needed is T > 1/Aco ~ 1/r. During this time 
+the level will almost certainly decay by emission. We therefore have to deal with 
+the determination of the total probability of emission of a photon of a given 
+frequency, not with the probability per unit time. We shall calculate this total 
+probability, first of all, for a transition of an atom from some excited level E\ -51T1 
+to the ground level E2, which has an infinite lifetime and is therefore strictly 
+discrete. 
+Let be the wave function of the atom and the photon field, and H = H(0)+ V 
+the Hamiltonian of the system, where V is the atom-field interaction operator. We 
+shall seek a solution of Schrodinger’s equation 
+i ^ = (H(0> + V)V (62.1) 
+at 
+in the form of an expansion in terms of the wave functions of the unperturbed 
+states of the system: 
+¥ = 2 aAtWT = 2 a„(0 e~a^. 
+v v 
+(62.2) 
+For the coefficients a„(t) we obtain the equations 
+i = 2 <H VkK- exp{i(«p„ - (62.3) 
+01 v> 
+Let \v) be a state with energy %V = E2 + co, in which the atom is at the ground 
+level E2 and there is one quantum with a definite frequency or, this state will be 
+symbolized by |co2). At the initial instant, the system is in the state 11), the atom 
+being excited to the level Eu with no photons present. Thus, for t = 0 we must have 
+ai=l, av = 0 for |i/> 7* |1). (62.4) 
+The solution of equation (62.3) with this initial condition will give (with the 
+appropriate normalization of the wave functions) the probability that at time t there 
+has been a transition 1 ->2 of the atom with emission of a photon in the frequency 
+range dco: it is |aw2(0|2 dco. We are interested in the ultimate probability as t 
+dw = |aw2(°°)|2 dco. (62.5) 
+In order to clarify the problem, it may be recalled that, in finding the ordinary 
+emission probability (per unit time) with a transition l-*2 (neglecting the level 
+width), equation (62.3) has to be solved with all the av(t) on the right-hand side 
+replaced, to a first approximation, by the values (62.4). The solution thus obtained 
+is then examined for large f; cf. QM, §42. We can now describe this procedure 
+more precisely; it relates to times short in comparison with the lifetime of the 
+excited level, and the large values of t concerned are large compared with 
+l/(Ei - E2) but small compared with 1/Tx. 

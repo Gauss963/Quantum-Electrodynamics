@@ -1,0 +1,42 @@
+636 
+Electrodynamics of Hadrons 
+§141 
+This process is represented by diagrams of three types: 
+\ / 
+\ / 
+/k' k' 
+P' 
+(141.2) 
+of which the first two again have a one-particle intermediate state, and therefore a 
+pole singularity. 
+The analysis and the principle of the calculations are the same as in §140. In 
+practice, we need only determine the contribution from the pole parts of the 
+diagrams (141.2a) and (141.2b), expressing their electromagnetic vertices in terms 
+of the static form factors (the charge Ze and the anomalous magnetic moment jian), 
+as in (140.15). 
+Unlike the bremsstrahlung case, however, the corrections to the Compton- 
+effect cross-section are important only for particles that have spin. This is because, 
+for bremsstrahlung, as well as the spin-dependent corrections, there are corrections 
+arising from the energy dependence of the amplitude of the “elastic” process. In 
+photon scattering, this amplitude is replaced by form factors which, for “physical 
+external lines”, are constants independent of the energy, and therefore the cor- 
+reactions arise only from the magnetic moment, which is zero for spinless particles. 
+We shall discuss the scattering of a photon by a spin-2 hadron. 
+If Mfi denotes the contribution of the pole diagrams to the scattering amplitude, 
+then (cf. (86.3), (86.4)) 
+Mfi = -47T(Ze)2e^ev(UQ^u)9 (141.3) 
+where 
+Q" = (7m + {r _ s,) + (y- _ s") yp--.7k^-2M iy» + S'»), 
+s = (p + k)2 = (p' + k')2, u = (p-k')2 = (p’-k)2. 
+(141.4) 
+and for brevity we have put 
+fintr^h = ZeS», Man o^ki = ZcS'\ (141.5) 
+By interchanging the operators yp + M and using the equations u'(yp' - M) = 
+(yp — M)u = 0, we can transform (141.4) to 
+= \( * . ™dvk)y''+2p* y’(yk)-2p" 
+w ’ 2 pk 2p'k 
+y^yk') + 2p'^ g„y»(yk')-2Pn 
+2p'k' * 2 pk’ J 
+yp + yk + M _ yp -yk' + M 
+2pk * * 2 pk' 
+(141.6) 

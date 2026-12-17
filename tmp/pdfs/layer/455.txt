@@ -1,0 +1,38 @@
+§99 
+particle m) 
+The Method of Equivalent Photons 
+441 
+dCTr = \Mf\2(27T)48i4\Pf ~ P.) ^ dPQ, 
+*r = |M„P(2,)<«»(P, - P,) 
+where dpQ represents the statistical weights of the particles Q. Using (99.10) and 
+(99.7), we find 
+da = dar • n(k)d3p\ (99.13) 
+where 
+n(k) = Z2e2 k2< 
+7r2 0)(ki +a>2ly2)2' 
+(99.14) 
+Here dar is the cross-section for process (a), resulting from a collision between a 
+real photon and a particle at rest, in which a system of particles Q is formed which 
+have momenta in certain ranges; da refers to the process (b) of formation of the 
+same system Q when a fast particle (of mass M) collides with the same particle at 
+rest, loses momentum p - p' = k, and remains in the range d3pf of values of p'. The 
+factor n(k) in (99.13) may be interpreted as the number density (in k-space) of the 
+photons equivalent to the electromagnetic field of the fast particle. 
+The integration over d3pf is equivalent to one over d3k = do) d2k±. On integrat¬ 
+ing over d2ku we obtain the cross-section for a process in which the total energy E 
+of the system of particles Q lies in a given range dE = dco (E - m = e - ef = 
+where e and ef are the initial and final energies of the particle M). Integration over 
+the directions of k± signifies averaging over the directions of polarization of the 
+incident photon (and multiplying by 2tt). The result is 
+da = n((o) dard(o, 
+(99.15) 
+where 
+n((o) = J n(k)27rki dk± 
+- 2ZV f k{ dk± 
+7TO) J (k2±+ coVy2)1’ 
+The integral over dk± diverges when k± is large, but the divergence is only 
+logarithmic. This enables us (within the range of validity of the method) to obtain a 
+result in the logarithmic approximation: it is assumed that not only the argument of 
+the logarithm but the logarithm itself is large. To this accuracy, it is sufficient to 
+take as the upper limit of integration klrnax ~ m, the upper limit of the inequality 
+(99.12). Integration then gives for the frequency distribution of equivalent photons 

@@ -1,0 +1,41 @@
+452 
+Interaction of Electrons with Photons 
+§101 
+of the emitted photon in the frame of reference where the electron is at rest on 
+average (q = 0, q0 = m *) is 
+_SCO_ 
+1 + (sco/m *)(1 - cos 6y 
+(101.12) 
+where 0 is the angle between k and k'; cf. (86.8). We may say that the frequencies 
+o)f are harmonics of co. 
+In the notation previously used (§64), the amplitude of the process of emission 
+of the sth harmonic is M}-}, and the expression 
+dW- -|MW <2">,s"’<sk+«- ■- *■> <>»u3> 
+gives the corresponding differential probability per unit volume and unit time.t 
+The amplitudes have a structure similar to that of the scattering amplitudes 
+with plane waves, ii(pf)... u(p); the operations of summation over polarizations of 
+the particles are therefore carried out in the usual manner. After summation over 
+the polarizations of the final electrons and the photon and averaging over the 
+polarizations of the initial electron, we have 
+dWs = dk'f 8<4>($k + q-q’-k')x 
+4-rr q0q oco 
+{- 2Jl(z) + £2(l 4- 2(kMpj) (J'+I +Jl'~ 2J?)}' (1°L14) 
+In order to integrate this expression, we note that, owing to the axial symmetry 
+of the field of a circularly polarized wave, the differential probability is independent 
+of the azimuthal angle $ around the direction of k. This fact, together with the 
+presence of the delta function, enables us to integrate over all variables except one, 
+which we take to be the invariant u = (kk')f(kp'). Then, after integration over 
+d3k d(j> d(qb + a/), we find 
+8(4)(sk + q-q'-k') d3q'd3k' 
+qb<*>' 
+2tt du 
+For, in the centre-of-mass system (in which sk + q = q + k' = 0), this integration 
+gives 27r|q/|d cos dlEs, where Es = sco + q0 = (o' + qb and 6 is the angle between k 
+and q'; cf. the transformation (64.12). In the same system, moreover, 
+Es 1 , * Esdu 
+n f J;l rt 1 > d COS 0 7 /i/i i • 
+q,)~ |q I cos 0 |q |(1 + u) 
+t It should be noted that the normalization of the functions if/p to unit density corresponds to 
+normalization by the delta function “on the ql2ir scale”; cf. (40.17), where the factor q0/p0 on the right 
+will now be absent. It is for this reason that the number of final states of the electron must be measured 
+by the element d3q'!(2ir)3. 

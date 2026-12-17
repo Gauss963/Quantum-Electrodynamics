@@ -1,0 +1,38 @@
+§57 
+The Photoelectric Effect: Relativistic Case 
+213 
+In order to derive the first term of the expansion of this quantity in powers of Ze2, 
+we can replace i/wr in the second term in the braces by the constant (Ze2m)3l2/V7T 
+simply. The first term would vanish if treated in this way when p - k ^ 0, and it is 
+for this reason that the first relativistic correction, proportional to Ze2, has to be 
+included in ifj. When i; — 1, this correction gives a contribution to the cross-section 
+that is of the same order as the contribution of the next term in the expansion of 
+i/Wr in powers of Ze2. 
+In the* first term in (57.4) we integrate by parts, transferring the action of the 
+operator V from i//non_r to the exponential factor. The result is 
+Mfi = 2{S'(7 • e)[! + 2^ ’(p “ ^]^Ze2mr)^ + ^l(7 • e)u }, 
+(57.5) 
+where the vector suffix denotes the spatial Fourier component. As far as the Ze2 
+term we havet 
+(e-Zelmr)f-y = 
+87rZe2m 
+(p-k)4 
+(57,6) 
+To calculate the Fourier components iwe write down the equation satisfied 
+by the function i//(1): 
+(y°e + iy • V — m)i//(1) 
+eWAJu'e1*" 
+Ze2 y °u'eipr, 
+obtained by substituting (57.2) in (32.1). Applying the operator y°e + iy • V + m to 
+both sides, we find 
+(A + pV° = - Ze\7°e + 17 • V + m)(y°u') j eip r. 
+Multiplying this equation by e~lk r and integrating with respect to d3x, with the 
+t Taking the Fourier component of each side of the equation 
+(A - A2) -y- = - 4ir8(r), 
+we obtain 
+(57.6a) 
+and differentiation with respect to A gives 
+(e'Ar)q 
+87tA 
+(q +A2)2‘ 
+(57.6b) 

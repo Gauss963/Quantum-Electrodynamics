@@ -1,0 +1,39 @@
+§77 
+General Rules of the Diagram Technique 
+307 
+Omitting the integral sign and the symbol T, and also the operator symbols, the 
+factors —iey, and the arguments of the operators, we can symbolically write these 
+terms as 
+i 
+\ 
+(a) (<pAip) (<pA<p) (<£> A<J>) 
+(b) A A (^Aij,) 
+(c) (' j/ A ' j0 (<|A^) (^ A ^) 
+(d) ($A-;) A ^) (<W) 
+I I I 
+I I I 
+I - i — 1 
+(77.4) 
+For clarity, the electron and photon contractions are shown by continuous and 
+broken lines as in the diagrams. The direction of the arrows from if/ to if/ for the 
+electron contractions is the same as in the diagrams. For the internal photon 
+contractions the direction is immaterial (the photon propagator is an even function 
+of x - x'). 
+The terms thus obtained include equivalent terms which differ only in that the 
+vertices are renumbered, i.e. that the correlation between the vertices and the 
+variables is changed, or simply that the variables of integration are renamed. The 
+number of such interchanges is n!; this cancels the factor 1 In! in (77.1), and there is 
+then no need to consider diagrams differing only by interchange of vertices. This 
+has already been noted in §§73 and 74. For example, there are two equivalent 
+diagrams in the second approximation: 
+(+ A A^ ) = 
+($A^) (vf A^) = 
+/ 
+/ \ 
+(77.5) 
+In (77.4) and (77.5) only internal contractions which correspond to internal 
+diagram lines are shown (virtual electrons and photons). The operators still free are 
+contracted with external operators, and this establishes a correlation between the 
+free ends of the diagrams and certain initial and final particles. Then iff (contracting 
+with operators af or bt) gives the final electron line or the initial positron line, and 
+S (contracting with at or bf) gives the initial electron line or the final positron line. 

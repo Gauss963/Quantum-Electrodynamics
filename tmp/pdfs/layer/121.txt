@@ -1,0 +1,33 @@
+§29 The Polarization Density Matrix 
+Accordingly the matrix p is normalized by the condition 
+107 
+tr p = 2m; 
+(29.2) 
+cf. (23.4). 
+In a pure state, the mean value of the spin is given by the quantity 
+s = 2 j 
+= ^u*Xup 
+= ~ upy°Xup. (29.3) 
+The corresponding expression for a state of partial polarization is 
+s = ^tr(p7°2) = ^tr(p757). (29.4) 
+The amplitudes up and up satisfy the algebraic equations (yp — m)up = 0, 
+up(yp - m) = 0. The matrix (29.1) therefore satisfies the equations 
+(yp - m)p = p(yp - m) = 0. (29.5) 
+The density matrix must satisfy similar linear equations in the general case of a 
+state which is mixed (with respect to the spin); cf. the analogous argument in QM, 
+§14. 
+If we consider a free particle in its rest frame, the non-relativistic theory is 
+applicable. In that theory the state of partial polarization is completely defined by 
+three parameters, the components of the mean spin vector s (see QM, §59). It is 
+therefore clear that the same parameters will define the polarization state after any 
+Lorentz transformation, i.e. for a moving particle. 
+Let twice the mean spin vector in the rest frame be denoted by in a pure state 
+|£| = 1, in a mixed state |£| < 1. For a four-dimensional description of the polariza¬ 
+tion state it is convenient to define a 4-vector a^ which in the rest frame is the same 
+as the three-dimensional vector £; since £ is an axial vector, a^ is a 4-pseudovector. 
+This 4-vector is orthogonal to the 4-momentum in the rest frame (in which 
+a^ = (0, £), p^ = (m, 0)); in any frame, we therefore have 
+a^= 0. (29.6) 
+In any frame, moreover, 
+-£2. (29.7) 
+The components of the 4-vector in a frame in which the particle is moving 

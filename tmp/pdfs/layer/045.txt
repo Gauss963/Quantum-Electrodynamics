@@ -1,0 +1,46 @@
+§9 
+A Two-photon System 
+31 
+We see that the transformation properties of the antisymmetric tensor aik under 
+rotations are equivalent to those of a single scalar (cf. the second footnote to §6). 
+When the latter is assigned a “spin” zero, the angular momentum of the state is 
+found to be J = L. Thus the tensor aik corresponds to odd states of a photon 
+system with even angular momentum J. 
+Let us now consider the symmetric tensor sik. Since this is unaltered when n 
+changes sign, it corresponds to even states of the photon system. Hence all the 
+components sik can be expressed in terms of spherical harmonic functions of even 
+order L (including zero). It is well known that any symmetric tensor sik of rank two 
+can be expressed as the sum of a scalar Su and a symmetric tensor s'ik with zero 
+trace (s'u = 0). 
+The scalar s„ can be assigned a “spin” zero, and the angular momentum of the 
+corresponding states is therefore J = L, i.e. is even. The tensor has “spin” two 
+(see QM, §57). Adding this “spin” to the even “orbital angular momentum” L by 
+the law of addition of angular momenta, we find that for a given even JV 0 three 
+states are possible (with L = J ± 2, J), and for odd JV 1 two states (with L = J ± 1). 
+The exceptions are J = 0 with one state (L = 2) and J = 1 with one state (L = 2). 
+In these calculations, however, we have not yet included the condition that the 
+tensor sik is orthogonal to the vector n. We must therefore subtract, from the 
+numbers of states found above, the numbers of states corresponding to a sym¬ 
+metric tensor of rank 2 “parallel” to the vector n. Such a tensor, which we denote 
+by s^k, can be written as 
+si = riibk + nkbi, 
+where b is a certain vector. According to (9.3), this vector must be such that 
+b(-n) = -b(n). Thus the tensor si which gives the “unwanted” states is equivalent 
+to an odd vector. The latter must be expressible in terms only of spherical 
+harmonics of odd order L. Moreover, the vector has a “spin” one, and therefore, 
+for any even angular momentum JV 0, two states are possible (with L = J ± 1), and 
+for any odd J one state (with L = J); an exception is J = 0 with one state (L = 1). 
+Summarizing the results obtained, we obtain the following table giving the 
+numbers of possible even and odd states of a two-photon system (with zero total 
+momentum) for various values of the total angular momentum J: 
+J even odd 
+0 1 1 
+1 0 0 
+2k 2 1 
+2k+ 1 1 0 
+(9.5) 
+where k is any positive integer (not zero). We see that for odd J there are no odd 
+states, and the value J = 1 cannot occur.t 
+The wave function Aik of the two-photon system determines the correlation 
+between the polarizations of the photons. The probability that both photons 
+t Another way of deriving these results is given in §70, Problem 1. 

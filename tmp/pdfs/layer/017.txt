@@ -1,0 +1,46 @@
+§1 
+The Uncertainty Principle in the Relativistic Case 
+3 
+corresponds to a momentum uncertainty Ap ~ me, which in turn corresponds to the 
+threshold energy for pair production. 
+In a frame of reference in which the electron is moving with energy e, (1.3) 
+becomes 
+A q — ch/e. (1.4) 
+In particular, in the limiting ultra-relativistic case the energy is related to the 
+momentum by e ~ cp, and 
+A q~hlp, (1.5) 
+i.e. the error Aq is the same as the de Broglie wavelength of the particle.f 
+For photons, the ultra-relativistic case always applies, and the expression (1.5) 
+is therefore valid. This means that the coordinates of a photon are meaningful only 
+in cases where the characteristic dimensions of the problem are large in com¬ 
+parison with the wavelength. This is just the “classical” limit, corresponding to 
+geometrical optics, in which radiation can be said to be propagated along definite 
+paths or rays. In the quantum case, however, where the wavelength cannot be 
+regarded as small, the concept of coordinates of the photon has no meaning. We 
+shall see later (§4) that, in the mathematical formalism of the theory, the fact that 
+the photon coordinates cannot be measured is evident because the photon wave 
+function cannot be used to construct a quantity which might serve as a probability 
+density satisfying the necessary conditions of relativistic invariance. 
+The foregoing discussion suggests that the theory will not consider the time 
+dependence of particle interaction processes. It will show that in these processes 
+there are no characteristics precisely definable (even within the usual limitations of 
+quantum mechanics); the description of such a process as occurring in the course 
+of time is therefore just as unreal as the classical paths are in non-relativistic 
+quantum mechanics. The only observable quantities are the properties (momenta, 
+polarizations) of free particles: the initial particles which come into interaction, and 
+the final particles which result from the process (L. D. Landau and R. E. Peierls, 
+1930). 
+A typical problem as formulated in relativistic quantum theory is to determine 
+the probability amplitudes of transitions between specified initial and final states 
+(t =f=oo) of a system of particles. The set of such amplitudes between all possible 
+states constitutes the scattering matrix or S-matrix. This matrix will embody all the 
+information about particle interaction processes that has an observable physical 
+meaning (W. Heisenberg, 1938). 
+There is as yet no logically consistent and complete relativistic quantum theory. 
+We shall see that the existing theory introduces new physical features into the 
+nature of the description of particle states, which acquires some of the features of 
+t The measurements in question are those for which any experimental result yields a conclusion 
+about the state of the electron; that is, we are not considering coordinate measurements by means of 
+collisions, when the result does not occur with probability unity during the time of observation. 
+Although the deflection of a measuring-particle in such cases may indicate the position of an electron, 
+the absence of a deflection tells us nothing. 

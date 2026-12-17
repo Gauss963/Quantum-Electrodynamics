@@ -1,0 +1,44 @@
+§13 
+The Transformations C, P and T 
+49 
+Anticipating a little, we may mention that the operator of the interaction 
+between charged particles and the electromagnetic field is given by the product of 
+the operator 4-vectors A and j. Since charge conjugation changes the sign of j, the 
+invariance of the electromagnetic interaction under this transformation means that 
+the sign of A must also be changed. Thus photons are charge-odd particles. 
+This behaviour of the operators A is in accordance with the properties of the 
+4-potential in the classical theory: from the transformations 
+C: (Ao, A) -»(—Ao, —A)ti r, 
+P: (A0, A)-»(Ao,-A)t>_r, 
+CPT: (Ao,A)^(-A0,-AK_r, 
+it follows that 
+T: (Ao, A)-» (Ao, ~A)-t>r, 
+in agreement with the classical rule for the transformation of the electromagnetic 
+field potentials under time reversal. 
+The requirement of CPT invariance does not impose any limitations on the 
+properties of the particles themselves, but it implies certain relations between those 
+of particles and antiparticles. Firstly, their masses must be equal, as is evident from 
+the relation described in §11 between 4-inversion and the basis of the concept of 
+particles and antiparticles. Next, it follows from CPT invariance that there is only a 
+difference of sign in the proportionality coefficients between the electric and magnetic 
+moment vectors and the particle and antiparticle spin vector. The magnetic moment 
+changes sign under the C and T transformations but (being an axial vector) is not 
+affected by the P transformation. Hence the CPT transformation, which converts a 
+particle into an antiparticle, does not change the sign of the magnetic moment; the spin 
+vector does change sign. The same applies to the electric moment, which is unchanged 
+by time reversal but changes sign under the C transformation and (being a polar 
+vector) under spatial inversion. 
+The requirements of P and T invariance (if complied with) restrict the proper¬ 
+ties of each particle, prohibiting the existence of an electric dipole moment: the 
+only vector that can be constructed from the (//-operators of an elementary particle 
+at rest is its spin operator vector, which is P-even and T-odd, and can therefore give 
+rise to a magnetic moment but not an electric moment. We must emphasize that 
+either P invariance or T invariance is sufficient to invoke this prohibition. 
+PROBLEM 
+Determine the charge and spatial parities of a system of two particles with spin zero (particle and 
+antiparticle) and orbital angular momentum of relative motion 1. 
+Solution. Interchanging the coordinates of the particles is equivalent to inversion (about their 
+centre of mass), and therefore multiplies the orbital function by (-1)*; interchanging the charge variables 
+is equivalent to charge conjugation, and multiplies the “charge” factor in the wave function by the 
+required parity C. The condition C(-l)< = 1 gives 
+c = (-!)'. 

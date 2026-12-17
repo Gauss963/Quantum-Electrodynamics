@@ -1,0 +1,40 @@
+348 
+Interaction of Electrons 
+§85 
+Then (85.1) becomes 
+Sfi = - it JJ <t'i*<l'2*U(r)if/Iif/2 d3x, d3x2, (85.2) 
+where t is the time integration range. 
+The actual calculation of the elastic-scattering amplitude, under these assump¬ 
+tions, can be divided into two stages. We first average the S-operator over the 
+wave functions of the unchanged (ground) states of the two atoms (for given 
+coordinates ri and r2 of their nuclei) and over the photon vacuum: no photons are 
+present at the beginning and end of the process. We then obtain a quantity which is 
+a function of the distance between the nuclei, and which we denote by (S(r)).f In 
+order to find the required transition matrix element, we have then to calculate the 
+integral 
+Sfi = JJ t/'i*</'2*<S(r))t//i</>2 d3Xid3x2. (85.3) 
+Comparison with (85.2) shows that, if (S(r)) is obtained in the form (S(r)) = 
+-itU(r), then the function U(r) is the required energy of interaction of the atoms. 
+Since we are here concerned with a collision not of elementary particles but of 
+more complicated systems, namely atoms, which may be excited in the inter¬ 
+mediate states, the usual formal rules of the diagram technique are not directly 
+applicable, and we shall begin from the expression of the S-operator as the 
+expansion (72.10). 
+In the interaction of atoms, the important field components are those whose 
+frequencies are of the order of atomic frequencies or less. The corresponding 
+wavelengths are large compared with atomic dimensions. The electromagnetic 
+interaction operator can therefore be taken in the form 
+V = ~E(r,) • di - E(r2) • d2, (85.4) 
+where di, d2 are the dipole moment operators of the atoms (i.e. the time-dependent 
+or Heisenberg operators) and E(r) is the electric field operator at the positions of 
+the corresponding atoms. 
+The mean values of the dipole moment of the atom in its stationary states are 
+zero (QM, §75). Hence it follows that a non-zero amplitude occurs only in the 
+fourth approximation of perturbation theory, i.e. as the matrix element of the 
+operator 
+s(4) = J dti... J dt4. T{V(tOV(t2)V(t3)V(t4)}: (85.5) 
+in lower orders, every term in the product of operators V will contain at least one 
+of the operators d} and d2 in the first degree, and on averaging over the state of the 
+corresponding atom the result is zero. 
+t In place of the more lengthy notation for a diagonal matrix element, indicating the states of the 
+atom and of the photon field. 

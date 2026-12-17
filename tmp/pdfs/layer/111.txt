@@ -1,0 +1,29 @@
+§26 
+Charge Conjugation and Time Reversal of Spinors 
+91 
+to obtain the “time-reversed” wave function (Ti//) in the same representation as the 
+original i//, we must also perform some unitary transformation on the components 
+of ijj* (or i//). Thus the action of the operator T on if/ can be written, similarly to 
+(26.2), as 
+fi//(t, r)= Uri/K-t, r), 
+(26.11) 
+where UT is a unitary matrix. 
+Dirac’s equation satisfied by if/ is 
+(ly0Jt + >y ' v - m )<Kf> r) = o, 
+and the equation for ijj is 
+(17°^- +*7 • V+ r) = 0. 
+In the latter equation we change t into —t and multiply on the left by -UT: 
+^iUry0-^- iUTy • V^i//(-t, r) - mUT*p(-t, R) = 0. 
+We want the function UTijj(—t, r) to satisfy the same equation as if/(t, r): 
+(iy°di +iy‘V) utH-^ r) - mUTij/(-t, r) = 0. 
+Comparing the two equations, we find that the matrix UT must satisfy the 
+conditions 
+UTy° = y°UT, UTy = —yUT- (26.12) 
+In the spinor and standard representations, these conditions are satisfied by the 
+matrixf 
+UT = iy*yly°- (26-13) 
+Thus the effect of the operator T is given by 
+fi//(t, r) - iy3yly°^(~t, r) = iy3ylif/*(-t, r). (26.14) 
+The explicit form of this transformation for the spinor representation is 
+T: Vd->iyA*, (26.15a) 
+t The choice of the phase factor in (26.13) depends on that in (26.5); see the second footnote to §27. 

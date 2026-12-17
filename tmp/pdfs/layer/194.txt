@@ -1,0 +1,32 @@
+180 
+Radiation 
+§48 
+see §8, Problem. Because of the relation (48.8), all terms with even L in this 
+difference are zero, and the resulting formula for £2 differs from (48.9) only in that 
+the summation is over odd instead of even values of L. 
+Secondary nucleus polarization 
+Finally, if we are interested only in the final polarization of the nuclei, we must 
+put p(y)-+ 8. If the integration with respect to directions of the photon is also carried 
+out, the density matrix of the secondary nucleus is 
+(Mf\p\M'f) = J w(n)(Mfn\p\M'fn) do 
+= (2J, + 1) 2 (-l)2/,_M,_i#i x 
+m, Mj, M,' 
+X(-M/ -L Mf)(-Mf -m 
+The polarization moments calculated by means of this matrix are 
+= (-l)J,+//+L+V[(2Ji + l)(2Jf + l)]|jj * (48.17) 
+If the initial nucleus is unpolarized, so is the final nucleus, but there exists a 
+correlation polarization, i.e. a polarization of the nucleus after emission in a 
+specified direction. Putting p(l)-^ 5/(27; + 1) (and correspondingly w(n) = 1/4tt) and 
+calculating as in the derivation of (48.9), we obtain for the density matrix describing 
+this polarization 
+<M,;„|(.|M;^-(2i+lX-l)''*»t*'i2i(ZL+l)('I j, L0)(J'm, \ 4)x 
+x(t Jj J,}D^)(n)- (48-18) 
+The corresponding polarization moments are 
+= iL(-l)I+',+J/(2j + 1)V[(2L + 1K2J/ + 1)] x 
+x(i -i o){j 1(4819) 
+Only even-order moments occur (which is also a consequence of the conservation 
+of parity already mentioned). 
+If the secondary nucleus in turn emits a photon, it will generate an anisotropic 
+distribution, being polarized. Since the polarization moments (48.19) depend on the 
+direction n of the photon emitted in the first decay, there is a certain correlation 
+between the directions of successively emitted photons (with an unpolarized 

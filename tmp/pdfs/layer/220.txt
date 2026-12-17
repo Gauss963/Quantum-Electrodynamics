@@ -1,0 +1,43 @@
+206 
+Radiation 
+§55 
+The accuracy with which this rule is obeyed depends, of course, on the exactness 
+of conservation of the isotopic spin of the nucleus. 
+The probability of E1 transitions in the nucleus is influenced also by the recoil 
+of the rest of the nucleus when a particular nucleon moves. The result is that the 
+protons contribute to the dipole moment with an effective charge e(l - Z\A) instead 
+of e, and the neutrons with a charge -eZ\A instead of zero (see QM, §118). The 
+decreased effective charge of the proton causes some reduction in the probability 
+of El transitions. 
+The energy levels of non-spherical nuclei have a rotational structure, and 
+therefore such nuclei show a characteristic rotational structure of the y-ray 
+spectrum. 
+The symmetry of the field in which the nucleons move in a “fixed” non- 
+spherical (axial) nucleus is the same as the symmetry of the field in which electrons 
+move in a “fixed” diatomic molecule consisting of like atoms (the point group Cxh)- 
+The symmetry properties of the levels of a non-spherical nucleus (and hence the 
+selection rules for the matrix elements) are therefore analogous to those of the 
+diatomic molecule (see QM, §119). In particular, electric dipole transitions within a 
+single rotation band (i.e. without change in the internal state of the nucleus) are 
+forbidden, as in a diatomic molecule of like atoms; cf. §54. Such transitions 
+therefore occur as E2 or M1 transitions. In the former the total angular momentum 
+J of the nucleus can change by 2 or 1, in the latter by 1. 
+According to (46.9), the probability of a quadrupole transition, summed over 
+values of the component M' of the total angular momentum of the nucleus in the 
+final state, is 
+h>E2 = 2 ia'nM'|QgLm|/nM>p, 
+where J is the total angular momentum of the nucleus, ft its component along the 
+axis of the nucleus, and m =M-M'. By means of QM, (110.8) this sum can be 
+expressed in terms of the squares of given quantities, the diagonal (with respect to 
+the internal state of the nucleus) quadrupole transition moments Q2\, defined 
+relative to coordinates moving with the nucleus. Here A = ft - ft', so that in the 
+case considered (ft' = ft) only the component Q2o appears. The quantity 
+eQo = « J p..(2£2 - £2 - t}2) dg dr)d£ = - 2e(Q20)n 
+is called simply the quadrupole moment of the nucleus. Hence 
+= l (55.3) 
+Explicitly, we have 
+inl o r p to5 n2(J2-n2) 
+wE2(a/ i) 20ftc; Q0 _ 1)J(/ + 1)(2J + jy 
+wE2(SIJ - 2) = 
+a,5 2 (j2-n2w-p2-n2] 
+4i? Vo (J - l)J(2J - 1)(2J + l)- 

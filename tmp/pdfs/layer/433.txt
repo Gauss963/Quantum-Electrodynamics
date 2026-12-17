@@ -1,0 +1,36 @@
+§96 
+Bremsstrahlung in the Ultra-relativistic Case 
+419 
+An extra factor 2 has been included because the integration over z is to be taken 
+from 0 to Zi, whereas, when the azimuth 4> varies from 0 to tt and from it to 2ir, 
+each value of z occurs twice. 
+The integration over z is effected by means of formula (92.14), which, for 
+v’ = - v (and F(z) accordingly real), becomes 
+F2 + 
+F'2 = JL A 
+v2 dz (zFF'). 
+The integral of this expression is ZiF(z\)F'(z\)lv2. The value of ZiF(zO = F(l) is 
+taken from (95.17), and the limit of F'(zi -> 1) is given byt 
+F'(z) = F(1 — iv, 1 + iv, 2, z) 
+--[logd-zl + l/Cv)]^1^ 
+7TV 
+where 
+/(v) = iwi + iv) + ^(1 - iv) - 2^(1)] 
+i 
+^n(n2+v2)’ 
+nz) = nz)IT(z). 
+(95.19) 
+Substituting the above expressions in (95.18), we obtain as the final formula 
+ddE+ = 4Z2ar2e(el + e2- + 5e+e-)[log\ - f(aZ)]%. (95.20) 
+L mco 2 J (v 
+The total cross-section for pair production by a photon with energy o) is 
+a = fZ2ar2[log^-^-/(«Z)]. (95.21) 
+We see that the only change in these formulae is that a universal function f(aZ) of 
+the atomic number is subtracted from the logarithm. Figure 18 shows a graph of 
+this function. For v < 1, f(v) ~ 1.2jA 
+§96. Exact theory of bremsstrahlung in the ultra-relativistic 
+case 
+The matrix element for the bremsstrahlung process is 
+Mfi = f (//i~p'*(a ■ e*) <Tik'd3x; (96.1) 
+t The derivation of this formula is in the Appendix to the paper by H. Davies, H. A. Bethe and L. C. 
+Maximon, Physical Review 93, 788, 1954. 

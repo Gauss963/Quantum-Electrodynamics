@@ -1,0 +1,42 @@
+§138 
+Electromagnetic Form Factors of Hadrons 
+625 
+which itself may be part of a more complex diagram (for example, that for elastic 
+electron scattering by a hadron). The broken line in the diagram (138.2) represents a 
+virtual photon; it cannot correspond to a real photon, since a free particle cannot 
+absorb (or emit) such a photon; and 
+q2 = (P2-Pi)2<o. 
+If we take first a hadron with spin zero, let U\ and u2 be the wave amplitudes of 
+the initial and final states of the hadron, in which its 4-momenta are pi and p2; for a 
+spin-zero particle these amplitudes are scalars (or pseudoscalars).t The hadron 
+transition current Jfi between these two states must be bilinear in U\ and uf. We 
+can write it 
+Jfi = u1Tux, (138.3) 
+where the 4-vector T is an unknown vertex operator (the circle in the diagram 
+(138.2)). If we put Mj = u2 = 1, then Jfi = T. 
+The conservation of current is a universal property in electrodynamics, due to 
+the gauge invariance of the theory. In the momentum representation, it is expressed 
+by the orthogonality of the transition current and the photon 4-momentum q = 
+P2~ Pi- 
+qjfl — 0. (138.4) 
+Here, this means that T must have the form 
+T = PF(q\ (138.5) 
+where P = p{ + p2 and F(q2) is a scalar function of q2, which is the only invariant 
+independent variable. Since the type of hadron is unchanged by the transition, 
+Pi = Pi = M2, where M is the mass of the hadron, and hence Pq = 0. 
+The matrix elements (138.3) with T given by (138.5), and therefore the operator 
+J, are true 4-vectors. The interaction operator (138.1) is consequently a true scalar. 
+Thus the electromagnetic interaction of spin-zero hadrons is necessarily P -in¬ 
+variant. It is also T-invariant. Time reversal interchanges the initial and final 
+4-momenta, leaving the sum P = pi + p2 unaltered, and changes the sign of the 
+space components of the 4-momenta but not the time components. This is also the 
+way in which the components of the 4-potential A are transformed, so that the 
+product JA is unaltered. 
+The invariant function F(q2) is called the electromagnetic form factor of the 
+hadron. The explicit form of this quantity cannot, of course, be established in a 
+phenomenological theory, but it is real (in the region q2<0 at present under 
+consideration), as follows from the same arguments as were used in §116 for the 
+t The plane wave is written in the form i//= [m/V(2e)]e~ipx. The normalization to one particle per 
+unit volume corresponds (for spin-zero particles) to the normalization of the scalar by u*u = 1, and we 
+can take simply u = 1 (§10). In the following we define the transition current with respect to the 
+amplitudes u\, m, in accordance with the notation used in §64. 

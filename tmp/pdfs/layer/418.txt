@@ -1,0 +1,51 @@
+404 
+Interaction of Electrons with Photons 
+§93 
+we can put (93.8) in the form 
+d(T = -Z2ar2e^r — 8d8-8'd8'd<f>x 
+7T sq (O 
+y( s2 8'2 a>2 82+ 8'2 
+1(1 + 82)2 (1 + 8'2)2 2ee' (1 + S2)(l + S'2) 
+- (— -u 8S'cos 4> } 
+\e s') (1 + S2)(l + S'2)J‘ 
+(93.13) 
+Putting q2 = (n x q)2 + (n • q)2 (n = k/co), we can easily find that for small angles 
+^ = (S2 + S'2 - 288' cos </>) + - ^^) ■ (93.14) 
+When S — S' — 1, the second term in (93.14) is small compared with the first. The 
+two terms become comparable at even smaller angles, where 8 ~ m/e. Although q 
+here becomes particularly small (q ~ m2/e m), the integrated contribution from 
+this region to the cross-section is still small compared with that from the whole 
+region 8^1 (the ratio of the contributions is easily seen to be m2/e2). But q can 
+also reach values q ~ m2/e when 8 ~ 8' ~ 1 if 
+\8 - 8’\ ^ m/e, cf) ^ m/e. (93.15) 
+The contribution from this region is of the same order as the whole integral 
+cross-section, or may even be the principal term in it (see below). 
+The integration of (93.13) with respect to </> and 8' gives the angular distribution 
+of photons (with given frequency), regardless of the direction of the secondary 
+electronit 
+da = 8 Z2ar 
+2 d(i) £^_ 
+8d8 
+2^' 
+X {[? + 
+<0 e (1 + 8 ) 
+482 
+(1 + S 
+I. 2ee’ If 
+108 7^7 “2b 
++ —+ 2- 
+E 
+1682 
+(1 + 8V ]}• 
+(93.16) 
+Integrating with respect to 8, we find the spectral distribution of the radiation in 
+the ultra-relativistic case: 
+da a = 4 Z2ar2e dco b 
+oj e 
+(93.17) 
+this formula can also, of course, be obtained directly from (93.9). 
+The presence of the logarithm of a large quantity (the ratio ee'lmco ~ e'/m > 1 
+t The integration over <p from 0 to 2ir is taken first. That over S' is conveniently replaced by integration 
+over the difference |A| = |8' - 8|, dividing the range into parts, from 0 to some A0 and from Ao to where A0 
+satisfies the inequalities m/e In each region, appropriate approximations are possible in the 
+integrand. 

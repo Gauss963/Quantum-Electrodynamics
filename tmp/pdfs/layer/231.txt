@@ -1,0 +1,35 @@
+§58 
+Photodisintegration of the Deuteron 
+217 
+where I = 2.23 MeV is the binding energy (see QM, §133).t The wave function of 
+the final state can be taken to be that of free motion, i.e. the plane wave 
+i//' = eipr. (58.3) 
+The reason is that, in the theory under consideration, the “size of the deuteron” 1 Ik 
+is assumed large in comparison with the effective interaction radius a. The 
+interaction between the proton and the neutron therefore has to be taken into 
+account only in S states, and can be neglected in states with 1^0, whose wave 
+functions are small at small distances. According to the selection rules, electric 
+dipole transitions between two S states (the ground state and an S state of the 
+continuous spectrum) are forbidden, and it is therefore possible in this case to 
+neglect the nucleon interaction in the final state. 
+Integration by parts gives the matrix element 
+see the second footnote to §57. 
+Using also the equation 
+M(*2 + p2): 1 + M 
+co, 
+which expresses the conservation of energy, we finally obtain the photodisin¬ 
+tegration cross-section (in ordinary units) as 
+(e)_877 ft2 Vl(ftw -1)3'2 
+3 01 M (M3 
+(58.4) 
+(H. A. Bethe and R. Peierls, 1935). It has a maximum at ftco = 21, and tends to zero 
+as h(o-*I or h(o -»00. 
+The electric dipole absorption of the photon, described by formula (58.4), does 
+not, however, give the main contribution to the cross-section near the photoelectric 
+t This function can be made more accurate by including a correction due to the finiteness of a, the 
+normalization coefficient in (58.2) being replaced by 
+V27t(1 - aKY 
+see QM, (133.13). A factor 1/(1 - aK) accordingly appears in the cross-section formulae. This correction 
+is in fact quite large: for the ground state of the deuteron, aK « 0.4. 
+The deuteron ground state is 3Si, with a small “admixture” of 3Di due to the action of the tensor 
+nuclear forces (see QM, §117). This admixture will be neglected, and therefore so will the tensor forces. 

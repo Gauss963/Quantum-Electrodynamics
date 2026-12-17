@@ -1,0 +1,38 @@
+498 
+Exact Propagators and Vertex Parts 
+§112 
+In (a) the divergence is quadratic; in all the others (r = 0 and r = 1) it is logarithmic. 
+The diagram (112.2d) is the first correction to the vertex operator. It must 
+satisfy the condition (110.19), which we shall here write as 
+M(p)A^(p,p;0)M(p) = 0 when p2 = m2, (112.3) 
+with 
+(112.4) 
+Let A*(p2, Pi; fc) be the Feynman integral as derived directly from the diagram. 
+This integral is logarithmically divergent, and does not itself satisfy the condition 
+(112.3), but we can obtain a quantity which does satisfy this condition by taking the 
+difference 
+A^(p2, Pi*, k) = A^(p2, pi; k) - [A»(pu px\0)]p2=m2. (112.5) 
+The leading divergent term in A^(p2, pr, k) is obtained by taking the virtual photon 
+4-momentum / in the integrand to be arbitrarily large. It ist 
+~ 47rie2 / 
+y"(yf)y*(yf)yp d4f 
+f-/2-/2 (2*r)4 
+and is independent of the 4-momenta of the external lines. In the difference (112.5) 
+the divergence therefore cancels, leaving a finite quantity. This operation of 
+removing the divergence by subtraction is called regularization of the integral. 
+It must be emphasized that the integral A**(p2, Pi; fc) can be regularized by one 
+subtraction because here the divergence is only logarithmic, i.e. as weak as it can 
+be. If the integral involved divergences of various orders, a single subtraction with 
+k = 0 might be insufficient to eliminate all the divergent terms. 
+When the first correction in (i.e. the first term in the expansion of A^) has 
+been determined, the first correction in the electron propagator (the diagram 
+(112.2a)) can be calculated from Ward’s identity (108.8), which may also be written 
+in the form 
+dJl(p)/dptl = A^(p, p;0), (112.6) 
+with the mass operator M in place of and A^ in place of T^. This equation is to 
+be integrated with the boundary condition 
+u(p)M(p)u(p) = 0 for p2 = m2, (112.7) 
+which follows from (110.20). 
+Finally, to calculate the first term in the expansion of the polarization operator, 
+we use the identity (108.14), which after contraction with respect to two pairs of 
+t The complete expression for the integral is given in (117.2). 

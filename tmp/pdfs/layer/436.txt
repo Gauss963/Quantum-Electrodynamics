@@ -1,0 +1,30 @@
+422 
+Interaction of Electrons with Photons 
+§96 
+Now using formula (90.20) for R(t) and the expressions (96.8) for p(t) and r(f), 
+we can calculate the integral with respect to time in (96.6). The integration is carried 
+out by replacing the variable t by 
+£ = -^7(&>t-k-r(t)) 
+and using the formula 
+— 00 
+where Kx is the Macdonald function. There is, however, no need to complete these 
+calculations, since we want the expression a(p) only for small values of A (A m), 
+an independent parameter. Then we obtain 
+a(p) = wJDwi • A*Ki(x), (96.9) 
+where 
+X = p^(l-n-v), 
+n = k/(o, and D is some function of p, e and k (but not of p), whose precise form is 
+unimportant.! Since, in the ultra-relativistic case, the photon is emitted at a small 
+angle 0 to the direction of the electron velocity, we have 
+X “ P «(1 - V + 202) 
+or 
+* = P (1 + 82)’ 8 = 6elm■ (96.10) 
+It has already been mentioned that (96.5) is the probability of photon emission 
+in a single passage of an electron past a nucleus at impact parameter p. The 
+cross-section for the emission of a photon with given frequency and direction is 
+obtained by multiplying by iT1 dpx dpy ~ dpx dpy = d2p and integrating with respect 
+to the impact parameter: 
+da = -0^j\a(p)\2d2p. (96.11) 
+t The spinors w, and w/ may be taken as constant in the integration, i.e. the change in the electron’s 
+polarization in its classical ultra-relativistic motion may be neglected. This can be seen from the 
+equations derived in §41. 

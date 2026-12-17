@@ -1,0 +1,49 @@
+Invariant Perturbation Theory 
+310 
+§77 
+expression may be obtained for the scattering amplitude (or rather for iMfi) in the 
+momentum representation. 
+(1) The nth approximation of perturbation theory corresponds to diagrams with 
+n vertices, each of which is the meeting point of one incoming and one outgoing 
+electron line (continuous) and one photon line (broken). The amplitude of the 
+scattering process involves all the diagrams having free ends (external lines) equal 
+in number to the initial and final particles. 
+(2) Each incoming continuous external line is associated with the amplitude 
+u(p) of an initial electron or u(-p) of a final positron (where p is the 4-momentum 
+of the particle). Each outgoing continuous line is associated with the amplitude 
+u(p) of a final electron or u(-p) of an initial positron. 
+(3) Each vertex is associated with a 4-vector - iey#A. 
+(4) Each incoming broken external line is associated with the amplitude 
+V(47t)c^ of an initial photon, and each such outgoing line with the amplitude 
+V(4ir)e* of a final photon, where e is the polarization 4-vector. The vector index p 
+is the same as the index of the matrix y* at the corresponding vertex, so that the 
+scalar product ye or ye* is obtained. 
+(5) Each continuous internal line is associated with a factor iG(p), and each 
+broken internal line with a factor -iD^ip). The tensor indices p, v are the same as 
+the indices of the matrices y*\ yv at the vertices joined by the broken line. 
+(6) The arrows have a constant direction along any continuous sequence of 
+electron lines, and the arrangement of the bispinor indices along them corresponds 
+to writing the matrices from left to right in motion contrary to the arrows. A closed 
+electron loop corresponds to the trace of the product of the matrices found on it. 
+(7) At each vertex, the 4-momenta of the lines which meet there satisfy a 
+conservation law, i.e. the sum of the momenta of the incoming lines is equal to the 
+sum of the momenta of the outgoing lines. The momenta of the free ends are given 
+quantities (subject to the general conservation law), with momentum -p assigned 
+to the positron line. Integration over d4p/(27r)4 is carried out for the momenta of 
+internal lines which remain undetermined after application of the conservation laws 
+at every vertex. 
+(8) An incoming free end corresponding to an external field is associated with a 
+factor A(e\q); the 4-vector q is related to the 4-momenta of the other lines by the 
+conservation law at the vertex. If the field is constant, the line is associated with a 
+factor A(e)(q), and integration over d^p/ilir)3 is carried out for the three-dimen¬ 
+sional momenta of internal lines which remain undetermined. 
+(9) An additional factor -1 is included in iMfi for each closed electron loop in 
+the diagram and for each pair of positron external lines if these are the beginning 
+and end of a single sequence of continuous lines. If the initial particles or the final 
+particles include more than one electron or positron, the diagrams differing by an 
+odd number of interchanges of identical particles (i.e. of the corresponding external 
+lines) must have opposite signs. 
+To clarify the last rule, it may be added that diagrams having the same 
+continuous lines, i.e. diagrams which would be identical after removal of all photon 
+lines, must always have the same sign. When identical fermions are present, the 
+sign of the amplitude as a whole is arbitrary. 

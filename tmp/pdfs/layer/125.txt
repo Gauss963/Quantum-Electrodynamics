@@ -1,0 +1,36 @@
+§30 
+Neutrinos 
+111 
+the zeros denoting two-rowed null matrices. If we use the normalization of the 
+density matrix to unity (tr pnon_r = 1), as is customary in the non-relativistic theory, 
+instead of the normalization to 2m, then the above expression must be divided by 
+2m, giving 
+i(l + cF-£) 
+in agreement with QM, (59.4), (59.5). 
+Similarly, the non-relativistic limit for the positron density matrix is 
+P=:(n )’ pnon-r= - tn(l + or • Q. 
+W Pnon-r / 
+Finally, there is a simpler expression for the density matrix in the ultra- 
+relativistic case. Putting in (29.8) |p| ~ e (and thereby neglecting small quantities of 
+order (m/s)2), substituting these expressions in (29.13) or (29.16), and taking the 
+direction of p as the x-axis, we can write 
+P = iLe(y° - yl) ± m] [l ~ (/“ y')£|| + £± * 7±)]> 
+where the upper sign refers to the electron and the lower sign to the positron. 
+When the product is expanded, the leading terms cancel, and those of the next 
+order give 
+P =b(7°- 7J)[1 -75(±£|, + £i-7±)] 
+or, again writing e(y°- y1) in the form yp, 
+p = 2(yp)[l - y5( ± £h + • y±)]. (29.21) 
+This is the required expression for the density matrix in the ultra-relativistic 
+case. It should be noticed that all the components of the polarization vector £ 
+appear in this expression equivalently, as terms of the same order of magnitude. It 
+will be recalled that C\\ is the component of this vector parallel (if £||>0) or 
+antiparallel (if C\\ < 0) to the particle momentum. In particular, for a helicity state of 
+the particle, C\\ = 2A = ±1; the density matrix then has an especially simple form, 
+P = 2 yp(l ± 2Ay5), (29.22) 
+which is, as it should be, the same as the neutrino or antineutrino density matrix, 
+these being particles with zero mass and definite helicity (see §30). 
+§30. Neutrinos 
+We have seen in §20 that the necessity of two spinors (£ and tj) to describe a 
+particle with spin \ is due to the mass of the particle. This necessity disappears if the 
+mass is zero. The wave equation which describes such a particle can be derived from a 

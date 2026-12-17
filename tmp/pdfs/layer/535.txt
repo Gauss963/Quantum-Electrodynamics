@@ -1,0 +1,47 @@
+§118 
+Anomalous Magnetic Moment of the Electron 
+521 
+In the non-physical region (0< t/m2< 4), we must put £ = el<j}. The expressions 
+for the form factors can then be written 
+gW 
+2 sin (/> ^ tan (/> 
+a cf) 
+4>n 
+J x tan x dx J, 
+2tt sin <jy 
+Finally, the following are the limiting expressions: for small |f|, 
+/(t)_1 = 3^(logf”I)’ |f|^4m2’ S(t) = a/27r, 
+and for large |f|, 
+/(,) ~1" ~ 5F (1 + 2108 X108 S)+ {’“ 'of 
+(117.18) 
+(117.19) 
+(117.20) 
+t>4m2, 
+t>4m2. 
+g(0 = - am 
+irt 
+\ Itl , fiam2/t, t> 
+l0gir!+( 0, 
+4m2, 
+4m2. 
+(117.21) 
+(117.22) 
+Formula (117.21) is valid (as regards re/) with what is called double-logarithmic 
+accuracy, i.e. as far as the squares of the large logarithms.! 
+§ 118. Anomalous magnetic moment of the electron 
+As has been shown in §116, the value of g(0) determines the radiative correction 
+to the magnetic moment of the electron. If we seek to calculate only this quantity, 
+there is of course no need to find the whole function g(t). From (117.14) and 
+(116.12), 
+g(0) = 
+img(Q f dx a_ 
+V dt 4tt J x3I2V(x- 1) 2tt* 
+(118.1) 
+With this correction, the magnetic moment of the electron is 
+- eft 
+^ 2 me 
+(118.2) 
+a formula first derived by Schwinger (1949). 
+t The expression for the vertex operator in the case of one virtual and one real external electron line 
+and a real external photon line is given by A. I. Akhiezer and V. B. Berestetskii, Quantum Elec¬ 
+trodynamics, Interscience, New York, 1965, §47.5. 

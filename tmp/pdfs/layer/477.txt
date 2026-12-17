@@ -1,0 +1,33 @@
+§103 
+The Exact Photon Propagator 
+463 
+The part of a diagram which lies between two (external or internal) photon lines 
+is called a photon self-energy part. In the general case, it can itself be divided into 
+parts joined in pairs by a single photon line, i.e. it has a structure of the form 
+Or-Or- .... -rO 
+where the circles denote parts which cannot be further subdivided in the same 
+manner; such parts are said to be compact or proper. For example, the first three 
+of the four fourth-order self-energy parts (103.11) are compact. 
+Let i&^JAir denote the sum of the infinity of compact self-energy parts. The 
+function 0V„(k) is called the polarization operator. When the diagrams are classified 
+by the number of compact parts which they contain, the exact propagator 3)^ can 
+be put in the form of a series 
+where i&^J4tt corresponds to each shaded circle. The analytical form of this series is 
+op op op 
+= D + Df-D + Df-D-j—D+- 
+47T 47T 47T 
+= d{1+£[d+d£d + ...]}. 
+(103.12) 
+where the indices are omitted, for brevity. The series in the brackets is again 3. 
+Hence 
+2Uk) = D^k) + D^(k) %v(k). (103.13) 
+Multiplying this equation on the left by the inverse tensor (D-1)T/A and on the right 
+by (25_1)w, and renaming the indices, we get the equivalent form 
+= (103.14) 
+It must be emphasized that writing 3) in the form (103.12) assumes that the 
+diagrams can be broken down into simpler parts calculated by the general rules of 
+the diagram technique, and that the combination of such parts gives the correct 
+expressions for the entire diagrams. The admissibility of this breakdown of the 
+diagrams is an important and by no means trivial feature of the diagram technique, 
+which arises from the fact that the overall numerical factor in the diagram does not 
+depend on the order of the diagram. 

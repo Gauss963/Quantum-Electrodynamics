@@ -1,0 +1,36 @@
+§127 
+Photon-Photon Scattering 
+567 
+the 4-tensor MXlLvp (called the photon-photon scattering tensor) is a function of the 
+4-momenta of all the photons. If the arguments of functions are written with the 
+signs which correspond to like directions of the external lines in the diagram, it is 
+evident from the symmetry of the group of diagrams (127.1) that 
+MXflvp(ki, k2, ~ k3, - k4) 
+is symmetrical with respect to any interchange of the four arguments together with 
+a simultaneous corresponding interchange of the four suffixes. Because of the 
+gauge invariance, the amplitude (127.4) is unchanged when e is replaced by 
+e + constant • k. Thus we must have 
+k\MXppa = k$MXlipo. = • • • = 0. (127.5) 
+It is easily deduced from this that, in particular, the expansion of the scattering 
+tensor in powers of the 4-momenta ki, k2,... must begin with terms containing 
+quaternary products of the components, and certainly 
+AW 0,0,0,0) = 0. (127.6) 
+To determine the actual invariant amplitudes, however, it is desirable to take 
+from the start a particular gauge of the polarization 4-vectors e, in which 
+ef = (0,e,), = (0, e2),.... (127.7) 
+Then 
+Mfi = Miklrneue2ke1ie^m, (127.8) 
+where is a three-dimensional tensor. 
+We take as the two independent polarizations for each photon the circular 
+polarizations with opposite directions of rotation, i.e. two helical states with 
+helicities A = ± 1. 
+The tensor Mikim can then be written 
+Miklm= 2 (127.9) 
+AiA2A3A4 
+the sixteen quantities MAlA2A3A4 are functions of s, t and w, and act as invariant 
+amplitudes, but they are not all independent. 
+The quantities MA,A2A3a4 are three-dimensional scalars. Spatial inversion changes 
+the sign of the helicities, while the invariant quantities s, t and u remain unaltered. 
+The condition of P invariance therefore gives the relations 
+MAlA2A3A4(5, t, u) = M_Al-A2,-A3,-A4(5, t, u). (127.10) 
+Time reversal interchanges the initial and final photons without affecting their 

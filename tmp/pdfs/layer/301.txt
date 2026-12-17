@@ -1,0 +1,34 @@
+§73 Feynman Diagrams for Electron Scattering 287 
+the rest frame of one of the electrons, we have 
+(P2±Pi)2 = 2(m2±plp2) 
+= 2(m2± e1e2 + pi • p2) 
+= 2m(m ± e2), 
+and, since e2 > m, it follows that 
+(P2 + Pi)2>0, (p2-pi)2<0. (73.1) 
+Thus the first non-vanishing (non-diagonal) elements of the S-matrix can appear 
+only in the second order of perturbation theory. All the relevant processes are 
+comprised in the second-order operator obtained by expanding the expression 
+(72.12): 
+S,2>=-£ f f d4xd4x'■T(t{x)All(x)y(x')Av(x')). 
+Since the electron and photon operators commute, the T product can be resolved 
+into two: 
+S(2) = -^ jjd4xd4x’- T(/'‘(x)/’'(x'))T(A^(x)A„(*')). (73.2) 
+As a first example, let us consider elastic scattering of two electrons. In the 
+initial state there are two electrons with 4-momenta px and p2, in the final state two 
+electrons with other 4-momenta p3 and p4. It is also assumed that all the electrons 
+are in definite spin states; the spin variable indices will be everywhere omitted, for 
+brevity. 
+Since there are no photons in either state, the required matrix element of the T 
+product of the photon operators is the diagonal element (0|... |0), where |0) denotes 
+the photon vacuum state. This value of the T product averaged over the vacuum is 
+(for each pair of indices p, v) a definite function of the coordinates of the two 
+points x and x'. Since 4-space is homogeneous, the coordinates can appear only as 
+the difference x — x'. The tensor 
+D^ix ~ *') = i(0|TA#x(x)A^(x')|0) (73.3) 
+is called the photon propagation function or photon propagator. It will be cal¬ 
+culated in §76. 
+For the T product of the electron operators, we have to calculate the matrix 
+element 
+<34|Tr(x)f(x')|12>, 
+(73.4) 
+where the symbols |12), |34) denote states in which pairs of electrons have the 

@@ -1,0 +1,39 @@
+§101 
+450 Interaction of Electrons with Photons 
+We shall assume that the Lorentz gauge condition is applied to the potential, so 
+that aik = a2k = 0. 
+The exact wave function for an electron in the field of an arbitrary plane 
+electromagnetic wave has been derived in §40, and is given by formulae (40.7) and 
+(40.8). We shall, however, change the normalization by making if/p correspond to 
+unit mean spatial number density of particles, in the same way as the wave 
+functions of free particles are normalized to “one particle in unit volume”. Since 
+the mean density for the function (40.7) is j0 = qolpo, in order to obtain the required 
+normalization this function must be multiplied by V(po/qo), i.e. the factor 1/V(2p0) 
+in (40.7) must be replaced by 1/V(2q0)- For a wave with the 4-potential (101.2), we 
+find 
+«/»p = [i + 2(fpj Xyk)(ya,)cos ^ + (vkXva2) sin 4>}] ^ffqo) X 
+x exp j - ie sin $ + ‘e cos $ ~ ‘Qx }> (101.3) 
+where 
+^=pfl-e2mjk* (10h4) 
+According to (40.14), the 4-vector q is the mean 4-momentum of the electron; we 
+shall call it the quasi-momentum. 
+The S-matrix element for a transition of the electron from the state if/p to the 
+state ij/P' with emission of a photon having 4-momentum k^ = (a/, k') and polariza¬ 
+tion 4-vector e' is 
+Sfi = -ie J ^2oj') d*X' 
+The integrand in (101.5) is a linear combination of the quantities 
+p -iaj sin (f> + ia2 cos <f> 
+COS (j> ■ e-‘^sin<l> + ia2Cosi^ 
+sin <f> ■ e-‘«,»++i«2co.+j 
+where 
+a\ = e flip 
+kp 
+fli P'\ 
+kp’r 
+Ot-2 
+Q2P'\ 
+kp’r 
+(101.5) 
+(101.6) 
+These quantities, together with the factor exp[i(k' + p’- p)x], give the whole 
+dependence of the integrand on x. We expand them in Fourier series, denoting the 

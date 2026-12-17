@@ -1,0 +1,46 @@
+§3 
+Photons 
+11 
+These formulae enable us to introduce the concept of radiation quanta or 
+photons, which is fundamental throughout quantum electrodynamics.! We may 
+regard the free electromagnetic field as an ensemble of particles each with energy cu 
+(=hco) and momentum k (=nha)/c). The relationship between the photon energy 
+and momentum is as it should be in relativistic mechanics for particles having zero 
+rest-mass and moving with the velocity of light. The occupation numbers Nka now 
+represent the numbers of photons having given momentum k and polarization e(a). 
+The polarization of the photon is analogous to the spin of other particles; the exact 
+properties of the photon in this respect will be discussed in §6 below. 
+It is easily seen that the whole of the mathematical formalism developed in §2 is 
+fully in accordance with the representation of the electromagnetic field as an 
+ensemble of photons; it is just the second quantization formalism, applied to the 
+system of photons.! In this treatment (see QM, §64), the independent variables are 
+the occupation numbers of the states, and the operators act on functions of these 
+numbers. The particle “annihilation” and “creation” operators are of basic im¬ 
+portance; they respectively decrease and increase by one the occupation numbers. 
+The cka and c£a are operators of this kind: cka annihilates a photon in the state k, a, 
+and cia creates a photon in that state. 
+The commutation rule (2.16) corresponds to particles which obey Bose statis¬ 
+tics. Photons, therefore, are bosons, as was to be expected, since the number of 
+photons that can be in any one state must be unrestricted. The significance of this 
+will be further discussed in §5. 
+The plane waves Aka (2.26) which appear in the operator A (2.17) as coefficients 
+of the photon annihilation operators may be treated as the wave functions of 
+photons having given momenta k and polarizations e(a). This corresponds to an 
+expansion of the (//-operator in terms of the wave functions of stationary states of a 
+particle in the non-relativistic second quantization formalism; however, unlike the 
+latter, the expansion (2.17) includes both particle annihilation and particle creation 
+operators. The meaning of this difference is explained in §12. 
+The wave function (2.26) is normalized by the condition 
+J ^(|Eka|2+|Hk„|2)d3x = a>. (3.2) 
+This is the normalization to “one photon in the volume V = 1”: the integral on the 
+left is the quantum-mechanical mean value of the photon energy in the state having 
+the given wave function. § The right-hand side of (3.2) is just the energy of a single 
+photon. 
+The “Schrodinger’s equation” for the photon is represented by Maxwell’s 
+equations. In the present case (when the potential A(r, t) satisfies the condition 
+t This concept is originally due to A. Einstein (1905). 
+t The application of the second quantization method to the theory of radiation was first worked out 
+by P. A. M. Dirac (1927). 
+§ It should be noted that the factor 1/47r in the integral (3.2) is twice the usual factor l/Sir (2T0). 
+This is ultimately due to the fact that the vectors Ek«, Hk« are complex, whereas the field operators E, H 
+are Hermitian. 

@@ -1,0 +1,36 @@
+284 
+Invariant Perturbation Theory 
+§72 
+original time-independent Schrodinger operator V.f Now denoting the wave func¬ 
+tion in this new representation by the same letter <h, we can write equations (72.2) 
+symbolically as 
+/4> - V(t)<S>. (72.5) 
+The change in the wave function in this representation is due entirely to the action 
+of the perturbation, i.e. it corresponds to processes which result from the inter¬ 
+action of the particles. 
+If <h(t) and <h(f + 8t) are the values of at two successive instants, (72.5) shows 
+that 
+<&(t + 8t) = [l-i8f ' V(t)]0>(t) 
+= ' ^(f)0>(t). 
+Accordingly the value of 4> at any instant tf can be expressed in terms of its value 
+at some initial instant tt (<tf) by 
+$(t/) = (f\ (72.6) 
+where the product f] is the limit of the product over all the infinitesimal intervals 
+8ta between t, and tf. If V(t) were an ordinary function, this limit would reduce 
+simply to 
+'/ 
+exp^-i J V(t)dtJ, 
+u 
+but this result depends on the commutativity of the factors pertaining to different 
+instants, which is assumed in changing from the product in (72.6) to the summation 
+in the exponent. For the operator V(t) there is no such commutativity, and the 
+reduction to an ordinary integral is not possible. 
+We can write (72.6) in the symbolic form 
+*/ 
+<*» (t/) = T expj-ijv(t)dt (72.7) 
+u 
+where T is the chronological operator, implying a certain “chronological” sequence 
+t It must be emphasized that the definition (72.4) makes use of the unperturbed Hamiltonian Ho. In 
+this it differs from the Heisenberg representation of operators, where 
+VH(t) = eM‘Ve^‘; 
+see QM, §13. 

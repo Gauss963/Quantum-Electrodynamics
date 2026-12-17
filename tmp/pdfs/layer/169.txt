@@ -1,0 +1,41 @@
+§41 
+Motion of Spin in an External Field 
+155 
+^=2pm+2pXe-m) 2^ Ipr^+lpJe 
+dt e b g + m ' b £ + m * 
+(41.9) 
+The variation of the direction of polarization relative to the direction of motion 
+is of more interest than the variation of its absolute position in space. We write 
+£ = n£„ + £i, (41.10) 
+where n = v/u, and derive the equation for the component £u of the polarization in 
+the direction of motion. A calculation using (41.8), (41.9) leads to the resultf 
+^ = 2p%1-Uxn + l(^-p')l,-E. (4U1) 
+The problems at the end of this section include a number of examples of the 
+application of the above formulae. Here it may be noted that, in motion in a purely 
+magnetic field, the polarization of a particle having no anomalous magnetic moment 
+is at a constant angle to the velocity (£| = constant). Thus this result, already 
+mentioned previously for the non-relativistic case, is in fact a general one. 
+The conditions for the above formulae to be applicable can be stated more 
+precisely. The requirement specified initially, that the momentum of the particle 
+should vary sufficiently slowly, is equivalent to a certain condition that the fields E 
+and H should be small; in particular, the Larmor radius in the magnetic field 
+(~p/eH) must be large compared with the wavelength of the particle. There is also, 
+however, another condition which must, strictly speaking, be fulfilled: the fields 
+must not vary too rapidly in space, and must vary only slightly within the 
+dimensions of the quasi-classical wave packet. That is, the field must vary only 
+slightly over distances of the order of the particle wavelength (1/p) and of the 
+Compton wavelength (l/m).t 
+In practical problems of motion in macroscopic fields, however, the condition of 
+slow variation is certainly satisfied, and only the condition of smallness remains. 
+In §33 we have derived the first relativistic corrections for the Hamiltonian of 
+an electron moving in an external field. For an electron in an electric field the 
+approximate Hamiltonian is (see (33.12)) 
+ft = ft' -or • E x p/m, p = -iV, (41.12) 
+where H' includes the terms which do not contain the spin. In our case, since the 
+t This equation can be obtained a little more directly by writing explicitly the time component of 
+equation (41.7). 
+$ The latter requirement arises from the condition that the spread of velocities in the wave packet, in 
+its rest frame, must be small compared with c, since otherwise the non-relativistic formulae could not be 
+applied in this frame. 
+If the field varies too rapidly, the equations may contain significant additional terms in the 
+derivatives of the field with respect to the coordinates. 

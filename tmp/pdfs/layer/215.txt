@@ -1,0 +1,44 @@
+§53 
+Radiation from Diatomic Molecules: Electronic Spectra 
+201 
+If we sum (53.12) with respect to then (because of the orthogonality of the 
+3j-symbols, QM (106.13)) the result is simply B(n',n; A', A). Thus the total 
+probability of transitions from a rotational level J of the state fl to all levels J' of 
+the state fl' is independent of J. 
+Case b. Here the quantum number K exists, which is the angular momentum of 
+the molecule without regard to its spin, as well as the total angular momentum J. 
+The selection rules for K are the same as the general selection rules for any orbital 
+vector quantity (such as the electric dipole moment): 
+|K'-K|^1^K + K' (case b), (53.13) 
+together with the prohibition of a transition with K = K' when A = A' = 0 (cor¬ 
+responding to (53.10)): 
+K'-K = ± 1 when A = A' - 0. (53.14) 
+Let us consider transitions between rotational components of specified vibra¬ 
+tional levels of two electron states belonging to type b. The probabilities of such 
+transitions are given by the same formula (53.12), with K and A instead of J and fl. 
+When the fine structure is taken into account (for S ^ 0), each rotational level K 
+splits into 2S + 1 components with J = |K-S|,...,K + S, and so a multiplet 
+appears in place of the single line J -> J'. Since in this case we have addition of the 
+angular momenta K and S, which are free (i.e. not coupled to the axis of the 
+molecule), the formulae for the relative transition probabilities for the various lines 
+in the multiplet are the same as the corresponding formulae (49.15) for the fine 
+structure components of atomic spectra, where the corresponding angular momenta 
+(in the case of LS coupling) are L and S. 
+Thus we have examined the selection rules governing the possible spectral lines 
+in all the fundamental cases that can occur in diatomic molecules. 
+The group of lines arising from transitions between rotational components of 
+two given electronic-vibrational levels forms what is called in spectroscopy a band; 
+the lines in a band are very close together, because the rotational intervals are 
+small. The frequencies of these lines are given by the differences 
+h(oJr = constant + BJ(J + 1) - BT(J' + 1), (53.15) 
+where B and B' are the rotational constants in the two electronic states; in order to 
+avoid unnecessary complications, the electron terms are assumed to be singlets. For 
+J' = JT, J±l, formula (53.15) is represented graphically (Fig. 2) by three parabolic 
+branches, whose points for integral J give the values of the frequencies. (The 
+arrangement of the branches in Fig. 2 corresponds to the case B’ < B. If B' > B, their 
+open ends are towards small values of co, and the branch with J' = J - 1 is the 
+highest.)t The existence of a branch which passes through an apex is seen from the 
+diagram to cause the lines to become increasingly dense towards a certain limiting 
+position (the head of the band). 
+t The series of lines corresponding to transitions with J' = J + l, J, J - l are called the P, Q and R 
+branches respectively. 

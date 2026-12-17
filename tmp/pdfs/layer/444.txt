@@ -1,0 +1,36 @@
+430 
+Interaction of Electrons with Photons 
+§97 
+For (97.12) to be valid it is also necessary that the photon frequency should not 
+be close to the boundary of the spectrum. For an ultra-relativistic particle, the 
+above-mentioned transformation gives immediately, when comax ~ e, 
+nmax ~ 0)maxE/£ ~ E. (97.13) 
+Thus, in the centre-of-mass system, the electrons can emit only half of their total 
+energy 2E. A direct calculation of flmax is easily performed by noting that, after the 
+emission of such a photon, the electrons will move (in that system) at equal speeds 
+in the direction opposite to that of the photon. We have 
+2 E = 2 E' + flmax, 2|p'| = Pmax, 
+whence 
+nmax = p 2IE = E-m2IE, (97.14) 
+and in the ultra-relativistic case again (97.13). Thus formula (97.12) is applicable 
+under the condition 
+fimax-n~E-n>m. (97.15) 
+We shall now give some formulae for emission in the centre-of-mass system in 
+the opposite limiting case, near the boundary of the spectrum, whent 
+Hma X-H<m. (97.16) 
+Since in this case the recoil is very important, the results differ from those for 
+scattering by a fixed centre and are also different for electron-electron and 
+electron-positron scattering (V. N. Baler, V. S. Fadin and V. A. Khoze, 1967). 
+In electron-electron scattering, besides the squares of the diagrams (97.1), there 
+is also a contribution to the emission cross-section near the boundary of the 
+spectrum from products (interference terms) of the direct and exchange diagrams, 
+in which a given initial particle emits, for example, the product of the second 
+diagram (97.1a) and the diagram 
+k 
+p' —^—i--—   p 
+K1 F2 
+This is because, near the boundary, the final particles have similar momenta and 
+there is no reason for the exchange terms to be small. The final result for the 
+t The result obtained in the Born approximation is, of course, as usual valid only if the relative 
+velocity of the final electrons is large in comparison with a. If not, the interaction of the particles in the 
+final state has to be taken into account. 

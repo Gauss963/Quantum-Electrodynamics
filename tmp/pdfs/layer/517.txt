@@ -1,0 +1,38 @@
+§113 
+Calculation of the Polarization Operator 
+503 
+we have 
+2 _ . 2 _ I* 2 
+8 — r, p — 41 m , 
+and hence finally 
+im 3P(t) = -jayJ-—~-(t + 2m2), t^4m2. (113.8) 
+The value t = 4m2 is the threshold value for the production of one electron- 
+positron pair by a virtual photon (cf. the second footnote to §111); in the 
+approximation considered (~e2), the state with a single pair is the only one that 
+can appear as an intermediate state in the unitarity condition (113.2). In this 
+approximation, therefore, the right-hand side of (113.2) is zero for t <4m2, and 
+hence 
+im &(t) = 0, t <4m2. (113.9) 
+For the same reason, in this approximation the cut in the complex f-plane for 
+the function 0>(t) extends only from t = Am2 on the real axis, and this point must be 
+the lower limit in the dispersion integral (111.13). Thus 
+0>(O = 
+oo 
+dt' I ft'-4m2\ t’ + lm2 
+t'-f-ioVv V ) P~~ 
+(113.10) 
+It is convenient for the expression of the result to replace t by a variable £, defined 
+as follows: 
+*/m2 = -(l-f)2/£ (113.11) 
+This transformation maps the upper half-plane of t on a semicircle of unit radius in 
+the upper half-plane of £, as shown in Fig. 19, where corresponding line segments 
+in the two planes are indicated by similar markings. The semicircle £ = el4>,0^ <f) ^ ir, 
+0 4m2 “1 0 1 
+Fig. 19. 
+corresponds to the non-physical region 0 t/m2 4. The right-hand and left-hand 
+radii on the real axis correspond to the physical regions t <0 and t/m2 > 4. 
+The integral in (113.10) is most simply calculated by means of the substitution 
+t' 
+4m2 
+1 
+1 

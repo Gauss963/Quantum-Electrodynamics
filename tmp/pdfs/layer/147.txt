@@ -1,0 +1,38 @@
+§36 Motion in a Coulomb Field 
+which is derived from (35.5) by neglecting terms in U and in 1/r. The result is 
+133 
+1 
+e + m 
+(35.10) 
+This formula differs only in the coefficient (g + m replacing 2m) from the 
+corresponding non-relativistic formula (for the function x)- There is therefore no 
+need to repeat the subsequent calculations; the final formula, valid near the point 
+g = g0 (where g0 is the energy level), is 
+e 2iS 
+, 2Ap lm - e0 
+' ’ e - e0 > m + e0’ 
+(35.11) 
+where A0 is the coefficient in the asymptotic expression (35.9). 
+PROBLEM 
+Find the limiting form of the wave function for small r in a field U ~ r~\ s < 1. 
+Solution. For a free particle we have, when r is small, / — r1, g ~ rv, so that f > g if / < /', and 
+/ < g if l > l'. We make the assumption (which is confirmed by the result) that this relationship exists 
+also in the field considered here. If / < /' (i.e. I = j - k = - l- 1), the term in g may be omitted from the 
+first equation (35.4), so that f ~ rl as before. The second equation then gives g ~ rfU, i.e. g ~ = 
+rl~s. The case l > 1' is treated similarly. The result is 
+for I < /', /~r', g-rr~s; 
+for l > T, f ~ r'~\ g ~ rl 
+§ 36. Motion in a Coulomb field 
+We shall begin the study of the properties of the motion in the very important 
+case of a Coulomb field by considering the behaviour of the wave functions at 
+short distances, taking the particular case of an attractive field: U = -Za/r.t 
+For small r, the terms in e ± m may be omitted in equations (35.5), leaving 
+(fryi-jfr~gr = 0, 
+(gr)'~jgr + ~fr = 0. 
+The two functions fr and gr appear in an equivalent manner in these equations, and 
+we therefore seek them as equal powers of r: fr = ary, gr = bry. Substitution gives 
+a(y + k) — bZa = 0, aZa + b(y — k) = 0, 
+whence 
+y2= k2-(Zol)2. 
+(36.1) 
+t In ordinary units, U = - Ze2/r. In relativistic units, e2 is replaced by the dimensionless quantity a. 

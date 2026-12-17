@@ -1,0 +1,44 @@
+200 
+Radiation 
+§53 
+Let us consider transitions between any two specified vibrational levels belong¬ 
+ing to two different electron terms (of type a). When the fine structure of the 
+electron term is taken into account, each of these levels splits into several 
+components, the number of which, 2S + 1, must be the same for both, according to 
+the rule (53.5). According to the rule (53.8), each component of one level combines 
+with only one component of the other level, having the same value of X. 
+Let us next take a pair of levels with the same X; the values of ft and fV can 
+differ (like A and A') by 0 or ±1. When rotation is taken into account, each level 
+splits into a series of levels with different values of J and J' in the ranges J ^ |ft|, 
+/' ^ |ft'|. The dependence of the transition probabilities on these numbers can be 
+derived in a general form (H. Honl and F. London, 1925). 
+The matrix element of the transition nABJMj -> n'A'ft'J'M)(where n denotes the 
+characteristics of the electron term other than fl and A) is 
+|(n'A'ft'J'M}|dq|nAftJMj)| = 
+-V[(2j + m2r+m(_Jn, \ <5311) 
+where dq and dq> are respectively the spherical components of the dipole moment 
+vector in the fixed coordinate system xyz and in the “moving” system with the 
+f-axis along the axis of the molecule. This formula is derived by means of QM, 
+(110.6). The matrix elements (n'A'|dq |nA) are independent of the rotational quan¬ 
+tum numbers J, J', and depend only on the characteristics of the electron terms 
+(and in this case are also independentf of the number X; the numbers ft' = A' + X 
+and ft = A + X are therefore omitted in the notation for the matrix element. 
+The probability of the transition nAftJ ->n'A'ft'J' is proportional to the square 
+of the matrix element (53.11) after summation over MJ. Using the formula QM 
+(106.12): 
+y ( T 1 J \2= 1 
+6V-M} q Mj) 2J + V 
+we obtain 
+w(nAfU-»n'A'n'J') = (2/' +l)(_Jn, n; A\ A), (53.12) 
+where the coefficients B are independent of J and J' (we are, of course, neglecting 
+the relatively very small difference in the frequencies of transitions with different J 
+and JT#).t 
+t This can be shown in the same way as was done for the scalar / in QM, beginning of §29. In the 
+present case the operator of the vector quantity d commutes with that of the vector S, which is 
+conserved (in the zero-order approximation), and X is the component of S along the £-axis in the rotating 
+coordinate system in which the condition of commutability of d and S has to be considered. 
+t Each of the rotational levels J considered splits into two when A-doubling is taken into account; 
+one of the two is positive and the other negative. Thus, instead of one transition J -> J', we have, using 
+the selection rule (53.2), two transitions: from the positive and negative components of the level J to the 
+negative and positive components, respectively, of the level J'. The probabilities of these transitions are 
+equal. 

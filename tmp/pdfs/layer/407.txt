@@ -1,0 +1,40 @@
+§92 Electron-Nucleus Bremsstrahlung 
+For the function F(£) itself, we have simply 
+393 
+F(£)~F(0,0, !,€)=!. 
+Then, from (92.15), 
+v + v’ do) 
+v — v' 0) 
+Ze2jhv < 1, Ze2lhv'<\. J 
+(92.16) 
+The smallness of v and vf is just the condition for the Born approximation to be 
+valid in the case of Coulomb interaction. Formula (92.16) itself can therefore be 
+more simply obtained directly by means of perturbation theory (see Problem 1). 
+Now let a fast electron (v < 1) lose a considerable fraction of its energy by 
+radiation, so that v’ and v' may not be small. Then 
+- £ ~ 4p'/p = 4v\v' < 1, 
+F(£)~F(iV, 0,1,£)=1, 
+F'(£) ~ ~ vvrF(l + iv\ 1, 2, 0~-vv\ 
+and the cross-section is 
+647T ZVr? (f)’ _1_duo 
+l-exp[-27TZe2lhvf] co ’ 
+Ze2/hv < 1, Ze2lhvf ^ 1. 
+When 1, this formula yields the same limiting expression, 
+do-w = f Z2ar 
+2 
+e 
+c2v’ do) 
+V3 (O 9 
+(92.17) 
+as (92.16) does when v'<v. Hence formulae (92.16) and (92.17) jointly cover the 
+whole range of v’ (when v < 1). 
+When co-^coo, where fno0 = 2mv29 the velocity and v’In this limiting 
+case, (92.17) gives 
+, 1287T 2 2 (c\3fld(0 
+d„.= — ZW(-) (92.18) 
+Thus do-Jdco tends to a finite limit as (o -> co0. This can be explained in a general 
+manner by arguments similar to those given in QM, §147. The physical reason is 
+that the frequency co0 is the limit only of the continuous bremsstrahlung spectrum. 
+The electron can also go to a bound state with emission of a frequency co > co0. But 
+highly excited bound states in a Coulomb field have properties almost the same as 
+those of the free states near their limit. Hence the boundary between the con- 

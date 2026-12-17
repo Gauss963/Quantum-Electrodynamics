@@ -1,0 +1,32 @@
+CHAPTER VIII 
+INVARIANT PERTURBATION THEORY 
+§72. The chronological product 
+The probabilities of various processes in collisions between particles whose 
+interaction may be regarded as small are calculated by means of perturbation 
+theory. In its ordinary form (in non-relativistic quantum mechanics), however, the 
+formalism of this theory has the defect of not exhibiting explicitly the conditions of 
+relativistic invariance. Although, when this formalism is applied to relativistic 
+problems, the final result will satisfy these conditions, the calculations are con¬ 
+siderably complicated by the non-invariant form of the intermediate expressions. 
+The present chapter will deal with the development of a consistent relativistic 
+perturbation theory free from this defect, first established by R. P. Feynman 
+(1948-1949). 
+With a view to a second-quantization description of the system, let $ denote its 
+wave function in the “space” of occupation numbers for the various states of free 
+particles. The Hamiltonian of the system is H = H0 + V, where V is the interaction 
+operator. Let <hn be the eigenfunctions of the unperturbed Hamiltonian, each 
+corresponding to certain definite values of all the occupation numbers. Any 
+function d> can be expanded as $ = E Cn<hn. Then the exact wave equation 
+idd>/dt = (H0+ V)<& (72.1) 
+becomes a set of equations for the coefficients Cn: 
+iCn = 'ZVnmei(E"-E'»)tCm, (72.2) 
+where Vnm are the time-independent matrix elements of the operator V, and En the 
+energy levels of the unperturbed system (cf. QM, §40). 
+By definition, the operator V does not depend explicitly on the time. The 
+quantities 
+Vnm(t)=Vnme«E*~E^, (72.3) 
+on the other hand, may be regarded as matrix elements of the time-dependent 
+operator 
+V(t) = eiAo'Ve"iA»'. (72.4) 
+This is said to be an operator in the interaction representation, as opposed to the 
+283 

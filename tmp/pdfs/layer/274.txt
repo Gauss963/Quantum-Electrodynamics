@@ -1,0 +1,30 @@
+260 
+The Scattering Matrix 
+§67 
+For a graphical representation of the regions of variation of s, t and u, it is 
+convenient to use triangular coordinates in a plane, called the Mandelstam plane 
+(S. Mandelstam, 1958). The coordinate axes are three straight lines which intersect 
+to form an equilateral triangle. The coordinates s, t, u are measured along 
+directions perpendicular to these three lines; the directions towards the interior of 
+the triangle are reckoned positive, as shown by the arrows in Fig. 5. Thus each 
+point in the plane has corresponding values of s, t and u which are represented 
+(with the appropriate signs) by the lengths of the perpendiculars to the three axes. The 
+condition 5 + t + u = h is satisfied on account of a known theorem of geometry, h 
+being equal to the altitude of the triangle.t 
+Let us consider the important case where the principal channel (5) corresponds 
+to elastic scattering. Then the masses of the particles are equal in pairs: 
+mi = m3 = m, m2 = m4 = p. (67.7) 
+Let m > p. The condition (67.5) has 
+h = 2(m2+ /x2), a = c= 0, b=(m2-p2)2, 
+so that 
+sut ^ (m2 - p2)2t. (67.8) 
+The boundary of the region defined by this inequality comprises the straight line 
+t = 0 and the hyperbola 
+su = (m2- p2)2, 
+(67.9) 
+whose two branches lie in the sectors u <0, s <0 and s >0, u >0; the axes s = 0 
+u=0 s=0 
+t For example, if the point P in Fig. 5 is joined to the three vertices A, B, C of the triangle, the 
+latter is divided into three triangles with altitudes s, t and u; equating the sum of their areas to that of 
+the triangle ABC, we obtain the required relation. The proof is similar when P lies outside the triangle 
+ABC. 

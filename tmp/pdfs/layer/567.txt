@@ -1,0 +1,36 @@
+§125 The Relativistic Equation for Bound States 553 
+equal rank, neither of which can be regarded as the source of the external field 
+acting on the other. 
+The systematic procedure for solving this problem is based on the fact that the 
+energy levels of the bound states are poles of the exact amplitude of mutual 
+scattering of these two particles, as a function of their total energy in the 
+centre-of-mass system. In any of its discrete states, positronium may be regarded 
+as an “intermediate particle” having a definite mass, which can be formed as a 
+stage in the electron-positron scattering process, and a pole of the scattering 
+amplitude corresponds to each “one-particle” intermediate state; these poles of 
+course lie in the non-physical region of 4-momenta of the particles undergoing 
+scattering. 
+According to (106.17), the exact scattering amplitude comprises the exact 
+four-ended vertex part I\/m and the polarization amplitudes u of the particles. The 
+latter are clearly unconnected with the pole singularities, and it is therefore more 
+convenient to ignore them, referring instead to the poles of the vertex part itself, 
+i.e. of the function 
+T/Um(pd,-p+;p-, -pi), (125.1) 
+where the notation for the 4-momenta of the external lines of the diagram (106.12) 
+corresponds to the scattering of a positron by an electron. 
+It should be stressed that the assertion that poles are present refers to the exact 
+scattering amplitude or the exact vertex part; there is no pole in any separate term 
+of the perturbation-theory series, as can be seen from the fact that the Feynman 
+diagrams in each approximation include only electron (and photon) lines, not lines 
+belonging to the composite particle positronium as a whole. Hence it follows in 
+turn that the calculation of the scattering amplitude near its poles involves 
+summation of an infinite series of diagrams. The diagrams concerned can be 
+determined as follows. 
+In the first non-vanishing approximation of perturbation theory (the first ap¬ 
+proximation with respect to a), the vertex part (125.1) corresponds to two second- 
+order diagrams: 
+a b 
+or, in analytical form, 
+Tiium = ~ ^ytiyLD^iP-- P-) + e2y?mykiD)1.l,(p- + p+). (125.3) 
+In the next approximation (the second with respect to a) there are ten 
+fourth-order diagrams: 

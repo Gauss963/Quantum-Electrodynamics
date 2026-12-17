@@ -1,0 +1,37 @@
+54 
+Bosons 
+§15 
+This has the same form as the Lagrangian (10.9) for a particle with spin zero, the 
+only difference being that the scalar if/ is replaced by the 4-vector and the sign is 
+changed. The change of sign occurs because i^ is a space-like vector, so that 
+< 0, whereas for a scalar particle i/n//* > 0. 
+On constructing the energy-momentum 4-tensor and the current 4-vector from 
+the Lagrangian (15.1), we obtain expressions of the same form as (10.12) and 
+(10.18) for the scalar field: 
+tm„ = - a^* ■ a^x - d^* ■ a^x - L’glin (15.2) 
+JV = - (15.3) 
+Thd difference between these and (14.8), (14.10) is again a total derivative. But it 
+has already been stressed that the local values of these quantities have no profound 
+physical significance. Only the volume integrals (10.15) and Q (10.19) are 
+important, and these will be the same for either choice of T^v and jJLt. 
+This method of description can be immediately generalized to particles with any 
+(integral) spin. The wave function of a particle with spin s is an irreducible 4-tensor 
+of rank s, i.e. a tensor symmetrical in all its indices and vanishing on contraction 
+with respect to any pair of indices: 
+1/'.^.. = */'..^.., ^..^.. = 0. (15.4) 
+This tensor must satisfy the additional condition of 4-transversality: 
+P>..*.. = 0, (15.5) 
+and each of its components must satisfy the second-order equation 
+(p2- m2)i//.. = 0. (15.6) 
+In the rest frame, the condition (15.5) means that every component of the 4-tensor 
+whose indices include a zero must vanish. Thus the wave function in the rest frame 
+(i.e. in the non-relativistic limit) is equivalent, as it should be, to an irreducible 
+3-tensor of rank s, the number of independent components of which is 2s + 1. 
+The Lagrangian, the energy-momentum tensor and the current vector for a field 
+of particles with spin s differ from (15.1)—(15.3) only in that i//A is replaced by 
+The normalized plane wave is 
+Vv' = e~'VX’ - = -l, (15.7) 
+the wave amplitude satisfying the conditions 
+n "M' P/* = 0. 
+There are 2s + 1 independent polarization states. 
+(15.8) 

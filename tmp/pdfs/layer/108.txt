@@ -1,0 +1,41 @@
+94 
+Fermions 
+§26 
+This is evident because a particle with spin s may be regarded as “composed” 
+of 2s particles with spin i When s is half-integral, 2s is odd; when s is integral, 2s 
+is even. A “composite” particle containing an even number of fermions is a boson, 
+and one containing an odd number of fermions is a fermion.t 
+If a system consists of particles of various kinds, then creation and annihilation 
+operators must be defined separately for each kind of particle. The operators 
+pertaining to different bosons, or to bosons and fermions, commute. Operators 
+pertaining to different fermions may be regarded, in the non-relativistic theory, as 
+either commuting or anticommuting (QM, §65). In the relativistic theory, which 
+allows transformations of particles into one another, the creation and annihilation 
+operators of different fermions must be regarded as anticommuting, like those 
+which pertain to different states of the same fermions. 
+PROBLEM 
+Find the Lagrangian of the spinor field. 
+Solution. The Lagrangian corresponding to Dirac’s equation is given by the real scalar expression 
+L = hifty^d^if/ - d^if/ • y^if/) - rruj/ifj. (1) 
+Taking the components of if/ and if/ as the “generalized coordinates” q, we easily see that the 
+corresponding Lagrange’s equations (10.10) are the same as Dirac’s equations for ifj and if/. The overall 
+sign of the Lagrangian (like the common factor in it) is arbitrary. Since L involves the derivatives of if/ 
+and ifs linearly, the action S = / L d4x can in any case have no minimum or maximum. The condition 
+8S =0 here gives only a stationary point of the integral, not an extremum. 
+The Lagrangian of the spinor field is obtained by replacing if/ in (1) by the operator ip. Applying 
+formula (12.12) to this Lagrangian, we find the current operator (25.7). 
+§ 26. Charge conjugation and time reversal of spinors 
+The coefficients tf/pa = upae~ipx which appear with the operators aw in (25.1) are 
+the wave functions of free particles (electrons, say) having momenta p and 
+polarizations a: 
+The coefficients -a of the operators bw are to be regarded as the wave functions 
+of positrons having the same p and a. It is found, however, that the electron and 
+positron functions are expressed in different bispinor representations. This is 
+evident from the fact that if/ and ij/ differ in their transformation properties and 
+their components satisfy different sets of equations. To eliminate this defect, it is 
+necessary to carry out a certain unitary transformation of the components tJf-p-v, 
+t In this argument it is assumed that all particles with the same spin obey the same statistics 
+(whatever the way in which they are. “compounded”). The truth of this assumption is seen by 
+analogous arguments. For example, if there existed fermions with spin zero, then a fermion with spin 
+zero and one with spin \ would yield a particle with spin which would be a boson, in contradiction with 
+the general result demonstrated for spin 2. 

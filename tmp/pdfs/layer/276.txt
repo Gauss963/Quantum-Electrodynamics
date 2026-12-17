@@ -1,0 +1,23 @@
+262 
+The Scattering Matrix 
+§67 
+u =0 s = 0 
+Fig. 8. 
+of the three channels, as shown in Fig. 9. Let mi ^ m2 ^ m3 ^ m4. Then a ^ b ^ c, 
+a> 0, b> 0. The curve (67.10) meets the coordinate axes at points on the line 
+as + bt + cu = 0 (see the broken lines in Fig. 9). This line is as shown in Fig. 9a and 9b, 
+depending on the sign of c. If c < 0, the physical region of the u channel includes part 
+of the area of the coordinate triangle. In this case, therefore, the quantities s, t and u 
+may all be positive at the same time. All three branches of the boundary curve have the 
+appropriate coordinate axes as asymptotes; this may be seen by eliminating one of the 
+variables from (67.10) by means of the relation 5 + t + u = h, and then making one of 
+the other variables tend to infinity. In general, the conditions (67.2) yield nothing in 
+addition to the limits defined by equation (67.10). The straight lines which correspond 
+to the equality signs in (67.2) do not intersect the physical regions shown by the shaded 
+areas in Fig. 9; some of them touch the boundaries of these regions, corresponding to 
+extreme values of the variable s, t or u in the corresponding channel. 
+When the mass of one of the particles exceeds the sum of the masses of the other 
+three (mi > m2 + m3 4- m4), a fourth reaction channel is possible, corresponding to the 
+disintegration 
+(IV) l->2 + 3 + 4. 
+(67.11) 

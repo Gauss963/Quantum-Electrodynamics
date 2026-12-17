@@ -1,0 +1,34 @@
+472 Exact Propagators and Vertex Parts §106 
+An integral expression analogous to (104.11) could be derived for the electron 
+propagator, using the expressions 
+<Mx) = <p„m(0)e-i(p”'-p">x (105.16) 
+for the matrix elements of the ^-operator, similarly to the expressions (104.6) for 
+the current matrix elements. Unlike the current, however, the ip-operators are not 
+gauge-invariant. The coordinate dependence (105.16) is therefore not general, but 
+applies only to some particular gauge. The same is true as regards the integral 
+representation based on (105.16). The deeper physical reason for this situation is 
+that the zero photon mass leads to the infra-red catastrophe (§98). In consequence, 
+the electron emits an infinite number of soft quanta during the interaction, and this 
+means that the “single-particle” propagator (105.1) loses much of its direct 
+significance. 
+§ 106. Vertex parts 
+In complicated diagrams it is possible to distinguish both self-energy parts and 
+sections of another type which are not equivalent to them. An important class of 
+such sections is found by considering the function 
+K&(xu x2, x3) = <0|TA'4(x1)*(x2)^(x3)|0) (106.1) 
+which has one 4-vector index and two bispinor indices; since space-time is 
+homogeneous, this function depends only on the differences of the arguments xu 
+x2, x3. When expressed in terms of the operators in the interaction representation, 
+the function K has the form 
+Kfk(x i,x2, x3) 
+(0\TAUxi)ipf(x2)ipf(x3)S\0) 
+<0|S|0> 
+The momentum representation is obtained by using the formula 
+(106.2) 
+(2tt)46(4)(p1 + k - p2)K?k(p2, ps,k)= [ft K&(xl9 x2, x3)e~ikx'+i^-ip'x> d4xx d4x2 d4x3. 
+(106.3) 
+In the diagram technique, the functions K?k correspond to three-ended (one 
+photon and two electron) sections of the form 
+I 
+(106.4) 
+‘Pi 

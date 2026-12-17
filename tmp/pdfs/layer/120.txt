@@ -1,0 +1,39 @@
+106 
+Fermions 
+§29 
+The completeness condition is 
+2 
+A 
+= 20"ap • O'Sy + iM* (28.15) 
+(a, J8, y, S = 1, 2), or 
+a/3 ^8y 2^Tay " ^8/3 2^ayfis/3* (28.16) 
+PROBLEM 
+Derive formulae analogous to (28.12) for products of pairs of bilinear forms, P, V, A, T. 
+Solution. We use the notation 
+Js = /p = (tpay5if/b)(i^cy5if/d), 
+Jv = (ifjay^ij/b)(ifjcy^d), Ja = (^aiy^y5^)(ilfciy^y5^d), 
+Jt = (^aio-^>b)(i//cicr^i//d), 
+and the same symbols with primes to denote the products with if/b and if/d interchanged. The method 
+used above gives 
+4J s = Js + Jv + Jt + /a + Jp, 
+4J v = 4Js ~ 2Jv + 2/a ~ 4/p, 
+4/f — 6/s — 2/t + 6/p, 
+4/a = 4/s + 2/y -2/a-4/p, 
+4/p = /s — /v + Jt — Ja + /p, 
+the first of these equations being the same as (28.12). 
+§ 29. The polarization density matrix 
+The dependence on the coordinates of the wave function i// which describes 
+free motion with momentum p (a plane wave) reduces to a common factor elp r, 
+and the amplitude up acts as a spin wave function. In such a state (a pure state), the 
+particle is completely polarized (see QM, §59). In the non-relativistic theory this 
+means that the particle spin has a definite direction in space (more precisely, there 
+exists a direction in which the spin component has the definite value +!)• In the 
+relativistic theory, this description of a state in an arbitrary frame of reference is 
+not possible, because, as already mentioned in §23, the spin vector is not con¬ 
+served. The term “pure state” signifies only that the spin has a definite direction in 
+the rest frame of the particle. 
+In a state of partial polarization, there is no definite amplitude, but only a 
+polarization density matrix pik (i,k = 1, 2, 3, 4 being bispinor indices). We define this 
+matrix in such a way that in a pure state it reduces to products: 
+Pik UpjMpfe. 
+(29.1) 

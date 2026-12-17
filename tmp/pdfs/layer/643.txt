@@ -1,0 +1,34 @@
+§139 
+Electron-Hadron Scattering 
+629 
+Fm includes both the “normal” Dirac magnetic moment and the “anomalous” 
+magnetic moment specific to the hadron, the “density” of the latter corresponding 
+to the difference Fm - Fe. 
+It is reasonable to suppose that the singular points of the hadron electromag¬ 
+netic form factors, like those of the electron form factors, occur at real positive 
+values of the argument t = q2 = -q2. From this we can derive certain conclusions 
+as to the asymptotic behaviour of the distribution p(r) (and |x(r)) as r-» oo. The same 
+transformation of the integral (138.9) as was applied in §114 to derive (114.4) from 
+(114.3) gives the following result for large r: 
+p(r) oc e K°r, 
+where kI is the abscissa of the first singularity of the form factor F(q2); cf. the 
+footnote to §114. If the nearest singularity is given by the threshold for the 
+production of a pair of hadrons (each with mass M0) by the virtual photon, then 
+ko = 2M0. 
+§ 139. Electron-hadron scattering 
+The formulae derived in §138 can be applied to the elastic scattering of an 
+electron by a hadron. Let the initial and final 4-momenta of the hadron be ph and 
+ph, and those of the electron pe and p'e; then 
+Pe F Ph PeFph. 
+The process is represented by the diagram 
+(139.1) 
+(139.2) 
+The emission of a virtual photon by the electron corresponds to the ordinary vertex 
+operator y, and its absorption by the hadron corresponds to the operator T. 
+Let us take the most interesting case, that of a hadron with spin \ (for example, 
+the scattering of an electron by a proton or neutron). The diagram (139.2) cor¬ 
+responds to the scattering amplitude 
+Mf, = -4-n-e2 (u’ey»ue)(u’hr,*«/,); (139.3) 
+in this chapter, the electron charge is —e. The calculation of the cross-section from 
+this amplitude is essentially the same as the calculations in §81; the operator T is 
+conveniently taken in the form of the first expression (138.7). 

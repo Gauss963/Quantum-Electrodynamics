@@ -1,0 +1,40 @@
+470 
+Exact Propagators and Vertex Parts 
+§105 
+By a summation exactly similar to the derivation of (103.13), we find 
+«(P) = G(p) + G(p)M(p)V(p) (105.6) 
+(omitting the bispinor indices) or, for the inverse matrices, 
+^\p) = G-\p)-M(p) 
+= yp - m - M{p). (105.7) 
+It has already been noted in §102 that the Heisenberg ^-operators (unlike those 
+in the interaction representation) are altered by a gauge transformation of the 
+electromagnetic potentials. The exact electron propagator ^ is therefore also not 
+gauge-invariant. Its gauge transformation behaviour may be derived as follows (L. 
+D. Landau and I. M. Khalatnikov, 1952). 
+The change in ^ under the gauge transformation must evidently be expressed in 
+terms of the same quantity D(,) as is added to the photon propagator by this 
+transformation. This is clear, since in the calculation of ^ by the perturbation- 
+theory diagrams each term of the series is expressed in terms of the functions D, 
+and no other electromagnetic quantities are involved. The analysis can therefore be 
+simplified: any special assumptions can be made regarding the properties of the 
+arbitrary operator x in the transfromation (102.8), provided that the result is 
+expressed in terms of D(,). 
+The transformation (102.8) brings the propagators (103.1) and ^ (105.1) into 
+the following forms: 
+Stuv -> i<0|T[A„(x) - a^(x)][Av(xO - a;x(x')]|o>, 
+%k -> -i<0|T^(x)e^(x)e-^(x')iAk(x')|0). 
+(105.8) 
+We shall now suppose that the operators x are averaged independently of all 
+the remaining operators in the T product. This is a reasonable assumption, since 
+the “field” x takes no part in the interaction, because of the gauge invariance. We 
+also assume that the mean value, over the vacuum, of the operator x *s zero: 
+<0|x|0> = 0. Then the terms in x in (105.8) can be separated, and the result is 
+2)^ -» 2V, + i<0|TdMx(x) ’ dix(*')|0>, (105.9) 
+%k -*• *ik<0|Te“*,xV“*,I')|0>. (105.10) 
+The rest of the derivation will be given for the case of an infinitesimal 
+transformation, and we shall emphasize this by writing 8% in place of 
+The transformation (105.9) may be writtent (independently of the smallness of 
+t Formula (105.11) can be derived from (105.9) if the function d(l) and its derivative with respect to t 
+are continuous at t = t'; if they are discontinuous, the right-hand sides of these expressions differ by 
+delta-function terms (cf. the derivation of (75.2)). In the momentum representation, this condition is 
+equivalent to assuming that d(l)(q) decreases more rapidly than 1/q2 as 

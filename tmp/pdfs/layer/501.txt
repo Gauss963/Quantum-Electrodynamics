@@ -1,0 +1,35 @@
+§110 
+Physical Conditions for Renormalization 
+487 
+For example, it can be used to determine the correction, in the first order with 
+respect to M, to the discrete electron energy level en given by solving Dirac’s 
+equation: 
+[y°e„ + iy • V - eyAu'(rm(r) = 0; (109.24) 
+let the wave function r) be normalized by the condition 
+f*Und3x = l. (109.25) 
+The eigenfunction of equation (109.23) may be written 
+Vn(r) = ^(r)+^„1)(r), (109.26) 
+where is the correction to i//„(r). Substituting (109.26) in (109.23), multiplying on 
+the left by t//„(r) and integrating! over d3x, we get the required expression 
+En-en~JJ $ni(r)Mik(en, r, ri)*l>nk(ri) d3x d3xx. (109.27) 
+§110. Physical conditions for renormalization 
+The theory discussed so far in this chapter has been largely formal. We have 
+treated all quantities as if they were finite, and have deliberately passed over any 
+infinities which occur in the theory. In the practical calculation of the functions 25, 
+and T by perturbation theory, however, divergent integrals arise, which cannot 
+be assigned any definite values without further consideration. These divergences 
+are a manifestation of the logical incompleteness of the existing quantum elec¬ 
+trodynamics. It will be seen below, nevertheless, that in this theory it is possible to 
+establish certain rules which allow an unambiguous “subtraction of infinities”, 
+and thus to obtain finite values for all quantities which have a direct physical 
+meaning. These rules are based on obvious physical requirements that the 
+photon mass is zero and the electron charge and mass are equal to their observed 
+values. 
+Let us first ascertain the conditions to be imposed on the photon propagator, 
+and consider a scattering process which can occur through one-particle inter¬ 
+mediate states having one virtual photon. The amplitude of such a process must 
+have a pole when the square of the total 4-momentum P of the initial particles is 
+equal to the squared mass of the real photon, i.e. when P2 = 0; we have seen in §79 
+that this requirement follows from the general condition of unitarity. The pole term 
+t In the integration we use the fact that the differential operator in (109.24) is self-conjugate, and 
+thus transfer its action from to 

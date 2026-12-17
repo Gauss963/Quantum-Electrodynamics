@@ -1,0 +1,30 @@
+CHAPTER I 
+PHOTONS 
+§2. Quantization of the free electromagnetic field 
+With the purpose of treating the electromagnetic field as a quantum object, it is 
+convenient to begin from a classical description of the field in which it is 
+represented by an infinite but discrete set of variables. This description permits the 
+immediate application of the customary formalism of quantum mechanics. The 
+representation of the field by means of potentials specified at every point in space 
+is essentially a description by means of a continuous set of variables. 
+Let A(r, t) be the vector potential of the free electromagnetic field, which 
+satisfies the “transversality condition” 
+divA^O. (2.1) 
+The scalar potential <1> = 0, and the fields E and H are 
+E = — A, H-curl A. (2.2) 
+Maxwell’s equations reduce to the wave equation for A: 
+AA- d2Aldt2 = 0. (2.3) 
+In classical electrodynamics (see Fields, §52) the change to the description by 
+means of a discrete set of variables is brought about by considering the field in a 
+large but finite volume V.f The following is a brief resume of the argument. 
+The field in a finite volume can be expanded in terms of travelling plane waves, 
+and its potential is then represented by a series 
+A = E(ake‘k r + at <Tikr), (2.4) 
+k 
+where the coefficients ak are functions of the time such that 
+ak~ o) = |k|. (2.5) 
+The condition (2.1) shows that the complex vectors ak are orthogonal to the 
+corresponding wave vectors: ak • k — 0. 
+The summation in (2.4) is taken over an infinite discrete set of values of the 
+■ We shall take V = 1, in order to reduce the number of factors in the formulae. 
+5 

@@ -1,0 +1,49 @@
+§98 
+Emission of Soft Photons in Collisions 
+433 
+Making the successive substitutions (98.3) and (98.4) and adding the results, we 
+obtain the bremsstrahlung amplitude for emission of the same hard photons 
+together with a soft photon k:t 
+(pe*)\ 
+(pfc) / 
+Accordingly, the cross-section is 
+da = dae\ • Aire1 (p'e) (pe) 
+(P'k) (pk) 
+d3k 
+(27t)32o)* 
+Summation over polarizations of the photon k gives 
+da = 
+2r_pi___p_r d3k 
+L(p'fc) (pfc)J 4^> e1' 
+(98.5) 
+(98.6) 
+(98.7) 
+In terms of three-dimensional quantities, this formula becomes^ 
+da = a 
+v'Xn 
+l-v'-n 
+v x n \2 da) dok , 
+i- ~a—3— da el, 
+1 — v • n) 477 (o 
+(98.8) 
+where n = k/co, and v and v' are the initial and final velocities of the electron. We 
+see that the coefficient of dac\ is in fact the same as the classical intensity of 
+emission (cf. Fields (69.4)), divided by a>, as already asserted in formula (98.1). 
+The condition for the above formulae to be applicable is that not only is co small 
+compared with e but also the momentum transfer q to the nucleus is large 
+compared with the change 5q in this quantity due to the emission of the soft 
+photon. We have 
+Sq = (p' - p - k) - (p' - p)„=o 
+= 8p'“k, 
+where |8p'| ~ o)d|p'|/de ~ cj/v and |k| = o>. In the non-relativistic case (v < 1), we 
+therefore obtain the condition 
+(ol\q\v 1. (98.9) 
+For scattering by a Coulomb potential (or by any potential that decreases slowly 
+with increasing distance) |q| ~ 1/p (where p is the impact parameter), and so this 
+condition can also be written as cor 1, where r ~ plv is the characteristic time of 
+the collision. 
+t It should be noted that the difference term in this formula arises naturally from gauge invariance: 
+the reaction amplitude must be unchanged when the polarization 4-vector e is replaced by e + constant x 
+k. 
+t To derive (98.8) it is convenient to return to (98.6), putting p = (e, ev), pk = eo>(l - v • n),..., e = 
+(0, e), and then summing over polarizations by means of (45.4a). 

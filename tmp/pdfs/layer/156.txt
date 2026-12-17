@@ -1,0 +1,33 @@
+142 
+Particles in an External Field 
+§38 
+According to the identity 
+(1 4- cos 0) , ^ ■- [P/(cos 0) - Pi-i(cos 0)] = ![P/(cos 0) 4- P;_i(cos 0)], 
+a cos 
+(37.11) 
+the functions F(0) and G(6) are related by 
+G=(1-“s9)i£7r(3712) 
+Thus A(0) and B(0) are expressed in terms of the single function F(0).t 
+§ 38. Scattering in the ultra-relativistic case 
+We shall now discuss separately the scattering in the ultra-relativistic case 
+(e > m). In the first approximation, we neglect altogether the mass m in the wave 
+equation. It is convenient to use for if/ the spinor representation 
+since the equations for £ and t) are separable when m = 0: 
+-tor • = (e — l/)£, 
+tor • Vrj = — (e — U)rj J 
+(38.1) 
+(the “neutrino” form, §30). 
+A helicity state of an electron polarized in the direction of p corresponds to 
+a wave function if/ = and for polarization opposite to p we have i// = 
+Since the equations for £ and rj are separable, it is evident that this property is 
+unaffected by scattering. Thus helicity is conserved in the scattering of ultra- 
+relativistic electrons. From considerations of symmetry (longitudinal polarization) 
+it is obvious that there is no azimuthal asymmetry in the scattering of helical 
+(longitudinally polarized) particles. We can also say that the scattering cross- 
+section of helical electrons is independent of the sign Of the helicity; this follows 
+because a central field is invariant under inversion, while the sign of the helicity is 
+reversed. 
+In the ultra-relativistic case, formulae (37.3)—(37.5) may be considerably sim¬ 
+plified (D. R. Yennie, D. G. Ravenhall and R. N. Wilson, 1954). 
+t The function F(0) cannot be expressed in a closed form in terms of the elementary functions, but 
+it can be written as a certain double integral; see the paper cited in the last footnote. 

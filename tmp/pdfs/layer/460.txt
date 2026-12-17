@@ -1,0 +1,39 @@
+446 
+Interaction of Electrons with Photons 
+§100 
+logarithm, we find 
+d* = £rl(ZiZ2a? log^og^f. 
+The integral with respect to e over the range (100.4) diverges as the cube of the 
+logarithm, but only as the square of the logarithm at the boundaries of the range. In 
+the logarithmic approximation (log y > 1), therefore, the range (100.4) is in fact the 
+most important one, and the integral can be taken over the range from m to my. 
+Since 
+J log £(log y - log £) ^ = 1 log3 y, 
+1 
+the total pair production cross-section is 
+9© 1 
+cr = ^ rl(Z{Z2a)2 log3 (100-5) 
+(L. D. Landau and E. M. Lifshitz, 1934). 
+Let us now consider the case of non-relativistic velocities of the colliding 
+nuclei. The change in their motion due to their interaction then becomes important, 
+and the main contribution to the pair production cross-section comes from 
+diagrams of the second type in (100.1). There are four such diagrams: two of them 
+are 
+p; —1—-— p, p; —n—-— Pi 
+1 1 
+p; ■ - 1 .—'—.— p2 p; ——j—•—1—— p2 (100.6) 
+I k I I 
+I k , k 
+p_ ——J-*-p+ p_ ---‘--—_p+ 
+and the other two are similar except that the virtual photon k (which produces the 
+pair) is emitted by the first nucleus and not by the second.t 
+We shall suppose that the energy of the pair is small compared with the kinetic 
+energy of the relative motion of the nuclei in their centre-of-mass system: 
+e+ + (100.7) 
+where v is the initial relative velocity and M = MiM2/(Mi + Af2) is the reduced mass 
+of the nuclei. Then the reciprocal effect of pair production on the motion of the 
+nuclei can be neglected. If the electron-positron line in the diagrams (100.6) is 
+omitted, the remainder will represent the emission by the colliding particles of a 
+t Altogether 36 diagrams correspond to pair production in a collision between two electrons: 
+2! x 3! = 12 diagrams of type a, differing by interchanges of the two initial and three final electrons, and 
+2 x 2! x 3! = 24 diagrams of type b, obtained in a similar way from the two diagrams (100.6). 

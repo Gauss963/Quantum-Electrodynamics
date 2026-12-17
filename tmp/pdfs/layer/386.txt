@@ -1,0 +1,44 @@
+372 
+Interaction of Electrons with Photons 
+§89 
+take the limit of two particles at rest at the origin. Let a2y be the cross-section for 
+two-photon annihilation of a free pair, averaged over the spin directions of both 
+particles. In the non-relativistic limit, according to (88.1 l),t 
+a 2y = Tr(e2/mc2)2clv, (89.1) 
+where v is the relative velocity of the particles. The annihilation probability w2y is 
+obtained on multiplying a2y by the flux density d|«//(0)|2. Here if/(r) is the wave 
+function, normalized to unity, of the positronium ground state: 
+<A(r) = v^e-r/“, a = 2ftW; (89.2) 
+the Bohr radius a for positronium is twice that for the hydrogen atom, because its 
+reduced mass is half as great. This probability, however, corresponds to the initial 
+state averaged over spins, whereas in positronium, of the four possible spin states 
+of a two-particle system, only one (with total spin 0) can undergo two-photon 
+annihilation. Hence the mean decay probability w2y is related to the paraposi- 
+tronium decay probability w0 by w2y = \wQ, and so 
+w0 = 4|^(0)|2(^W (89.3) 
+Substituting the values from (89.1), (89.2), we obtain for the lifetime of paraposi- 
+tronium 
+t0 = 2h/mc2a5 = 1.23 x 1(T10 sec. (89.4) 
+It should be noticed that the level width r0= hit0 is small compared with the 
+level energy 
+|Egr| = me4l4h2 = mc2a2l 4. 
+For this reason positronium may be regarded as a system in a quasi-stationary 
+state. 
+Similarly we find that the decay probability for orthopositronium is related to 
+the spin-averaged cross-section for three-photon annihilation of a free pair by 
+Wi -- 3W37 — 3)«//(0)|2(i;cr3T)u^0, 
+(89.5) 
+the statistical weight of a state with spin 1 being i Anticipating, we may mention 
+that 
+<T37 
+4(7t2-9)c 
+3v 
+(89.6) 
+The lifetime of orthopositronium is therefore 
+T1 = 
+97T 
+2(7r2 _h_ 
+9) mc2c 
+1.4 x 10 7 sec. 
+(89.7) 
+t Formulae (89.1)—(89.7) are written in ordinary units. 

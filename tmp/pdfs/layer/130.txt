@@ -1,0 +1,38 @@
+116 
+Fermions 
+§31 
+as is seen from (20.1), and the conditions (31.1) therefore imply the equations 
+8gw = 0, 8tt'apy = 0, 
+where the primed letters denote the corresponding three-dimensional spinors. Thus 
+these spinors give zero on contraction with respect to the indices a, /3, which means 
+that they are symmetrical in these two indices, and hence in all three. 
+The differential relations between the spinors £ and rj are 
+PSiVaS = m^, | 
+Psjiit* — mrjts-, ^31‘2^ 
+The conditions (31.1) ensure that the left-hand sides of (31.2) vanish on con¬ 
+traction with respect to any other pair of indices, and hence that these quantities are 
+symmetrical in /3, y or a, 8. In the rest frame, the three-dimensional spinors £' and V 
+are the same according to (31.2). On eliminating rj or £ from (31.2), we find that each 
+component of the spinors £ and rj satisfies the second-order equation 
+(p2-m2)^ = 0. (31.3) 
+The equations (31.1), (31.2) form a complete set of wave equations for a particle 
+with spin 3/2.f No further results would be obtained by using the spinors £ and x- Their 
+structure is as follows: 
+mrpy = pa6vi\ 
+WlXafiy PatS^jSy* 
+The equations of particles with spin 3/2 can also be put in a different form, using the 
+vectorial properties of spinors (W. Rarita and J. Schwinger, 1941; A. S. Davydov and I. 
+E. Tamm, 1942). One four-dimensional vector index /jl is assigned to a pair of spinor 
+indices a/3. Thus the components of the spinor of rank three can be put into 
+correspondence with the components of the “mixed” quantities ipl, which have one 
+vector and one spinor index. Similarly, the spinor r]^ay is correlated with i//y, and the 
+two spinors together correspond to a “vector” bispinor if/^ (omitting the bispinor 
+index). The wave equation then becomes a “Dirac equation” for each of the vector 
+components i 
+(yp - m)i/v = 0, 
+(31.4) 
+with the added condition 
+7^=0. (31.5) 
+Using the expressions for the matrices in the spinor representation and the 
+t See the paper by Fierz and Pauli, cited in §15, concerning the Lagrangian formulation of these 
+equations. 

@@ -1,0 +1,43 @@
+274 
+The Scattering Matrix 
+§70 
+using QM (58.25) and the definition (16.5). Substituting these functions in equation (1), and twice using the 
+expansion QM, (110.1), together with the orthogonality of the Clebsch-Gordan coefficients (QM, (106.13)), 
+we obtain the expansion 
+ifyjLSM = 2 \rX2(JMk\X.2\JLSM), (2) 
+A ]7a2 
+where 
+^JMA,A2 — ^nA,^n-A2jD(AM(n) yj , A = Al — A2, 
+and the coefficients are 
+(JMA1A2I/LSM) = (-i)L(-l)!|_I!+sV[(2L + 1)(2S + 1)] (*^ _J)(J * (3) 
+Since the transformation (2) is unitary, we have 
+(JLSM\JMkik2) = (JMk iA2| JLSM)*. 
+§ 70. Invariant amplitudes 
+In the helicity amplitudes, a particular frame of reference is used, namely the 
+centre-of-mass system. But, in order to calculate the scattering amplitudes by means 
+of invariant perturbation theory (and also to examine their general analytical 
+properties), it is convenient to write them in an explicitly invariant form. 
+If the particles concerned in the reaction have no spin, the scattering amplitude 
+depends only on the invariant products of the 4-momenta of the particles. For a 
+reaction of the form 
+a + + (70.1) 
+these invariants may be taken as any two of the quantities s, t, u defined in §66. Then 
+the scattering amplitude reduces to a single function M/; - f(s, t). 
+If the particles have spins, then, besides the kinematic invariants s, f, u, there are 
+also invariants which can be constructed from the wave amplitudes of the particles 
+(bispinors, 4-tensors, etc.). The scattering amplitudes must then have the form 
+Mfl = 2 fn(s, t)Fn, (70.2) 
+n 
+where the Fn are invariants which depend linearly on the wave amplitudes of all the 
+particles concerned (and also on their 4-momenta). The coefficients fn(s, t) are called 
+invariant amplitudes. 
+By choosing the wave amplitudes in such a way as to correspond to particles with 
+definite helicities, we obtain definite values of the invariants Fn = Fn(A;, A/). Then the 
+helicity scattering amplitudes are linear homogeneous combinations of the invariant 
+amplitudes fn. Hence we see that the number of independent functions fn(s, t) is equal 
+to the number of independent helicity amplitudes. Since the latter number is easily 
+determined, as shown in §69, this makes easier the construction of the invariants F„, 
+their number being known in advance. 
+Let us consider some examples, assuming in every case that the interaction is 
+T-invariant and P -invariant. The latter property implies that the invariants Fn must be 
+true scalars, not pseudoscalars. 

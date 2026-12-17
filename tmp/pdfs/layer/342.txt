@@ -1,0 +1,46 @@
+328 
+Interaction of Electrons 
+§81 
+Problem 5. The same as Problem 4, but for the scattering of positrons by electrons. 
+Solution. In this case we have to calculate, instead of (81.4), 
+\Mfi\2-^ 167rV|p tr (p' - y^p - yv) tr (p+y^pjy„) tr (pLy^p.yvp+y^piyv) + ... j; 
+the remaining terms are obtained by interchanging p+ and p-. The density matrices are 
+P- = kyP-)(l-2A-y5), 
+P- = 27P-» 
+p+ = 2(yP+)(l + 2A+y5), 
+p! = 2ypl, 
+where A+, A- = ± 2 (and for the positron, as for the electron, A+ = 2 denotes that the spin is parallel to the 
+momentum). The result of the calculation is 
+da 
+dt ‘ 
+sz+uz sz+tz 2sz\ v sz-uz sz-tz 2sz\ 
+\ r u tu ) \ V u tu ) 
+Hence we find for the ratio of cross-sections the same value as formula (1), Problem 4. 
+Problem 6. Determine the cross-section for scattering of muons by electrons. 
+Solution. The process is described by the one diagram (73.17). Instead of (81.5) we have 
+da z KPeP») ~ 
+4ire* dt 
+"(PepJ-mVf(t’u) 
+[S-(m + ,.)2][s-(m-^]/(f’ U)’ 
+f(t, u) = tr [(7pi + p)y\yp„ + p)yl tr [(yp'e+ m)yk(ype + m)y„]; 
+(1) 
+pe, Pli and p'e, pi are the initial and final 4-momenta of the electron and the muon, and m, p their masses. 
+The invariants are 
+S = (pe + phif = m2 + pb2 + 2pePn', 
+t=(Pe- Pef = 2(m2 - PePe) 
+= 2 (p^-p^pi), 
+u = (Pe - pi)2 = m2 + p2 -2pep'^ 
+5 + t + M - 2(m2+ p,2). 
+The result of the calculation is 
+/ =p{(PeP^)2 + (PePi)2 + 2(^2+ P2)0 
+:= p {i(52 + w2) + (m2 + p2)(2t — m2 — p2)}. (2) 
+Formulae (1) and (2) give the solution of the problem. In the centre-of-mass system, 
+4 
+da = —-—x2^4 [(ee£^ + P2)2 + (£e£^ + p2 cos 0)2 - 2(m2 + p2)p2 sin2 20], 
+o(£c + Ejx) p Sin 20 
+where do = 2it sin 0 dd; ee, e^ are the energies of the electron and the muon; p2 = £2- m2 = eJ — p2. If 
+p2< p2, we return to formula (80.9) for scattering by a fixed centre of Coulomb force. In the 
+ultra-relativistic case (pz> p,2), 
+j _ e4 1 + cos420 j 
+do- = Tr-* —."4ta— do. 
+8p sin 20 

@@ -1,0 +1,38 @@
+608 
+Asymptotic Formulae of Quantum Electrodynamics 
+§135 
+photon lines, for example 
+! i (134.13) 
+These diagrams give an asymptotically constant cross-section: cr a8/m2 when 
+Vs > mla2.t 
+The asymptotic constancy of the total cross-section is a characteristic property 
+of scattering processes whose diagrams can be cut (in the t or u channel) across 
+internal photon lines. It occurs even when more than two particles are present in 
+the final state of the reaction. 
+§135. Separation of the double-logarithmic terms in the 
+vertex operator 
+The corrections having the form (aL)n (where L is the large logarithm) can 
+become important only at enormous energies, as already mentioned at the end of 
+§133, and therefore are of purely theoretical significance. But there are also much 
+larger corrections, of the form (aL2)n, in the amplitudes of actual scattering 
+processes. Such terms, containing the square of the logarithm to the same power as a, 
+are called double-logarithmic terms. 
+The characteristic expansion parameter in the double-logarithmic corrections is 
+(olItt) log2(e2/m2), (135.1) 
+where e denotes the energies occurring in the problem (for example, the total 
+energy of the colliding particles in the centre-of-mass system). The condition for 
+perturbation theory to be valid is that this quantity be small; it ceases to be satisfied 
+at energies 
+e ~ m expgV(ir/a)] ~ 3 x 104m. (135.2) 
+Let us now try to avoid this limitation and derive formulae valid when 
+(a/7r)log2(£2/m2)< 1. (135.3) 
+This clearly requires the summation of an infinite series of corrections in all powers 
+(aL2)n- 
+The double-logarithmic corrections occur in cases of two kinds. One in¬ 
+cludes scattering through a fixed finite angle; as has been shown in §134, the 
+t The cross-section for coherent scattering of a photon in the field of a nucleus is asymptotically 
+constant even in the first non-vanishing approximation, described by “square” diagrams in which two 
+ends are external-field lines; see (128.7). In reality, however, these diagrams would have to be 
+represented in the form (134.11), the upper continuous line being the nucleus line. The external-field 
+lines then become internal lines in the diagram, and the reason for the asymptotically constant form 
+becomes evident. 

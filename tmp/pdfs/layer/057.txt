@@ -1,0 +1,40 @@
+§12 
+Strictly Neutral Particles 
+43 
+for photons also. Physically, it expresses the absence of the corresponding pro¬ 
+hibitions on a change in the number of particles. There is a direct formal relation 
+between the absence of a conserved current and the fact that the field is real (the 
+operator ip is Hermitian). 
+The Lagrangian of a complex field, 
+L = d^+ • dy - m2ip+4f, (12.9) 
+is invariant under multiplication of the ^-operator by any phase factor, i.e. under 
+the gauge transformations 
+ip->e% ip+->e-'ly\ (12.10) 
+In particular, the Lagrangian is unchanged under the infinitesimal transformation 
+ip -» ip 4- i 8a • ip, ip+ -» ip+ — i 8a • ip+. (12.11) 
+When the “generalized coordinates” q undergo an infinitesimal change, the 
+change in the Lagrangian is 
+8L 
+dL , dL 
+2( 
+= Y (§L. 
+\dq dx*1 dq —) Sq + 2 
+d 
+dx"• 
+(with summation over all q). The first term is zero, from the “equations of motion” 
+(Lagrange’s equations). If the “coordinates” q are taken to be the operators ip and 
+ip+, and with 8ip = i 8a • ip, 8ip+ = — i 8a • i//+, we obtain 
+8L = i8a — fp dL 
+)• 
+Hence we see that the condition for the Lagrangian to be invariant (8L = 0) is 
+equivalent to the equation of continuity (dj* = 0) for the 4-vector 
+r = i(^ 
+dL 
+dfo 
+(12.12) 
+It is easily shown that, with the Lagrangian (12.9), this formula yields the current 
+(12.8). 
+Thus, in the mathematical formalism of the theory, the existence of a conserved 
+current is related to the invariance of the Lagrangian under the gauge trans¬ 
+formations (W. Pauli, 1941). The Lagrangian (12.2) of the strictly neutral field does 
+not possess this symmetry. 

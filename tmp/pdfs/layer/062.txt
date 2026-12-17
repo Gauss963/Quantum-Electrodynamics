@@ -1,0 +1,40 @@
+48 Bosons §13 
+as we should expect for a true 4-vector. The transformation (13.7) would give simply 
+C:(j°,j),r^(-/°,-j),r (13.14) 
+if the operators ip and ip+ commuted. However, the non-commutativity of these 
+operators is due only to that of the operators ap and dp (or hp and bp) with the 
+same p, and from the commutation rules (11.4) the interchange of these operators 
+produces only terms independent of the occupation numbers, i.e. independent of 
+the state of the field. Omitting these terms as unimportant, as in (11.5), (11.6), we 
+return to (13.14), whose significance is evident: charge conjugation replaces parti¬ 
+cles by antiparticles and thus changes the sign of every component of the 4-current. 
+Since the operation of time reversal involves transposing the initial and final 
+states, it changes the order of the factors in a product of operators. For example, 
+= (dJ)T(i(,+)T. 
+Here, however, this is not important: since the (//-operators commute (in the sense 
+explained above), the result is unaffected by returning to the original order of 
+factors. Since also (d0, d/)-*(-d0, d,) under time reversal, the current transformation 
+rule is 
+T: (]°, j)t,r-» (j°, (13.15) 
+The three-dimensional vector j changes sign, in accordance with its classical 
+significance. 
+Finally, for the CPT transformation, 
+CPT: (/°, j\r->(-j°,-j)-f.-r, (13.16) 
+in accordance with the significance of this operation as 4-inversion. Here it must be 
+emphasized that, since 4-inversion is a rotation of the 4-coordinate system, it does 
+not correspond to two types (true and pseudo) of 4-tensors of any rank. 
+So far, we have assumed that the particles are free; but parity quantum 
+numbers acquire real significance only when interacting particles are considered 
+and definite selection rules are imposed which allow or forbid specified processes. 
+Only conserved properties, however, can have this significance; that is, the eigen¬ 
+values of operators which commute with the Hamiltonian of the interacting 
+particles. 
+Because of relativistic invariance, the CPT transformation operator always 
+commutes with the Hamiltonian. For the C and P (and therefore T) trans¬ 
+formations separately, experiment shows that the electromagnetic and strong 
+interactions are invariant, and the corresponding parity quantum numbers are 
+therefore conserved in these interactions. In a weak interaction, these conservation 
+laws do not hold.t 
+t The idea that parity might not be conserved in weak interactions was first put forward by T. D. Lee 
+and C. N. Yang (1956). The general notion that the laws of physics might not have P and T invariance 
+had previously been suggested by Dirac (1949). 

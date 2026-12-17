@@ -1,0 +1,46 @@
+§81 
+Scattering of Electrons and Positrons by an Electron 
+329 
+In the laboratory system (where the electron is at rest before the collision), 
+dor = 2ir 
+l-vi 
+where is the energy of the incident muon, and is its velocity; m A = e'e - m = - ej, is the 
+energy of the recoil electron; and 
+A max 
+2pl 
+m2 + /it2 + 2m£^ 
+is the maximum value of A. 
+Problem 7. Determine the ratio of cross-sections for the mutual scattering of helical electrons and 
+muons with parallel and with antiparallel spins, in the ultra-relativistic case (e^ > fi, ee> m). 
+Solution.t As in Problem 4, we find 
+dcrtt/dcrtJ, = cos4 20. 
+where 0 is the scattering angle in the centre-of-mass system. 
+Problem 8. Determine the cross-section for the conversion of an electron pair into a muon pair (V. 
+B. Berestetskii and I. Ya. Pomeranchuk, 1955). 
+Solution. This is another cross-channel of the reaction to which pue scattering belongs. In this 
+channel, 
+S=(Pe- Pm)2, t = (pe+ P,)2, U=(pe - Pm)2, 
+where pe, pe are the 4-momenta of the electron and the positron, and p^, p^ those of the muon and the 
+antimuon. The reaction threshold corresponds to an energy 2/x of the electron pair (in the 
+centre-of-mass system), so that we must have t > 4/x2. In the laboratory system, where the electron is at 
+rest before the collision and the positron has energy e+, 
+t = 2m(e+ + m) ~ 2me+, 
+so that we must have e+ > et, where the threshold energy et=2pb2/m; here and below, all ap¬ 
+proximations allowed by the inequality /li>m are made. 
+The differential cross-section is (instead of formulae (1) and (2), Problem 6) 
+Att£ ds 
+d(r = (E^)if(t’u) 
+^ 47re4 -jj- [2(52 + m2) + 2p,2t — /it4]. 
+For given t, the quantity s takes values between the limits determined by the equations su ~ /it4, 
+s + t + 2/x2, i.e. 
+/t2 - -21 - W[t(t - 4/x2)] ^ 5 ^ /x2 -\t + W[t(t - 4/x2)]. 
+An elementary integration gives 
+re = e2lm; 
+0) 
+in the laboratory system, t = 2me+. This formula is not valid in the immediate neighbourhood of the 
+threshold: when e+- et ~ fie4, the muons formed cannot be regarded as free particles; when the 
+Coulomb interaction between them is taken into account, the cross-section tends not to zero but to a 
+constant value as e+-> (see QM, §147). 
+The cross-section (1) has its maximum value when e+ = 1.7et. Its maximum value is about 20 times 
+less than the cross-section for two-photon annihilation at the same energy. 
+t Another method of solving this problem is given at the end of §144. 

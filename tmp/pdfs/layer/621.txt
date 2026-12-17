@@ -1,0 +1,40 @@
+§134 
+Asymptotic Form of the Scattering Amplitudes 
+607 
+already noted at the end of §86; see (86.20). To find the asymptotic behaviour in 
+this range, we note that the factor G corresponding to the internal line in (134.10) is 
+in order of magnitude l/y(pi~P4) a 1/V|u|. Hence the scattering amplitude Mfi 
+a(sl\u\y; this includes a factor a because the diagram (134.10) is of the second 
+order. The differential cross-section is therefore dcr/du a2l\u\s. The integral of this 
+expression with respect to \u\ is governed by the range |u|<^s. The total cross- 
+section then decreases with increasing energy as cr oc a2ls, or more exactly cr oc 
+(a2ls) log(s/m2); cf. (86.20).t 
+For this process, however, radiative corrections alter the asymptotic behaviour. 
+The change is due to sixth-order diagrams of the type 
+(134.11) 
+In the t channel, these allow a cut across two internal photon lines, and therefore 
+contribute to the amplitude, with asymptotic form Mfioca3slt; the factor a3 
+corresponds to a sixth-order diagram. When s is sufficiently large, this part of the 
+amplitude becomes the principal one, and the differential cross-section is 
+then 
+dcr/dt oc a6lt2. 
+The integral of this expression with respect to t is governed by the range of small 
+\t\ ~ m2, i.e. by the range of scattering angles 0 ~ mVs; note that the scattering is 
+now mainly forward, not backward. The total cross-section then no longer 
+decreases with increasing energy: 
+cr oc a6/m2 = a4r2e. (134.12) 
+The decreasing part of the cross-section becomes comparable with this constant 
+part when £=Vs« ml a2. 
+A similar situation occurs for photon-photon scattering. In the first non¬ 
+vanishing approximation, this is described by the “square” diagrams (127.1), which 
+can be cut across two internal electron lines. Integration is carried out with respect 
+to the 4-momentum of these lines in the diagram; momenta are important, 
+and small values of t or u are not especially significant. The asymptotic form of 
+these diagrams for any constant t or u is given by (134.5): Mfi = constant oc a2. The 
+total cross-section decreases with increasing energy: cr oc a4ls (cf. (127.23)); angles 
+close to zero or ir have no special significance here. In the eighth order, however, 
+there are diagrams which can be cut (in the t or u channel) across two internal 
+t The exact form of the dependence of the cross-section on |u| or |t| when these are m2 cannot, of 
+course, be ascertained from the arguments given here. It is assumed that the integral with respect to |m| 
+or |t| converges at values — ra2. This is in fact so for all processes except elastic scattering of charged 
+particles. 

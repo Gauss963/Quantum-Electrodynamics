@@ -1,0 +1,36 @@
+§115 
+Imaginary Part of the Polarization Operator 
+511 
+the minus sign is used because the circle around the pole is traversed in the 
+negative direction. In the argument of the delta function, only the zero p0 = + e is 
+to be used (the pole a, not a'); this is automatically done if we agree to integrate 
+over only half of momentum 4-space (p0 > 0). 
+After the substitution (115.6), the discontinuity of the integral I(p, k0) can be 
+calculated immediately: 
+AI = {I (p, k0 +iS) — I (p, k0 - iS)}s^+o 
+00 
+= -2iri J S(po~ e2)i(f>(p0,p)x 
+0 
+X [(k0-po)2- e2+ is (ko —Po)2— e2- is] dp°' 
+With the equation 
+1 
+= P 
+1 
+(k0~Po)'-e ±iS (ko-po)-E 
+inS[(k0- po)2 - e2] 
+(see (111.3)), we have 
+AI = i(2ni)2 J 8(pl~ e2)S[(k0- p0)2- e2](p(p0, p) dp0. 
+0 
+The arguments of the delta functions can be rewritten in an invariant form by 
+adding and subtracting p2: 
+Po~ e2 = p2- m2, (k0~po)2- e2 = (k-pf-m2. 
+We then obtain finally 
+A3P(k2) = i(2m)2 J d4p ■ <f>(p)8(p2-m2)8[(p - k)2-m2]. (115.7) 
+P 0>° 
+Because of the delta functions, the integration is actually taken only over the 
+region of intersection of the hypersurfaces 
+p2 = m2, (p - k)2 = m2. (115.8) 
+Since in this region all the 4-vectors p are time-like, the condition of integration 
+over p0> 0 is invariant (the upper interior region of the cone p2= m2). 
+Let us compare (115.7) with the original formula (115.2). We see that the 
+discontinuity of the function 3P(f) at the cut in the t-plane can be found by applying 

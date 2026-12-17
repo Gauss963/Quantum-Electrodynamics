@@ -1,0 +1,28 @@
+§82 Ionization Losses of Fast Particles 333 
+As the upper limit, we take a value \q% such that 
+I |q2|i/m m, (82.14) 
+which thus lies in the overlap of ranges I and II (82.1). 
+The integration and summation in (82.12) are carried out in the same way as was 
+done for the non-relativistic case in QM, §149. The entire range of integration is 
+divided into two parts: (a) from |q2|min to \q\ and (b) from \q2\o to \q2\u where |q2|0 is 
+such that 
+IMl|p| V\q2\o < ma; 
+(82.15) 
+the quantity ma on the right is of the order of the momenta of the atomic electrons. In 
+part (a) we can put e_,qr~ 1 - iq • r, and the contribution of this part to k is 
+In the second term, the integration can be extended to infinity. 
+The summation is carried out by means of the formula 
+2 o>„o|je„o|2 = Z/2m, (82.16) 
+n 
+where Z is the number of electrons in the atom; see QM, (149.10). The result can 
+be written 
+where I is an average energy of the atom, defined by 
+2) Ct)no|xno| log G)no 
+log 1= J- 
+Ci)no|Xno| 
+n 
+= 1^2 OnoM2 log <•)„(>. (82.18) 
+In part (b), (82.11) shows that |q2| ~ p2#2, i.e. |q2| is independent of the particular 
+final state n of the atom, and the limits of integration are also independent of n. 
+The summation over n can therefore be taken inside the integral in (82.12). In the 
+QE4 - W 

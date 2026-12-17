@@ -1,0 +1,38 @@
+§81 
+Scattering of Electrons and Positrons by an Electron 
+321 
+If the incident electron has a definite helicity (£ = 2An, A = ±\), (80.14) gives 
+after a simple calculation 
+= 2 An'. 
+Thus the electron remains helical after scattering, with the same value (A) of the 
+helicity. 
+This property occurs because, as already mentioned in §38, when the mass is 
+neglected Dirac’s equation in the spinor representation separates into two in¬ 
+dependent equations for the functions £ and rj. The result has also a more general 
+significance, since the current 
+J=(f*f + T]*Th e<rt~V*<rv), 
+and therefore the electromagnetic perturbation operator V = ejA, do not contain 
+mixed terms in £ and rj, and thus have no matrix elements for transitions between £ 
+states and 17 states. Hence it follows that, if an ultra-relativistic electron has a 
+definite helicity (i.e. if either rj or £ is non-zero), this helicity is conserved in 
+interaction processes in an approximation corresponding to completely neglecting 
+the electron mass. 
+§81. Scattering of electrons and positrons by an electron 
+Let us consider the scattering of an electron by an electron, in which two 
+electrons with 4-momenta pup2 collide and emerge with 4-momenta pi, p\. The 
+conservation of 4-momentum is expressed by 
+Pl + P2 = Pl+P2. 
+We shall use the kinematic invariants of §66, defined by 
+s = (Pi + P2)2 = 2 (m2 + pip2), 
+t = (pi - p[f = 2(m2 - pxp[), 
+u=(p 1 - P2)2 = 2(m2 - P1P2), 
+s + t + u = 4m2. 
+(81.1) 
+(81.2) 
+The process in question is represented by the two Feynman diagrams (73.13), 
+(73.14), and its amplitude ist 
+Mfi = 4'7Te2||(U27ftM2)(Miyf,Ml)-^(«l7‘'M2)(M2y.Mi) 
+(81.3) 
+t This form of M/i is in accordance with the general expression (70.5). In the first non-vanishing 
+approximation of perturbation theory, only one of the five invariant amplitudes is non-zero: fi(t, u) = 
+4tt e2lt. 

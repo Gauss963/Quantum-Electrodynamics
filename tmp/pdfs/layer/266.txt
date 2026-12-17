@@ -1,0 +1,30 @@
+252 The Scattering Matrix §65 
+In the expression |S//|2, the square of the one-dimensional delta function must be 
+interpreted as 
+mEf-Edf^SiEf-Edt. 
+ATT 
+Now, as in the derivation of (64.11), we change to the amplitude Mfi instead of Tfi, 
+and obtain the following expression for the probability of a process in which one 
+particle is scattered in a constant field and produces in the final state a certain 
+number of other particles: 
+Here e (= Ej) is again the energy of the initial particle, p'a and e'a the momenta and 
+energies of the final particles. The scattering cross-section is found by dividing dw 
+by the flux density j = vlV, where v = |p|/e is the velocity of the particle that 
+undergoes scattering. The normalization volume again disappears, and the result is 
+^ = (64.25) 
+In the particular case of elastic scattering, there is only one particle in the final 
+state, with the same energy and the same momentum (in absolute value). Writing 
+d3p'-*p'2d|p'| do' = |p'|e' def do' 
+and eliminating 8(e' — e) by integrating with respect to e', we find the cross-section 
+in the form 
+dcr = tt—2 \Mfi\2 do’. (64.26) 
+1077 
+Finally, if the external field is time-dependent, such as the field of a system of 
+particles executing a given motion, the S-matrix also lacks the delta function of 
+energy. Then Sfi = iTfi and, after the change from Tfi to Mfi by (64.10), the 
+probability of (e.g.) a process in which the field creates a given set of particles is 
+(64-27> 
+§65. Reactions involving polarized particles 
+In this section we shall show by means of simple examples how the state of 
+polarization of the particles concerned in the reaction is taken into account when 
+calculating the scattering cross-section. 

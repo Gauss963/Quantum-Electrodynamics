@@ -1,0 +1,38 @@
+§21 
+The Symmetrical Form of Dirac's Equation 
+75 
+conjugate of both sides of equation (20.5), we must also use the fact that, since the 
+matrices or are Hermitian (cr* = tr), 
+(<rf)i = o*Pf$=f$<rPa = (f*<r)a; 
+the resulting equations are 
+^(Po+p • cr) = -m£*, 
+£*(Po“P • cr) = -mrj*. 
+(20.11) 
+Here it is conventionally implied that the operators act on the function to the 
+left of them. The writing of £* and rj* as horizontal rows is in accordance with the 
+matrix multiplication in these equations: the row / is multiplied by the columns of 
+the matrix cr, 
+(/*«■)« =f$(rpa• 
+(20.12) 
+The inversion transformation for £*, tj* is defined as the complex conjugate of 
+the transformation (20.4): 
+P: £a*-+-ivl V*(20.13) 
+§21. The symmetrical form of Dirac’s equation 
+The spinor form of Dirac’s equation is the most natural one, in the sense that its 
+relativistic invariance is immediately apparent. In applications of the equation, 
+however, other forms of the wave equation may be more convenient, which are 
+obtained by a different choice of the four independent components of the wave 
+function. 
+We shall denote the four-component wave function by the symbol t/r, with 
+components 1//* (i = 1, 2, 3, 4). In the spinor representation, it is a bispinor: 
+H*)- (2U) 
+But the independent components of 1// can equally well be taken as any linearly 
+independent combinations of components of the spinors £ and rj.t We shall 
+arbitrarily limit the acceptable linear transformations by the one condition of 
+unitarity; such transformations leave unchanged the bilinear forms constructed 
+from if/ and 1//* (§28). 
+In the general case of an arbitrary choice of the components of 1/r, Dirac’s 
+equation can be put in the form 
+Phytic fa = mfa 
+t For brevity, the four-component quantity if/ will be referred to as a bispinor even in non-spinor 
+representations. 

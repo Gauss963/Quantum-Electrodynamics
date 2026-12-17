@@ -1,0 +1,36 @@
+§75 
+The Electron Propagator 
+297 
+commute outside the light cone, as stated in §74. When (x -Jt')2<0 there is always 
+a frame of reference in which t = t’\ if then r ^ r', the anticommutator (75.6) is in 
+fact zero. 
+Substituting (75.6) in (75.3) (and omitting the bispinor indices), we have finallyt 
+(yp - m)G(x - x') = 8(4)(x - x'). (75.7) 
+Thus the electron propagator satisfies Dirac’s equation with a delta function on 
+the right-hand side. Mathematically speaking, therefore, it is the Green’s function 
+for Dirac’s equation. 
+We shall later be concerned not with the function G(£) itself (£ = Jt - x'), but with 
+its Fourier components: 
+G(p) = f G(Oeipid4t (75.8) 
+(the propagator in the momentum representation). Taking the Fourier component 
+of each side of (75.7), we find that G(p) satisfies the algebraic equations 
+(yp - m)G(p) = 1, (75.9) 
+the solution of which is 
+G(p) = lP+jn (75.10) 
+p -m 
+The four components of the 4-vector p in G(p) are independent variables, not 
+related by p2 = pl~p2 = m2. Writing the denominator in (75.10) as Po~ (p2 + m2), we 
+see that G(p), as a function of p0 for given p2, has two poles at p0 = ±e, where 
+e = V(p2+ m2). Thus, in the integration with respect to p0 in the integral 
+G(i)=(2by f ^°(p^4p 
+= (2^/d3P eiP'rf dpo-e^Gip) (75.11) 
+(where t = t - t'), the question of avoiding the poles arises; until this is decided, the 
+expression (75.10) remains essentially indeterminate. 
+To settle this question, we go back to the original definition (75.1), and 
+substitute in it the (//-operators as the sums (73.6), noting that the only non-zero 
+vacuum expectation values are those of the following products of creation and 
+annihilation operators: 
+(0|apap|0> = 1, <0|bpbp+|0)=l. 
+f The explicit form, including the bispinor indices, is 
+(yp ~ m)uGik(x - x') = S(4)(x - x')Sik. 
+(75.7a) 

@@ -1,0 +1,36 @@
+580 
+Radiative Corrections 
+§129 
+levels being independent of px), the dimensional argument shows that 
+0(H,F)^d2L'/(dm2)2 
+= y F([m2 + \e\H(2n + 1 + a)]/\e\H) 
+877-2 o=±i m2 + |e|H(2n + 1 + cr) 
+b 
+Sit2 
+F( 1 + 2 bn/a)l 
+1 + 2 bn V 
+a = |e|F/ra2; 
+(129.14) 
+each term in the sum is - d2eiy)l(dm2)2 summed over all the quantum numbers 
+except n. Here F is a function as yet unknown, which will be derived from 
+considerations of relativistic invariance. 
+must be a function of the scalars H2 - E2 and (EH)2 = (E • H)2: 
+®(ff, F) = f(H2 - F2, (EH)2). 
+Hence 
+<D(0, E) = f( - F2,0) = 3>(iE, 0). 
+The function <E>(iE, 0) is obtained from (129.11) by putting H -*iE; after a change of 
+notation for the variable of integration, this gives 
+GO 
+<P(iE, 0) =j e vla cot v dr). (129.15) 
+0 
+The function F can be found by comparing this expression with the limit <£>(H -> 
+0, F) given by (129.14). The passage to the limit H -> 0 in (129.14) can be effected 
+by replacing the summation over n by integration over dn = dx/2b: 
+<D(0, F) = 
+(129.16) 
+Equating the expressions (129.15) and (129.16) and differentiating with respect to 
+1/a = z, we find 
+F(z)/z = - J 
+0 
+e VZ 7] cot 7} d7). 
+The summation in (129.14) then reduces again to the summation of a geometric 

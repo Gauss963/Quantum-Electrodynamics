@@ -1,0 +1,39 @@
+§130 
+Photon Splitting in a Magnetic Field 
+585 
+whence 
+w oc exp (- Trm2l\e\ E), 
+in agreement with (129.22). 
+§ 130. Photon splitting in a magnetic field 
+The non-linear corrections in the electromagnetic field equations give rise to a 
+number of specific effects in photon propagation in external fields. 
+In order to put these equations in a more familiar form (cf. the last footnote), 
+we shall denote the electric and magnetic fields in this section by E and B; D and H 
+will denote the quantities 
+D = E + 4ttP, H = B-4ttM, P=dL'/dE, M = dL'/dB. 
+Equations (129.25)—(129.27) then become 
+div B = 0, curl E = - dB/df, 
+divD = 0, curl H = dD/df. 
+Let us consider photon propagation in a constant uniform magnetic field Bo. 
+Denoting by a prime the quantities which relate to the weak field of the elec¬ 
+tromagnetic wave, we have for these the equations 
+(130.1) 
+k x H' = - wD', kxE' = wB', 
+k • B' = 0, k-D' = 0, 
+(130.2) 
+with 
+D'i=eikE'k, Bfi = fiikHi; (130.3) 
+the vacuum permittivity and permeability tensors are functions of the external field 
+B0. Assuming this field to be so weak that |e|B0/m2<^ 1, we find from the Lagrangian 
+(129.21) 
+/y 4 
+£ik = $ik + 4^4 Bl(~ $ik + 2 bM, 
+/y 4 
+jLtjk = Stk + 45^—4 Bo(Sik + 2bibk), 
+(130.4) 
+where b = B0/B0. 
+The photon frequency is assumed so small that (o <m (129.29). However, the 
+structure of the tensors sik and fiik does not depend on this assumption; it follows 
+from the invariance of quantum electrodynamics under spatial inversion and charge 
+conjugation. The first of these prevents the occurrence in D' of terms having the 
+form constant x B' or constant x B0(B0 • B') (since inversion changes the sign of E 

@@ -1,0 +1,37 @@
+594 
+Radiative Corrections 
+§131 
+the denominator now involving only the square k2. In the numerator we need only 
+consider scalar functions f = F(k2): for integrals having numerators of any other 
+form, 
+/ 
+k»F(k2) d4k 
+— = 0, 
+(k2 — a2)" 
+2' ^ 1 ' k2F(k2) d4k 
+(k2-a2r ’ 
+kVkVFik2) d4k 
+j*=£^p-w 
+j 
+(k2 — a2)" 
+= Ya (S'"’*'"' + SV + gpjrg‘v) f 
+d k 
+(131.8) 
+(131.9) 
+(131.10) 
+and so on, as is evident from symmetry on integration over all directions of k. 
+In the original integral (131.1), each of the factors ai, a2,... in the denominator 
+has (as a function of k0) two zeros, which are avoided in the integration over dk0 
+according to the general rule (§75). After the transformation to the form (131.7), the 
+2n simple poles of the integrand are replaced by two poles of order n, which are 
+avoided according to the same rule (path C in Fig. 25). By moving the contour of 
+integration as shown by the arrows, it can be converted to the imaginary axis in the 
+ko plane (path C'). Thus the variable k0 is replaced by iko with kb real. Then, writing 
+also k' for k, we have 
+k2 = ko - k2-> - (fco2 + k'2) = - k'2, (131.11) 
+where k' is a 4-vector in the Euclidean metric; and 
+d4k -»id4k’ = ik,2d(ik'2) dfl, 
+where dfl is an element of four-dimensional solid angle. The integration over dfl 
+gives 2it2 (see Fields, §111), and so 
+d4k^hr2k’2d(k’2). (131.12) 
+Fig. 25. 

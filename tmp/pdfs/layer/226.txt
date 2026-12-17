@@ -1,0 +1,38 @@
+212 
+Radiation 
+§57 
+where e = \mv2 is the energy of the incident electron, and haj ~ e. Among the other states of the 
+resulting atom, only s states are important: in the calculation of the matrix element in the Born 
+approximation, the important values are those of the wave function of the bound state when r is small 
+(as will be seen in §57), and when l > 0 these values are small compared with those for 1=0. It is 
+sufficient to take the first two terms in the expansion of if/ in powers of r. For states with / = 0 and any n, 
+these terms are 
+if/ = 
+1 
+V(7ra3n3) 
+i.e. they contain n only as a common factor n 3/2; this expression is obtained by expansion of QM, 
+(36.13). The total recombination cross-section is therefore 
+: = Z o-'“ = o-r ^ = ^3)0- 
+The value of the zeta function is £(3) = 1.202. 
+§ 57. The photoelectric effect: relativistic case 
+Let us now consider the case 
+a>>I. (57.1) 
+Here we have also e = o) -1 > I, and the influence of the Coulomb field of 
+the nucleus on the wave function if/' of the emitted electron can be taken into 
+account by means of perturbation theory. We shall write 
+= (57.2) 
+The electron may be relativistic, and therefore the unperturbed function in (57.2) is 
+written as a relativistic plane wave (23.1). 
+Although the electron is non-relativistic in the initial state, its wave function ifj 
+must nevertheless, for reasons to be explained below, include the relativistic 
+correction (~Ze2). This function is (cf. §39, Problem) 
+where i//non-r is the non-relativistic bound-state function (56.6), and u is the bispinor 
+amplitude of the electron at rest, normalized by the usual condition uu = 2m. 
+We substitute the functions (57.2), (57.3) in the matrix element (56.2):t 
+M» -wU>J W* •e) [(■ -2S VH™]p+ 
++ fr'Xy • e) e,k rMi//„on-rJ d3x. (57.4) 
+t The function (57.3) has been derived for distances r~llmZe2, at which the relative order of 
+magnitude of the correction term is Ze2. But for the ground state (and for all s states) formula (57.3) is 
+valid for any r, since the derivative of the purely exponential function (56.6), and therefore the 
+correction term in (57.3), are always proportional to Ze2. This enables us to use formula (57.3) in the 
+present problem, where (as we shall see below) it is the small values of r that are important. 

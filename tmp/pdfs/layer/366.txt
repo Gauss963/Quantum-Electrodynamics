@@ -1,0 +1,38 @@
+352 Interaction of Electrons §85 
+where D(co, k) is given by (76.8). In the co - r representation, the relationship is 
+correspondingly 
+D,(U,r)=-(8,+^^)D(«,,r). 
+CO dXidXk 
+Substitution of D(co, r) from (76.16), and carrying out the differentiations, gives 
+Dik(a), r) = [sik (l + rV - + 
+(85.15) 
+XjXk / 3 _ 3 i 
+r2 \co2r2 \o)\r 
+0]^ 
+(85.16) 
+Then, substituting this expression in (85.14), we find by a simple calculation, 
+using the fact that a(w) is even, the final expression for the interaction energy of 
+the atoms: 
+U(r) = ^ 1+ ~W- (3? * (i?] (85-17> 
+0 
+This general result can be simplified in the limiting cases of “small” distances 
+(a <r < A0) and “large” distances (r > A0). 
+When r < A0, the important values in the integral are (see below) co ~ w0, where 
+w0 ~ clA0 are the atomic frequencies, and therefore cor < 1. Then only the last term 
+in the bracket need be retained, and the exponential may be replaced by unity. 
+Writing the integral as one from -oo to (with a view to the subsequent 
+calculations), we find 
+U(r) = 2%F6 / <85-18) 
+The interaction law at these distances proves to be 1/r6, as it should. The integral in 
+(85.18) is easily calculated, after substitution of a((o) from (85.13), by closing the 
+contour of integration with an infinite semicircle in the lower half of the complex 
+(o-plane; the integral is determined from the residues of the integrand at the poles 
+co = to0. Assuming (to simplify the result) that the two atoms are identical, we 
+find (in ordinary units) 
+U(r) = 
+3 r6 fa ft(wn0+ to„'o)’ 
+|do„|2|do 
+(85.19) 
+the same as the familiar London’s formula (see QM, §89, Problem). 
+In the limit of large distances (r > A0), the important values in the integral are 
+o) ^ c/r < o)0; when co ^ w0, the integral is made small by the rapidly oscillating 

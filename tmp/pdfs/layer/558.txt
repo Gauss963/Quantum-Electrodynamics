@@ -1,0 +1,44 @@
+544 
+Radiative Corrections 
+§123 
+account, since in this approximation there are no real intermediate states in the 
+scattering channel (and so the right-hand side of the unitarity relation is zero).! 
+§123. Radiative shift of atomic levels 
+The radiative corrections cause a shift of the energy levels of bound states of an 
+electron in an external field, called the Lamb shift. The most interesting case of this 
+kind is that of a hydrogen atom (or hydrogen-like ion).1: 
+A consistent method of finding the energy-level corrections is based on the use 
+of the exact electron propagator in an external field (§109). But, if 
+Za< 1, (123.1) 
+it is possible to use a simpler procedure in which the external field is regarded as a 
+perturbation. 
+In the first approximation with respect to the external field, the radiative 
+correction in the interaction between an electron and a constant electric field is 
+described by the two diagrams (121.2) already used in connection with the problem 
+of electron scattering in such a field; the change from one problem to the other 
+needs no more than a simple reformulation (see below). 
+However, it is easily seen that this treatment can give only the part of the level 
+shift that is due to the interaction with virtual photons of sufficiently high 
+frequency. Let us consider, for example, the next radiative correction (as regards 
+order with respect to the external field) to the electron scattering amplitude: 
+i i 
+i i 
+i , i 
+(123.2) 
+p 
+(unlike (121.2b), this diagram contains two external-field vertices). In the range of 
+integration over d4k where k0 is sufficiently large, this correction involves an extra 
+power of Za, and is therefore unimportant. But the addition of a second external- 
+field vertex to the diagram also brings in a further electron propagator G(J). When 
+t The calculation of the radiative corrections for processes which appear only in the second 
+approximation of perturbation theory is considerably more laborious, and will not be given here. We shall 
+simply list some references: L. M. Brown and R. P. Feynman, Physical Review 85, 231, 1952 (radiative 
+corrections to photon scattering by an electron); I. Harris and L. M. Brown, ibid, 105, 1656, 1957 (r.c. to a 
+two-photon pair-annihilation); M. L. G. Redhead, Proceedings of the Royal Society A220, 219, 1953, and R. 
+V. Polovin, Soviet Physics JETP 4, 385, 1957 (r.c. to electron scattering by an electron or a positron); P. I. 
+Fomin, ibid. 8, 491, 1959 (r.c. to bremsstrahlung). 
+$ The shift of the hydrogen levels was first calculated by H. A. Bethe (1947) with logarithmic accuracy, 
+using a non-relativistic treatment; this work provided the initial stimulus for the whole subsequent 
+development of quantum electrodynamics. The difference between the 2sm and 2p\n levels (in the first 
+non-vanishing approximation of perturbation theory) was exactly calculated by N. M. Kroll and W. E. 
+Lamb (1949); the complete formula for the level shift is due to V. F. Weisskopf and J. B. French (1949). 

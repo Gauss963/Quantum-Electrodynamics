@@ -1,0 +1,36 @@
+120 
+Particles in an External Field 
+§32 
+where cr*v is the antisymmetric “matrix 4-tensor” (28.2). On multiplying by orwe 
+can antisymmetrize by the substitution 
+(P„ - eA^ip, - eA„)-^{(ft* - eA^Xpr - M„)}_ 
+= \e(~ AJiv + ppA„ - P^A, + Avp^) 
+= 2 ieid^A^ — d^A,,) 
+= -2ieFp„ 
+(with = d)lAv - dvAn the electromagnetic field tensor). The result is the second- 
+order equation 
+[(p - eAf - m2 - = 0. (32.6) 
+The product F^cr71" may be written in three-dimensional form in terms of the 
+components 
+= (a, iX), F'1” = (-E, H). 
+Then 
+[(p - eAf - m2 + eX ■ H - iea • E]«^ = 0, (32.7) 
+or, in ordinary units, 
+[(7¥-f,,>)J-(i'lv + fA)!-mV + ?I-H-iT“-E]* = 0- (32'7a) 
+The occurrence in these equations of terms in the fields E and H is due to the spin 
+of the particle, and will be further discussed in §33. 
+The solutions of the second-order equation include, of course, “redundant” 
+solutions which do not satisfy the original first-order equation (32.1), being solu¬ 
+tions of that equation with the opposite sign of m. The choice of the appropriate 
+solutions in particular cases is usually obvious and causes no difficulty. The 
+customary procedure is that, if 4> is any solution of the second-order equation, then 
+a solution of the correct first-order equation is 
+^ = [y(P ~ eA) + m](f). (32.8) 
+For, on multiplying this equation by y(p - eA) - m, we see that the right-hand side 
+vanishes if c/> satisfies (32.6). 
+It should be emphasized that the introduction of the external field into the 
+relativistic wave equation by replacing p by p - eA is not self-evident. In doing so, 
+we have essentially made use of a further principle: this substitution must be 
+applied to first-order equations. For this reason equation (32.6) contains additional 
+terms which would not appear if the substitution were made directly in the 
+second-order equation. 

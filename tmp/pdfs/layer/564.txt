@@ -1,0 +1,37 @@
+550 
+Radiative Corrections 
+§123 
+total angular momentum j; the corresponding energy levels depend on n only. We 
+shall use the notation^ 
+Lnl = 2mjz?f „?m, - E„)3 • log <123-17> 
+The energy levels are proportional to (Ze2)2, and the characteristic dimension of the 
+atom is proportional to Ze2, so that the Lnl defined by (123.17) are independent of 
+Z. They can be calculated numerically. 
+We shall take separately the cases l = 0 and 0. When l = 0, the last term in 
+(123.16) is zero. In the second term, we use the equation 
+e AO = 47rZe28(r), 
+which is satisfied by the potential of the Coulomb field of the nucleus. Hence 
+(nlm|AO|nlm) = 47rZc2|i//rl/m(0)|2 
+_ r4m3(Ze2)V3 (1 = 0) 
+to (1^0) 
+(cf. (34.3)). In the first term, with the notation (123.17) and again using (123.14), 
+2 |(nTm'|r|n00)|2(E„' - E„)3 = ^-2 (n00|A<l>|n00> 
+n'l'm' LYXl 
+= 2 m(Ze2)4ln\ 
+This gives the following expression for the shift of the s terms (in ordinary units): 
+8Enl 
+4 mc2Zl 
+3irn «5r. 
+- log (Zay + E„0 + -1 
+30 J 
+The numerical values of some of the Ln0 are: 
+n 1 2 3 4 oo 
+L„ o -2.984 -2.812 -2.768 -2.750 -2.721 
+(123.18) 
+The unperturbed levels are E„ = - mc2(Za)2l2n2, and so the relative magnitude of 
+the radiative shift is 
+|8E„o/E„o| ~ ZV log (1/Za). (123.19) 
+When l;/ 0, the second term in (123.16) is zero. The third term can be calculated 
+$ The matrix elements of r are diagonal in j and independent of j; the summation over s in (123.16) 
+therefore reduces to summation over n, l and m. Because of the isotropy of space, the sum (123.17) is also, of 
+course, independent of m. 

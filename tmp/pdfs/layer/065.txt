@@ -1,0 +1,34 @@
+§14 The Wave Equation for a Particle with Spin One 51 
+Equations (14.1), (14.2) can be derived from the variational principle, using the 
+Lagrangian 
+L = W* - djf*) + mV*. (14.5) 
+The independent generalized coordinates are here represented by i//^, i//*, i//^, 
+To find the energy-momentum tensor, formula (10.11) is not entirely suitable 
+here, since it would lead to an unsymmetrical tensor requiring further sym- 
+metrization. Instead, we can use the formula 
+iT ,/ =_d HLV-g) d(LV-g) 
+2 liV g dxx dg»\k dg^ ’ 
+(14.6) 
+in which L is assumed to be expressed in a form appropriate to any curvilinear 
+coordinates (see Fields, §94). If L contains only the components of the metric 
+tensor g^, and not their derivatives with respect to the coordinates, the formula 
+becomes simply 
+2 d(LV-g) dL 
+»v V-g dg»v dg^ gfXV 
+(since d log g = - g^dg^). 
+Since the differentiation in formula (14.6) is not with respect to the quantities 
+i//^, 4V, these quantities need not be regarded as independent when applying the 
+formula; we may immediately make use of the relationship (14.1) to rewrite the 
+Lagrangian (14.5) as 
+L = - 12^tPg^gvp + m2^g^. 
+(14.7) 
+Then 
+Tpv = - </va<K* - + m2(ipt^ + - m24*Ux). (14.8) 
+In particular, the energy density is given by the essentially positive expression 
+Too = iMl + + m2(t/<ot/4 + •/'it/'t)- (14.9) 
+The conserved current density 4-vector is given by 
+j'4 = i(^*^-^>*). (14.10) 
+This can be obtained, in accordance with (12.12), by differentiating the Lagrangian 
+t If the variation were made with respect to if/^ only (assuming if/^v already expressed in terms of if/^ 
+by (14.1)), equation (14.3) would have to be imposed as an additional condition unrelated to the 
+variational principle. 

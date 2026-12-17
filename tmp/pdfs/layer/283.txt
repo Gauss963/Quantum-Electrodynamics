@@ -1,0 +1,35 @@
+§69 
+Symmetry of Helicity Scattering Amplitudes 
+269 
+representation, i.e. as a function of n) for a state with definite values of J, M, Ai, A2 (and 
+of the total energy e): 
+i/'/mx,x2 = ttp^DjSWn) ^/^T’ A = A> - (69.1) 
+cf. (68.8). Since A is the component of the total angular momentum in the direction of 
+p, we must have 
+|A| ^ J. (69.2) 
+According to (16.14), under inversion 
+Pu(XlX2\ n) = T7iT)2n(AlA2)(-n) 
+= T|!T|2(—l)'1+'2“Al+A2M(“Al“A2)(n), (69.3) 
+where 171 and rj2 are the internal parities of the particles. Using also (16.10), we find the 
+transformation law for the functions (69.1): 
+ify/MAjAz = 1llV2(~l)Sl+S2 J*lfJM-A,,-A2- (69.4) 
+If the two particles are identical, the question arises of the symmetry with respect 
+to their interchange. This interchange implies interchanging their momenta and their 
+spins. To show the significance of this operation as applied to the function (69.1), we 
+note that its definition contains an asymmetry, in that the angular momenta of the two 
+particles are projected on the direction of the same vector pi = p, the momentum of the 
+first particle. After the interchange, this vector is replaced by p2 = -p, and the 
+components of the angular momenta ji and j2 along this vector are -Ai and A2 (instead 
+of Ai and - A2 along p). The result of applying the particle interchange operator Pn to 
+the function (69.1) may therefore be written 
+Pn4>JMxtx2 = u(-A2-A,)(-n)D(A(-n) 
+where again A = Ai - A2. Then, using (69.3) and (16.10), we find that 
+PntyjMx^ ~ (— l)2s V/MAzAp (69.5) 
+where S\ = s2 = s. 
+For identical particles, the permissible states must be either symmetric (for 
+bosons) or antisymmetric (for fermions) with respect to interchange. Since the former 
+case occurs when the particle spin s is integral and the latter case when it is 
+half-integral, in either case the permissible helicity states of the two-particle system 
+can be written as linear combinations 
+[1 + (— l)2sP jmx^ 
+QE4 - S 

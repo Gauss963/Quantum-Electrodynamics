@@ -1,0 +1,40 @@
+§112 
+indices gives 
+Regularization of Feynman Integrals 
+499 
+4tt dk„dka ’ 
+a relation between the scalar functions 9 = and 9 = 9%,. Both these functions 
+depend only on the scalar variable k2, and so we have 
+2k29"{k2) + 9'{k2) = ^ 9(k2), (112.8) 
+the primes denoting differentiation with respect to k2. With the condition 9'($) = 0, 
+this equation shows that 
+5^(0) = 0. (112.9) 
+In the first approximation of perturbation theory, Sf(k2) is given by the diagram 
+(112.2e), with the free ends having 4-momenta k, k, 0, 0. The corresponding Feyn¬ 
+man integral 9{k2) diverges logarithmically, and can be regularized by a single 
+subtraction, using the condition (112.9): 
+<f{k2) = 9{k2)-9( 0). 
+Then 9(k2) is found by solving equation (112.8) with the boundary conditions 
+9(0) = 0, 0>'(O) = 0. 
+In the next approximation of perturbation theory, the correction to the vertex 
+operator A(2) is determined by the diagrams (106.10, (c)-(i)). The irreducible 
+diagrams (d)-(f) are calculated by a similar regularization of the integrals, using a 
+single subtraction as in (112.5), in the same way as in calculating the first- 
+approximation correction A^. In the reducible diagrams, the internal self-energy 
+and vertex parts of lower order are immediately replaced by the already known 
+(regularized) first-approximation quantities (9{l\ M{1\ Aj^), after which the integrals 
+obtained are again regularized in accordance with (112.5).t The corrections 9(2) and 
+M{2) can then be calculated from (112.6) and (112.8). 
+This systematic procedure will in principle enable us to derive finite values for 
+9, M and A^ in any approximation of perturbation theory. It thus becomes possible 
+to calculate the amplitudes of physical scattering processes that are described by 
+diagrams containing 9, M and A^ as constituent sections. 
+The physical conditions derived in §111 are therefore sufficient for an unam¬ 
+biguous regularization of all the Feynman diagrams occurring in the theory. This 
+renormalizability is a far from trivial property of quantum electrodynamics.t 
+In a practical calculation of radiative corrections, the above procedure may, 
+however, not be the simplest and most rational. In Chapter XII we shall see, in 
+t In diagrams for still higher approximations, it may be necessary to replace the four-ended sections 
+y also by already regularized values. 
+$ A different approach to renormalization theory in quantum electrodynamics is given by N. N. 
+Bogoliubov and D. V. Shirkov, Introduction to the Theory of Quantized Fields, Wiley, New York, 1980. 

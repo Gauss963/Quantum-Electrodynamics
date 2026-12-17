@@ -1,0 +1,34 @@
+§130 
+Photon Splitting in a Magnetic Field 
+591 
+interaction operator for the decay 711^711 + 721 is 
+V(3) = ( (Bo • Ei)(B0 • ES)(B0 • B) d3x, (130.18) 
+where 
+B' = iV(47r)kxe|lei(k-r^,)4n, 
+Ei = -iV(4i7)W|eiei<’“-r-“,',,cir,1, 
+and similarly for EX cf. (127.26), (127.27).t 
+According to the rules given in §64, the decay amplitude Mfi is calculated from 
+the definition 
+S/i = (/Ij V(3) dt|i) = - i(2w)4S(4>(k - k, - k2)Mfi, 
+and is 
+Mfl = - i *3f g (4tt)3/2co(o,(o2B3o sin3 0, 
+31 j 77 m 
+0 being the angle between k and B0. The decay probability per unit time is (see 
+(64.11)) 
+dw - (2„)‘S(k - k, - k,)S(«> - ,.^.^'^.(2^ 
+the extra factor \ takes account of the decrease in the phase volume due to the 
+identity of the two final photons. The first delta function is eliminated by in¬ 
+tegration over d3k2. To eliminate the second we note that, if dispersion is neglected, 
+(o ~ o)\ ~ o)2 — k ~ k\ ~ |k k11 
+and therefore^ 
+O) 1 
+II 
+o o 
+cocoi(1)26(co coi CO2) d cos • 27tcoi do) 1 
+= 277 
+— COi)2dcOi = 77C05/15. 
+t The coefficient in (130.18) is doubled because E\ and E2 can be taken from either of the two factors 
+E' in L. 
+t Here it is assumed that, with dispersion taken into account, the argument of the delta function in 
+fact has a zero at some cos di < 1. Thus a dispersion of this type is necessary for decay to be possible, 
+but the decay probability itself does not depend on the amount of the small dispersion. 

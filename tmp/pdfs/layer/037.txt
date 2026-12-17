@@ -1,0 +1,36 @@
+§7 
+Spherical Waves of Photons 
+23 
+followed by summation over components. These processes are effected by means 
+of the formulae derived in QM, §§107, 108, and the result is 
+„(#) = (_ir.CLt!l!|i)(4„ + 1,(i IfYi 7 5"){j jf}P»(cos«).(7.12) 
+Finally, we shall give the expressions for the components of the spherical 
+harmonic vectors as expansions in terms of spherical harmonic functions. To do so, 
+we shall use the “spherical components” of a vector, defined as in QM, §107. These 
+components /A of a vector f are 
+fo = ifz, 
+f+l -+ ify), 
+In terms of the “spherical unit vectors”, 
+(7.13) 
+e<0) = ie(z). 
+»(+n - 
+'V2 (e(Jt, + ie<y)), 
+a(-i) _ V21 
+(ew_ie<y)), 
+(7.14) 
+where e(*,y,z) are unit vectors in the direction of x, y and z, we have 
+f = 2 (“ l)'"7-Ae(A), h = (- l)'”Af • e("A)* 
+= f • e<A). (7.15) 
+The spherical components of the spherical harmonic vectors are expressed in 
+terms of 3j-symbols and spherical harmonic functions as follows: 
+(-!)<*—'(Y0, = -Vj (l++\ _')w.+ 
++ V(i + 1>(i+A —A 
+(-l)P-««(YS>),--V(2j + l)(m'+i _l 
+(-l)«'*‘*'(YS).-V(J + l)(j|++,A J,)y,,,„„ + 
++V>(L\ _[ _')W, 
+(7.16) 
+These formulae are derived in the following way. Each of the three spherical 
+harmonic vectors is of the form Y,m = aYjm, where a is one of the three vectors 
+(7.3). Hence 
+Yjm = 2 <Im'|a|jm)Yim’, 
+l, m1 

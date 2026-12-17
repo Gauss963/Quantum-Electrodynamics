@@ -1,0 +1,33 @@
+98 
+Fermions 
+§26 
+or 
+T: t)“-> - irj*. (26.15b) 
+In the standard representation, 
+Mo -#J- <26'16) 
+To find the effect on if/ of all three operations P, T and C, we write successively 
+fip(t, r) = —iy'y3t//*(—f, r), 
+PU(t, r) = = y°yV **(-*, -r), 
+CPfiPit, r) = y2(y°y'yV*)* = y2y°y'y>(-r, - r). 
+or 
+CPt<p(t, r) = iyV(-t, - r). (26.17) 
+In the spinor representation, 
+CPT: Va^iVa, (26.18) 
+as is also easily seen directly from the transformation rules (20.4), (26.7) and 
+(26.15).t 
+The expressions given above for the matrices Uc and UT assume the spinor or 
+standard representation of if/. Let us finally see which properties of these expres¬ 
+sions are retained for any representation of if/. 
+If if/ is subjected to a unitary transformation: 
+if/' = Uif/, y' = UyU~\ - if/’*7°' = j/U+ = if/U~\ (26.19) 
+then in the new representation we have 
+(Cif/)' = U(Cif/) = UUcij/ = UUcWU) = UUcW. 
+A comparison with the definition of the matrix Uc in the new representation, 
+(Cif/y = Uc^/', shows that 
+Uq — UUCU. (26.20) 
+The transformation (26.20) is the same as that of the matrices y only if U is real. 
+The expression (26.5) also is therefore valid only in representations which are a real 
+transformation of the spinor or standard representation. 
+t The notation CPT implies that the operators.act in the sequence from right to left. The sign of (26.17) 
+and (26.18) depends on this sequence, since T does not commute with C and P (as regards their action on a 
+bispinor). 

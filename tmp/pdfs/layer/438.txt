@@ -1,0 +1,42 @@
+424 
+Interaction of Electrons with Photons 
+§96 
+QM (131.7). The cross-section for scattering with a given transfer qx is 
+dor = |a(qi)|2 d3k d2q± 
+(27t)3(27t)2- 
+(96.16) 
+Let us now calculate S(p). In the case of a Coulomb field considered here, the 
+integral in the exponent diverges, in accordance with the phase divergence in 
+Coulomb scattering. The integral must therefore be first calculated between finite 
+limits: 
+R R 
+f ud2‘~2''lv(7T7j 
+-R 0 
+= - 2v[log(J? + V(R2 + p2)) - log p] 
+~ — 2v log 2R + 2v log p 
+(R > p). The first term, which is a constant, is unimportant, and therefore 
+S(p) = e-2ivlogp = p-2iv. (96.17) 
+Substituting (96.9) and (96.17) in (96.15) and integrating over the directions of 
+the vector p in the xy-plane, we find 
+a(qi) * v J p~2hK\(x)Ji(<ixp)p dp, (96.18) 
+0 
+where J\ is the Bessel function. The factors not involving v = Za have not been 
+written here. 
+We see that the dependence of the amplitude a(q±) (and therefore of the 
+cross-section (96.16)) on v is contained in a separate factor. On the other hand, 
+when v ->0, the cross-section must tend to its value in the Born approximation. It is 
+therefore immediately clear that the cross-section will differ from the Born value 
+only by a factor which is independent of the electron polarization and hence does 
+not influence the polarization effects. 
+The integral (96.18) can be expressed in terms of the hypergeometric function 
+by means of the formula 
+i 
+x >iK,(ax)J,(bx)xdx 
+b r(2-lA)r(l-jA) 
+2V“X 
+1-k 2, 
+b2 \ 
+a2 + b2r 
+This gives 
+a(qx) * v(l - iv)(^)2iT2(l - iv)F(iv, 1 - iv, 2, z), 
+(96.19) 

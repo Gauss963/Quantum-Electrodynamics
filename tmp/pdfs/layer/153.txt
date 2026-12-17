@@ -1,0 +1,45 @@
+§36 Motion in a Coulomb Field 
+relativistic case (e >m,v ~ Za): 
+139 
+.2us. = K r(y+l-iZa) Ml_y) 
+y — iZa T(y 4- 1 + iZa) 
+(36.19) 
+The expression (36.16) differs from (35.8) only by the logarithmic term in the 
+argument of the trigonometric function. As in Schrodinger’s equation, the slowness 
+of the decrease of the Coulomb potential affects the phase of the wave, which 
+becomes a slowly varying function of r. 
+Analytical continuation into the region e <m gives, in place of (36.18), 
+p2isK = k - Zam/X T(y + 1 - Zae/X) iv(i-y) 
+y —Zae/X T(y + 1 + Zae/X) 
+(36.20) 
+This expression has poles at the points where y + 1 - Zae/X = 1 — nr, nr = 1,2,... 
+(poles of the gamma function in the numerator), and also at the point y ~ Zae = 
+-nr = 0 (if also k <0); these points coincide with the discrete energy levels, as they 
+should. 
+Near any of the poles with nr ^ 0, we have 
+e 
+2 iS 
+(Zam/X — k) eilT(l~y) 
+nrT(2y + 1 + nr) 
+T(y + 1 — Zae/X). 
+The form of the gamma function near its pole is found by means of the familiar 
+formula r(z)T(l - z) = tt/sin ttz: 
+r( ■ i Zas\ __tt_ 
+V A / r(nr) sin 7r(y + 1 — Zae/A)’ 
+sin ir(y + 1 — Zaelk)« tt cos irnr ■ — £°^ 
+= (—l)"r(7rZam2/A3)(e — e0), 
+where e0 is the energy level. Thus we havet 
+*2 is* 
+(-1) 
+l + nr ; 
+Y(Zam/X — k) X3 1 
+nr!T(2y + 1 + nr) Zam2 e - e0' 
+(36.21) 
+At the end of §35 a formula (35.11) was derived which relates the residue of the 
+function ellbK at its pole to the coefficient in the asymptotic expression for the wave 
+function of the corresponding bound state. For a Coulomb field, however, the 
+formula (35.10) must be slightly modified, because the constant phase shift 8K in 
+(35.7) is replaced in (36.16) by the sum 8K + v log2pr. We must therefore replace 
+e2l8\on the left-hand side of (35.11) by 
+exp(2iSK + 2iv log 2pr)-> e2lbK{2iXr)2(flr+y\ 
+t This formula is easily seen to be valid even if nr = 0. 

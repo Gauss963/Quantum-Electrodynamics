@@ -1,0 +1,38 @@
+466 Exact Propagators and Vertex Parts §104 
+in which the tensor Q)xp - DXp is transverse by (103.18), can be written in the 
+coordinate representation 
+IWx - X') = ± (d„dx - g^d^Xdld’-g^^d^H^ix - x') - DAp(x - X')}. 
+In order to carry out the differentiation, we must substitute 
+9)Xp{x - x') - DXp(x - xf) = i(0\TAk(x)Ap(x') - TAfnt(x)Afnt(x')|0>. (104.3) 
+In §75 we have seen that the differentiation of a T product generally demands 
+caution, because the product has discontinuities. But the difference that is to be 
+averaged in (104.3) is continuous, and so are its first derivatives, since the com¬ 
+mutation rules are the same for the components of the operators Ax(x) and A^x) 
+for a given time, and the corresponding discontinuities cancel out (cf. §75). The 
+difference in (104.3) may therefore be differentiated under the symbol T. According 
+to (102.6) and the corresponding equation with zero on the right for the free 
+electromagnetic field operators A£t(x), the result is 
+n^(x - x') = 4ine2(0|Tjfl(x)j„(x')|0). (104.4) 
+This shows explicitly the gauge-invariance of 11^, since the current operators are 
+gauge-invariant. 
+From (104.4) we can derive an important integral form of this function. 
+According to (104.2), it is sufficient to consider the scalar function II = In the 
+coordinate representation, 
+n(x = ie2<0|Tj;(x)r (x')|0> 
+47T . 2 
+= T,e 
+X <0|j/x(x)|n)(n|j^(x')|0> for t > t’, 
+n 
+X <0|.lV(x')|n><n|r(x)|0> for t < t'. 
+(104.5) 
+where n labels the states of the system electromagnetic field + electron-positron 
+field.! Since the current operator j(x) depends on x* = (f, r), its matrix elements 
+also depend on x. The relationship can be found explicitly by taking as the states 
+|n) states which have definite values of the total 4-momentum. 
+The time dependence of the current matrix elements, like that of any Heisen¬ 
+berg operator, is given by 
+<n|jM(t, r)|m) = (n|jf‘(r)|m)e_i(E"“E")', 
+where En and Em are the energies of the states |n) and |m), and j(r) is the 
+Schrodinger operator. 
+t The current operator conserves charge; hence the states |n> in (104.5) can contain only the same 
+numbers of electrons and positrons. 

@@ -1,0 +1,35 @@
+250 
+The Scattering Matrix 
+§64 
+energies ei and e2), in which they are transformed into any number of particles 
+having momenta pi. Instead of (64.11) we now have 
+- poim„p ^ n 
+The quantity that is of interest in this case is, however, not the probability but 
+the cross-section da. The cross-section invariant under the Lorentz transfor¬ 
+mations is obtained from dw on dividing by 
+j = I/Ve 182, 
+(64.14) 
+where I denotes the 4-scalar 
+I = V[(p]P2)2-m2,mty, (64.15) 
+see Fields, §12.f In the centre-of-mass system (pi = - p2 = p) 
+I = |p|Oi + £2), (64.16) 
+so that 
+V\ + v2 
+V 9 
+(64.17) 
+which is the same as the usual definition of the flux density of colliding particles, 
+and v2 being their velocities^ Thus the cross-section is 
+da = (2ir)48(4)(Pf 
+■pi)\Mfi\24I II (2w)?2e'• 
+(64.18) 
+This formula can be put into its final form by eliminating the delta function for 
+the case where in the final state also there are only two particles. Let us consider 
+the process in the centre-of-mass system, and let e = £1 + e2 = s[ + e2 be the total 
+energy; pi = -p2 = p and pj = -p2 = p' be the initial and final momenta. The delta 
+function is eliminated in the same way as in the derivation of (64.13), and the result 
+f For future reference, another form of I is 
+I2 = i[s - (mi + m2)2][s - (mi - m2)2], (64.15a) 
+where s = (p, + p2)2. 
+t In an arbitrary frame of reference, 
+J = y V[(Vl- v2)2 (vi x v2)2]. 
+This expression is the same as the ordinary flux density whenever vi is parallel to v2; then j = |vi - v2|/V. 

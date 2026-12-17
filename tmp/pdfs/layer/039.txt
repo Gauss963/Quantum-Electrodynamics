@@ -1,0 +1,50 @@
+§8 
+The Polarization of the Photon 
+25 
+A freely moving particle with non-zero mass always has a rest frame. The 
+intrinsic symmetry properties of the particle, as such, will evidently appear in this 
+particular frame of reference. Symmetry with respect to all possible rotations about 
+the centre (i.e. with respect to the entire spherical symmetry group) must be 
+considered. The property which describes the symmetry of the particle with 
+respect to this group is its spin s; this determines the degree of degeneracy, the 
+number of different wave functions which are transformed into linear combinations 
+of one another being 2s 4-1. In particular, a particle having a vector (three- 
+component) wave function has spin 1. 
+If the mass of the particle is zero, however, there is no rest frame, since it 
+moves with the velocity of light in every frame of reference. For such a particle, 
+there is always a distinctive direction in space, the direction of the momentum 
+vector k (the £-axis). In such a case there is clearly no symmetry with respect to 
+the whole group of rotations in three dimensions, but only axial symmetry about 
+the preferred axis. 
+When there is axial symmetry, only the helicity of the particle is conserved, i.e. 
+the component of its angular momentum along the £-axis, which we denote by A.t 
+If we also impose the condition of symmetry under reflections in planes passing 
+through the £-axis, the states differing in the sign of A will be mutually degenerate, 
+and when A^O there is therefore twofold degeneracy.t The state of a photon 
+having a definite momentum in fact corresponds to one type of these doubly 
+degenerate states. It is described by a “spin” wave function which is a vector e in 
+the -plane; the two components of this vector are transformed into combinations 
+of each other by any rotation about the £-axis and by any reflection in a plane 
+passing through that axis. 
+The various cases of the polarization of the photon are in a certain relationship 
+to the possible values of its helicity. The relationship can be deduced from the 
+formulae in QM (57.9), which connect the components of a vector wave function 
+with those of the equivalent spinor of rank two.§ Vectors e with only the component 
+e^ - iev or e€ 4- iev non-zero correspond to the components A = +1 or -1 respec¬ 
+tively; these are e = e(+,) and e = e(1). In other words, the values A = 4-1 and -1 
+correspond to right-hand and left-hand circular polarization of the photon. In §16 
+the same result will be derived by direct calculation of the eigenfunctions of the 
+spin component operator. 
+Thus the component of the photon angular momentum along the direction of its 
+motion can have only the two values ±1; the value zero is not possible. 
+A state of the photon having a definite momentum and polarization is a pure 
+state, in the sense defined in QM, §14; it is described by a wave function, and 
+corresponds to a complete quantum-mechanical description of the state of the 
+particle (the photon). “Mixed” photon states are also possible, which correspond to 
+a less complete description by a density matrix only, not a wave function. 
+t This is to be distinguished from m, the component of the angular momentum in a specified 
+direction in space (the z-axis), which was used in §7. 
+$ This is the method of classifying the electron terms of the diatomic molecule (QM, §78). 
+§ It is the contravariant spinor components that correspond to the components of the wave function 
+as the probability amplitudes of various values of the angular momentum of the particle (which are here 
+considered). 

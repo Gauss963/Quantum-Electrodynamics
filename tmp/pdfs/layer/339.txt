@@ -1,0 +1,48 @@
+§81 
+Scattering of Electrons and Positrons by an Electron 
+325 
+In the centre-of-mass system, the values of the invariants s, t, u differ from 
+(81.8) by the interchange of s and u \ 
+s = -4p2cos2 50, t = -4p2 sin2 50, u=4s2. (81.18) 
+In the non-relativistic limit, formula (81.17) reduces to Rutherford’s formula: 
+do 
+dcr = (^) - 
+\mv J si 
+sin7!? 
+(non-relativistic), 
+(81.19) 
+where v = 2p/m. This comes from the first term in the braces in (81.17), which 
+originates from the “scattering”-type diagram (see §73). The contributions from the 
+“annihilation” diagram (the second term in (81.17)) and from its interference with 
+the scattering diagram (the third term) vanish in the non-relativistic limit.f 
+In the general case of arbitrary velocities, the contributions of all three terms in 
+(81.17) are of the same order of magnitude; the first term predominates only at 
+small angles, because of the factor t 2 « sin_4^0. Combining like terms, we can write 
+the cross-section for scattering of a positron by an electron (in the centre-of-mass 
+system) in the form 
+dcr = do r\_m2 f(g2 + p2)2_\_ 
+16 e l p 
+12e4 + m4 "~2^2 
+sin4!? 
+4p2(g2 + p2) 
+4 
+8g4 - m4 1 , 
+p2e2 sin2 50 
+sin2 sin4 50 J 
+(81.20) 
+The symmetry with respect to 0 and tt - 0 which is typical of scattering 
+involving identical particles does not, of course, occur when a positron is scattered 
+by an electron. In the ultra-relativistic limit, the expression (81.20) differs from the 
+electron-electron cross-section only by the factor cos4 20: 
+dcree = cos4 20 dcree (ultra-relativistic). (81.21) 
+In the laboratory system, where one of the particles (say the electron) is at rest 
+before the collision, we again define 
+A = = g--~-m-, (81.22) 
+m m 
+i.e. the energy transferred by the positron to the electron. As in (81.13), we now 
+have 
+s = - 2m(g+ — m — m A), 
+t = - 2m2A, u = 2m(m + e+). 
+Substitution of these expressions in (81.17) easily gives the following formula for 
+t See (83.4) and (83.20) for the passage to the non-relativistic limit in the scattering and annihilation 
+terms in the scattering amplitude. The latter term contains a factor 1/c2, and therefore tends to zero. 

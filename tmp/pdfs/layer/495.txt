@@ -1,0 +1,33 @@
+§109 
+Electron Propagators in an External Field 
+481 
+The derivative of the diagram in the braces is shown here in diagram form by 
+means of a new graphical symbolism, a fictitious three-particle photon vertex, i.e. a 
+point where three broken lines meet, corresponding to the quantity 
+Airier = 2 fk^v (108.12) 
+We can now differentiate any diagram by adding, to the lines depending on k, 
+vertices or y^ and continuing in accordance with the general rules. Summation of 
+these higher-order corrections gives 
+1 u nv _ cv/* 
+477 dkK ~ ^ 
+(108.13) 
+where ieY^v is the sum of the internal parts of all the diagrams with three photon 
+ends thus obtained. 
+We shall also need the second derivative of the polarization operator. Differen¬ 
+tiating the equation (108.13) once more in a similar manner, we have 
+h Wdfc=^+^ (108-14) 
+where ieis the sum of the internal parts of all the diagrams with four photon 
+ends such as 
+\0 \ 
+ie2/ 
+(108.15) 
+including, of course, those containing the fictitious three-particle vertices (108.12). 
+§ 109. Electron propagators in an external field 
+If a system is in a given external field A(e)(x), the exact electron propagator is 
+expressed by the same formula (105.1), but in the Hamiltonian H = d0 + V which 
+converts to the Heisenberg representation of operators we have also the interaction 
+between the electrons and the external field: 
+V = e J AJ* d3x + ej d3x. (109.1) 
+Since the external field makes space and time no longer homogeneous, the 
+propagator ^(x, x') will now depend on the two arguments x and x' separately and 
+not only on the difference x - x*. 

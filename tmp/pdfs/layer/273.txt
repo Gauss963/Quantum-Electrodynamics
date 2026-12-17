@@ -1,0 +1,40 @@
+§67 Physical Regions 259 
+servation of 4-momentum and the fact that the square of each of the 4-vectors qa is 
+a given quantity ra2. 
+The product of two 4-momenta 
+PaPb ^ mamb. 
+Hence 
+(qa + qb)2 = (pa + pb)2 5= (ma + mb f, 
+if Qa = Pa, cb = Pb (or qa = ~ pa, Qb = ~Pb); or 
+(Qa + Qb)2 = (Pa - Pb)2«(ma - mb)2, 
+if qa = pa, Qb = -Pb• Hence, for a reaction in the s channel, 
+(mi + ra2)2 ^ s ^ (m3 + m4)2, 
+(ra i - m3) ^ t ^ (m2 - m4)2, 
+(m i - m4)2 ^ m ^ (ra2 - m3)2, 
+(67.1) 
+(67.2) 
+and similarly in the t and m channels. 
+To determine the remaining conditions, we form a 4-vector L which is dual to 
+the product of any three of the 4-vectors qa, say 
+L^e^q^iql (67.3) 
+In the rest frame of particle 1, say, we have q\ = (q°u 0). Then L has only the spatial 
+components Lf = eiouq^q^ql Thus L is a space-like vector, and L2 ^ 0 in every frame 
+of reference. Expanding L2, we obtain the condition 
+<2? 
+<2l<?2 
+<?2<l3 
+^0. 
+(67.4) 
+<23<2i 
+Q3q2 
+<?3 
+This can be expressed in terms of the invariants 5, t, u in a form which is the same 
+for all channels: 
+stu ^ as + bt + cm, 
+(67.5) 
+where 
+ah = (ra2ra2- ra3ra4)(ra2 + ra2- m3- m4), 
+bh = (m2m2- ra2ra4)(ra2 + ra3- ra2- m4), 
+ch = (m]ml - ra2ra3)(ra2 + ra4- m2- ra3) 
+(67.6) 
+(T. W. B. Kibble, 1960). 

@@ -1,0 +1,43 @@
+272 
+The Scattering Matrix 
+§69 
+one generalized reaction, and therefore this number can be determined from any 
+channel. For example, the elastic scattering a + b a + b and the annihilation 
+a + a -»h + b are described by the same number of independent amplitudes. The 
+restrictions imposed by T invariance in the first case are equivalent to those imposed 
+by C invariance in the second case. 
+Let us also consider a reaction in which one particle disintegrates into two: 
+a-^>b+c. In the centre-of-mass system (the rest frame for particle a), we have 
+Pb = -pc. Scalar multiplication of the equation ja = jb + jc by pb gives 
+Aa = Ab-Ac (69.12) 
+(the helicity Aa of particle a is defined as the component of its spin in the direction of 
+the momentum of one of the secondary particles). This relation can be regarded as a 
+consequence of the additional symmetry present in the process considered, namely 
+the axial symmetry about the directions of pb and pc. If the spin sa of particle a is less 
+than sb + sc, the relation (69.12) reduces the number of possible sets of values of Aa, kb, 
+Ac and therefore the number of independent helicity amplitudes of the disintegration. 
+The total angular momentum J is then equal to the spin sa of the primary particle, and 
+is consequently fixed. 
+The P invariance in the disintegration is expressed by the relation 
+<AbAc|S'|Aa> = ^ - A„, - AC|S;| — A„), (69.13) 
+Va 
+where we have used (69.4) and also the transformation (16.16) for the wave function of 
+a single particle. 
+If the primary particle is strictly neutral, further limitations arise if C parity is 
+conserved. Three cases are to be distinguished here. If the disintegration products are 
+also strictly neutral, we must have Ca = CbCc; this condition either prohibits the 
+disintegration altogether, or is satisfied and causes no further restriction. If the 
+particles b and c are different, then C invariance implies a relation between the 
+amplitudes of the different processes a -»b + c and a b + c. Finally, for the 
+disintegration a-^b + b, there is a restriction because, for a given charge parity C and 
+a given total angular momentum J = sa, the system may be in states either symmetric 
+or antisymmetric with respect to the helicities, depending on the parity of the number J 
+and on the sign of C. 
+CP invariance implies the equality of amplitudes for the disintegrations a-^b + c 
+and a-^b + c: 
+(AbAc|S/|Aa> = (AbAc|SJ|Aa), (69.14) 
+where \d = ~Aa and so on; i.e. it implies equal probabilities of disintegration for the 
+particle and the antiparticle. If the particle can disintegrate in more than one way 
+(through various channels), this equality applies to each channel. This conclusion, it 
+must be emphasized, is based on the existence of CP invariance, which is not a 
+universal property of Nature. Only CPT invariance is universal, and this by itself 

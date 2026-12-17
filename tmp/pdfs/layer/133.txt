@@ -1,0 +1,34 @@
+§32 Dirac's Equation for an Electron in an External Field 
+the following transformation of the wave function:! 
+119 
+ilf^iljeiex; (32.3) 
+cf. the corresponding transformation for Schrodinger’s equation in QM, §111. 
+The current density is expressed in terms of the wave function by the same 
+formula (21.11), 
+j = i/jyijj, 
+as when there is no external field. It is easily seen that, when the calculations used 
+in deriving (21.11) are repeated with the equation (32.1) (and the equation (32.4) 
+below), the external field disappears, and the continuity equation contains the same 
+expression for the current as previously. 
+Let us apply the operation of charge conjugation to equation (32.1). To do so, 
+we write the equation 
+ij/[y (p + eA) + m] = 0, (32.4) 
+which is obtained as the complex conjugate of (32.1), in the same way as equation 
+(21.9) was derived in Chapter III, and using the fact that the 4-vector A is real. 
+Putting this equation in the form 
+[y(p + eA) + m]ijjf = 0, 
+multiplying it on the left by the matrix Uc and using the relations (26.3), we find 
+[y(p + eA) - m](Cif/) = 0. (32.5) 
+Thus the charge-conjugate wave function satisfies an equation which differs 
+from the original equation by a change in the sign of the charge. The operation of 
+charge conjugation, however, corresponds to a change from particles to antiparti¬ 
+cles. We see that, if the particles possess an electric charge, the signs of the 
+electron and positron charges are necessarily opposite. 
+The first-order equations (32.1) can be transformed into second-order equations 
+by applying to them the operator y(p - eA) + m: 
+[y'VCPd - eA^iPv - eAv) - m2]^ = 0. 
+The product y^yv may be written as follows: 
+7*V = 2(y'V + y V) + 2(7*7 ” - 7 ”7*) 
+= g»V + 
+t The transformation (32.3) with a function x(t, r) is sometimes called a local gauge transformation, 
+in contrast to the global gauge transformation (12.10) with a constant phase a. 

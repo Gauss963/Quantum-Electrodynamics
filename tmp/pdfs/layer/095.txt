@@ -1,0 +1,38 @@
+§22 
+Algebra of Dirac Matrices 
+81 
+In this section we shall give various formulae and rules of the algebra of these 
+matrices which are useful in such calculations. 
+The “scalar product” of the matrices y with themselves is g^vy^yv = 4. For 
+brevity we use the notation yM = g^vyv by analogy with the covariant components 
+of 4-vectors. Then 
+7,7* = 4. (22.2) 
+If the matrices y^ and y*1 are separated by one or more factors y, then they can be 
+brought to adjoining positions by one or more interchanges using the rule (22.1), and 
+the summation over fi is then carried out by means of (22.2). This yields the formulae 
+y,y V = -2yv, 
+y,yVy 'l=4gk\ 
+v v (22.3) 
+yjy'y'y" = ~2ypyvy\ 
+7,7 Vyp7 V = 2(yvyxyvyp + yV7 VX 
+The factors yp, etc., usually appear in combination with various 4-vectors as 
+“scalar products” with the latter,! 
+ya = y *a„. 
+For such products, formulae (22.1) become 
+(ay)(hy) + (by)(ay) = 2 (ah), 
+(07X07) = a2, 
+and formulae (22.3) become 
+7,(ay)y* = ~2(ay), 
+y,(ay)(by)y* =4 (ah), 
+y^(ay)(by)(cy)y* = -2(cy)(by)(ay), 
+y/i(ay)(hy)(cy)(dy)y,A = 2[(dy)(ay)(by)(cy) + (cy)(by)(ay)(dy)]. 
+A frequent operation is taking the trace of the product of a number of 
+matrices y. Let us consider the quantities 
+TM1,2...,„=ltr(7/i1yM2># . y»ny (22.7) 
+On account of a familiar property of the trace of a product of matrices, this tensor 
+is symmetrical with respect to cyclic permutations of the indices nu ixn. 
+t In this edition, no special notation is used for such products. Letters with circumflexes or with strokes 
+through them are often found with this meaning in the literature. 
+(22.4) 
+(22.5) 
+(22.6) 

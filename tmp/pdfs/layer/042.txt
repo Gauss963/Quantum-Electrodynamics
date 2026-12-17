@@ -1,0 +1,38 @@
+28 
+Photons 
+§8 
+In later calculations, we shall need the photon density matrix written in 
+four-dimensional form, i.e. as a certain 4-tensor p^v. For a polarized photon 
+described by the 4-vector e^, this tensor can naturally be defined as 
+= (8.12) 
+In the three-dimensionally transverse gauge, e = (0, e), and if one of the spatial 
+coordinate axes is taken to be along n the non-zero components of this 4-tensor are 
+the same as (8.7). 
+For an unpolarized photon the three-dimensionally transverse gauge cor¬ 
+responds to a tensor p^v having components 
+Pik = 2(8ik ~ POi “ PiO “ POO = 0*, (8.13) 
+if one of the axes is in the direction of n, the result is again (8.8). It would, 
+however, be inconvenient to use the tensor p^v in this three-dimensional form. But 
+a gauge transformation can be applied, which for the density matrix is 
+Pfxv Pfxv + Xvkv + XvK’ (8-14) 
+where the x» are arbitrary functions. Putting 
+Xo = ~ l/4o), Xi = fc/4w2, 
+we obtain instead of (8.13) the simple four-dimensional expression 
+Pnv = -2gpV- (8.15) 
+The four-dimensional form of the density matrix for a partially polarized photon is 
+easily found by first writing the two-dimensional tensor (8.9) in three-dimensional 
+form: 
+pik = i(ePeP + «P«P) + + «PeP) - 
+-1 i&(«P«P- eMn) + &(«P«P~ eP«P), 
+where e(1) and e<2) are unit vectors along the £ and tj axes. The required generaliza¬ 
+tion is obtained on replacing these 3-vectors by real space-like unit 4-vectors e(1), 
+e(2) which are orthogonal to each other and to the photon 4-momentum k: 
+e(l)2 _ e(2)2 _ _1> 
+e(l)e(2> = 0, 
+e<vk = e(2)k = 0. 
+(8.16) 
+In one particular frame of reference, em = (0, e(1)) and e(2) = (0, e<2>). Thus the 
+four-dimensional density matrix of the photon is 
+P„, = l(e<M> + e®«P) +1|,(e<M2) + e<V») - 
+- \iUeVe? - efe^) + \6(e< V„» - efe?). 
+(8.17) 

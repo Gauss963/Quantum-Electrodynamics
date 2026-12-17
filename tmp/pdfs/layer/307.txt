@@ -1,0 +1,37 @@
+§74 
+Feynman Diagrams for Photon Scattering 
+293 
+have 4-momenta ki and pi, and in the final state k2 and p2 (and also definite 
+polarizations, which will be omitted for brevity). 
+The photon matrix element is 
+(2|TA#x(x)Al/(x')|l) = (0|c2TA,x(x)Al/(x')ct|0), (74.1) 
+where 
+A = E(4Ak + ck+Ak*). 
+k 
+Contraction of the external and internal operators gives 
+(74.1) = C'Z'A^A'vCi + c^A^AyCf 
+= AfpA'i,, + A1#XA£', (74.2) 
+where we have used the commutativity of the operators cx and c2; for the same 
+reason, the symbol T can here be omitted. 
+The electron matrix element is 
+<2|Tr(x)f (x')|l> = (0\a2T(h^WyPr)am- (74.3) 
+This involves four ^-operators. Only two are concerned with the annihilation of 
+electron 1 and the creation of electron 2, and will be contracted with the operators 
+a\ and a2. These may be \f\ i// or if', i// (but not if, if/ or if', if': the creation and 
+annihilation of two real electrons and one real photon at the same point x or x' 
+would give an expression equal to zero). By carrying out the two possible ways of 
+contraction, we obtain two terms in the matrix element (74.3). These will first be 
+written on the assumption that t > t': 
+(74.3) = a^y^/Wy'iff^ + aiibWityWai. (74.4) 
+In the first term the contracted operators are a2if a2a2if2, iffdf-^didfil/\. 
+Since the operators d2d\ and dxat are diagonal and appear at the end of the 
+products, they can be replaced by the vacuum expectation value, i.e. unity. To 
+make a similar transformation in the second term of (74.4), the operator a2 must 
+first be “pulled” to the left, and d\ to the right. This is done by means of the 
+commutation rules for the operators ap, dp: 
+{dp, ip}+ = {dp,«/»}+ = 0, 
+{dp, t}i}+ = ijjp, {dp, 4>}+ = 
+(74.5) 
+Then (74.4) becomes 
+t > t'; 
+(74.6) 

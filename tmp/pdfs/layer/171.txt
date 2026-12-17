@@ -1,0 +1,34 @@
+§42 
+Neutron Scattering in an Electric Field 
+157 
+velocity 
+E—. 
+We again resolve £ into components £i (in the xy-plane) and £2. Then 
+£\\ = £\ cos <f>, ^ • E = -£\ sin 4> • uv/v. 
+From (41.11), £i rotates relative to the direction of v with instantaneous angular velocity 
+hjy lfim2 
+§42. Neutron scattering in an electric field 
+In collisions between neutrons and nuclei, the scattering through large angles is 
+determined by the main interaction, the nuclear forces. In small-angle scattering, 
+however, it can be shown that the interaction of the magnetic moment of the 
+neutron with the electric field of the nucleus becomes important (J. Schwinger, 
+1948). 
+We shall assume that the neutron is non-relativistic, so that the interaction in 
+question is described by the approximate Hamiltonian (41.13). The magnetic 
+moment of an electrically neutral particle is wholly “anomalous” and the operator 
+H' reduces in this case to the kinetic-energy operator:! 
+H = - A + i — a • E x V. (42.1) 
+2m me 
+Since the electromagnetic interaction of the neutron is small, the corresponding 
+scattering amplitude /em may be calculated by the Born approximation: 
+(see QM, §126), or 
+/em = 2^iFCT'EqXp’ Eq = J E(r) e_iqr d3x, (42.2) 
+where p and p' are the neutron momenta before and after scattering, and hq = 
+p'-p. In this form, the amplitude /em is an operator with respect to the spin 
+variable. 
+Before continuing the calculation, we should note the following point. Formula 
+(42.1) has been derived in §41 for slowly varying fields (which in practice meant 
+neglecting terms in the Hamiltonian containing coordinate derivatives of the field). 
+As applied to the Coulomb field of the nucleus, this means that the wavelength hip 
+t In this section, ordinary units are used, and m denotes the mass of the neutron. 
+QE4 - L 

@@ -1,0 +1,45 @@
+402 
+Interaction of Electrons with Photons 
+§93 
+_ Z2ar2ep'm4 dco 
+4tt2 pq4 o) dok do' x 
+(93.7) 
+where k = e — n • p, k' = s' - n • p\ n = k/co, q = p' + k - p. 
+By means of simple transformations, this expression can be put in a form 
+somewhat more convenient for analysis: 
+j Z2ar2e dco p'm2 . n . n, J/w JA w 
+da = —--—4~ sin 0 dd sin 0 a0 deb x 
+27r co pq 
+x (4e2 — q2) sin2 0' + p(4e'2- q2) sin2 0 + 
++ ^y(p2 sin2 0 + p'2 sin2 0')-^r(2e2 + 2e'2- q2) sin 0 sin 0'cos 0 j, 
+KK KK J 
+(93.8) 
+where 
+k = e -p cos 0, k' = e' — p'cos 0', 
+q2 = p2 + p'2 + (o2-2p<o cos 0 + 2p'<o cos 0'- 2pp'(cos 0 cos 0'+ sin 0 sin 0' cos $); 
+0, 0' are the angles between k and p, p' respectively; ep is the angle between the 
+plane of k and p and that of k and p'. 
+The integration of (93.8) over the directions of the photon and the secondary 
+electron is fairly lengthy. It leads to the following formula for the spectral 
+distribution of the radiation:t 
+daw = Zar 
+2 2 dco p I" 4 
+p f4 „ ,P +p 2 , 2fi e , „ e li \ , 
+— li_ 2ee —j—3——j+J—3-; I + 
+P 13 p2p'2 l p3 p'3 pp'/ 
+, T f8ee' , &)2 , 2 ,2 , 2 ,2 , 2 r. , m2<o /.ee' + p2 ,,ee' + p'2\11 
++ Hw VP<e 8 +p p1+™: 
+(93.9) 
+where 
+L = log 88^4~pp'~ m2 
+ee'-pp' - m2’ 
+l = log 
+8 +p 
+8 -p’ 
+r = iog 
+e' + p' 
+e'-P" 
+t The integration over the directions of the secondary electron only can also be completed in an 
+analytical form; see R. L. Gluckstern and M. H. Hull, Jr., Physical Review 90, 1030, 1953. 
+Reference may also be made to the review paper by H. W. Koch and J. W. Motz, Reviews of Modem 
+Physics 31, 920, 1959, in which the bremsstrahlung formulae are represented graphically. 

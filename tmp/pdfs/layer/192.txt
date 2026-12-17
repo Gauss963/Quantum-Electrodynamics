@@ -1,0 +1,43 @@
+178 
+Radiation 
+§48 
+(These conditions result from the triangle rule which has to be satisfied by the 
+quantities in the 3j-symbols that appear in (48.9), (48.10).) The number of terms in 
+the sum is therefore usually small. For instance, when Jt = 0 or only the term with 
+L = 0 remains, and the radiation is isotropic; this term is easily seen to equal i as it 
+should by the normalization condition. When Ji = 1 or 3/2, or j = 1, the two terms 
+with L = 0 or 2 remain in the sum over L. If the density matrix p0) is diagonal 
+(Mi = Mi), then /jl = 0, and the distribution function (48.9) becomes an expansion in 
+Legendre polynomials; according to (16.5) and QM, (58.23), the functions Dffl are 
+the functions PL (cos 6). Finally, if 
+(Mi|p(i)|M'i) = 2j~jT[ ‘W*i> 
+i.e. if the initial nucleus is unpolarized, then all the are zero except = l.t 
+The quantities ^LjLt are convenient characteristics of the polarization state of the 
+nucleus, and will be called polarization moments. Formula (48.10) defines them in 
+terms of the density matrix pMMThe inverse formula expressing the density matrix 
+in terms of the polarization moments is easily verified: 
+* mK (48-12) 
+Let fLtl be a spherical tensor depending on the polarization state of the nucleus. 
+According to the general rules (see QM, (14.8)), its mean value in a state having the 
+density matrix pmm' is 
+Jl, = 2 (48.13) 
+M, M' 
+Expressing the matrix elements of the fLll in terms of the reduced element (J||/l||J) 
+by means of the formula 
+t Using the result that 
+we have 
+/ J 0 J 
+V-M' 0 M 
+1 
+V(2 J +1) 
+8mm', 
+2 (-i 
+M, M' \ 
+J L 
+-M' /x 
+— V(2J 4-1) 
+— V(2J + 1) Slo 8^o, 
+L 
+J 0 J \ 
+-M’ 0 M) 
+and the conclusion stated then follows from the definition (48.10). 

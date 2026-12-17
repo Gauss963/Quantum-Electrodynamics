@@ -1,0 +1,39 @@
+112 
+Fermions 
+§30 
+single spinor, say the dotted spinor rj: 
+= 0, (30.1) 
+or, equivalently, 
+(Po + P * <t)v = 0. (30.2) 
+It has also been noted in §20 that the wave equation containing the mass m is 
+necessarily symmetrical with respect to inversion (the transformation (20.4)). When 
+the particle is described by a single spinor, this symmetry is lost, but it is not needed, 
+since symmetry with respect to inversion is not a universal property of Nature. 
+The energy and momentum of a particle with m = 0 are related by e = |p|. For a 
+plane wave (rjp ~ e~ipx), equation (30.2) therefore gives 
+(n • ar)r]p = -rjp, 
+(30.3) 
+where n is a unit vector in the direction of p. A similar equation, 
+(n • cr)r]-p = - T7-p, 
+(30.4) 
+applies to a wave with “negative frequency” (tj-p ~ eipx). 
+The second-quantized i/z-operator is 
+V S (Vpap V-pbp )? 
+p 
+V+ = 2(v*pa; + V^K)- 
+p 
+(30.5) 
+Hence it follows, as usual, that tj*p are the wave functions of the antiparticle. 
+The definition (20.1) of the operators pa(* shows that p“^* = -pa/3. The complex 
+conjugate spinor rj* therefore satisfies the equations p“^rj| = 0, or, equivalently, 
+PtpV13* = 0. 
+We write t)p* = thus expressing the fact that complex conjugation changes the 
+dotted to the undotted spinor. The wave function of the antiparticle then satisfies the 
+equation 
+= 0, (30.6) 
+or 
+(p0 - p • <r)£ = 0. 
+(30.7) 
+Hence, for a plane wave, 
+(n • <r)£p = &. 
+(30.8) 

@@ -1,0 +1,27 @@
+202 
+Radiation 
+§53 
+J=0 1 2 3 4 5 
+Fig. 3. 
+In connection with line strengths, mention should be made of the curious effect of 
+alternating intensities in certain bands of the electronic spectra of molecules 
+consisting of atoms of the same isotope (W. Heisenberg and F. Hund, 1927). The 
+symmetry conditions pertaining to the nuclear spins have the result that, in the 
+electron X terms, the rotational components with even and odd K have opposite 
+symmetry with respect to the nuclei, and therefore different nuclear statistical weights 
+gs and ga (see QM, §86). According to the rule (53.14), only J' = J ± 1 is allowed in 
+transitions between the two different X terms, and according to the rule (53.4), one of 
+the X terms must be even and the other odd. The result is that, for a given value of 
+J' -J, transitions with successive values of J take place alternately between pairs of 
+symmetric levels and pairs of antisymmetric levels, as shown in Fig. 3 for the example 
+of the states Xg and Xt. The observed line strength is proportional to the number of 
+molecules in the initial state concerned, and therefore to its statistical weight. Thus the 
+intensities of successive lines (J = 0,1, 2,...) will be alternately greater and less, being 
+alternately proportional to gs and ga (this behaviour being superimposed on the 
+monotonic variation given by formula (53.12)).+ 
+There are no exact selection rules concerning the change in the vibrational 
+quantum number in transitions between two different electron terms. There is, 
+however, a rule (Franck and Condon's principle) whereby the most probable 
+change in the vibrational state may be predicted. It is based on the fact that the 
+t Here we assume that all the states having different values of the total nuclear spin are uniformly 
+occupied. 

@@ -1,0 +1,40 @@
+§130 
+Photon Splitting in a Magnetic Field 
+589 
+even number of times (0 or 2) in each term. The amplitude Mfi is invariant under 
+the CP transformation, and since the potentials A (and therefore e) are CP- 
+invariant, so must be the tensor Mm. Under the CP transformation ey —> ey, e±-> - e±; 
+charge conjugation changes the sign of b, inversion changes that of k while leaving 
+the axial vector b unaltered. Hence, if the vector occurs once in any term of the 
+expansion, the corresponding scalar MAA,A2 must be CP-odd. But it is impossible to 
+construct a CP-odd scalar from only two vectors (in the collinear approximation) 
+k = ki = k2 and b, both of which change sign under the CP transformation. This 
+proves the above statement. 
+The decay (130.12) is therefore forbidden in the collinear approximation. A 
+more detailed analysis shows that the ratio of the amplitude of this process to that 
+of the decay (130.11) allowed in the collinear approximation, 
+|^~#2~a(Bo/Bcr)2, (130.14) 
+M±±,\\ 
+where 
+Per - m2/\e\ ( = m2c3l\e\h = 4.4 x 1013G); 
+the angles if are estimated from (130.9) as if2 — nL — n\\. 
+The fact that the only possible decay (in the principal approximation) is 
+7||-*7.l + 7i implies that 1 polarization is eventually established in an unpolarized 
+photon beam propagating in a magnetic field. 
+Let us now calculate the decay amplitude Mfi = Mnj by perturbation theory, 
+assuming that B0 Bcr. 
+The first non-vanishing Feynman diagrams (with respect to a, and with respect 
+to the external field) are of the form 
+with all possible permutations of the ends, three ends corresponding to photons and 
+one to the external field. In the collinear approximation, however, the amplitude 
+corresponding to these diagrams is zero. For, as a result of gauge invariance, the 
+external field can appear in the amplitude of the process only as a 4-tensor of its 
+field strengths F^, and the photon polarization 4-vectors only in the antisymmetric 
+combinations 
+Jilv k^e„ kve^ 
+with the wave 4-vectors. The final expression for the amplitude is constructed from 
+the external field tensor F^, the tensors and /2/x„ of the three photons and 
+their wave 4-vectors k^ ki^, k2ft; it must be linear in each of the tensors f^v, and for 
+the diagrams (130.15) it must be linear in F^ also. In the collinear approximation 
+the 4-vectors ki and k2 reduce to k: ki = kcoi/co, k2 = kto2/to. Under these conditions, 
+QE4 - MM 

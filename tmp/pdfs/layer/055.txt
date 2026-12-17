@@ -1,0 +1,45 @@
+§12 
+Strictly Neutral Particles 
+41 
+conserved is not only the sum Q but the numbers Np, Np individually. The nature 
+of the interaction decides whether the quantity Q is conserved. If Q is conserved 
+(i.e. if the operator Q commutes with the Hamiltonian of the interaction), the 
+formula (11.8) shows the limitation imposed by the conservation law on the 
+possible variation of the number of particles: only “particle-antiparticle” pairs can 
+be formed or disappear. 
+If a particle is electrically charged, its antiparticle must have a charge of the 
+opposite sign: if both had charges of the same sign, the creation or annihilation of 
+the particle-antiparticle pair would contravene a rigorous law of nature, the 
+conservation of total electric charge. We shall see later (§32) how the theory 
+automatically leads to this oppositeness of the charges (for interactions of particles 
+with an electromagnetic field). 
+The quantity Q is sometimes called the charge of the field of the particles 
+concerned. For electrically charged particles Q gives, in particular, the total 
+electric charge of the system in terms of the unit charge e. But particles and 
+antiparticles may also be electrically neutral. 
+Thus we see that the nature of the relativistic relation between the energy and 
+the momentum (the twofold root of the equation g2 = p2 + m2), together with the 
+requirements of relativistic invariance, leads in the quantum theory to a new 
+principle of classification of particles: there can exist pairs of different particles 
+(particle and antiparticle) which are interrelated in the way described above. This 
+remarkable prediction was first made (for particles with spin 2) by Dirac in 1930, 
+before the discovery of the first antiparticle, the positron.! 
+§ 12. Strictly neutral particles 
+In the second quantization of the (//-function (11.1), the coefficients a(p+) and 
+were treated as operators relating to different particles. This is not necessary, 
+however: as a particular case, the annihilation and creation operators in (// may 
+relate to the same particles, as for photons (cf. (2.17)). Then, denoting these 
+operators by cp and cp, we write the (//-operator as 
+(12.1) 
+The field described by this operator corresponds to a system of particles of one 
+kind only, which may be said to be their own antiparticles. 
+The operator (12.1) is Hermitian ((//+ = (//), and in this sense such a field has only 
+half as many “degrees of freedom” as a complex field for which the operators (// 
+and (//+ are not the same. 
+In consequence, the field Lagrangian, expressed in terms of the Hermitian 
+operator (//, must contain a further factor \ in comparison with (10.9):t 
+L = i(dJ ■ d^-m2^2). (12.2) 
+f The antiparticle concept was extended to bosons by V. Weisskopf and W. Pauli (1934). 
+$ This resembles the extra factor 2 in the operator (2.10) of the electromagnetic field energy density 
+(when the field is expressed in terms of the Hermitian operators E and H), in comparison with the 
+photon energy density (3.2) expressed in terms of the complex wave function; cf. the last footnote to §3. 

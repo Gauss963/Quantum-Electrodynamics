@@ -1,0 +1,35 @@
+620 
+Asymptotic Formulae of Quantum Electrodynamics 
+§137 
+by > simply. A straightforward calculation gives 
+J(l) = -^log2-^- (137.13) 
+47r 
+In the higher approximations of perturbation theory, the desired terms 
+~an log2ns arise from “ladder” diagrams similar to (137.6) but with a larger number 
+of “rungs”. The complete double-logarithmic asymptotic form of the scattering 
+amplitude is therefore given by the infinite sum 
+! + ! ! + | ! j +~ (137.14) 
+■1—pa » 1 * 1«— j - 1 - 
+To determine the general form of the terms in this sum, let us consider the 
+diagram for the third approximation (the third term in the series (137.14)). The 
+corresponding integral may be written 
+Mf = m}!}/(2), 
+J(2) = _a_\2f du\ dv i du2 dv 2 
+,27t) J U\V\(u\+ u2)(vi + v2y 
+(137.15) 
+with the range of integration 
+mis < uu, vh2 < 1, su,\V\, su2v2 > m2. 
+The double-logarithmic term in this integral can be separated by applying to the 
+variables of integration the further conditions 
+Then 
+V2>V\, U2> U1. 
+(137.16) 
+du\dv\du2dv2 
+U\U2V\V2 
+dt;i dr/i d& dr/2, 
+where £ = log(sn,/m2), tj, = -log vh and the range of integration is defined by the 
+inequalities 
+£\>Vu &>yi2, cr>£s T]2>0, or = log(s/m2). 
+Similarly, the nth term of the series can be written as M)f = M}P/(n), where 
+j(nV) = fe)" / d^dr)i • • • d|ndT,‘ 
+(137.17) 

@@ -1,0 +1,50 @@
+396 
+§92 
+Interaction of Electrons with Photons 
+This inequality is compatible with the quasi-classicality condition hco <\mv2, i.e. 
+1 - p < 1. When the latter condition is satisfied, the result must be the same as the 
+corresponding formula in the classical theory, since on multiplication by hco the 
+expression (92.23) becomes the classical formula (Fields, (70.22)) for the “effective 
+retardation” in the high-frequency limit.! In order to go to the classical formulae 
+throughout the range (1 — p)^ — 1, v>l, we should have to find the asymptotic 
+form of the hypergeometric function when the saddle point is close to the 
+singularity t = 0; we shall not deal with this here, since the final result is obvious. 
+All the formulae given above refer to an attractive Coulomb field. The cross- 
+section for emission in a repulsive field is obtained from (92.15) by changing the 
+signs of v and v’. Then, in particular, the limiting Born formula (92.16) remains 
+unaltered, but in the limit v < 1, we have instead of (92.18) 
+128tt 
+3 
+Z3a 
+V(2mc2)7rZa\ h duo 
+V(hco0 - hco) / mv2 
+(92.25) 
+i.e. the differential cross-section tends exponentially to zero as co -»co0. This result 
+also is reasonable: in a repulsive field, there are no bound states, and the frequency 
+coo is the true boundary of the radiation spectrum. 
+PROBLEMS 
+Problem 1. In the Born approximation, find the bremsstrahlung cross-section for a non-relativistic 
+collision of two particles having different values of the ratio elm. 
+Solution. The dipole moment of two particles with charges e\, e2 and masses mi, m2, in their 
+centre-of-mass system, is 
+d = 
+\m 1 -)r> 
+m2j 
+where p, = m[m2l(m\ + m2), r = n - r2. Hence 
+The matrix element is 
+- 
+\m 1 
+e2 e\e2 
+m2) r 
+>(dV 
+<o=(p2-p,2)l2p, 
+where p = p\, p' = p\' are the momenta of relative motion, and it is calculated from the plane wavest 
+i//p = eip r, i/y = elp r 
+by means of the formula 
+q = p - p 
+t The agreement of the formula (92.23) for^w do-w with the classical formula, when the one condition 
+(92.24) is satisfied, is to some extent accidental. In the classical formula, the difference between v and v' is 
+beyond the accuracy postulated, and there is no reason to identify vo in Fields, (70.22) with v specifically; if 
+vo is identified with v', there is no longer agreement with (92.23). 
+$ The replacement of two particles by a single particle having the reduced mass is, of course, 
+permissible only in the non-relativistic case. 

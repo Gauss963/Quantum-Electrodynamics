@@ -1,0 +1,37 @@
+§83 
+Breit’s Equation 
+339 
+the suffixes 1 and 2 to the Pauli matrices indicate the spinor indices on which they 
+act, cri acting on Wi and cr2 on w2. 
+The function U(pi,p2, q) is the particle interaction operator in the momentum 
+representation. It is then related to the operator t/(pi,p2, r) in the coordinate 
+representation by 
+I e-i(p' r‘+pi ^U(p,,p2, r) ei(pi ri+p2 r2) rf3Xl d3X2 
+= (2tt)38(pi + p2 - p! - P2>t/(pi, p2, q). (83.10) 
+If the operator U is simply a function U(r) (r = ri - r2), then U(p1?p2, q) is 
+independent of pi and p2, and formula (83.10) reduces to the usual definition of the 
+Fourier component: 
+f e-iq rU(r) d3x = U(q). 
+Hence it is clear that, to find L7(pi, p2, r), we must calculate the integral 
+feiq rU(Pl,p2,q)d3q/(27r)3, 
+and then replace pi and p2 by the operators pi = -iVi, p2 = -iV2, writing these to the 
+right of all the other factors. 
+The required integrals are found by differentiation of the formula 
+r 4tt d q _ 1 
+(27rf - r 
+ijr 
+„3* 
+f eiqr^ 
+J q 
+For example, taking the gradient gives 
+f eiq r4lT2q fq3 = -iV- = lA 
+J q2 (2tt)3 r r 
+Next, with a and b constant vectors, we have 
+f 47r(a • q)(b • q) d3q _ u / ±\ f giq.r ( . ±\ 
+j q4 (2it)3 2 \ dr) J \ dq) q2 (27r)3’ 
+the resulting integral, after integration by parts, reduces to (83.12), so that 
+f 4n-(a • q)(b • q) . r d3q _ l( b • r 
+J q4 e (2^7 “2U V) r 
+(83.11) 
+(83.12) 
+(83.13) 

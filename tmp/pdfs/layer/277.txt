@@ -1,0 +1,29 @@
+§67 Physical Regions 
+For this channel, in the rest frame of the disintegrating particle, 
+qx = (mj, 0), q2 = (-e2, -P2), q3 = (-£3, —P3), 
+q4 = (-e4,-p4), 82 +£3 +£4= mh P2 + p3 + P4 = 0. 
+The invariants are 
+s = m2 + m2-2mi£2, 
+t = m2+ m3-2raie3, 
+u = m2 + mj — 2m\£4. 
+We then have from (67.1) 
+(m3 + m4)2 ^ 5 ^ (mj - m2)2, 
+(m2 + m4)2 ^ t ^ (mi - m3)2, 
+(m2 + m3)2 ^ u ^ (m 1 - m4)2. - 
+263 
+(67.12) 
+(67.13) 
+Thus all three invariants are positive, and the physical region of the disintegration 
+channel is within the coordinate triangle. 
+PROBLEMS 
+Problem 1. Find the physical regions for the case of three equal masses: mi = m, m2 = m3 = m* = /x 
+(for example, the reaction K + tt -> tt + tt). 
+Solution. Equation (67.10) becomes 
+with 
+stu = jx2(m2 - ja2)2, 
+(1) 
+s + t + u — 3ju,2+ m2. 
+Regions I, II and III are bounded by curves of the same shape, with s > 0, t < 0, u < 0 for region I, and so on. 
+If m > 3/x, equation (1) also has a branch in the form of a closed curve with s > 0, t > 0, u > 0, which bounds 
+the region of channel IV (Fig. 10). 
+Fig. 10. 

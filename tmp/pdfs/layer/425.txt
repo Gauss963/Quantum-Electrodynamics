@@ -1,0 +1,45 @@
+§94 
+Pair Production by a Photon 
+411 
+distribution is given by a formula similar to (93.13): 
+A 8 rj'l 2 + 1 
+aar = — Z are-rr~ de 
+IT 
+> + ■ 
+CO 
+8l + 82 
++ 
+coq’ L (1 + 8l)2 (l + S2)2^2e+e_(l + Si)(l + S2) 
+8+8- cos (/> 
++ 
+0 + s2+)(i + s2; 
+6+S_ • dS+ d8- d(j). 
+(94.3) 
+with 
+^ = 8; + «; + 28. 8_ cos * + i^)!. (94.4) 
+The energy distribution in this case is 
+dor = 4Z2ar2^x(£2 + e2+§e+e_)(log^^-^Vultra-relativistic case). 
+co V niw L) 
+(94.5) 
+Integration of (94.5) over e+ from m to w gives the total cross-section for pair 
+production by a photon having a given energy:t 
+<r =fZ2ar2e(log^--^), (0>m. (94.6) 
+As with bremsstrahlung, the logarithmic term in the ultra-relativistic cross- 
+section arises from the range of values m2/e. This now corresponds to angles 
+for which 
+\8+ — 6-| ^ m/e, \tt - <f>\ ^ m/e, 
+instead of </> m/e as in (93.15). Thus, in the logarithmic approximation, the 
+directions of the electron and the positron are at small angles to the direction of the 
+photon and are almost coplanar with the direction of the photon but on opposite 
+sides of it. 
+Near the reaction threshold (co->2m), the Born approximation is invalid. The 
+derivation of a quantitative formula in this case would require an exact calculation 
+of the Coulomb interaction of the three charged particles (the nucleus and the pair) 
+in the final state. The symmetry with respect to the electron (which is attracted to 
+the nucleus) and the positron (which is repelled from the nucleus) is then, of 
+course, lost. 
+If 
+y co 
+(94.7) 
+f Since the integral converges at both limits, the inapplicability of formula (94.5) for small values of 
+e± — m is not important. 

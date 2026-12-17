@@ -1,0 +1,30 @@
+478 
+Exact Propagators and Vertex Parts 
+§108 
+integrated over d4kd4p2/(27r)8, the result is 
+f Kp(p + k,p; k) = f K*(0,0, x3)e~^ d% 
+= J Kp(x,x, x')eip<x"x,) d4(x - x'), (107.6) 
+from which it is seen that the integral on the left is the Fourier component of 
+K^(x, x, xr). Thus, by taking the Fourier components of both sides of (107.5), and 
+using the definition (106.9) and the formula yp - m = G_1(p), we find 
+G->(pMp) = 1 - ie2 f y’<S(p + fc)P*(p + k, p; k)«(p)D|t,(k) 
+Finally, multiplying this on the right by ^(p), we obtain (107.2). 
+§ 108. Ward’s identity 
+Another relationship between the photon propagator and the vertex part, 
+simpler than Dyson’s equation, follows from gauge invariance. To derive, it, we 
+apply the gauge transformation (102.8), assuming that *00 — 5*00 is an infinitesi¬ 
+mal non-operator function of the 4-coordinates x. Then the change in the electron 
+propagator is 
+8«(x, x') = ie<S(x - x')[8*(x) - 8x(x% (108.1) 
+Note that this gauge transformation violates the homogeneity of space-time, and 
+the function 8^ depends on the arguments x and x' separately, not only on the 
+difference x -xr. Its Fourier expansion must therefore be made in the variables x 
+and x' separately. Thus, in the momentum representation 8<§ is a function of two 
+4-momenta: 
+S«(P2,Pi) = J J 8‘S(x,x')e'lv-,p'x' d4x d4x 
+Substituting (108.1) and integrating over d4xd4t; or d4£d4x' (£ = *-*')> we get 
+8«(P + q, P) = ie8X(q)mp) ~ «(p + q)l (108.2) 
+With the same gauge transformation, the operator A^(x) is augmented by the 
+function 
+8A(:>(x) = -^8X, (108.3) 
+which may be regarded as an infinitesimal external field. In the momentum 

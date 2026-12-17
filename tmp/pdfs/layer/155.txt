@@ -1,0 +1,38 @@
+§37 
+141 
+Scattering in a Centrally Symmetric Field 
+angular momentum j = l and j = l According to the definition (35.3), k = 
+-l - 1 for j = J + 2 and k = l for j = l - We must therefore make the changes 
+81 5-d+i), 81 -> 8i 
+and remember that the suffix to 8 now represents the value of k. Thus we find 
+/ = A + Bva, (37.3) 
+A = XT- f, W + l)(e2i6 - 1) + l(em' - l)]P(cos 6), (37.4) 
+lip i=0 
+5=^-2 (e2iS ' 1 - e2i6')P'(cos 6), (37.5) 
+IP l = J 
+where v is a unit vector in the direction of n x n'. 
+Since w is the spinor wave function in the rest frame, the polarization proper¬ 
+ties of the scattering are given in terms of / by the same formulae as in QM, §140. 
+For a Coulomb field, it is possible to express both functions A(6) and B(6) in 
+terms of one function. The calculation is briefly as follows.! 
+In a Coulomb field, the phases 8K are given by (36.18), which we write in the 
+form 
+n — r(y ~ iv) j7r(|K|-7). 
+T(y + 1 + iv) 
+(37.6) 
+elrrl = el1TK when k > 0, and el7Tl = -el7TK when k < 0. Using the quantities thus defined 
+we can put the series (37.4), (37.5) in the form 
+1 7p2m 
+A(0) = ±G(0)-i*y!LF(6), 
+B(6) = -^tanifl • G(0) + ^Lcot^0 ■ F(0), 
+where 
+G(0) = Ut i2C(P + P-i), F(0) = ii 2 1C,(P - P-i). 
+/-I 1=1 
+(37.7) 
+(37.8) 
+In transforming the series B(0), we have used the following recurrence relations 
+between Legendre polynomials: 
+Pl + P!-, = -cot 10 ■ l(P, - P_,), (37.9) 
+Pi-P= tani0 ■ 1(P + P_i). (37.10) 
+t R. L. Gluckstern and S. R. Lin, Journal of Mathematical Physics 5, 1594, 1964. 
+QE4 - K 

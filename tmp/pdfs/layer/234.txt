@@ -1,0 +1,12 @@
+220 Radiation §58 
+When ha)->I, the cross-section tends to zero as V(fta) -I), in accordance with the 
+general properties of cross-sections near the reaction threshold (QM, §147). 
+The inverse process to photodisintegration is radiative capture of a proton by a 
+neutron. The capture cross-section (ac) is obtained from the photoelectric effect 
+cross-section (o-ph) by means of the principle of detailed balancing; cf. the deriva¬ 
+tion of (56.15). The spin statistical weights of the neutron and the proton are 
+2x2 = 4; those of the deuteron (in a state with S = 1) and the photon are 3x2 = 6. 
+Hence 
+3 (M2 3(M2 
+CTc 2 c2p2 <7ph 2Mc\h(t> -1) °rph‘ 
+(58.8) 

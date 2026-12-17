@@ -1,0 +1,46 @@
+§92 
+(z <0). Also, 
+Electron-Nucleus Bremsstrahlung 
+391 
+-q2 - 2q • p = q2 - 2q • p' = p2 - p'2 > 0. 
+The matrix element is thus finally found to be 
+8iti e~ 
+P/i = A.-A 
+(p+p'\ 
+>') \p -p'/ 
+—i(v+v') 
+Up-p’Kp + p' 
+x (1 - zY^-l[hp<iF(z) + (1 - z)F'(z)(p'p - PP')L 
+(92.10) 
+where we have put for brevity 
+F(z) = F(iv', iv91, z). 
+(92.11) 
+The cross-section is obtained by substituting (92.10) in (92.3), but the general 
+formula is very lengthy and obscure. We shall therefore go on immediately to 
+calculate the spectral distribution of the radiation, i.e. to integrate the cross-section 
+over the directions of the photon and the final electron. 
+The integration over dok and the summation over the polarizations of the photon 
+are equivalent to averaging over all directions e and multiplication by 2 x 47t, i.e. to 
+the substitution 
+dok —> (87r/3)6ife. 
+The cross-section is then 
+j 4we2| l2 d3p' 
+dlTt' = 3pm ^ (2^> 
+(oe2p’, n J J 
+= 6irsjPP/|l dwd£V- 
+(92.12) 
+The value of |p/i|2 is calculated by using (92.9)—(92.11) and the formula 
+|T(1 — iv)\2 = Tri'/sinh ttv. 
+The result is 
+N 
+2 _ . 
+32 7T(Ze2)2m3 
+P(P + PT(P - P') (1 - e~2”Xe2” ~ 1)' 
+x |F|2 - z|F'|2 + ±i(v + v’) (FF'» - F*F')J. (92.13) 
+To integrate the cross-section (92.12) over dop> = 2ir sin d dd, we change from 
+the variable d (the scattering angle) to 
+z=~w^{l~cos^ 
+do_ 
+tt(P-p’)2 
+PP’ 
+dz. 

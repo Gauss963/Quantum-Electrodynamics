@@ -1,0 +1,35 @@
+270 
+The Scattering Matrix 
+§69 
+or, according to (69.5), 
+^/ma,a2 + (— 1)V/ma2ai* (69.6) 
+It is noteworthy that this combination is the same for both bosons and fermions. 
+For a particle-antiparticle system, the result of the interchange is expressed by the 
+same formula (69.5), but, unlike the case of identical particles, states of either 
+symmetry under interchange are here permissible, i.e. both combinations 
+*1*± ~ 4*jm\ i a2 ± (~ 1 ) V/ma2a, (69.7) 
+can occur. These states have certain charge parities C. The operation of charge 
+conjugation may be regarded as the result of a total interchange of all variables (spin 
+and charge) of the two particles, followed by reverse interchange of the spin variables 
+(helicities). The result of the first operation must be the same as that of interchange in a 
+system of two identical particles. Hence it is clear that, with the upper sign in (69.7) 
+(which is the same as the sign in the state (69.6) permissible for identical particles), the 
+system will be charge-even, and with the lower sign charge-odd: 
+Ci//± = ± if/±. 
+Finally, let us consider the operation of time reversal. The wave function of a 
+particle at rest with spin s and component thereof a is transformed according to 
+US(T - (-1 
+see QM, (60.2). The wave function of two particles in their centre-of-mass system may 
+also be regarded (in respect ot its transformation properties) as that of a “particle” at 
+rest, with angular momentum J and component thereof M. The helicities Ab A2 are 
+unchanged: time reversal changes the sign of the momentum and angular momentum 
+vectors, and the products j • p are therefore unaffected. Hence 
+t^MA1A2=(-l)J'%MA1A2. (69.8) 
+We can now write down immediately the symmetry relations for the helicity 
+amplitudes. 
+If the interaction is P-invariant, then for the reaction a + b -» c + d the amplitudes 
+of the transitions 
+|AaAb)-» |AcAd) and P|AaAb)-»P|AcAd) 
+must be the same (for given J and e). Hence, using (69.4), we find 
+{\c\d]SJ\XaXb) = (-1 )*.+*-*.-*<- Ac, - Ad|SJ|-Aa, - A„>. 
+(69.9) 

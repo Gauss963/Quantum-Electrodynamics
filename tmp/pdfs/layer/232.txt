@@ -1,0 +1,36 @@
+218 
+Radiation 
+§58 
+effect threshold (hco close to I). This is because, in this range, the principal effect 
+must come from transitions to an S state, and these do not occur in electric dipole 
+absorption. Nor do they occur in electric quadrupole absorption, since, although 
+they do not then violate the parity selection rule, they are forbidden by the 
+selection rule for orbital angular momentum (the tensor forces are here neglected, 
+and L and S are therefore separately conserved). To calculate the photodisin¬ 
+tegration cross-section near the threshold, we have therefore to consider magnetic 
+dipole absorption, for which the selection rules allow transitions between S states 
+(E. Fermi, 1935). 
+Replacing the electric moment in (58.1) by the magnetic moment, we have 
+a(m) = 13a)Mp\iLfij2. (58.5) 
+The magnetic moment of the orbital motion makes no contribution to |X/„ since the 
+orbital angular momentum L has no matrix elements for transitions between S 
+states. The spin magnetic moment 
+jji 2fipSp -f- 2[xnsn 
+= 2({JLp - fXn )Sp +2jLLnS, 
+where S = sp + s„, and jap, fin are the magnetic moments of the proton and the 
+neutron. When the tensor nuclear forces are neglected, the total spin is conserved, 
+and its operator therefore yields no transitions. Hence 
+M-/i 2(Sp)fi({lp P'n)* 
+In the same approximation (neglecting the tensor forces), the spin and coordinate 
+variables are separable. The matrix element, like the wave functions, becomes a 
+product of a spin part and a coordinate part: 
+jut/, = 2(/up - /un)(SpS'M'\sp\spSM) J if/'*(r)if/(r) d3x. 
+But the presence of spin-spin nuclear forces has the result that the wave equation 
+for the coordinate functions i//(r) includes the spin value S as a parameter. If 
+S' = S, then ijj'(r) and i//(r) are eigenfunctions of the same operator, and are 
+therefore orthogonal. Thus a photodisintegration from an initial 3S state can occur 
+only to a lS state of the continuous spectrum. 
+The square ||x/t|2 in (58.5) must, of course, be averaged over components M of 
+the spin S in the initial state. Thus the problem is to calculate the quantity 
+^^-jEKspS'M'IspIspSM}!2, 
+where sp = sn = i S = 1, S' = 0. The general rules for matrix elements in the 

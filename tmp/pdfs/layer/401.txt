@@ -1,0 +1,41 @@
+§91 Pair Production by a Photon in a Magnetic Field 387 
+For pair production by a photon, the cross-section is given in terms of the 
+amplitude by 
+da = |M/;|2 
+1 
+8cl>£_£ + 5(o> — £ + — £-) d3p+ d3p- 
+(2 ir)5 
+or, after elimination of the delta function. 
+da = \Mfi\2 Ip+IIp-I 
+8(27T)5ft> do+ do- de+. 
+(91.5) 
+Comparison with (91.4) shows that, to obtain the pair production cross-section 
+from the synchrotron radiation cross-section, we have to make in (91.4) the 
+changes (91.1), multiply by 
+(pllo)2) de+lda), 
+(91.6) 
+and replace do' dok by do+ do-. 
+In the ultra-relativistic case co > m,t this can be done in the formulae derived in 
+§90. Here it is assumed that both particles in the pair are ultra-relativistic; it is 
+easily verified that all the approximations used in §90 then remain valid. 
+In particular, the probability of pair production by an unpolarized photon, 
+summed over the electron and positron spin projections and integrated over the 
+directions of emergence of the electron, is found on making the changes (91.1) in 
+(90.22) (or rather in the expression for dl/dco), with d3k = co2 do) don replaced by 
+d3p+: 
+47T 
+[ (— 
+J \e+e 
+el + el 
+4e — COo+T2] X 
+') 
+exp I"— ^1 - n • v+ + ^ c4+)} dr. 
+(91.7) 
+where co0+ = |e|H/£+, and n is a unit vector parallel to the photon momentum, which 
+lies in the plane perpendicular to the magnetic field. The integration is carried out in 
+the same way as in §90, and (since (91.7) depends only on the angle between n and 
+v+) it does not matter whether we integrate over do+ or over don. The result can 
+therefore be obtained directly by analogy with (90.23): 
+dw=W^{/ + (91.8) 
+t More precisely, we must have o> sin d > m, where d is the angle between k and H; when d = 0, no 
+pairs are formed. In what follows, we shall take = in- 

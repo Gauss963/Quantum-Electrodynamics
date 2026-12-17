@@ -1,0 +1,38 @@
+§76 
+these conditions give 
+The Photon Propagator 
+303 
+Du 
+4 TT f(Sa 
+(76.12) 
+In order to obtain this Du, we must apply to the propagator (76.10) the trans¬ 
+formation (76.5), putting 
+- _ 4770) _ 47Tkt 
+*° ~ 2(a>2 - k2)k2’ Xi ~ 2(w2 - k2)k2- 
+The remaining components D^ are then found to be 
+Doo = -4i7/k2, Dm = 0. (76.13) 
+This is called the Coulomb gauge (E. E. Salpeter, 1952). D00 is here the Fourier 
+component of the Coulomb potential. 
+Finally, the propagator gauge in which 
+Du =-8u ~^t), Dm = Doo = 0, (76.14) 
+is analogous to the potential gauge condition 4> = 0. This is a convenient form for 
+use in non-relativistic problems (I. E. Dzyaloshinskil and L. P. Pitaevskil, 1959). 
+All the above expressions relate to the momentum representation of the 
+propagator. In some cases, it is convenient to use the mixed frequency-coordinate 
+representation, i.e. the function 
+D^(co, r) = J D^(a>,k) eik r d3k/(2ir)3. (76.15) 
+In the Feynman gauge (76.10) 
+D^(co, r) = g^D(co, r), 
+where 
+D(co, r) = 477 —2 
+/ 
+d3k 
+«—k2+ i0(2ir)3 
+i f e‘kr - e~ikr 
+0 
+k2+ i 0 
+or, changing k to —k in the second term in the integrand, 
+oo 
+eikrk dk 
+D((o, r) 
+7rr J co2 — k2+ i 0 

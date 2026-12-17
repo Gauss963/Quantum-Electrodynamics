@@ -1,0 +1,38 @@
+§122 
+Relative Corrections to Electron Scattering 
+543 
+Hence 
+darad = 2{/*( - q2) - 1 - ^9( - q2) - g( - q2)} dow, (122.7) 
+where dcr{l) is the Born cross-section (80.5) for the scattering of unpolarized 
+electrons, and a subscript A is added to the form factor / in order to show explicitly 
+that it is cut off at photon mass A. 
+We now have only to add to (122.7) the cross-section for the emission of soft 
+photons. If we write fx in the form 
+M - q2) = 1 - iaF(|q|/2m) log (m/A) + aF2, (122.8) 
+then from (120.11) this addition simply means replacing fx in (122.7) by 
+/Umax = 1 - iaF(|q|/2m) log (m/2Wmax) + |aF, + aF2. (122.9) 
+With this change, (122.7) gives the final answer. 
+In the non-relativistic limit we havet 
+f =1—SSL, 
+3Trm2 (,082fh + !j)' « 
+2<^ m2. 
+(122.10) 
+The particular form of the external field appears in the radiative correction to 
+the cross-section only through dcr(l); the factor in the braces in (122.7) is universal. 
+In the non-relativistic approximation, 
+darad=-daw~K (log+ q2<m2, (122.11) 
+37T YYl \ 2o)max 30/ 
+which includes contributions from all the terms in (122.7). In the opposite (ultra- 
+relativistic) limit, the main contribution comes only from the term in /Wmax - 1: 
+<io-rad = - do-0) ’ — log ^2 log 
+7T TYl ^ max 
+q2> m2. 
+(122.12) 
+Finally, it may be noted that the radiative corrections considered here do not 
+cause any additional polarization effects that are not present in the first Born 
+approximation (unlike the corrections of the second Born approximation, discussed 
+in §121). The reason is that the particular features of the first Born approximation 
+are ultimately due to the fact that the S-matrix is Hermitian. This property is 
+maintained even when the radiative corrections described above are taken into 
+t This differs from the non-relativistic formula (117.20) by the change 
+log k log 2wmax 6« 

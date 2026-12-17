@@ -1,0 +1,41 @@
+346 Interaction of Electrons §84 
+PROBLEMS 
+Problem 1. Determine the fine structure of the levels of parapositronium (V. B. Berestetskii, 
+1949).t 
+Solution. The required level splitting energy is given by the mean values of the correction terms 
+in the Hamiltonian (84.1), calculated by means of the wave functions of the unperturbed states with 
+different values of j = l (=0, 1,..., n - 1). When S = 0, the only non-zero contributions come from Vi 
+and the second term in V3. 
+The unperturbed wave functions, which we denote by if/, satisfy Schrodinger’s equation^ 
+p2<li = -A<l)=(E+^j<p, E = -l/4n2. 
+Hence 
+p> = p2(E+i)^=(E+J)V-^Ai + 2(vi)-(V^) 
+= (e + “) >fr + 4ir8(r)ijj + p 
+The mean value is 
+'=(e + D + 4ir|*(0)|2 + J I £l*1 
+dr dr do. 
+The integral is equal to -f \ijj(Q)\2 do; since i/f(0) = 0 except when l =0, and the wave functions of S 
+states are spherically symmetric, the integral is —4'rr|i/f(0)|2 and cancels with the second term. 
+Using the orbital angular momentum operator 1 = r x p, we can write 
+“P V = 
+d2if/ + 2cty 
+~drT r dr 
+if/. 
+The other required mean value is therefore 
+| </>* p ■ (r • p)p ipd3x= - j ifi* d3x 
+= i (e +1) - 4ir|i/((0)|2- (+1)?73; 
+if l = 0, the last term does not appear. 
+According to the familiar formulae in the theory of the hydrogen atom (QM (36.14), (36.16)), with the 
+electron mass m replaced by \m, we have 
+1 
+2rT 
+1 
+2n (21 + 1)’ 
+1 
+4 n3l(l + 1)(21 + 1) (^0). 
+From these formulae, we find the required energy levels of parapositronium: 
+1 _ 2 me4 1 / 1 11 \ 
+4fP “ 2rp \2! + 1 32n/’ 
+t The fine structure of orthopositronium has been discussed by A. A. Sokolov and V. N. Tsytovich, 
+Zhurnal eksperimentaVnoi i teoreticheskoi fiziki 24, 253, 1953. 
+$ In the calculation it is convenient to use atomic units. 

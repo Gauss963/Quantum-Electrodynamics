@@ -1,0 +1,42 @@
+§82 
+Ionization Losses of Fast Particles 
+331 
+conservation of energy (represented by the delta function in (82.3)), the recoil 
+energy of the atom is neglected; this is certainly permissible for a small momentum 
+transfer. 
+The photon propagator is here conveniently taken in the gauge (76.14), in which 
+only its space components are non-zero: 
+Dik(q) = 
+(82.4) 
+Then only the space components of the transition currents in (82.2) are likewise 
+needed. 
+The atomic transition current Jn0(q) is here the Fourier component of the usual 
+non-relativistic expression: 
+J"o(q) = i/ «_i,'r(^oV^*-^*V^o)d3x, (82.5) 
+where if/0 and if/n are the atomic wave functions; for simplicity, the sign of 
+summation over the electrons in the atom will be omitted henceforward, i.e. the 
+formulae will be written as if there were only one electron in the atom. Integrating 
+by parts in the first term, we can rewrite this expression as a matrix element: 
+Jno(q) — 2(ve-iq'r + e~iq’rv)n0, (82.6) 
+where v= -(i/m)V is the electron velocity operator. 
+Since the momentum lost by the scattered particle is relatively small (|q| <1 |p|), 
+the transition current for this particle can be replaced simply by the diagonal 
+element 
+Jpp(O) = 2pz, (82.7) 
+corresponding to classical motion in a straight line (cf. (99.5)); a factor z is included 
+to take account of a possible difference between the particle charge ze and the 
+electron charge e. 
+Since q is small, so is the angle of deviation d of the particle. The longitudinal 
+and transverse components of q (relative to p) are 
+-<2ll = (dplde)(o„0 = o)„o/u, = |p|^. 
+(82.8) 
+and hence q • p ~ - econ0. 
+Substitution of (82.4)-(82.8) in (82.2) gives 
+M(fj° : 
+4 irze 
+n 
+!—(q-ve~iqr+e~iq 
+WnO 
+rq • v) + (p • ve~iq r + e“iq rp • 
+In the first term, since 
+q • v/ + /q • v = 2if. 

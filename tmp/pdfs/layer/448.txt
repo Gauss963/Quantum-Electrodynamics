@@ -1,0 +1,37 @@
+434 
+Interaction of Electrons with Photons 
+§98 
+In the ultra-relativistic case, the photons are emitted chiefly in directions near v 
+and v', as is seen from the denominators in (98.8). If the electron scattering angle 6 
+is small, the directions of all three vectors p, p', n are close together. Then 
+|5q| = |Sp'|-|k| 
+-(H 
+~ com2le2, 
+and, since |q| — ed, we obtain the condition 
+6>-K- (98.10) 
+e e 
+Because the formulae (98.5)-(98.8) are quasi-classical, they are valid for emis¬ 
+sion by any charged particles, not necessarily electrons as assumed in the deriva¬ 
+tion. In general, when several such particles take part in the reaction, formula (98.5) 
+must be put in the form 
+Mn = MfW(4tt) 2 (98.11) 
+where the summation is over all the particles (with charges Ze)\ formulae (98.6)- 
+(98.8) are changed similarly. 
+In particular, in the non-relativistic case 
+Mn = Mf y Z(v' - v) • e*. (98.12) 
+CO 
+For two particles, this formula becomes 
+Mfi = M}? 
+>1) V(47t) iZ1e_Z2g\ 
+\mi m2 / 
+q = m(y' - v), m = mim2/(m1 + m2), 
+(98.13) 
+where v and v' are the relative velocities of the particles before and after the 
+collision. From this, on integrating \Mfi\2 over the directions of emission of the photon 
+and summing over the directions of polarization of the photon, we find the 
+nonrelativistic frequency distribution of the radiation: 
+dcrw = do" ei 2^ 
+377 
+Zl)2q2 d<° 
+m2) ^ co ’ 
+The above results can be generalized to the case of simultaneous emission of 

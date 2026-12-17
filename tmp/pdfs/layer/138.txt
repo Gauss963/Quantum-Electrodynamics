@@ -1,0 +1,27 @@
+124 
+Particles in an External Field 
+§33 
+The density p = = cf)*(f) + x*X• The second term must be omitted in the first 
+approximation, so that p = |$|2, as would be expected for Schrodinger’s equation. 
+The current density is 
+j = cif/^aif/ 
+= c(4>*crx + 
+We substitute here, from (33.4), 
+and transform the products containing two factors a by means of (33.5) in the form 
+(a • a)a = a + icr x a, a(a • a) = a + ia x a. (33.9) 
+The result is 
+j = - 4>*V4>) - ^ A^ curl (<f>*a<t>), (33.10) 
+in agreement with the expression in the non-relativistic theory, QM (115.4). 
+Let us now derivet the second approximation, continuing the expansion as far 
+as terms of order 1/c2, and assuming that there is only an electric external field 
+(A = 0). 
+First, we note that, when terms ~ 1/c2 are included, the density is 
+P = \4>\2+\x\2 = \4>\2 + -^p\<r ■ V<H2. 
+This differs from the Schrodinger expression. In order to find (in the second 
+approximation) the wave equation corresponding to Schrodinger’s equation, we 
+must replace cft by another (two-component) function c^Sch, for which the time- 
+independent integral would be of the form / |^>Sch|2 d3x, as it should be for 
+Schrodinger’s equation. 
+To obtain the required transformation, we write the condition 
+I <t>$ch<t>schd3x = J {»V + 4-V(V»* • w)(<T • V*)} d3x 
+t The method used here is due to V. B. Berestetskii and L. D. Landau (1949). 

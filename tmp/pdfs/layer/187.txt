@@ -1,0 +1,34 @@
+§48 
+Angular Distribution and Polarization of the Radiation 
+173 
+is zero. Thus the first two terms in (47.7) are equal. In the third term, we transform 
+the integral as follows (temporarily writing F = 
+f r x (V x F) d3x =|rx (df x F) — f (FxV)xr d3x. 
+The surface integral is zero, and in the last term 
+(F x V) x r = - F div r + F = - 2F. 
+Thus, 
+J r x curl F d*x = 2 J F d*x. 
+The expression for |jL/i therefore becomes 
+iifi=IM^t+fshd3x’ (47-8) 
+where L = - ir x V is the particle orbital angular momentum operator. This is, as it 
+should be, the matrix element of the operator 
+£■ = ^-L + —s, (47.9) 
+2 ms 
+which contains the operators of the orbital and intrinsic magnetic moments of the 
+particle. 
+The selection rules for magnetic multipole radiation are analogous to those for 
+the electric case: the rules (46.15), (46.16) again apply to the total angular momen¬ 
+tum, and the parity rule is 
+PiP^O-l)^1, (47.10) 
+which is obtained by substituting in (46.17) the parity of the Mj photon, Pph = (-l)i+1. 
+§48. Angular distribution and polarization of the radiation 
+The formulae derived in §§46 and 47 relate to the emission of a photon with 
+definite values of the angular momentum j and component thereof m. It was 
+accordingly assumed that the radiating system (a nucleus, say) has not only definite 
+values of the angular momentum J but also definite polarizations, i.e. values of M, 
+both before and after the emission. 
+Let us now consider the more general case of emission by a partially polarized 
+nucleus (whose dimensions are again assumed small in comparison with the 
+wavelength). The emitted photon again has a definite angular momentum j, but may 
+be partially polarized. Let us find the emission probability as a function of the 
+QE4 - M 

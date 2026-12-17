@@ -1,0 +1,37 @@
+§56 The Photoelectric Effect: Non-relativistic Case 
+momentum of the photon in comparison with that of the electron. Then 
+209 
+da = e2 |e * v/» |2 do, 
+v/. = _ ~ J ' d3x‘ 
+(56.5) 
+We shall consider the photoelectric effect from the ground level of the hydrogen 
+atom (or of a hydrogen-like ion). Then 
+(Ze2m)v2 Zeimr. 
+^~WWe ’ 
+(56.6) 
+in ordinary units, me2 becomes l/a0, where a0 = h2/me2 is the Bohr radius. 
+The wave function ijj' must be taken such that its asymptotic form comprises a 
+plane wave (eipr) together with an ingoing spherical wave; cf. QM, §136, where 
+this function was denoted by i//(p-). On account of the selection rule for /, a transition 
+from an s state can only be to a p state (in the dipole case). Thus, in the expansion! 
+= i‘(2i + 1) e~is‘Rpi(r)Pi(n ■ n,), (56.7) 
+where n = p/p, nj = r/r, it is sufficient to retain the term with 1 = 1. Omitting 
+unimportant phase factors, we therefore have 
+p = £(n-n ORpi(r). (56.8) 
+With the functions ifj and i//' given by (56.6) and (56.8), we have 
+e' V/i = wlmF / /(n • n*)(ni 'e) e~Ze2mrRp^ • r2 dr 
+00 
+V(2tT)(Ze2m)512 , . f 2 -z<Wd t \a 
+= —^— -— (n • e) I r e Ze mrRp,(r) dr. 
+pm J 
+According to QM (36.18), (36.24), the radial function is (in 
+V(8rr)Ze2m / l + v2 
+pl 3 y v(l - e-ll,v) 
+R 
+pre~iprF(2 + 
+the units employed here) 
+iv, 4,2ipr), 
+with 
+v = Ze2mlp (= Ze2lhv). 
+(56.9) 
+t In the rest of this section, p denotes |p|. 

@@ -1,0 +1,41 @@
+§5 
+The Electromagnetic Field in Quantum Theory 
+15 
+cka, c£a. When the Nka are large, and the matrix elements of these operators are 
+therefore large also, we may neglect unity on the right-hand side of the com¬ 
+mutation rule (2.16), obtaining 
+^ka^ka ^ka^ka 5 
+these operators thus become the commuting classical quantities cka and c£a, which 
+determine the classical field strengths. 
+The condition for the field to be quasi-classical needs to be made more precise, 
+however, since, if all the numbers Nka are large, the energy of the field is certainly 
+infinite on summation over all the states k, a, and the condition then becomes 
+meaningless. 
+A physically meaningful statement of the problem as to the conditions for a 
+quasi-classical field can be based on a consideration of values of the field averaged 
+over some short time interval At. If the classical electric field E (or magnetic field 
+H) is represented as a Fourier integral expansion with respect to the time, then, 
+when it is averaged over the time interval At, only those Fourier components 
+whose frequencies are such that cuAt ^ 1 will make a significant contribution to the 
+mean value E, since otherwise the oscillating factor e~mt almost vanishes on 
+averaging. Thus, in determining the condition for the averaged field to be quasi- 
+classical, we need consider only those quantum oscillators whose frequency 
+co ^ 1/At. It is sufficient that the quantum numbers of these oscillators should be 
+large. 
+The number of oscillators having frequencies between zero and co ~ 1/At (for a 
+volume V = 1) is, in order of magnitude^ 
+(Wc)3~l/(cAt)3. (5.1) 
+The total field energy per unit volume is proportional to E2. Dividing this by the 
+number of oscillators and by some mean value of the energy of a single photon 
+(~ftcu), we find as the order of magnitude of the numbers of photons 
+Nk~¥c3lhco\ 
+With the condition that this number should be large, we obtain the inequality 
+|E| > V(ftc)/(cAt)2. (5.2) 
+This is the required condition, which allows the field averaged over time 
+intervals At to be treated as classical. We see that the field must reach a certain 
+strength, which increases as the averaging time At decreases. For variable fields, 
+this time must not, of course, exceed the time during which the field changes 
+appreciably. Thus variable fields, if sufficiently weak, can never be quasi-classical. 
+Only for static (time-independent) fields can we make At -»oo, so that the right-hand 
+side of the inequality (5.2) tends to zero. Thus a static field is always classical. 
+t In this section, ordinary units are used. 

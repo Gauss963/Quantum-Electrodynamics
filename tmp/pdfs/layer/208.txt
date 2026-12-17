@@ -1,0 +1,32 @@
+194 
+Radiation 
+§52 
+After n-l-l integrations by parts, we obtain an integral of the form 
+00 
+/ e~Pp"+,(^)n 1 
+o 
+in which we replace the Laguerre polynomial by its explicit form: 
+After the differentiation in the sum, only three terms remain, and the integration is 
+then elementary. The result is simply 
+(n, l - l||r||n/} = iVl • \ nV(n2-l2). (52.6) 
+The integral 
+j Rn,,-iRnlr3 dr = J Xn\t-t(rXni) dr, 
+0 0 
+where Xni = rRni, is the coefficient in the expansion of the function rxni in terms of 
+the orthogonal functions Xn\i-\ (n' = 1, 2,...). The sum of the squared moduli of 
+these coefficients is equal to the integral of the square of the expanded function.! 
+Hence 
+2 |(«\ l - l||r||nl)|2 = l [ r2X2n, dr. (52.7) 
+n' J 
+0 
+Using the known expression for the mean square of r in the state nl (see QAf, 
+(36.16)), we obtain the sum rule 
+2 |<n\ l - l||r||nl)|2 = |ln2[5n2+ 1 - 31(1 + 1)]. (52.8) 
+n' 
+For given n,l and large n\ the matrix element of the transition nl^n'V 
+decreases according to 
+|(ttT||r||nl}|2 3/n'3, (52.9) 
+as can be seen both from the particular expressions (52.4) and from the general 
+formula (52.3). This result is to be expected: the Coulomb levels of energy 
+E' = -l/2n'2 have an almost continuous distribution when n' is large, and the 
+t The summation is over states of both the discrete spectrum and the continuous spectrum. 

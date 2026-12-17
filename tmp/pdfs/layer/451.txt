@@ -1,0 +1,46 @@
+§98 
+Emission of Soft Photons in Collisions 
+437 
+emission of any soft radiation. This is evident from a classical treatment; according 
+to perturbation theory, however, do-ei is the purely elastic scattering cross-section. 
+But perturbation theory is inapplicable here. Thus we find that do-ei calculated by 
+perturbation theory as the elastic scattering cross-section actually includes the 
+emission of any soft photons. The true value of the purely elastic scattering 
+cross-section is zero: as <oi-»0, the mean number h-+°°, and according to (98.20) 
+the probability of emission of any finite number of photons vanishes.t 
+PROBLEMS* 
+Problem 1. Find the spectral distribution of soft quanta emitted in ultra-relativistic electron- 
+nucleus bremsstrahlung. 
+Solution. Integration of (98.8) over dot gives 
+da = aF(g)(da)/a)) daci, (1) 
+where 
+<2) 
+£ = 1^1 sin 20, 
+m 
+p being the electron momentum and 0 the scattering angle. In the ultra-relativistic case, the most 
+important range of angles is 
+m2(ole3 < d <mle\ (3) 
+the lower limit is given by the condition (98.10), and the upper limit is discussed below. Here 
+£ ~ e0/2m 1, so that 
+F(S) ~ (8/37t)£2, 
+and the electron-nucleus elastic scattering cross-section is (see (80.10)) 
+dcrei ~ 4Z r\ 
+22 m do 
+¥■ 
+(4) 
+The integral 
+, i6 rji 2 do) f dd 
+daco = jZ are— \ 
+O) J 0 
+diverges logarithmically; it is cut off below at angles 6 ~ m2o)/e3 and above at £~1, i.e. at angles 
+d ~ m/e. When F~(4/7r)log£ and the integral converges. Thus we have, with logarithmic 
+accuracy, 
+da a, 
+i6rj2 2 da) . e 
+TZ are — log-, 
+(5) 
+which agrees with the logarithmic part of formula (93.17) (where we must put e * e')- Non-logarithmic 
+accuracy can be achieved only by going beyond the quasi-classical range. 
+t We shall return to a more detailed discussion of this in §130, in connection with radiative 
+corrections. 
+$ The following applications of formula (98.7) are due to V. N. Baler and V. M. Galitskii (1964). 

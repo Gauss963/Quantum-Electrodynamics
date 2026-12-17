@@ -1,0 +1,25 @@
+358 
+Interaction of Electrons with Photons 
+§86 
+and after the elementary integration 
+a = 2-rrrj t{(l - ~~ Jl) log(l + x) +1 + f- <86 ,6> 
+The leading terms in the expansion for x 1 (the non-relativistic case) are 
+O _ y2 
+o = ~+(l-x). (86.17) 
+The first term is the classical Thomson cross-section. In the opposite, ultra- 
+relativistic, case (x > 1), the expansion of (86.16) gives 
+a = lirr] ^ (log x + 2). (86.18) 
+In the laboratory system, 
+x = 2 (olm, (86.19) 
+so that formulae (86.16)—(86.18) give immediately the photon energy dependence of 
+the cross-section for scattering by an electron at rest. Figure 13 shows a as a 
+function of a>/m. 
+In the ultra-relativistic case, the cross-section decreases with increasing energy 
+both in the laboratory system (cr oc &T1 log <o) and in the centre-of-mass system 
+(x = 4o)2/m2, <x oc (o-2 log w). But the angular distribution in the ultra-relativistic 
+case has quite different forms in these two frames of reference. 
+In the laboratory system, the differential cross-section has a sharp peak in the 
+forward direction. In a narrow cone iJ^V(m/w) we have ~ w and the cross- 
+001 0 02 005 0-1 0 2 0 5 1 2 5 10 20 50 100 
+colm 
+Fig. 13. 

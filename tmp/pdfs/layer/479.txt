@@ -1,0 +1,31 @@
+§104 The Self-energy Function of the Photon 
+From these, it follows that the polarization operator is a transverse tensor: 
+465 
+3^ = ^(k2)(g^-^), (103.20) 
+where 3P = k2- 47tI3), or 
+<>03-2» 
+Thus the polarization operator, unlike the photon propagator itself, is a gauge- 
+invariant quantity. 
+§ 104. The self-energy function of the photon 
+In order to examine further the analytical properties of the photon propagator, 
+it is useful to define, as well as the polarization operator, another auxiliary function 
+IV(k), called the self-energy function of the photon: iII^/47r is defined as the sum 
+of all self-energy photon parts (not only the compact ones). If this sum is 
+represented in the diagram by a square, we can write the exact propagator as the 
+sum 
+k 
++ 
+k 
+k 
+i.e. 
+Ukp 
+D,v H“ DjxX. ^ Dpv 
+(104.1) 
+Hence, expressing as 
+^ - D-V 
+and substituting (103.16) and (103.19) followed by (103.21), we get 
+n„ = n (k2)(g^-^), n = r:|w (104.2) 
+Thus n^, like is a gauge-invariant tensor. 
+The usefulness of arises from the expression for it in the coordinate 
+representation. This is easily found by noting that the equation 
+~ nM„(k) = D-VD-VO^k) - DXp(k)} 

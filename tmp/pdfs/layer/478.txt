@@ -1,0 +1,39 @@
+464 
+Exact Propagators and Vertex Parts 
+§103 
+The same property enables us to use the function 3) (assumed known) to 
+simplify the calculations of the radiative corrections to the amplitudes of various 
+scattering processes: instead of treating afresh each time the diagrams with 
+different corrections to the internal photon lines, we can simply make these lines 
+thick, i.e. assign to them the propagators 3 (instead of D) in the appropriate 
+approximation. 
+If the photon line corresponds to a real and not a virtual photon, i.e. if it is a free 
+end of the whole diagram, the application to it of all the self-energy corrections 
+gives what is called an effective external line. It corresponds to the expression 
+obtained from (103.13) by replacing the factor D by the polarization amplitude of the 
+real photon: 
+^ + (103.15) 
+For an external-field line, e^ in this expression is to be replaced by A(*\ 
+The discussion in §76 of the tensor structure and the gauge non-uniqueness of 
+the approximate propagator D^v applies to the exact function 3^v also. Considering 
+only the relativistically invariant representations of this function, we can write it in 
+the general form 
+2Uk) = m2) (g^-^) + ®(,)(fc2)^r; (103.16) 
+the first term corresponds to the Landau gauge, and in the second term 3(l) is a 
+gauge-arbitrary function. The corresponding form of the approximate propagator! is 
+D^ik) = D(k2){g^-^j + Dm(k2)^. (103.17) 
+The longitudinal part 3(l) of the propagator is related to the longitudinal part of 
+the potential 4-vector, which has no physical significance. It is therefore not con¬ 
+cerned in the interaction and is unaffected by the latter, so that 
+3 (l)(k2) = D(l\k2). 
+(103.18) 
+The inverse tensors must, by definition, satisfy the equations 
+3~\v3kv = bl D~\vDkv = 8$,. 
+When the original tensors have the form (103.16) or (103.17), the inverse tensors 
+are, from (103.18), 
+3-1 =±(g _^\+4n^ 
+/ + Dm k2 ’ 
+_ 1 / kjc„\ , 1 kjq, 
+D ^ ~p~J + £>«) £2 • 
+(103.19) 
+t In this formula D(l> is not the same as in (76.3). 

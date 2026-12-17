@@ -1,0 +1,40 @@
+§103 
+The Exact Photon Propagator 
+461 
+except that propagators D^, not the amplitudes e of real photons, correspond to 
+external (and internal) photon lines. In the zero-order approximation, with S = 1, the 
+numerator of (103.7) is simply D^v(x -x'). The next non-zero terms will be 
+of the order of e1. They are represented by a set of diagrams having two free ends and 
+two vertices: 
+-~o- 
+a 
+o 
++ 
+b~" 
+(103.8) 
+The second of these diagrams consists of two disconnected parts: a broken line 
+(corresponding to ~iD^v) and a closed loop. The separation of the parts of the 
+diagram signifies that the corresponding analytical expression separates into two 
+independent factors. On adding to the diagrams (103.8) the zero-order ap¬ 
+proximation diagram (a single broken line) and “taking it outside the brackets”, we 
+find that the numerator in (103.7) is, as far as second-order terms, 
+— | ■ ♦ o>}+ —O— 
+The expression (0|S|0) in the denominator of (103.7) is the amplitude of the 
+“transition” from the vacuum to the vacuum. Its expansion therefore contains only 
+diagrams without free ends. In the zero-order approximation, (0|S|0) = 1, and as far 
+as second-order terms we have 
+(■ * ] 
+When the numerator is divided by the denominator we get, to the same order, the 
+expression 
+Thus the diagram with the detached loop does not occur in the result. This is a 
+general theorem. Having regard to the way in which the diagrams are constructed 
+which correspond to the numerator and denominator in (103.7), we can easily see 
+that the role of the denominator (0|S|0) is simply to ensure that in all orders of 
+perturbation theory the exact propagator 3)^v will be represented only by diagrams 
+which do not contain separated parts. 
+The diagrams with no free ends, forming closed loops, have no physical 
+significance and need not be taken into account, quite apart from the fact that they 
+disappear when the propagator 25 is formed. Such loops represent radiative 
+corrections to the diagonal element of the S-matrix for a vacuum-vacuum tran¬ 
+sition; but, according to (103.6), the sum of all these loops, together with the unity 
+QE4 - EE 

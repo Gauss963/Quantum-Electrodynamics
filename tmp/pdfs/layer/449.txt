@@ -1,0 +1,39 @@
+§98 
+Emission of Soft Photons in Collisions 
+435 
+several soft photons. For each photon there is an additional factor in Mfi, similar to 
+the coefficient of (98.5). This is easily seen directly for the example of two 
+photons, say. The lines of the two emitted photons have to be added on external 
+electron lines, and in two different orders, so that a diagram with external line p is 
+replaced by two diagrams with the lines 
+k2 \ ki \ 
+\ \ 
+p-k1-k2 p-k1 p 
+respectively. They contain the factors 
+1 1 1 1 
+2(pk i + pk2) 2pki an 2(pki + pk2) 2 pk2 
+(the denominators of the electron propagators) respectively, and their sum is 
+_1_1_ 
+2pki 2pk2 
+i.e. it is the product of two independent factors relating to the first and the second 
+photon. Then, in the sum of all the diagrams, the terms combine (because of gauge 
+invariance) to give the product of differences 
+(P'ef _pcf\lp'e% _ pef \ 
+\p% pki/\p'k2 pk2/’ 
+The cross-section for the process separates into factors in accordance with the 
+factorization of the amplitude. The soft photons are therefore emitted in¬ 
+dependently. The cross-section for emission of n soft photons can be written 
+da = daei dw\... dw„, (98.14) 
+where dwu dw2,... are the probabilities of individual emission of the photons ku 
+k2,.... When this formula is integrated over a finite range of values of the variables 
+(frequencies and directions), the same for all quanta, a factor 1 In! must be included 
+in order to take account of the identity of the photons. 
+If the emission cross-section (98.1) is integrated over frequencies in some finite 
+range from coi to co2, the resulting expression is 
+da ~ a log(a>2/(Oi) daei; (98.15) 
+cf. (98.8). Here it is assumed that both frequencies are soft, and the possible values 
+of co2 are therefore limited by the condition for the method to be applicable. With 
+logarithmic accuracy, however, we can put co2 ~ e, where e is the initial energy of 
+the emitting particle. The values of (o\ have no lower limit, but on letting oj^Owe 
+k1 \ k2 \ 
+\ \ 

@@ -1,0 +1,45 @@
+474 
+Exact Propagators and Vertex Parts 
+§106 
+The following are 
+quantities: 
+all the vertex-operator diagrams as far as the fifth-order 
+i 
+I 
++ A + 
+i 
+i 
++ 
+b 
+d 
++ 
++ 
+(106.10) 
+the black dot denoting the exact vertex operator -ieT. 
+The operator T (like the operator y of the simple vertex) has two matrix 
+(bispinor) indices and one 4-vector index; it is a function of two electron momenta 
+(pi, P2) and one photon momentum (k). The three momenta cannot all relate to real 
+particles simultaneously: the diagram (106.4) in itself (not as part of a larger 
+diagram) would correspond to the absorption of a photon by a free electron, but 
+this process is incompatible with the conservation of the 4-momentum of real 
+particles. Hence at least one of the three free ends of the diagram must pertain to a 
+virtual particle (or to an external field). 
+The vertex parts may also be classified as reducible and irreducible. The 
+irreducible ones are those which do not contain self-energy corrections to internal 
+lines and in which it is not possible to separate parts which constitute (lower-order) 
+corrections to internal vertices. For example, of the diagrams in (106.10), the only 
+irreducible ones are (b) and (d) (apart from the simple vertex (a)). Diagrams (g), (h) 
+and (i) contain self-energy parts; in diagram (c) the upper broken horizontal line 
+may be regarded as a correction to the upper vertex, and in diagrams (e) and (f) the 
+lateral broken lines may be regarded as corrections to the lateral vertices. 
+When the internal lines in irreducible diagrams are replaced by corresponding 
+thick lines, and the vertices by black dots, i.e. when the approximate propagators D 
+and G are replaced by the exact propagators 3) and <$, and the approximate vertex 
+operators 7 by the exact ones T,t we evidently obtain the set of all vertex parts. 
+Thus the expansion of the vertex operator may be written 
+A'A'A'A 
+(106.11) 
+This equation is an integral equation for T, with an infinity of terms on the right. 
+From the above discussion we can easily derive the general principle of 
+construction of the exact expressions for sections having any number of ends. 
+t The resulting diagrams are called skeleton diagrams. 

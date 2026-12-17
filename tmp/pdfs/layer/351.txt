@@ -1,0 +1,32 @@
+§83 
+BreiVs Equation 
+337 
+amplitude, proportional to the Fourier component of the potential of electrostatic 
+interaction of two charges. By calculating the amplitude as far as second-order 
+terms, we can establish the form of the corresponding potential, taking account of 
+terms ~ 1/c2. 
+Let us first assume that the two particles are different, with masses m{ and ra2 (say 
+an electron and muon). Then the scattering process is represented by a single diagram, 
+The corresponding amplitude is 
+Mfi = e2(u;y^Wi)D^(q)(uh%), 
+q = p'i~Pi = P2-P2; 
+here it is assumed that the charges have the same sign. If the signs are different, e2 
+becomes -e2. 
+The subsequent calculations are considerably simplified if the photon pro¬ 
+pagator D^ is chosen not in the ordinary gauge but in the Coulomb gauge (76.12), 
+(76.13):f 
+(83.1) 
+d«-°. D»-q=-Jv-io(8»-T) <83'2) 
+Then the scattering amplitude is 
+Mfi = V)Doo + (u [y%myku2)Dik}. (83.3) 
+If all terms in 1/c are neglected, the second term in the braces vanishes, and the 
+first term gives 
+= - 2mr 2m2(wl0)'*w^Xw^w^)l/(q), (83.4) 
+where 
+U (q) = 47rc2/q2, (83.5) 
+and wS0),w^0),... denote the spinor (two-component) amplitudes of the non-rela- 
+tivistic plane waves, as defined in §23. The function U(q) is the Fourier component 
+of the Coulomb interaction potential energy, U(r) = e2\r. 
+In the next approximation (with respect to 1/c), the “Schrodinger” wave 
+function of the free particle c/>Sch (normalized by the integral / |c/>sCh|2 d3x) satisfies 
+t In this section, factors of c will be written in all formulae, and factors of h in the final formulae. 

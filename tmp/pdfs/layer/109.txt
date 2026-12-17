@@ -1,0 +1,37 @@
+§26 
+Charge Conjugation and Time Reversal of Spinors 
+95 
+such that the new four-component function satisfies the same equation as This 
+will be referred to as the wave function of the positron (with momentum p and 
+polarization a). Denoting the matrix of the required unitary transformation by Uc, 
+we may write 
+(26.1) 
+The operation C whereby this function is obtained from i/r_p is called charge 
+conjugation of the wave function (H. A. Kramers, 1937). This concept is, of 
+course, not restricted to its application to plane waves: for any function if/, there 
+exists a “charge-conjugate” function 
+C^(t, r) = UcHt, r), (26.2) 
+which has the same transformation properties as if/ and satisfies the same equation. 
+The properties of the matrix Uc follow from this definition. If if/ is a solution of 
+Dirac’s equation (yp - m)i// = 0, then ijj satisfies the equation 
+ipiyp + m) = 0, or (yp + m)ij/ = 0. 
+Multiplying this equation on the left by Uc: 
+Ucypif + mUcijj = 0, 
+we apply the condition that the function Ucij/ satisfies the same equation as \jr. 
+(yp - m)Ucy\f = 0. 
+A comparison of the two equations gives the following “commutation relation” 
+between Uc and the matrices y^:t 
+Ucr = ~y (26.3) 
+We shall further suppose that the wave functions are stated in the spinor or 
+standard representation; the general case of any representation will be considered 
+only at the end of this section. In these representations, we have 
+70,2 = y0,2, 
+(7°’l’3)* = y0’1’3, 
+(26.4) 
+Then the condition (26.3) is satisfied by the matrix Uc = i7cy2y°, the constant rjc 
+being arbitrary. The condition C2= 1 shows that |t)c|2= 1, and the matrix Uc is 
+t For particles with spin zero, this problem did not arise, since the scalar functions i}/ and i//* satisfy the 
+same equation, and i//*p is identical with ijtp. 
+$ From this there follows also the equation 
+Ucy5 = y5Uc. 
+(26.3a) 

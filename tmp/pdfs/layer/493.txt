@@ -1,0 +1,33 @@
+§108 
+representation, 
+Ward's Identity 
+479 
+SA(;\q) = iq^xiq). (108.4) 
+The quantity 8^ can also be calculated as the change in the propagator under the 
+action of this field. As far as quantities of the first order in 8*, this change can 
+evidently be represented by a single skeleton diagram: 
+K 
+i5<S(p+q.p)= p+q ^ \ 
+The thick broken line is the effective external-field line, corresponding to the factor 
+(see (103.15)) 
+SA^Xq) + SA^(q) 
+The 4-vector 8A(f\q) is longitudinal (with respect to q) and the tensor &Kv is 
+transverse. The second term is therefore zero, leaving 
+I 
+tq 
+i6^(p+q,p)= — 
+(108.5) 
+p + q p 
+where the thin broken line corresponds, in the usual manner, to the field 8Aie) 
+simply. In the analytical form, 
+8« = e<S(p + q)T»(p + q, p; q)«(p) ■ 8A^\ (108.6) 
+Substituting (108.4) and comparing with (108.2), we get 
+«(p + q) ~ «(p) = -<S(p + q)T^{p + q, p; q)«(p) • q„ 
+or, in terms of the inverse matrices, 
+~\p + q) “ ^~\p) = q,r-(p + q, p; q) (108.7) 
+(H. S. Green, 1953). 
+Taking the limit of this equation as q-»0 and equating coefficients when q^ is 
+infinitesimal, we get 
+^-«-|(p) = R(p,p; 0). 
+(108.8) 
+This is Ward's identity (J. C. Ward, 1950). We see that the momentum derivative of 

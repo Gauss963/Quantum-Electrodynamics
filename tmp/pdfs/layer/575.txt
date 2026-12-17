@@ -1,0 +1,47 @@
+§126 
+The Double Dispersion Relation 
+561 
+Ais(s, t) is calculated by the rule (115.9), replacing the pole factors in the integral 
+(126.4) by delta functions: 
+2iA|S(s, f) = (2-7ri): I 
+iBS(q2 - m2)S[(q - k, - k2)2 -m2] 
+[(q-k4)2-m2][(q-k2)2-m2] 
+’p; 
+(126.6) 
+the integration is taken over the half of q-space in which q° > 0. 
+An important further step can be taken by noting that the integral (126.6) has a 
+structure (of pole factors) similar to that of the amplitude for a reaction represen¬ 
+ted by a diagram having the form 
+kJ( 
+q-k4 
+■k2 
+ki ' q-k2 xk4 
+The analytical properties of Ais(s, t) as a function of t are therefore similar to the 
+analytical properties of this amplitude. In particular, the function Ais(s, t) can 
+acquire an imaginary part (as t increases) only if both factors in the denominator 
+become zero simultaneously. This will not, however, occur as soon as t reaches the 
+value 4m2 which is the threshold for pair production in the t channel. The reason is 
+that the presence of the delta functions in the integrand restricts the region of 
+integration in q-space, which may be incompatible with the value t=4m2. The 
+extent of the region of integration depends on s (the arguments of the delta 
+functions contain k\ and k2), and therefore so does the limiting value t = tc(s) 
+beyond which Ais(s, t) becomes complex. 
+In the same way as M(s, t) is expressed in terms of its imaginary part Ais(s, t) 
+by (126.5), the function A\s(s,t) is in turn expressed in terms of A2(s, t) = im 
+Ais(5, t) by a dispersion relation in the variable t: 
+Ais(s, t) = 
+f 
+tc(s) 
+a 2(5, n 
+t'-t-iO dt'. 
+(126.7) 
+If we now substitute (126.7) in (126.5), we get the double dispersion relation or 
+Mandelstam representation for the amplitude M(s, t): 
+00 00 
+4m2 tc{s) 
+(S. Mandelstam, 1958). 
+The function A2(s, t) is called the double spectral density of M(s, t). It can be 
+obtained from the integral (126.6) by twice applying the substitution rule (115.9). 
+Putting for brevity 
+li = q, h=q-k4, l3 = q ~ k2, l4=q~kl-k2. 
+(126.9) 

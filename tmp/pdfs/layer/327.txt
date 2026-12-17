@@ -1,0 +1,43 @@
+§79 
+Virtual Particles 
+313 
+(see (14.15)). For a virtual particle the propagator (a quantity obtained from a 
+quadratic combination of the field operators) plays a role analogous to that of the 
+density matrix for a real particle. Thus a virtual photon, like a real photon, must be 
+assigned spin 1. But, unlike the two independent polarizations of the real photon, 
+all three polarizations are possible for the virtual photon, which is a “particle” with 
+finite mass. 
+The electron propagation function is 
+G yp + m, 
+where m is the mass of the real electron, the “mass” of the virtual particle being 
+M = Vp2. Putting 
+yp + m = ~2m"" (yP + M) + ~2M~ ~ (79-2) 
+we see that the first term corresponds to the density matrix of a particle with mass 
+M and spin and the second term to that of a similar “antiparticle”; cf. (29.10) and 
+(29.17). Since the particle and the antiparticle have different internal parities (§27), 
+we conclude that the same spin \ must be assigned to the virtual electron, but that 
+no definite parity can be assigned to it. 
+A characteristic feature of the diagram (79.1) is that it can be cut into two 
+unconnected parts by dividing only one internal line.t This line corresponds, in 
+such cases, to a one-particle intermediate state, i.e. a state having only one virtual 
+particle. The scattering amplitude corresponding to such a diagram contains the 
+characteristic factor (which does not undergo integration) 
+1 
+p2- m2+ i0’ 
+arising from the internal line p; m is the electron mass for an electron line and zero 
+for a photon line. Thus the scattering amplitude has poles at the values of p for 
+which the virtual particle would become a physical one (p2 = m2). This situation is 
+similar to the one in non-relativistic quantum mechanics, where the scattering 
+amplitude has poles for energy values corresponding to bound states of the system 
+of colliding particles (QM, §128). 
+Let us consider the diagram (79.1) for the reaction channel in which all the free 
+ends on the right correspond to initial particles, and all those on the left to final 
+particles; then p2> 0. Then we can say that, in the intermediate state, all the initial 
+particles are converted into one virtual particle. This is possible only if such a 
+conversion would not contradict the necessary conservation laws (not including the 
+conservation of 4-momentum), namely the conservation of angular momentum, 
+charge, charge parity, etc. This is the necessary condition for the occurrence of 
+what are called pole diagrams. If these exist for one reaction channel, they exist 
+also for the remaining channels, because of crossing invariance. 
+t This property occurs for the diagrams of almost all processes in the first non-vanishing ap¬ 
+proximation. 

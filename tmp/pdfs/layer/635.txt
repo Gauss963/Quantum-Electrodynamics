@@ -1,0 +1,30 @@
+§137 The Electron-Muon Scattering Amplitude 621 
+with the range of integration 
+& > Vi (i = 1, 2,..., n), a > (•„, r)n >0. (137.18) 
+The total scattering amplitude is 
+M/i = Mf [l + 2 J°V)]. (137.19) 
+To calculate this sum, we use auxiliary functions A(n) (£, tj), given by the same 
+integrals (137.17) but with ranges of integration 
+6>T)j(i = l,2,...,n), £>&> 0, tj > Tfn > 0 (137.20) 
+(i.e. with different limits of integration with respect to and tj„, instead of uniform 
+limits as in (137.18)). It is evident that Mfi = A(cr, <r), where 
+A(fc tj) = t tj), A<0) = 1. (137.21) 
+n= 0 
+The definition of the functions A(n) (£, tj) shows that they satisfy the recurrence 
+relations 
+A(">(fc Ti) = £f VO, 
+and summation of this equation with respect to n from 1 to <*> gives an integral equation 
+for the function A(£, tj): 
+A(& tj) = 1 J A(£i, 7]i) dgtdrjt, 
+|l > Vb €>il>0, T)>T)1>0. 
+(137.22) 
+For the subsequent analysis it will be sufficient to consider A(£, 17) in the range 
+| > rj. Then equation (137.22) can be written 
+v £ 
+A(|, T))=l+^J J A(ijh 171) dr),. 
+(137.23) 
+0 TJ! 
+Differentiating this with respect to tj, we have 
+M(6 
+(137.24) 
+QE4 - OO 

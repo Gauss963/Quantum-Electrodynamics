@@ -1,0 +1,23 @@
+384 
+Interaction of Electrons with Photons 
+§90 
+0 0-5 10 1-5 
+3X 
+Fig. 16. 
+integration then leads to the result 
+32r(j)e2m2 2/3 
+243ft2 
+(90.27) 
+Synchrotron emission causes the occurrence of a polarization of electrons 
+moving in the field (A. A. Sokolov and I. M. Ternov, 1963). To discuss this, we 
+have to find the probability of a radiative transition with spin reversal. 
+Putting in (90.21) = -£/ = £, |£| = 1, we have 
+R?R, = B, • B2 - (e* • B,)(e • B2) - (e* • B, x Q(e ■ B2 x Q - i(£ • e*)(e • B, x B2). 
+Summation over polarizations of the photon gives, after a simple calculation, 
+2 R?R, = (B, • B2)(l - ({ • n)2) + (£ • n)(n • B,)(£ • B2) + 
+e 
++ (5 • n)(n • Bz)(C n(n • Q) • Bi x B2. (90.28) 
+We shall assume that x ^ 1 and seek only the principal term in the expansion of 
+the probability in powers of h. Since the expression (90.28) (with B given by (90.20)) 
+already contains ft2, all the remaining quantities s', including those in the exponent 
+in (90.18), can be replaced by s. 

@@ -1,0 +1,46 @@
+§97 Electron-Electron Bremsstrahlung 
+small: 0 ^ m/e, O' ^ m/e'. Hence 
+429 
+|px|~|p|e ~m, 
+2 2 2 
+i i pi mz pi 
+(97.9) 
+and similarly for pi and p j. 
+Neglecting recoil, we have e' 4- co - e =0; the term pj + co - p\\ ~ m2/e, and so 
+-q2 = (pi-p±)2~m2. 
+(97.10) 
+The energy of (electron-electron) recoil is 
+qo= e’ + a) - e ~ q2/2m ~ m. (97.11) 
+The change in pi due to the change in e' is negligible. The change in q2 with 
+allowance for recoil, which we donote by Aq2, is therefore given by the first two 
+terms in (97.8). Using (97.9), we have 
+*2 / t i \{ m P± . m . pi\ 
+~ m2 • m/e. 
+Comparison with (97.10) shows that Aq2<\q2\, and the neglect of the recoil is 
+therefore justified.t 
+The fact that the fast particle emits into a narrow cone (with aperture angle 
+~m/e) in the direction of its motion enables us to deduce the cross-section in the 
+centre-of-mass system by a simple conversion of the cross-section (97.2) from the 
+laboratory system.t 
+In the centre-of-mass system the two electrons emit in the same manner, each 
+in the direction of its motion. (It may be noted that this gives an intuitive 
+explanation of the absence of interference between the radiation from the two 
+particles.) The energy E of the ultra-relativistic electron in this system is related to 
+its energy e in the laboratory system by 2E1 = me; the respective photon frequen¬ 
+cies H and co are related by co/e =H/E. These equations are easily obtained by 
+comparing the values of the invariants (pip2) and (pik) in the two systems. The 
+cross-section for emission by each electron in the centre-of-mass system is there¬ 
+fore 
+da(l) = da(2) 
+2 dilE-il 
+A 2dnE-n( E ,E-fl 2\(, 
+=4ar’~a— +—- 5)(l08 
+4E%E-Ct) 
+m^fl 
+■a- 
+(97.12) 
+t This conclusion is, of course, valid a fortiori in the case of electron-nucleus bremsstrahlung, for 
+which the recoil energy qo~ q2/2M ~ m2/Af, where M is the mass of the nucleus. 
+$ In general such a conversion is not possible, because the contribution to the spectrum in a given 
+frequency range dco comes from photons emitted in quite different directions. 
+QE4 - CC 

@@ -1,0 +1,17 @@
+§137 The Electron-Muon Scattering Amplitude 
+scattering amplitude 
+623 
+M< 
+(137.28) 
+The cross-section for scattering through 0 = it is correspondingly 
+da = d<r(1) 
+27T 
+a log (slml) 
+da{x) = {lira2Is2) dt 
+lUJ— log A 
+\ v 7r mi. 
+(137.29) 
+being the cross-section in the Born approximation in the ultra-relativistic case (see 
+§81, Problem 6).t 
+t References to further literature on double-logarithmic asymptotic forms are given in the review 
+article by V. G. Gorshkov, Soviet Physics Uspekhi 16, 322. 1973. 

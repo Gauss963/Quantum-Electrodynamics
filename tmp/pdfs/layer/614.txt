@@ -1,0 +1,29 @@
+600 
+Asymptotic Formulae of Quantum Electrodynamics 
+§132 
+Averaging over the directions of pi and reducing the matrices y, we find that this 
+integral is zero and the logarithmic term in r^(1) disappears.t 
+In the second-order corrections (with respect to a) we take the diagram 
+i 
+j k=0 
+The corresponding integral is 
+r*® = -a2 f y4G(p2)ypG(pl)y,iG(pl)ypG(p2)y‘T x 
+x Dvp(p2- Pi)DxAp - P2)d4pid4p2/(2Tr)8. 
+In the ordinary gauge of the D functions, this integral includes a term in which the 
+logarithm is squared, arising from the range of integration 
+p? > pi> p2: (132.11) 
+when p2 is neglected in the argument of Dvp(p2-pi), the integration over d4pi 
+becomes the same as in (132.9) and gives log pi, and the subsequent integration 
+over d4p2 is likewise logarithmic, giving log\p\lm2). When the Landau gauge is 
+used for the D functions, however, the logarithmic terms disappear from both 
+integrations. 
+A similar situation occurs for all the other diagrams in the skeleton diagram 
+i 
+i 
+(132.12) 
+Diagrams of other types, with intersecting photon lines, for example those in the 
+skeleton diagram 
+i 
+(132.13) 
+t The corrections to G 1 in both gauges, as derived from the correction T(1) by means of the identity 
+(108.8), are of course in agreement with the results of §119. 

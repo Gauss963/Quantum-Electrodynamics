@@ -1,0 +1,41 @@
+296 
+Invariant Perturbation Theory 
+§75 
+shown by its position in the electron scattering amplitude, in which it is multiplied 
+by the transition currents of the two particles. The electron propagator plays a 
+similar part in the electron-photon interaction. 
+Let us now calculate the actual values of the propagators, taking first the 
+electron propagator. Let the operator yp - m, where pp = idp, act on the function 
+Gik(x-x') = - i (0|T if/i (x) ij/k (x ')|0), (75.1) 
+i and k being bispinor indices. Since ip(x) satisfies Dirac’s equation (yp - m)ij/(x) = 0, 
+we find that the result is zero at all points x, except those for which t = t'. The reason is 
+that G(x-x') tends to different limits as + 0 and according to the 
+definition (74.8) these limits are respectively 
+-i(0|tMr, 0<Mr', t)|0> and +i<0|^(r', 0<Mr, 0|0>, 
+and, as we shall see, they are not the same on the light cone. This causes an additional 
+delta-function term to appear in the derivative dG/dt: 
+dG 
+dt 
+T diffj(x) 
+dt 
++ 8(t - t')(Gt-+t'+o 
+Gt->t- 0). 
+(75.2) 
+Since the derivative with respect to t appears in the operator yp - m in the form 
+iy° dldt, we therefore have 
+(yp - m)ikGkl(x - x') = S(t - t')y?*<0|{iMr, 0, >Pi(r’, 0}+|0). (75.3) 
+The anticommutator is calculated as follows. On multiplying the operators 
+4f(r, t) and i//(r', t) (see (73.6)) and using the rules for interchange of the fermion 
+operators ap, bp, we find 
+{<Mr, t), tjfk(r’, t)}+ = 5) Op,(r)</'Pk(r') + «>- p,,(r)i//-p,t(r')], (75.4) 
+P 
+where if/±p(r) are wave functions without the time factor; as in §§73 and 74, the 
+polarization indices are omitted for brevity. The set of all functions ijj±p(r), which 
+are eigenfunctions of the electron Hamiltonian, forms a complete set of normalized 
+functions, and according to the general properties of these (cf. QM, (5.12)) we have 
+2 [MrWpkW + 'lf-pArWr.kW] = SikS(r-r'). (75.5) 
+P 
+The sum on the right-hand side of (75.4) differs from that in (75.5) in that i/rf is 
+replaced by (^*7%, and its value is ySc8(r-r'). Thus 
+{<fr(r, t), $k(r’, t)}+ = S(r - r’)yl. (75.6) 
+From this formula it follows, in particular, that the operators \p and ip anti- 

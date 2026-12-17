@@ -1,0 +1,38 @@
+42 
+Bosons 
+§12 
+The corresponding energy-momentum tensor is 
+T'y.v = dpij> ■ dvip - Lg(12.3) 
+and hence the energy density operator is 
+fm = td$ldt)2-L 
+= |[(3«t>ldt)2 + (Vip)2+m2ip2l (12.4) 
+Substituting (12.1) in the integral / Too d3x, we obtain the field Hamiltonian: 
+H =12 e(c^cp+CpCp). (12.5) 
+P 
+This again shows that Bose quantization is necessary: 
+{cp, Cp}_ = 1, (12.6) 
+and the energy eigenvalues (again without the additive constant) are 
+E = 2 £PNP. (12.7) 
+P 
+Fermi quantization would lead to the absurd result that E is independent of Np. 
+The “charge” Q of this field is zero, as is evident from the fact that Q must 
+change sign when particles are replaced by antiparticles, whereas in the present 
+case there is no difference between the two. The current density 4-vector therefore 
+does not exist, since the expression 
+L = (12.8) 
+for the operator j of the conserved 4-vector is zero when i// = t//+ (the vector ipd^ip 
+is not itself conserved). This, in turn, means that there is no special conservation 
+law restricting the possible changes in the number of particles. Such particles must 
+clearly be electrically neutral. 
+Particles of this kind are said to be strictly neutral, as opposed to electrically 
+neutral particles which are not their own antiparticles. Whereas the latter can be 
+annihilated (transformed into photons) only as pairs, strictly neutral particles can 
+be annihilated singly. 
+The structure of the (//-operator (12.1) is similar to that of the electromagnetic 
+field operators (2.17)-(2.20). In this sense we may say that photons are themselves 
+strictly neutral particles. For the electromagnetic field, the operators are Hermitian 
+because the fields are measurable physical quantities (in the classical limit) and are 
+therefore real. For the (//-operators of particles there is no such relation, since they 
+do not correspond to any quantities that are directly measurable. 
+The absence of a conserved current 4-vector is a general property of strictly 
+neutral particles, and does not require the spin to be zero; for instance, it occurs 

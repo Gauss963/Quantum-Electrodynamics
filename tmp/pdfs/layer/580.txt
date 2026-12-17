@@ -1,0 +1,32 @@
+566 
+Radiative Corrections 
+§127 
+(126.22) must as usual be taken in the sense 
+s —» s + iO, t —»f + iO. (126.23) 
+§127. Photon-photon scattering 
+The scattering of light by light (in a vacuum) is a specifically quantum- 
+electrodynamic process; in classical electrodynamics it does not occur, owing to 
+the fact that Maxwell’s equations are linear.t 
+In quantum electrodynamics, photon-photon scattering is described as the 
+result of the production of a virtual electron-positron pair by the two initial 
+photons, followed by the annihilation of the pair into the final photons. The 
+amplitude of this process (in the first non-vanishing approximation) is represented 
+by six “square” diagrams with every possible relative position of the four external 
+ends. These include the diagrams 
+(127.1) 
+and another three which differ from these only in that the internal electron loop is 
+traversed in the opposite direction. The contribution of these three diagrams is the 
+same as that of the diagrams (127.1), and the total scattering amplitude is therefore 
+Mfi = 2 (Mia) + Mib) + M(c)), (127.2) 
+where M(a), M(b) and M(c) are the contributions of diagrams (a), (b) and (c). 
+According to (64.19) the scattering cross-section is 
+’(£?■ "27'3) 
+where do' is the solid-angle element for the direction k' in the centre-of-mass 
+system. The scattering angle in that system is denoted by 0. 
+Invariant amplitudes 
+Writing separately the polarization factors of the four photons, we have Mfi in 
+the form 
+= eietepe!i*MXllvp; (127.4) 
+t In the limit of low frequencies, this process was first discussed by H. Euler (1936), and in the 
+ultra-relativistic case by A. I. Akhiezer (1937). The complete solution is due to R. Karplus and M. Neumann 
+(1951). 

@@ -1,0 +1,37 @@
+§4 
+Gauge Invariance 
+13 
+transformation of the form 
+A^-\- d^x, (4.1) 
+where x is any function of coordinates and time (see Fields, §18). 
+For a plane wave, if we consider only transformations which do not change the 
+form of the potential (proportional to exp (-ik^x^)), the freedom of choice reduces 
+to the possibility of adding to the wave amplitude any 4-vector proportional to k^. 
+This arbitrariness in the potential persists in the quantum theory, of course, 
+where it relates to the field operators or to the wave functions of photons. In order 
+not to prejudice the choice of the potentials, we must replace (2.17) by the 
+corresponding expansion for the operator 4-potential, 
+A^ = 2(ck„AL + ck+aA£*), (4.2) 
+k, a 
+where the wave functions A£a are 4-vectors of the form 
+M = V(4lT)W^je^’ = 
+or more concisely, omitting the four-dimensional vector indices, 
+Ak = V(4w)V&)e^ ee* = ~L (4.3) 
+Here the 4-momentum kfl=(a), k) (and so kx = cot - k* r), and e is the unit 
+polarization 4-vector.t 
+If we consider only gauge transformations which do not alter the dependence of 
+the function (4.3) on the coordinates and the time, the transformation must be 
+(4.4) 
+where x = xik*1) is an arbitrary function. Since the polarization is transverse, it is 
+always possible to choose a gauge such that the 4-vector e is 
+e* = (0, e), e • k = 0; (4.5) 
+this will be called the three-dimensionally transverse gauge. In invariant four¬ 
+dimensional form, this condition becomes the condition of four-dimensional 
+transversality 
+ek = 0. (4.6) 
+t The expression (4.3) is not in a fully relativistic-covariant (4-vector) form; this is because the 
+normalization to a finite volume V = 1, used here, is not invariant. This is, however, of no fundamental 
+importance, and is entirely compensated by the advantages of the normalization used. We shall see later 
+that it allows a simple and straightforward deduction of actual physical quantities in the necessary 
+invariant form. 
+QE4 - C 

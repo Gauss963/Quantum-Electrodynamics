@@ -1,0 +1,37 @@
+304 
+Invariant Perturbation Theory 
+§77 
+The integration here is carried out by closing the contour of integration with an 
+infinite semicircle in the upper half-plane of the complex variable k, and amounts to 
+taking the residue at the pole k = |co| + iO. The final result is 
+D(a>, r) = -jy'Hr. (76.16) 
+The following comment may be made regarding this expression. The process 
+described by the diagrams (73.13) and (73.14) may be intuitively regarded as the 
+scattering of electron 2 in the field due to electron 1 (or vice versa). The function 
+(76.16) corresponds to the usual “retarded” potential oc el(or (see Fields, (64.1), 
+(64.2)) only when co > 0. The sign of co, however, depends on the arbitrary choice of 
+the direction of the arrow of k in the diagram. The above-mentioned property of 
+D(a), r) signifies that in quantum electrodynamics the source of the field is to be 
+regarded as the particle which loses energy, i.e. emits a virtual photon. 
+To conclude this section, let us also consider the problem of the propagator for 
+particles with spin 1 and non-zero mass. There is then no arbitrariness of the gauge, 
+and the choice of the propagator is unambiguous. 
+Substituting the (//-operators (14.16) in the definition 
+G.v = -i(0\T^(x)ij,+v(x')\0), (76.17) 
+we obtain an expression that differs from (76.7) only in that the sum over 
+polarizations in the integrand is replaced by 
+2 u^u™*. 
+Summation over polarizations is equivalent to averaging and multiplication by 3, 
+the number of independent polarizations. Averaging gives the density matrix of 
+unpolarized particles (14.15). Thus we find for the propagator of vector particles 
+<76'18' 
+The propagators (75.17) and (76.18) have similar structures: the denominator 
+contains the difference p2-m2, and the numerator is (apart from a factor) the 
+density matrix of unpolarized particles with a given spin. 
+§77. General rules of the diagram technique 
+The calculation of the scattering matrix elements that has been given for some 
+simple cases in §§73 and 74 contains all the fundamental features of the general 
+method. There is no particular difficulty in deriving the corresponding general rules 
+for calculating the matrix elements in any order of perturbation theory. 
+As has already been mentioned, the matrix element of the scattering operator S 
+for the transition between any initial and final states is equal to the vacuum 

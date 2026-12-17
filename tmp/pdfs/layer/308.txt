@@ -1,0 +1,39 @@
+294 
+Invariant Perturbation Theory 
+§74 
+only the operator factors are averaged, of course. Similarly, for t < t\ we obtain an 
+expression differing by the interchange of p, and v and of the primed and unprimed 
+symbols: 
+<0| - WyWX&y11*) + (&yW)(4'ytx<l'i)\0), t < V. (74.7) 
+The two expressions (74.6) and (74.7) can be written 
+chronological product of the (//-operators: 
+as one by using the 
+Ttjfi(x)iffk(x,) = 4>i(x)ijrk(x'), t'<t\ 
+= t'>t. 
+(74.8) 
+where i and k are bispinor indices. Then the first and second terms in (74.6), (74.7) 
+can be combined in the form 
+0|T<// • f |0b>i + r2yv(0\W • ^|0>7^i, (74.9) 
+where ip • (// denotes the matrix \ff[\ffk. 
+It should be noted that, in the natural definition (74.8), the operator products are 
+taken with opposite signs for t < tf and t > t\ In this respect it differs from the 
+definition of the T product which has been used for the operators A and j. This 
+difference arises because the fermion operators (// and (// anticommute outside the 
+lights cone, unlike the commuting boson operators A and the bilinear operators 
+j == ij/yiff.t This procedure ensures the relativistic invariance of the definition (74.8). 
+A formal proof of the commutation rules for the (//-operators will be given in §75.4 
+We shall define the electron propagation function or electron propagator, a 
+bispinor of rank two, as 
+Gik(x-x') = -i<0\Tit,i(x)Mx')j0). (74.10) 
+Then the electron matrix element becomes 
+<2|Tr(x)r(x')|l> = i (74.11) 
+On multiplication by the photon matrix element (74.1) and integration over d4x d4x’, 
+the two terms in (74.11) give the same result, and so we have 
+Sfi = -ie2J f d4x d4x' i^2(x)y'xG(x - x')yl'il/,(x') x 
+x {A^(x)A,„(x') 4- AfAx')A1(i(x)}. (74.12) 
+t The ^-operators themselves, it will be recalled, correspond to no measurable physical quantities, 
+and therefore need not commute outside the light cone. 
+$ The T product of any number of ^-operators may be defined similarly. It is equal to the product of 
+all the operators arranged in order of increasing time from right to left, the sign being determined by the 
+parity of the interchange needed to obtain this order from the order shown under the T product symbol. 
+Accordingly, this sign changes when any two ^-operators are interchanged; for example, 

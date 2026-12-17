@@ -1,0 +1,39 @@
+238 
+Scattering of Radiation 
+§61 
+element of the tensor a,k(q) with respect to these functions: 
+<s2|«ijc|si) = J if>T2(q)aik(q)il>Sl(q) dq. (61.1) 
+Because the tensor aik(q) is symmetrical, so is the tensor (61.1) (whether Sj and s2 
+are the same or not). Thus we conclude that, under the conditions stated, there will 
+be no antisymmetric part in either Rayleigh or Raman scattering. The scattering 
+will include only scalar and symmetric parts. 
+The scalar part a°(q) of the polarizability is independent of the orientation of 
+the molecule, and depends only on the internal configuration of the atoms within it. 
+Let v denote the set of vibrational quantum numbers of the molecule, and r the set 
+of rotational numbers other than the magnetic number m. Then the matrix elements 
+are 
+<i>2r2ffi2|a0|t>iriini> = <t>2|a0|ui>V25mim2. (61.2) 
+The diagonality with respect to the numbers r and m is true of any scalar. The 
+particular property of (61.2) is that here the elements do not depend on these 
+numbers at all. Thus the scalar scattering occurs only for purely vibrational 
+transitions and does not depend on the rotational state. 
+The symmetric scattering is determined by the matrix elements of the tensor 
+afk. Its components in a fixed coordinate system xyz are expressed in terms of the 
+components dpk> in a system moving with the molecule by 
+aik = 2 Ui'k'Di'iDk'k, (61.3) 
+i', k' 
+where the Dri are the direction cosines of the new axes relative to the old. The 
+quantities do not depend on the orientation of the molecule, and the Da do not 
+depend on the internal coordinates. Hence 
+{V2r2m2jatkjvlrlmi) = ^ <«2|aMt>i><r2m2|DiA*|rimi>. 
+The sum of the squared moduli of these quantities over r2, m2, i, k is easily seen to 
+bet 
+t 
+2 y, |(t)2r2m2|af(l|tJir1mi)|2 = 2 |(tf2|aMt>i>|2. 
+■v. tic V b' 
+In transforming the sum we use the equation 
+(61.4) 
+5 2 (rim\\DnDkg\r2m2)(r2m2\DivDkg'\r\mi) 
+r2> m2 
+DiiDkgDu'Dkg' mmi ^ — (rimi|8/r8gg'|rimi) — 8ir8gg', 
+which expresses the unitarity of the matrix £>,*. 

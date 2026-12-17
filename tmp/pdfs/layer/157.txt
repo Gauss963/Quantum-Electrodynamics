@@ -1,0 +1,38 @@
+§38 
+Scattering in the Ultra-relativistic Case 
+143 
+Let the incident electron be polarized, say in the direction of motion n. For a 
+plane wave with a definite value of n • cr, the spinor £ (=(</> + ^)/V2) is propor¬ 
+tional to the same three-dimensional spinor w as appeared in the standard 
+representation of the wave. The relation between the spinor amplitudes of the 
+incident and scattered waves in the new representation is therefore given by the 
+same operator /. 
+As a result of the scattering, the polarization is rotated with the momentum to 
+the direction n'. The effect of the operator / on the spin wave function of the 
+electron therefore reduces to a rotation of the spin through the angle 6 (between n 
+and n') about the axis v. This rotation is itself equivalent to a rotation of the 
+coordinates about that axis but in the opposite direction, i.e. through an angle -6. 
+Hence it follows that the operator / must be the same (apart from a factor) as the 
+operator which transforms the wave function when the coordinates are changed in 
+the way described, i.e. the operator (18.17) with -6 instead of 6. A comparison of 
+(37.3) with (18.17) shows that 
+B/A = -i tan\6. (38.2) 
+Thus, in the ultra-relativistic limit, 
+/ = A(0)[l-i tan^fl • vcr]. (38.3) 
+The expression (37.4) for A(6) can also be simplified if a relation between SK 
+and 8-k which exists in the ultra-relativistic limit is used. To derive this relation, we 
+note that, when the terms in m are omitted, the equations (35.4) for the functions / 
+and g become invariant with respect to the changes 
+k->-k, /->g, g-»-/, 
+which do not affect the parameters of the particle or field itself. We must therefore 
+have fJgK = —g-Jf-K, and substitution of the asymptotic expressions gives 
+tan(pr — \ hr + SK) = -cot(pr -\Vn + 6_K), 
+5k = 5_k - \(V - 1)tt + (n + \)tt. 
+whence 
+g2i5K = g2i5_K> (38>4) 
+From this relation, and replacing the summation variable l by l - 1 in the first term 
+of the sum in (37.4), we find 
+A(0) = 4- i l(em ~ l)][P,(cos 0) + P,_,(cos 9)]. (38.5) 
+Zip 1 = 1 
+From (38.2) it follows that re(AB*) = 0. Hence, in the approximation con¬ 
+sidered, the cross-section is independent of the initial polarization of the particles, 

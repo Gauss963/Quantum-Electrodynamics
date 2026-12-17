@@ -1,0 +1,36 @@
+292 
+Invariant Perturbation Theory 
+§74 
+There can be no annihilation or exchange type diagram in this case. The same 
+result can be obtained analytically by writing the current operator as the sum of 
+electron and muon currents: 
+/ = pe) + p 
+= ($(e)yipie)) + 
+and taking, in the product j(fJ/)(x)j(p)(x'), the matrix elements of terms which give the 
+required annihilations and creations of particles. 
+Let us now consider first-order processes, which, as mentioned at the beginning 
+of this section, are forbidden by the conservation of 4-momentum. The matrix 
+elements of the operator 
+S(1) = -ie J j(x)A(x) d4x 
+(73.18) 
+for such transitions correspond to the creation or annihilation of three real particles 
+(two electrons and one photon) at “the same point x”. They occur by the 
+contraction of the operators \p(x) and ijj(x) at the same point, and are expressed, 
+for example in the case of photon emission, by integrals of the form 
+Sfi = -ie J 4r2(x)if/,(x)(yA*(x)) d4x, 
+which vanish because the integrand includes the factor exp[~i(p\ - Pi~ k)x] with a 
+non-zero exponent. In the language of Feynman diagrams, this means that diagrams 
+with three free ends such as 
+I 
+Ik 
+(73.19) 
+are zero. 
+For the same reason, second-order processes involving six particles in the initial 
+state (or in the final state) are impossible. In the matrix element Sfi for such a 
+transition, the integral over d4x d4x' would separate into a product of two vanishing 
+integrals over d4x and d4x' of products of three wave functions taken at the same 
+point. In other words, the corresponding diagram would separate into two in¬ 
+dependent diagrams of the type (73.19). 
+§ 74. Feynman diagrams for photon scattering 
+Let us now consider another second-order effect: the scattering of a photon by 
+an electron (the Compton effect). In the initial state let the photon and the electron 

@@ -1,0 +1,43 @@
+412 
+Interaction of Electrons with Photons 
+§94 
+the Born approximation is still valid. At non-relativistic energies of the pair, 
+(o~2m> p±, and therefore q — co. In (94.1) we can everywhere put e±= k±= m, 
+a) = 2m, and this formula then reduces to 
+da = Z2ar2e p+p 
+647t2 m 
+After integration over angles, 
+da = \Z2ar 
+_ 2Z2ar2e 
+3 m3 
+— (p i sin 6+ + p - sin 0_) do+ do- de+. 
+(94.8) 
+_ W2 „2P+P-(P+ + P-) 
+m 3 de+ 
+(co - 2ra)V[(e+ - m)(e_ - m)] de+. 
+(94.9) 
+Finally, integration over e+ from m to co - m gives the total cross-section 
+c,="i2Z “rH m / ' <94l0> 
+If the relative velocity (t>0) of the components of the pair formed is small, their 
+Coulomb interaction must be taken into account (A. D. Sakharov, 1948). This 
+interaction becomes important when vo is of the order of (or less than) the 
+velocities of the particles in the bound state of the electron and positron (positronium): 
+v{) ^ a. (94.11) 
+Let us consider the process in the centre-of-mass system of the pair. Virtual 
+momenta ~ra are important in the diagrams which represent the process in this 
+system; that is, distances ~l/m between the electron and the positron are im¬ 
+portant. The wave function i//(r) of their relative motion changes appreciably only over 
+distances r ~ l/rat>0~ IImet, which are large compared with 1/m. The allowance for 
+the interaction of the particles therefore amounts to the inclusion of a factor i/f*(0) 
+in the transition matrix element. The differential cross-section is accordingly 
+multiplied by |i/>(0)|2, i.e. by 
+27ra/uo 
+l _ £-2'n-a/uo’ 
+(94.12) 
+see QM, (136.11). The relative velocity of the two particles is the velocity of one 
+particle in the rest frame of the other. Comparing the values of the invariant p+^p- 
+here and in the laboratory system (the rest frame of the nucleus), we find 
+m 
+V(1 - »o) 
+£ + £- p+ * P-, 
+whence v0 may be found. If p+ and p_ are similar in magnitude and direction, t>0 is 

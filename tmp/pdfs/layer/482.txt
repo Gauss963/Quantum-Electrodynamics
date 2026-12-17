@@ -1,0 +1,40 @@
+468 Exact Propagators and Vertex Parts 
+The momentum representation is obtained by substituting 
+§105 
+_ 2jw 
+00 
+/ 
+n-&0T 1 dko 
+ko — o)2 + i0 2tt 
+(see §76); the result is 
+n(k2) = j d(n2) J d(<o2)S(n2 + k2 - <o2) 1 .Q; 
+0 0 
+or, finally,! 
+n(k2) = f 
+0 
+p(/x2) dp2 
+k2- p} + iO* 
+(104.10) 
+(104.11) 
+The coefficient p in this integral form is called the spectral density of the 
+function fl(k2), and has the properties 
+p(k2) = 0 for k2<0, 
+p(k2) >0 for k2>0, 
+(104.12) 
+since the 4-momentum k of a virtual photon which can generate a system of real 
+particles must necessarily be time-like; k2 is equal to the square of the total energy 
+of the particles in their centre-of-mass system. The transversality condition (104.7) 
+gives 
+PS<0|j^(0)|n)-0. 
+The 4-vector (0|j|n) is orthogonal to the time-like 4-vector Pn and must be 
+space-like: 
+<0|jV(0)|n)<0|j^(0)|n>* <0; 
+thus, from the definition (104.9), p >0. 
+§105. The exact electron propagator 
+The exact electron propagator, similarly to that of the photon, is defined by 
+%k(x - x') = -i<0|T^(x)^(x')|0) (105.1) 
+t The formal calculations analogous to those given above require caution, on account of the 
+presence of the divergences previously mentioned. These give rise, in particular, to the occurrence on the 
+right of (104.11) of further divergent terms which do not have an explicitly relativistically invariant form, 
+called Schwinger terms. They will not be written out here, since they in any case disappear on 
+renormalization (§110) and do not affect the subsequent results. 

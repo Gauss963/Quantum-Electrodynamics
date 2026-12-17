@@ -1,0 +1,39 @@
+§64 
+The Scattering Amplitude 
+251 
+is 
+<64-19) 
+in the particular case of elastic scattering, where the nature of the particles is 
+unchanged in the collision, |p'| = |p|. 
+This formula can be written in yet another form by using the invariant quantity 
+t = (Pi-pI)2== m?+ mi2-2(pipi) 
+= m?+ mi2-2eiei + 2|pi||pj| cos 6, (64.20) 
+where 6 is the angle between pi and pi. In the centre-of-mass system the momenta 
+|pi| = |p| and |pj| = |p'| are determined only by the total energy e, and when s is 
+given we have 
+dt = 2|p||p'| d cos 6. 
+Hence, in (64.19), 
+do' = - dxj)d cos 0 = dcf)d(-t) 
+2IpIIp1 
+where 4> is the azimuth of pi relative to pi.t Thus 
+da — 
+1 
+6477 
+2 dt d(j> 
+12 277’ 
+(64.21) 
+(64.22) 
+where I is again the invariant (64.16). The azimuth and therefore the cross- 
+section in the form (64.22), are invariant under those Lorentz transformations 
+which do not change the direction of relative motion of the particles. If the 
+cross-section is independent of the azimuth, formula (64.22) takes the particularly 
+simple form 
+?$. (64.23) 
+If one of the colliding particles is sufficiently heavy (and its state is unaltered by 
+the collision), it acts only as a fixed source of a constant field in which the other particle 
+is scattered. Since the energy (though not the momentum) of the system is conserved 
+in a constant field, in this treatment of the collision process we can write the S-matrix 
+elements in the form 
+Sfi = i • 2ir8(Ef - Ei)Tfi. (64.24) 
+t Since the correct sign of the differential in such cases is obvious, we shall henceforward write 
+simply dt for d(-t), and so on. 

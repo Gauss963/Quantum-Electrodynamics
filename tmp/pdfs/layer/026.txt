@@ -1,0 +1,40 @@
+12 
+Photons 
+§4 
+(2.1)), this leads to the wave equation: 
+d2A/dt2- AA = 0. 
+The “wave functions” of the photon, in the general case of arbitrary stationary 
+states, are complex solutions of this equation, whose time dependence is given by 
+the factor e~mt. 
+In referring to the photon wave function, we must again emphasize that this can 
+not be regarded as the probability amplitude of the spatial localization of the 
+photon, in contrast to the fundamental significance of the wave function in 
+non-relativistic quantum mechanics. This is because, as has been shown in §1, the 
+concept of the coordinates of the photon has no physical meaning. The mathema¬ 
+tical aspect of this situation will be further discussed at the end of §4. 
+The components of the Fourier expansion of the function A(r, t) with respect to 
+the coordinates form the wave function of the photon in the momentum represen¬ 
+tation; we denote this by A(k, t) = A(k) e~la)t. For example, in a state with a given 
+momentum k and polarization e(o°, the wave function in the momentum represen¬ 
+tation is given simply by the coefficient of the exponential factor in (2.26): 
+Ako(k',a') = V(47r)^^6k.k8a„. (3.3) 
+Since the momentum of a free particle is measurable, the wave function in the 
+momentum representation has a more profound physical significance than that in 
+the coordinate representation: it enables us to calculate the probabilities wka of 
+various values of the momentum and polarization of a photon in a specified state. 
+According to the general rules of quantum mechanics, wka is given by the square of 
+the modulus of the corresponding coefficient in the expansion of the function A(k') 
+in terms of the wave functions of states with given k and e(a): 
+wka a 2 Aka(k', a') • A(k') 
+k', a' 
+2 
+the proportionality coefficient depending on the way in which the functions are 
+normalized. Substitution of (3.3) gives 
+wka « |e(a) • A(k)|2. (3.4) 
+Summation over the two polarizations gives the probability that the photon 
+momentum is k: 
+wk oC |A(k)|2. 
+(3.5) 
+§4. Gauge invariance 
+The field potential in classical electrodynamics is well known to be subject to an 
+arbitrary choice: the components of the 4-potential A^ can undergo any gauge 

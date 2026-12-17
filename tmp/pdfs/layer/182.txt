@@ -1,0 +1,41 @@
+168 
+Radiation 
+§46 
+functions g,(kr) by the first terms of their expansions in powers of kr:t 
+a(kr)«(kry/(2j + l)!!. (46.5) 
+The result is 
+Vfi = (-!)" '“4 
+(2 j + l)(j + 1) 
+J+2 
+IT] 
+(2j + l)!! 
+with the notation 
+(46.6) 
+(Qth = { Pfi(ryYim(rlr) d3x (46.7) 
+(Yj,-m = (-l)j-mYjU- The quantities (46.7) are called the 2]-pole electric transition 
+moments of the system, by analogy with the corresponding classical quantities 
+(Fields, §41).$ 
+For an electron in an external field, pfi = t/'/t/'i, and the quantities (46.7) are then 
+calculated as the matrix elements of the classical quantity 
+In the non-relativistic case (as regards the particle velocities), the transition 
+moment can in principle be calculated similarly for any system of N interacting 
+particles. The transition density is expressed in terms of the wave functions of the 
+system by 
+P/i(r) = [ ... rN)i/»i(ri,... ,rN) 2 S(r-r„) d3x,... d3xN, (46.8) 
+where the integral is taken over the whole of configuration space.§ 
+The photon wave function used here corresponds (in the coordinate represen¬ 
+tation) to normalization by the delta function on the co scale, as assumed in formula 
+(44.2). Substituting (46.6), we find the probability of Ej radiation:|| 
+< = 2^2)|)(1J)m]') «2i+V|(Qlc’m)/i|2- (46.9) 
+t The power of kr is equal to the order of the function YJm by which gj is multiplied. This justifies 
+the neglect of the terms in A which contain higher-order spherical harmonics. 
+$ The multipole moments are defined without the factor e, since in this book the currents also are 
+defined without the charge factor. 
+§ A situation can occur where the transition probability vanishes according to the approximate 
+selection rules, valid only when the spin-orbit interaction of the electrons is neglected. Then, to obtain a 
+non-zero result, we must use the wave functions with the relativistic correction which takes account of 
+this interaction. 
+|| It might appear at first sight that, owing to the isotropy of space, the total probability of photon 
+emission ought not to depend on the value of m. The incorrectness of this conclusion is easily seen if we 
+notice that different final states of the system (for a given initial state) correspond to the emission of 
+photons with different values of m; cf. the rule (46.16) below. 

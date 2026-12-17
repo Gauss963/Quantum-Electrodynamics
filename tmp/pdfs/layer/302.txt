@@ -1,0 +1,41 @@
+288 
+Invariant Perturbation Theory 
+§73 
+corresponding momenta. This element also can be represented as a vacuum 
+expectation value, by using the obvious relation 
+(2|F|1) = (0|a2Fat|0), 
+where F is any operator, at the creation operator for the first electron and a2 the 
+annihilation operator for the second electron. Hence, instead of (73.4), we can 
+calculate the quantity 
+(0|a3a4T(j^(x)j-(x'))aJar|0), (73.5) 
+the indices 1,2,... being abbreviations for pt, p2,.... 
+Each of the two current operators is a product, j = ij/yip, and each of the 
+(//-operators is a sum: 
+= 'Z(aP4>p + f>fip-p), = 2 (aP4iP + Jv/'-p); (73.6) 
+P P 
+the second term in each expression contains the positron operators, which in the 
+present case “do not act”. Hence the product jfX(x)jl/(x') is a sum of terms, each 
+containing the product of two operators dp and two dp. These operators must 
+annihilate electrons 1 and 2, and create electrons 3 and 4. They must therefore be 
+the operators di, d2, at, at, which are said to contract with the “external” 
+operators at, at, d3, d4 in (73.5) and cancel according to the equations 
+<0|apap|0) = 1. (73.7) 
+Four terms result, according to the (//-operators from which di, d2, at, at in 
+(73.5) are taken: 
+i—2 1—I-1 1-2 1—I-i 
+(73.5) = aiaUy^)WyvV)atat+ a*aA{Wm’yvV)atat + 
+i_l i_i I-1 '-• 
+i-2 1-1-1 '—2 1-1-1 
++ a3a4(^ytlilj)(^,yvilj,)a2at + a3a4(^y^)(^'y>')a2ai', (73.8) 
+I-1 i-1 I_l --■ 
+where (// = (//(*), if/'= if/(x'), and the brackets join operators which contract, i.e. 
+those from which a pair of operators d, d+ is taken for the cancellation according to 
+(73.7). In each term we can bring the conjugate operators together in pairs (didf, 
+etc.) by successive interchanges of di, d2,..., and the mean value of their product 
+is then equal to the product of the mean values (73.7). Since all these operators 
+anticommute (1, 2, 3, 4 being different states),! we find that the matrix element 
+(73.4) is 
+<34|Tr(x)r(x')|12> = - 
+- - (^4T^0(^W>2). (73.9) 
+t Because of this anticommutativity, the operators j(x) and j(x') may here be considered to 
+commute (in the calculation of the matrix element), and the T product symbol may therefore be omitted. 

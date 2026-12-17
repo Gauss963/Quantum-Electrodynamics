@@ -1,0 +1,39 @@
+§18 
+The Relation Between Spinors and 4-Vectors 
+65 
+are realizations of the same irreducible representation of the proper Lorentz group, 
+and that there must consequently be a certain relation between their components. 
+In order to ascertain this relation, let us first consider the corresponding relation 
+in the three-dimensional case, using the fact that 3-spinors and 4-spinors must 
+behave in the same manner with respect to purely spatial rotations. 
+For the three-dimensional spinor tpa(3, the correspondence formulae are as 
+shown in QM, §57; they will here be written as 
+dx = l(</'22 - Ip") = 2(4>21 + 
+dz = 2(1pl2+ </'21) = kt/'S — t/*2 2), 
+where ax, ay, az are the components of a three-dimensional vector a. For the 
+four-dimensional case, the components i[/ap must be replaced by and ax, ay, az 
+must be taken to be the contravariant components a\ a2, a3 of a 4-vector. The 
+form of the expression for the fourth component a0 is evident from the fact, noted 
+in §17, that the quantity (17.6) must transform as a0. Hence a0 ~ £]i + £22, the 
+coefficient of proportionality being determined so that the scalar is the same 
+as the scalar 2a^ =2a2. 
+Thus we obtain the correspondence formulae 
+a! = 2l(£12+f2i), aMi(£12-£2,),j 
+a3 = a° = ^li + r). - 
+The inverse formulae are 
+£n = £22 = a3 + a°, £22 = C\\ = a0- a3, 
+£12 = -£>1 = a1 - ia2, £21 = ~C\i = 
+(18.1) 
+(18.2) 
+with 
+UC^2a2. 
+(18.3) 
+Moreover 
+UC* = &ya 2, (18.4) 
+as is seen from the fact that the spinor Cady13, of rank two, is antisymmetric in the 
+indices a, y, and is therefore proportional to the metric spinor. 
+The correspondence between the spinor £a/3 and the 4-vector is a particular case 
+of a general rule: any symmetrical spinor of rank (k, k) is equivalent to a sym¬ 
+metrical 4-tensor of rank k which is irreducible (i.e. which gives zero on contrac¬ 
+tion with respect to any pair of indices). 
+The relation between the spinor and the 4-vector may be written in a compact 

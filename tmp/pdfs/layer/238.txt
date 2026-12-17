@@ -1,0 +1,49 @@
+224 
+Scattering of Radiation 
+§59 
+where 
+C ik 2(Cik F Cki) C ^ik> 
+C ik 2 (^ik ^ki) 
+(59.10) 
+are respectively a scalar, a symmetric tensor (with zero trace) and an antisym¬ 
+metric tensor. Their matrix elements are 
+(C°)21 - 3 2 
+n 
+(C?k)21 = 2 X 
+ft>nl + ^)n2 
+(0)ni~ 0))(o)n2 + co) (di)2n (dj)n i, 
+COnl + COn2 
+(coni — Co)((On2 + co) [(d/)2n(dk)nl + (dk)2n(di)nl] “ (C°)2l5ik, 
+(59.11) 
+(59.12) 
+(Cfk)21 
+2(0 + CO12 
+2 
+2 
+(dj)2n(dk)nl (^k)2n (^i)n 1. 
+(cO„i ~ Co)(cOn2+ Co) 
+(59.13) 
+the symbols indicating pole avoidance are omitted, for brevity. 
+Let us consider some properties of the scattering tensor in the limiting cases of 
+low and high photon frequencies.! 
+For Rayleigh scattering (coi2 = 0), the antisymmetric part of the tensor vanishes 
+as ci)-»0, because of the factor co in front of the sum in (59.13). The scalar and 
+symmetric parts of the scattering tensor, however, tend to finite limits as co-^0. 
+The cross-section is therefore proportional to co4 when co is small. 
+In the opposite case, when the frequency co is large compared with all the 
+frequencies coni, con2 which are important in (59.6) (but of course the wavelength is 
+still much greater than a), we must arrive at the formulae of the classical theory. 
+The first term in the expansion of the scattering tensor in powers of 1/co is 
+- 2 l(dk)2n(ddnl ~ (d,)2n(4)nl] = “((Mi - d^khn 
+0) n CO 
+and is zero, since the operators dt and dk commute. The next term in the expansion 
+is 
+(Cik)21 2 2) t^2n (dk)2n (^i)n 1 (dj)2nCOn l(dk)n i] 
+(i) n 
+2,(dkdi djdfc)2i. 
+Using the definition d = 2 er (with the summation over all the electrons in the 
+atom) and the commutation rules for momenta and coordinates, we obtain 
+(Ctt)n = (Ca) 21 = 0, (59.14) 
+mo 
+f The case of resonance (when ai is close to one of the frequencies o>n\ and (oni) will be discussed in 
+§63. 

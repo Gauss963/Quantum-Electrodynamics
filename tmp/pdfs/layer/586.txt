@@ -1,0 +1,30 @@
+572 
+Radiative Corrections 
+§127 
+(forward scattering), (127.24) is invalid, and is replaced by 
+4 2 *■ 
+da = 2 log4 ~~2 do, d<mc2lhco. (127.25) 
+77 co me 
+This expression is easily derived from the general formulae (127.18), putting t =0 
+and noting that, for s 2> 1, the highest power (the square) of the large logarithm is 
+present only in the function 
+T(s/m2) ~ i log2 (s/m2) ~ log2 (co/m). 
+To this accuracy, the only non-zero amplitudes are 
+M++++ = M-- M+-+- = - 16c4 log2 (co/m). 
+In particular, therefore, the photon polarization is in this case unchanged on 
+scattering. 
+Figure 24 shows the total scattering cross-section as a function of the 
+frequency, plotted on a double logarithmic scale. The cross-section decreases 
+towards both low and high frequencies, reaching a maximum when ftco ~ 1.5mc2. 
+The break in the curve at ftco = me2 corresponds to the change in the nature of the 
+process when the production of a real electron-positron pair becomes possible. 
+Low FREQUENCIES 
+For low frequencies (co m), the photon-photon scattering amplitude can also 
+be derived by a totally different method, based on the correction terms in the 
+Lagrangian of a weak electromagnetic field (§129). 
+The small correction V' to the interaction Hamiltonian differs only in sign from 
+that to the Lagrangian. From (129.21), 
+V' = — 45 x Sir m 
+i f {(E2 
+• H2)2 + 7(E • H)2} d3x. 
+(127.26) 

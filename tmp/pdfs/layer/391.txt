@@ -1,0 +1,46 @@
+§90 
+Since 
+Synchrotron Radiation 
+377 
+hcoole = (HlH0)(mle)2, 
+it follows from (90.5) that h(o0< e, i.e. the motion of the electron is quasi-classical 
+for all values of \• That is, the non-commutativity between the operators of 
+dynamical variables of the electron (quantities of order hatje) may be neglected, 
+while the non-commutativity of these operators with those of the photon field 
+(quantities of order hco/e) is not neglected.t 
+The quasi-classical wave functions of stationary states of an electron in an 
+external field can be put in the symbolic form 
+“(p) (90.6) 
+where $(r) ~ exp(/S/ft) are the quasi-classical wave functions of a spinless particle 
+(S(r) being its classical action); u(p) is the operator bispinor 
+u(p) = 
+W (H + m)w ^ 
+1 
+V(H + m) 
+(cr • p)w 
+obtained from the bispinor plane-wave amplitude u(p) (23.9) on replacing p and e 
+by the operators^ 
+p = P- eA = - ihV - eA, H = V(p2 + m2), 
+where P is the generalized momentum of the particle in a field with vector potential 
+A(r). The order of the operator factors in ifj is immaterial, since their non¬ 
+commutativity is neglected, and the spin state of the electron is determined by the 
+three-dimensional spinor w. 
+In order to calculate the probability of photon emission in the quasi-classical 
+case, it is more convenient to start not from the final formula (44.3) of perturbation 
+theory but from a formula in which the integration with respect to time has not yet 
+been carried out. For the total (over all time) differential probability we have§ 
+dw = 2 Kf 
+f 
+d3k 
+(2tt)3’ 
+(90.7) 
+t The full solution of the quantum problem of synchrotron radiation was first given by N. P. 
+Klepikov (1954), and the first quantum correction to the classical formula by A. A. Sokolov, N. P. 
+Klepikov and I. M. Ternov (1952). The derivation given here, which explicitly makes use of the fact that 
+the motion is quasi-classical, is due to V. N. Baier and V. M. Katkov (1967). A similar method had been 
+used earlier by J. Schwinger (1954) to derive the first quantum correction in the radiation intensity. 
+$ In this section, unlike Chapter IV, the generalized momentum is denoted by the capital letter P, 
+while p denotes the ordinary (kinetic) momentum. 
+§ Putting Vfj(t) = Vfi exp(ia)fit), we find a/i = 2itVfi8(a)fi), and, since the squared delta function is to be 
+taken as [8(a))r-> (t/27r)8(co), where t is the total observation time (cf. the derivation of (64.5)), we obtain 
+from (90.7) the formula (44.3) for the probability per unit time. 

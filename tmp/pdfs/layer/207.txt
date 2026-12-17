@@ -1,0 +1,52 @@
+§52 
+Radiation from Atoms: The Hydrogen Atom 
+193 
+The integral in (52.1), containing the product of two confluent hypergeometric 
+functions, is calculated by means of the formulae in QM, §f.t The result is 
+<n', l - l||r||nl) = iVl (-I)"'"1 
+4(21 - 1)! 
+Kn + l)'.(n' + 1-1)! (4nn')l+‘(n - n')"+n'“2'“2 
+V (n — 1 — l)!(n' - 1)! (n + n')n+ 
+x |f(— n + 1 + 1, - n' + 1, 21, - Ann'On -n')2) — 
+- )2j7(-« + l-h-n' + l, 21, —4nn'l(n - n')2)}, (52.3) 
+where the F(a, /3, y, z) are hypergeometric functions. Since the parameters a and j3 
+in this case are negative integers or zero, these functions reduce to polynomials.$ 
+For reference, the following are the expressions obtained from (52.3) in some 
+particular cases (the values of l being indicated by the spectroscopic symbols 
+s,P, d,...): 
+KMMMI2 
+|<2s||r||np>|2 
+|(2p||r||nd>|2 
+|(2p||r||ns)|2 
+2V(w - I)2""5 
+(n + l)2n+5 
+217n7(n2- l)(n -2)2n“6 
+(n + 2)2n+6 
+219n9(n2- l)(n - 2)2"“7 
+3(n + 2)2n+7 
+215n9(n-2)2"“6 
+3(n + 2)2"+6 - 
+(52.4) 
+Formula (52.3) is not applicable to transitions with no change in the principal 
+quantum number n (transitions between the fine structure components of a level). 
+In this case (n = n'), the integration is carried out by expressing the radial functions 
+in terms of generalized Laguerre polynomials: 
+(n -1 
+[(« + ()!] 
+1)! . 
+-i-e 
+■rln 
+(52.5) 
+In the integral 
+f Rnj-tRmr3 dr a f e ^p2,+2L2'++,l(p)L2'+1l-l(p) dp, 
+0 0 
+we replace one of the polynomials by its expression in terms of a generating function 
+(see QM, §d): 
+T„+V (p) = 
+(n +!)! 
+(n - l - 1)! 
+(e~ppn+l). 
+t In the notation used there, we have to calculate the integral J%+2(- n + l + 1, - n’ + l). This is done 
+by means of formulae (f. 12)—(f. 16). 
+t Numerical tabulations of the matrix elements and transition probabilities for hydrogen are given 
+by H. A. Bethe and E. E. Salpeter, Handbuch der Physik 35, 88-436, Springer, Berlin, 1957. 

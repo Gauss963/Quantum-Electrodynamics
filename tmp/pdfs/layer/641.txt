@@ -1,0 +1,39 @@
+§138 
+Electromagnetic Form Factors of Hadrons 
+627 
+The electromagnetic form factors are among the invariant amplitudes defined in 
+§70. They may be regarded as the amplitudes of a “reaction” which is (in its 
+annihilation channel) the decay of a virtual photon into a hadron and an antihadron. 
+The virtual photon is a “particle” with spin 1. The fact that its decay into two 
+particles with spin \ must be described by two independent amplitudes is easily 
+seen by calculating the corresponding helicity amplitudes (Af,Ac|SJ|Aa) (see §69): the 
+P invariance means that the four non-zero elements of the S-matrix must be equal 
+in pairs: 
+<H|s1|i> = <-i-i|s1|-D, 
+<i-i|s1|o> = <-^|s1|o>. 
+The requirement of T invariance (or C invariance in the annihilation channel) 
+imposes no further relations between these elements. This is connected with the 
+fact that the interaction described by the vertex operator (138.7) is necessarily 
+T-invariant also (but this does not apply for particles with higher spins). 
+When q -»0, the terms of zero and first order (in q) in (138.7) are 
+r* = Fe(Ob'* - 2^ [Fm(0) - Fe(Q)]a^q„. (138.8) 
+Hence it follows (see §116) that Fe(0) = Z is the electric charge of the particle (in 
+units of e), and Fm(0) - Fe(0) is its anomalous magnetic moment (in units of e/2M).t 
+So far we have used only form factors in momentum space. This is, of course, 
+sufficient to describe the observed phenomena. Purely as an illustration, however, 
+we shall give a somewhat more intuitive interpretation of the form factors, 
+regarding them as the Fourier transforms of certain functions of the coordinates. 
+To do this, it is convenient to take a frame of reference in which P = pt + p2 = 0 
+(called the Breit frame); this is always possible, since p2> 4M2 > 0. In this frame, 
+ei = e2=e, so that P° = 2e, and the components of the 4-vector q are q° = 0, 
+q — 2p2 = ~ 2pi. 
+For a spin-zero hadron, the transition current in the Breit frame has a particularly 
+simple form: 
+Jfi/2e = F(-q2), J = 0. 
+From this we see that F(-q2) may be interpreted as the Fourier transform of a 
+static distribution of charges with density 
+«p(r) = e / F(~q2) ei,r d3q. (138.9) 
+In this sense, the particle is said to have a spatial electromagnetic structure: when 
+F = constant = Z, we have p(r) = Z8(r), and the dependence of the form factor on q 
+t For example, the proton has Fe(0) = 1, Fm(0) - Fe(0) = 1.79; the neutron has Fe(0) = 0, Fm(0) = -1.91 
+(the magnetic moment being entirely “anomalous”). 

@@ -1,0 +1,39 @@
+§92 
+where 
+Electron-Nucleus Bremsstrahlung 
+395 
+/(to) = 2ttP + i(l + p) log a=jJ /"'(to) = 
+The coefficient 1/f of the exponential in the integrand may be written 
+1 It « 1110-rltl; 
+we cannot here take simply the term l/t0, as this would reduce to zero the 
+derivative d|F(£)|2/d£ in (92.15). Thus we have, after an obvious substitution in the 
+integrals, 
+F ~ liritoiav’y1* CXP{~ ^ + V'ft:to)} X 
+oo oo 
+x{-J dx + to(Jv,yii f xe^ dx J. (92.22) 
+— 00 —oo 
+The two integrals here are, respectively, 
+2 
+2 
+/ cos\x3 dx 
+2tt 
+3273f(|y 
+0 
+00 
+J x sin lx3 dx = 31/6(s). 
+o 
+The derivative F'(£) is calculated similarly; according to (92.19), it is given by an 
+integral which differs from (92.21) only in that the coefficient 1/it of the exponential 
+is replaced by v’i(\ - £t). A simple calculation then leads to the result 
+(l-p)V^ 
+4V37Tp 
+Finally, substitution of this in (92.15) gives, with the necessary accuracy, the 
+simple expression 
+1677 ryi 2 m2c2 da) 
+(92.23) 
+The condition for this to be valid, i.e. for the asymptotic formula (92.22) to be valid, 
+is that the second term in (92.22) should be much less than the first: (1 - p)v > 1, or, 
+expressing the parameters of the hypergeometric function in terms of physical 
+quantities, 
+ha) > (hv/Ze2) • \mv2. 
+(92.24) 

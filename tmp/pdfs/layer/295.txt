@@ -1,0 +1,37 @@
+§71 
+The Unitarity Condition 
+281 
+If the S-matrix is given in the angular-momentum representation (partial am¬ 
+plitudes), it is diagonal with respect to J, and the unitarity condition can therefore 
+be written separately for each value of J. 
+For example, if only elastic scattering is possible, the unitarity condition is 
+2<A'|sJ|r><A|sJ|r>* = SAA- (7i.il) 
+X " 
+Because of the T invariance, the elastic scattering matrix is symmetric (cf. (69.10)), 
+and hence can be reduced to diagonal form. The unitarity condition then requires 
+that the diagonal elements should be of unit modulus, and they are customarily 
+written in the form 
+SJn = exp(2/5jn), (71.12) 
+where the 8Jn are real constants, depending on the energy (the suffix n labelling the 
+diagonal elements for a given J). In the general case, when the number N of 
+independent amplitudes exceeds the order of the (square) matrix S\ the coefficients 
+of the transformation which diagonalizes SJ depend on J and E (these coefficients 
+then comprise not only the principal values of the matrix but also independent 
+quantities equivalent to the original N quantities). If, however, the number N is 
+equal to the order of the matrix SJ (and therefore to the number of its principal 
+values), the diagonalization coefficients are universal constants, and the diagonaliz¬ 
+ing states have definite parities (but not, of course, definite helicities). 
+The condition (71.11), expressed in terms of the partial amplitudes (A'|/J|A), is 
+<A'|/J|A) —<A|/J|A')* = 2i|p| 2 <A'|/j|A")(A|/',|A")*, (71.13) 
+x" 
+as is easily seen by substituting the expansion (68.13) in (71.7) and using the 
+orthonormality of the D functions. If there is T invariance, the matrix (A'|/J|A) is 
+symmetric, and (71.13) becomes 
+im (A'|/J|A) = |p|<A'|/J/J+| A). (71.14) 
+If the matrix is diagonalized, the diagonal elements are 
+fi = jjkj (e2i8'» - D = |Ji «“'■ sin 3V (71.15) 
+Finally, we may mention some consequences which follow from the unitary 
+condition together with the requirement of CPT invariance. The latter shows that 
+Tfi = Tff, (71.16) 
+where F and / are states which differ from i and / in that all the particles are 
+replaced by antiparticles (and helicities are reversed, and also angular momentum 

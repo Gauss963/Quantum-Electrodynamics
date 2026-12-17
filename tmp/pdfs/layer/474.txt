@@ -1,0 +1,38 @@
+460 
+Exact Propagators and Vertex Parts 
+§103 
+between tx and t2 arranged in chronological sequence, it is evident that all the 
+operator factors in the brackets in (103.3) are in order of decreasing time from left 
+to right. If the time-ordering symbol T is placed before the bracket, we can 
+rearrange the factors in any manner, since the operator T will automatically put 
+them in the necessary order. Then we write the bracket as 
+[■■•] = t)S(t, t')S(t', -oo)] 
+Thus 
+%Ax ~ x') - i(0|S-1T[A,frt(x)Alnt(x')S]|0). (103.5) 
+It is easily shown by a similar argument that this formula is also valid if t < t'. 
+We shall now prove that the factor S_1 can be taken outside the averaging over 
+the vacuum to form a phase factor. To do so, we recall that the Heisenberg vacuum 
+wave function d> is the same as the value d^-00) of the wave function of the same 
+state in the interaction representation (see (102.9)). From (72.8), 
+Sd>int(-oo) = S(+oo, -oo)<pint(-oo) = <Fint(+oo). 
+The vacuum is a strictly stationary state, in which no spontaneous processes of 
+particle generation can occur. In other words, in the course of time the vacuum 
+remains the vacuum; this means that d>int(+oo) can differ from only by a 
+phase factor ela. Hence 
+S<D int(-«0 = eiad>int(-oo) = (0|S|0)d>int(-o°), (103.6) 
+or, taking the complex conjugate and using the unitarity of the operator S, 
+= (0|S|0>-'<Dfnt(-~). 
+Hence it is clear that (103.5) can be written 
+%„(x -x') = <oiTAiri(x)Air(x')sio) 
+<0|S|0> 
+(103.7) 
+Substituting in the numerator and the denominator the expansion (72.10) for S 
+and averaging by means of Wick’s theorem (§77), we get an expansion of 9)^ in 
+powers of e2. 
+In the numerator of (103.7), the quantities to be averaged differ from the matrix 
+elements of the type (77.1) only in that the “external” photon creation and 
+annihilation operators are replaced by AJf(x) and Af\xr). Since all the factors in the 
+products to be averaged are preceded by the time-ordering symbol, the pairwise 
+contractions of these operators with the “internal” operators Alnt(*i), Aint(x2),... will 
+give the photon propagators D^v. Thus the results of the averaging are expressed by 
+sets of diagrams with two free ends, constructed in accordance with the rules in §77, 

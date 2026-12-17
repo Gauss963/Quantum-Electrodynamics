@@ -1,0 +1,38 @@
+§141 
+The Low-energy Theorem for Photon-Hadron Scattering 
+637 
+This form, and the corresponding one with k and k' interchanged, clearly show that 
+(141.3) is gauge-invariant; the relevant condition is 
+K{u' Q»vu) = (u’Q»vu)kv = 0, (141.7) 
+in verifying which it must be remembered that (yk)(yk) = 0, kS = k’Sf = 0. 
+Since the pole part of the scattering amplitude is thus gauge-invariant by itself, 
+so must be the regular part of the amplitude (which includes the contribution of the 
+diagram (141.2c)). Hence in turn it follows that the expansion of this part in powers 
+of k and k' must begin with quadratic terms; cf. the similar comment relating to the 
+condition (127.5). That is, the regular part of the amplitude includes only terms 
+starting with those proportional to coco'-co2, and makes no contribution to the 
+terms concerned here, which are proportional to oj° and a)1. These are therefore 
+included in (141.3). 
+To calculate the terms in question, we use the laboratory system, in which the 
+initial hadron is at rest. For the photons, we take a three-dimensionally transverse 
+gauge, in which e() = el) = 0. Then pe = 0, pV* ~ |p'| ~ oj, and from (141.6) it is 
+obvious that the leading terms in the expansion of Mfi will be proportional to co°, 
+and that the terms in /xan will contribute only to the oj1 terms. 
+The wave amplitudes of the initial and final hadrons in the laboratory system 
+are, with the necessary accuracy, 
+u = V(2M) ^), u' = V(2M) [w'*>~f^(k-k') • crj, 
+where w and w' are three-dimensional spinors. 
+A straightforward calculation gives the result 
+Mf = -Sir(Ze)2(e'* • e)(w'* w), (141.8) 
+Mf = - 16triM/x2nw(w'* aw) • (n' x e'*) x (n x e) - 
+- 4iriZeix^na)(w,:¥ aw) • {n(n x e • e'*) + 
++ (n x e)n • e'* - n'(n' x e'* • e) - 
+- (n' x e'*)n • e - 2e'* x e}, (141.9) 
+where n = k/co, n' = k'/co'. 
+The scattering cross-section is 
+<14U0) 
+see (64.19). For scattering by a charged particle, both and Mff are non-zero. 
+The accuracy used allows us to retain in |M/i|2 the terms |M^}|2 and re(M^)M/|)*). 
+The first of these gives the Thomson scattering. The second becomes zero on 
+averaging over the polarizations of the photons and hadrons. In scattering by a 
+QE4 - PP 

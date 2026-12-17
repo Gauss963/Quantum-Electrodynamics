@@ -1,0 +1,44 @@
+496 
+Exact Propagators and Vertex Parts 
+§112 
+the summation on the right is taken over all the physical “intermediate” states n. In 
+the present case these states are evidently those of the systems of real pairs and 
+photons which can be created by the virtual photon k, i.e. the states which occur in 
+the matrix elements in the definition (104.9) of the function p(k2). The amplitudes 
+Mfi and M* include the factors 3)(k2) and 3)*(k2) respectively, and their difference 
+contains im 3)(k2). We see, therefore, that the relation given by (111.4) between an 
+imaginary part of 3) and the existence of these intermediate states is a consequence 
+of the necessary requirements of unitarity. 
+We shall see later that it is convenient, in practical calculations of 3)(t) (or, 
+equivalently, £P(t)) by perturbation theory, to begin by finding the imaginary part of 
+which does not involve divergent expressions. But if 2P(t) is then calculated 
+from a dispersion relation of the type (111.8), the integral diverges and further 
+subtraction operations are necessary in order to satisfy the conditions ^(0) = 0 and 
+£P'(0) = 0. This subtraction can, however, be effected without the explicit use of 
+divergent integrals. To do so, we need only apply the dispersion relation (111.8) not 
+to SP(t) itself but to S^(t)/t2. Then we have 
+im 0>(t') 
+t'2(t'-t-i0) dt'. 
+(111.13) 
+This integral is convergent, and the function &(t) thus obtained must necessarily 
+satisfy the required conditions. A relationship such as (111.13) is called a “double¬ 
+subtraction” dispersion relation. The significance of the change to $P(t)lt2 becomes 
+especially clear if (111.13) is written in the form 
+I fimP(t') 1 fimff>(0 t fimP(t') 
+) 7Tjt'-t-i0at 77 J V d 77 J t'2 
+0 0 0 
+dt'. 
+If the first (“non-regularized”) integral is denoted by 8P(t), the right-hand side is 
+#(t)-^(0)-t#'(0). 
+§112. Regularization of Feynman integrals 
+The physical conditions of renormalization discussed in §110 enable us, in 
+principle, to derive a unique finite value for the amplitude of any electrodynamic 
+process in any approximation of perturbation theory. 
+Let us first of all ascertain the nature of the divergences that occur in the 
+integrals derived directly from Feynman diagrams. This is considerably facilitated 
+by counting the powers of the virtual 4-momenta which appear in the integrands. 
+Let us consider a diagram of order n (i.e. one containing n vertices), with Ne 
+external electron lines and Ny external photon lines; Ne is even, and the electron 
+lines form \Ne continuous sequences, each beginning and ending at a free end. The 
+number of internal electron lines in each such sequence is one less than the number 
+of vertices in it; the total number of internal electron lines in the diagram is 

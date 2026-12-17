@@ -1,0 +1,44 @@
+290 
+Invariant Perturbation Theory 
+§73 
+Each point of intersection of lines (a vertex of the diagram) has a corresponding 
+factor y. The “incoming” continuous lines towards a vertex represent the initial 
+electrons, which are associated with the factors w, the bispinor amplitudes of the 
+corresponding electron states. The “outgoing” continuous lines leaving a vertex are 
+the final electrons, and correspond to the factors u. When the diagram is “read”, 
+these factors are written from left to right in the order of movement along the 
+continuous lines against the direction of the arrows. The two vertices are joined by 
+a broken line which represents a virtual (intermediate) photon “emitted” at one 
+vertex and “absorbed” at the other, and corresponds to the factor -iD^v(k). The 
+4-momentum of the virtual photon k is determined by the “conservation of 
+4-momentum” at the vertex: the total momenta of the incoming and outgoing lines 
+are equal. In this case k = pi~ p3 = p4-p2. As well as the factors mentioned, the 
+whole diagram is also assigned a factor (—ie)2 (the exponent being the number of 
+vertices in the diagram), and then represents a term in iMfi. Similarly, the second 
+term in (73.11) is represented by the diagram 
+e2(u4Yuu1)D;xv(k') (u3yvu2) 
+(73.14) 
+with k' = pi - p4 = p3 - P2- It does not matter whether the diagram is read from the 
+end of p3 or from that of p4. The resulting expressions are equal, because the tensor 
+D^v is symmetrical. The choice of direction for the virtual photon line is also 
+immaterial: a change in its direction simply reverses the sign of k, which does not 
+matter, since the functions D^(k) are even (see §76). 
+The lines corresponding to the initial and final particles are called the external 
+lines or free ends of the diagram. The diagrams (73.13) and (73.14) differ by the 
+interchange of two electron free ends (p3 and p4). This interchange of two fermions 
+reverses the sign of the diagram, in accordance with the fact that the two terms 
+appear with opposite signs in the amplitude (73.11). 
+We shall everywhere use Feynman diagrams in this momentum representation, 
+but they can also be associated with the terms in the scattering amplitude in the 
+original coordinate representation (the integrals (73.10)). Here the electron am¬ 
+plitudes are replaced by the corresponding coordinate wave functions, and the 
+propagators are in the coordinate representation. Each vertex corresponds to one 
+of the variables of integration (x or x' in (73.10)); the factors assigned to the lines 
+that meet at a vertex are taken as functions of the corresponding variable. 
+Let us now consider the mutual scattering of an electron and a positron; their 
+initial momenta will be denoted by p_ and p+ respectively, and their final momenta 
+by p_ and p+. 
+The positron creation and annihilation operators appear in the ik‘°Perators 
+(73.6) together with the electron annihilation and creation operators respectively. 
+Whereas in the previous case the operator ip annihilated the two initial particles 
+and ip created the two final particles, here these operators act oppositely with 

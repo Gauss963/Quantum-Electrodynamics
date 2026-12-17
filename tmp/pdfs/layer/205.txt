@@ -1,0 +1,49 @@
+§51 
+Radiation from Atoms: The Zeeman and Stark Effects 
+191 
+level. Because of the selection rule for the number M, the transitions occur only 
+between adjacent components (Mf- M = ± l).f 
+The splitting of atomic levels in a weak electric field (the Stark effect), unlike 
+that in a magnetic field, does not cause complete removal of the degeneracy with 
+respect to directions of the angular momentum. All the levels except those with 
+M = 0 remain doubly degenerate, each corresponding to two states with angular 
+momentum components M and -M. 
+The calculating of the relative intensities of the Stark components of a spectral 
+line is exactly similar to that given above for the Zeeman effect.^ It must be remem¬ 
+bered that the intensity of the u components includes contributions from the 
+transitions M-h»M and (when MV 0), and that of the a components 
+includes contributions from the transitions M M ± 1 and -M -» - (M ± 1). 
+Hence, for example, in transverse observation the intensities of the tt components 
+are proportional to 
+2 (r 
+\M 
+1 
+0 
+J 
+-M )• 
+and those of the a components are proportional to the sums 
+1/ J' 1 J \2 1/ J' 1 J\2 / r 1 J \2 
+2\M ± 1 +1 -M/ 2V-M + 1 ±1 M) \M± 1 +1 -M) 
+(when all the numbers in the second row change sign, the 3j-symbols can at most 
+change sign, so that their squares are unaltered). 
+In an external field, even if it is weak, the total angular momentum J is no 
+longer strictly conserved; in a uniform field, only the angular momentum component 
+M is exactly conserved. Thus, in radiative transitions in a weak field, the con¬ 
+servation of angular momentum need not be rigorously maintained, and the atomic 
+spectra may contain lines which are forbidden by the usual selection rules. 
+The calculation of the intensities of these lines is equivalent to the calculation 
+of the corrections in the dipole moment matrix, which in turn requires the 
+determination of corrections to the wave functions of stationary states. In the first 
+approximation of perturbation theory (with respect to the weak external field), the 
+wave function includes “admixtures” of states which are connected to the initial 
+state by non-zero matrix elements of the perturbation (-E • d in the electric field): 
+the admixture of a state ip2 in a state tft\ is 
+~ E • d2i 
+Ex-E2 *p2- 
+t The frequencies of these transitions are usually in the range corresponding to centimetre 
+wavelengths, and are observed in absorption and induced emission (electron paramagnetic resonance): 
+the absorbing atoms are in a strong constant magnetic field (which causes the Zeeman splitting) and a 
+weak radio-frequency field of the resonance frequency. 
+$ This refers to the quadratic Stark effect, which occurs in all atoms except hydrogen (see QM, §76). 
+The field is assumed so weak that the level splitting which it causes is small even in comparison with the 
+fine structure intervals. 

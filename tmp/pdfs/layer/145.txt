@@ -1,0 +1,47 @@
+§35 
+Motion in a Centrally Symmetric Field 
+131 
+choice of solution, since there is no condition at r = 0 for the oscillatory function, 
+and so the choice of 8 remains arbitrary (the correct behaviour of the wave 
+function for large r can be ensured by an appropriate choice of 8, for any value of 
+e). This indeterminacy can be eliminated by regarding the potential with a sin¬ 
+gularity (at r = 0) as the limit, when r0^0, of a potential cut off at some r0, i.e. 
+equal to U(r) for r > r0 and U(r0) for r < r0. With r0 finite, we of course obtain a 
+definite set of energy levels, but the energy of the ground state tends to as 
+r0^0. 
+In the non-relativistic theory, this signifies a “fall” to the centre, since a particle 
+at a deep level is localized in a small region near r = 0. In the relativistic theory, 
+such a situation is impossible, since it would imply that the system was unstable 
+with respect to the spontaneous generation of electron-positron pairs. For, whereas 
+an energy exceeding 2m is needed to create such a pair in a vacuum, a smaller 
+energy is sufficient in a field. In the presence of an electron bound state with energy 
+e < m, a pair can be formed by expending an energy e + m < 2m, the result being a 
+free positron and an electron in a bound state. If, on the other hand, the bound 
+state energy is e <-m, such a field can create positrons (with energy -e > m) 
+spontaneously, without taking energy from an external source. In the field under 
+consideration, as r0^0, there is an infinity of such “anomalous” levels with 
+8 < m. Thus fields whose potential 3>(r) increases more rapidly than 1/r as r^O 
+cannot be dealt with by means of Dirac’s theory. This applies to potentials of either 
+sign. Although a “fall” can occur, of course, only with attraction, the sign of 
+U = depends also on that of the charge, so that electron levels behave 
+anomalously in one case and positron levels in the other; in the latter case, the field 
+generates free electrons. 
+Let us next consider the behaviour of the wave functions at large distances. If 
+the field U(r) decreases sufficiently rapidly as r^>°°, it may be entirely neglected in 
+the equations when determining the asymptotic form of the wave functions at large 
+distances. When e > m, i.e. in the continuous spectrum, we then return to the 
+equation of free motion, so that the asymptotic form of the wave functions 
+(spherical waves) differs from that for a free particle only by the presence of 
+additional “phase shifts”, whose values are determined by the form of the field at 
+short distances.t These shifts depend on the values of j and /; that is, on the 
+number k defined above (and also, of course, on the energy e). Denoting the phase 
+shifts by 8K and using the expresssion (24.7) for a free spherical wave, we can 
+therefore immediately write down the required asymptotic formula: 
+2 1 / V(e + m)iljim sin (pr — + SK) \ n5 
+V r V(2e)\—V(e - sin (pr -\Ytx 4- K)V K' ’ 
+or, with the definition (35.1), 
+/l V2 le ±m sin . 
+[ = — V- (pr-2^1 + 5k), (35.8) 
+g J r V e cos 
+t Cf. QM, §33. As in the non-relativistic theory, U(r) must decrease more rapidly than 1/r. The case 
+U ~ 1/r will be discussed separately in §36. 

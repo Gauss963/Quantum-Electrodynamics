@@ -1,0 +1,49 @@
+72 
+Fermions 
+§19 
+components of such a tensor. Then = (-p, a), and, of the two quantities 
+a2 - p2 = a • p = 
+the first is a scalar and the second a pseudoscalar; both are invariant under the 
+proper Lorentz group. The squares of the three-dimensional vectors f= p ± ia are 
+therefore also invariant. Thus any rotation in 4-space is equivalent, as regards the 
+vectors to a “rotation” in 3-space, through angles which are in general complex; 
+the six angles of rotation in 4-space correspond to three complex “angles of 
+rotatign” of the three-dimensional coordinates. The operation of spatial inversion 
+changes the sign of p but not that of a, and converts the vectors f+ and -f into 
+each other. The components of these vectors are the required two groups of 
+quantities formed from the components of the tensor a 
+This also makes evident the correspondence between the components of the 
+4-tensor a^v and the spinors £a/3, Since the Lorentz group contains as a 
+subgroup the spatial rotations, the relations between the components of the spinor 
+and those of the three-dimensional vector must be the same as for three-dimensional 
+spinors: 
+n=ke2-tl\ n=e2\ 
+f~x = 2(t?22 - Till), fy = 2K1722 + TJii), f~z = 1712. 
+(19.16) 
+PROBLEM 
+Derive the general correspondence between spinors of even rank and 4-tensors. 
+Solution. All spinors for which k +1 is even are realizations of single-valued irreducible 
+representations of the extended Lorentz group, and are therefore equivalent to the 4-tensors which are 
+realizations of similar representations.! 
+A spinor of rank (k, k) can be defined so that it is transformed under inversion by 
+±(af yS . a) 
+Such a spinor is equivalent to a symmetrical irreducible 4-tensor of rank k, which is a true tensor or a 
+pseudotensor according to the sign in (1). 
+Spinors of ranks (k, l) and (l, k), forming a bispinor, are transformed under inversion by 
+k 1 
+(2) 
+k l 
+When l = k + 2, the bispinor is equivalent to an irreducible 4-tensor a^pa... of rank k + 2, antisymmetric 
+in the indices [f.iv] and symmetric in all the other indices. The irreducibility of this tensor signifies that it 
+gives zero on contraction with respect to any pair of indices and on dualization with respect to any 
+three indices (i.e. eKlLVp a^po.. = 0); the latter condition implies that the result is zero on taking the cyclic 
+sum over three indices, pv and any one other. 
+When l = k + 4, the bispinor is equivalent to an irreducible 4-tensor .. of rank k + 4, having the 
+following properties: it is antisymmetric in the pairs of indices [Ap] and [vp], symmetric in all others, 
+symmetric for interchange of [Ap] with [vp], and gives zero on contraction with respect to any pair of 
+indices and on dualization with respect to any three indices. 
+Generally, when l = k + 2n, the bispinor is equivalent to an irreducible 4-tensor of rank k + 2n, 
+antisymmetric in n pairs of indices and symmetric in the other k indices. 4-tensors antisymmetric in 
+t Spinors of odd rank are realizations of two-valued representations of the group: a spatial rotation 
+through 360° changes the sign of spinors, so that two matrices of opposite sign correspond to each 
+element of the group. 

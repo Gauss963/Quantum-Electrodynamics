@@ -1,0 +1,30 @@
+564 
+Radiative Corrections 
+§126 
+(here we use the results (126.14) which follow from the presence of the two delta 
+functions in the numerator, and which show that |q| < <o).t From (126.7) it is then 
+seen that A2(s, t) also must be negative when s > 0 and t > 0 (since, as is evident 
+from (126.16), A2(s, t) does not change sign). This means that the upper sign must 
+be taken in (126.17), giving finally 
+A2 77 {st[st - 4m2(s + t)]}1/2’ 
+(126.18) 
+Since, from its significance, A2(s, t) must be real, there is a further condition: as 
+well as s and t, the expression in brackets in the denominator must be positive: 
+st - 4m2(s + t) ^ 0, ] 
+s > 0, t > 0. 
+These inequalities define the region (shaded in Fig. 23) over which the integration is 
+to be taken in the double dispersion integral (126.8). The region is bounded by the 
+curve 
+(126.19) 
+st - 4m2(s + t) = 0, 
+with asymptotes s = 4m2 and t = 4m2. 
+The dispersion relations in the form (126.5) and (126.8) do not yet take account 
+of the renormalization conditions; if they were applied as they stand, the integrals 
+would be divergent and would need to be regularized. The renormalization con¬ 
+dition for the amplitudes M(s, t) is 
+Af(0,0) = 0: (126.20) 
+the photon-photon scattering amplitude must be zero when k\ = k2 = k3 = k4 = 0 
+(and therefore s = t = 0), since k = 0 implies a potential constant in time and space, 
+corresponding to no physical field; this condition will be further discussed in §127. 
+t This is, of course, not fortuitous: Ais is negative, in fact, because of the unitarity condition, as is 
+especially clear when t = 0 and A]s determines the total cross-section. 

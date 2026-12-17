@@ -1,0 +1,34 @@
+150 
+Particles in an External Field 
+§40 
+wheret 
+s‘-px-flw>(pA>-2(W)A!ld4’- ms> 
+0 
+To determine the conditions to be imposed on the constant bispinor w, we must 
+suppose that the wave is “switched on” with infinite slowness, starting from 
+t = -oo. Then A -> 0 when kx->-°o, and ip must become the solution of the free 
+Dirac’s equation. Consequently, u = u(p) must satisfy 
+(yp - m)u = 0. (40.9) 
+This condition rejects the “redundant” solutions of the second-order equation. 
+Since u is independent of time, the condition remains valid for finite kx. Thus u(p) 
+is the same as the bispinor amplitude of the free plane wave; we shall take it to be 
+normalized by the same condition (23.4): uu = 2m. 
+The foregoing arguments also show immediately the normalization of the wave 
+functions (40.7). The infinitely slow application of the field does not alter the 
+normalization integral. Hence it follows that the functions (40.7) satisfy the same 
+normalization condition, 
+J i/rjS’ifrp d3x = J i/y-y VP d3x = (2ir)38(p' - p), (40.10) 
+as the free plane waves. 
+Let us calculate the current density corresponding to the functions (40.7), first 
+noting that 
+=: 
+and hence obtaining by direct multiplication 
+Je(pA) e2A2\\ 
+r = = j-y ~ ‘A- + ^ 
+(40.11) 
+If the are periodic functions, and their time-average value is zero, the mean 
+value of the current density is 
+(40-12> 
+We can also find the kinetic momentum density in the state ipp. The kinetic 
+t This S is the same as the classical action for a particle moving in the field of a wave; cf. Fields, 
+§47, Problem 2. 

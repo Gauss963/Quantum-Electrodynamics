@@ -1,0 +1,35 @@
+§72 The Chronological Product 285 
+of time instants in the successive factors of the product (72.6). In particular, putting 
+-> -oo? tf -> +oo, we have 
+<h(+oo) = S<h(-oo), 
+(72.8) 
+where 
+S = T exp {-i f V(t) dt J. 
+(72.9) 
+The significance of writing the formally exact solution of the wave equation in 
+the form (72.7)-(72.9) is that it easily leads to the series in powers of the 
+perturbation 
+S = jjtjjfr / dt> f dtl ■ ■ ■ / dtk ■ T{^0«)V(f2)... V(tk)}. (72.10) 
+— 00 —00 — 00 
+Here, in each term, the kth power of the integral is written as a k-fold integral, and 
+the symbol T signifies that in each range of values of the variables tu t2,..., tk the 
+corresponding operators must be put in chronological order, with the value of t 
+increasing from right to left.t 
+It is evident from the definition (72.8) that, if the system was in a state (an 
+assembly of free particles) before the collision, the probability amplitude for a 
+transition to a state <t>f (another assembly of free particles) is the matrix element Sfi. 
+Thus these form the S-matrix. 
+The electromagnetic interaction operator has already been given in §43: 
+V = eJ(jA)d3x. (72.11) 
+Substitution of this in (72.9) gives 
+S = T expj-ie J (jA) d4x}. (72.12) 
+It is important to note that the operator (72.12) is relativistically invariant. This is 
+seen from the facts that the integrand is a scalar, the integration over d4x is 
+invariant, and the time-ordering operation is invariant. The last point, however, 
+needs further explanation. 
+The order of two time instants fi and t2, i.e. the sign of 12- tu is independent of 
+the frame of reference chosen if these instants relate to world points X\ and x2 
+separated by a time-like interval: (x2-x02>0. In such a case the invariance of 
+t The derivation of the rules of relativistic perturbation theory by means of the expansion (72.10) is 
+due to F. J. Dyson (1949). 
+QE4 - T 

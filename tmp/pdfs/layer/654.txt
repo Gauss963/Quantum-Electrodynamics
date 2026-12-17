@@ -1,0 +1,37 @@
+640 
+Electrodynamics of Hadrons 
+§142 
+|k| and oj are distinguished in each formula, with a view to possible applications to 
+real photons and also virtual photons, for which the two quantities are not equal. 
+In (142.7) and (142.8) it is assumed that the spherical tensor Q/m (here denoted 
+by Q/m) is a true tensor. If it is a pseudotensor (denoted by Qffl), then (142.6) defines 
+the pseudovector a, and substitution in (142.5) gives the Ml transition current: 
+J/i = 1‘ (21- l)W/(2/ + l) lklf ? (-1)' . (142.9) 
+pfi = 0. 
+The quantities Q\]% and Q^} are the hadron electric and magnetic multipole 
+transition moments. Their role in hadron electrodynamics is exactly analogous to that 
+of the corresponding quantities in electron electrodynamics. However, for electron 
+systems these moments can in principle be calculated from the wave functions (as the 
+matrix elements of the corresponding operators), whereas in hadron electrodynamics 
+they occur as phenomenological quantities whose values are determined from 
+experiment. 
+The normalization of these quantities in (142.7)-(142.9) is chosen so as to agree 
+with their definition in §46. This can be verified by regarding the currents (142.7)- 
+(142.9) as Fourier components of the transition current in the coordinate represen¬ 
+tation. For example, expanding the factor e~lk r in the integral 
+P/i(k) = f Pfi(r)e lk rd3x (142.10) 
+by means of (46.3), we get 
+P/i(k) = 4m1 2 Ym(n) f P/i(r) Ytm(r/r)g,(|k|r) d3x. 
+I, m J 
+Retaining the term with the smallest value of l such that the integral is non-zero, 
+and replacing gt (|k| r) for |k|r <11 by the first term in its expansion (46.5), we return 
+to (142.9), with 
+Q\m = / rlPf.(r)Ylm(rlr)d3x, (142.11) 
+in agreement with the definition (46.7). 
+It can also be shown that, when applied to the emission of a real photon, the 
+formulae derived above give results already known. The amplitude of a transition 
+with emission of a photon having momentum k= con and polarization e = (0, e) is 
+M/f = - e V(4ir)e* • J/f. (142.12) 
+If the nucleus has definite values of the angular-momentum component Mi and Mf 
+in the initial and final states, only one term remains in each sum over m in 
+(142.7)-(142.9), namely that with m=M/-M/. Since, from (16.23), the products 

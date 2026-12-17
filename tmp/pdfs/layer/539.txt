@@ -1,0 +1,44 @@
+§119 
+Calculation of the Mass Operator 
+525 
+The change of variable k-^k+px brings the integrand in (119.3) to a form in 
+which its denominator depends only on k2\ according to (131.17), (131.18) a 
+constant is then added to the integral: 
+J(P) = ~(d*k f dx2m(k2y-a2fX)~l4i7T2yP\ (1195) 
+0 
+(The term in yk in the numerator is here omitted, since it gives zero on integration 
+over the directions of the 4-vector k ; cf. (131.8).) 
+The regularization of this integral involves subtractions such as to reduce it to 
+the form (110.20). The latter expression gives zero on multiplication by the wave 
+amplitude w(p), if p is the 4-momentum of a real electron. Without bringing in u(p) 
+explicitly, we can formulate this condition as stating that M(p) vanishes when we 
+substitute 
+yp -> m, p2-^m2 
+(119.6) 
+The form of the integral (119.5) is convenient in that the 4-vector p appears in it 
+only as yp and p2, but not as kp. 
+Subtracting from (119.5) a similar expression after the substitution (119.6), we 
+get 
+i 
+“(S?{/d‘k /dxl2m -ypC- 
+0 
+1 
+-Jd4kj dx ^ij2 (yp-m) - U^iyp ~ m)|, (119.7) 
+with al = m2x2 + A2(l - x). 
+To complete the regularization, however, a further subtraction is needed: 
+according to (110.20), the substitution (119.6) should reduce to zero not only M(p) 
+itself but also M(p) without the factor yp-m. A corresponding subtraction 
+removes entirely the second and third terms in the braces in (119.7).t The first 
+integral is transformed by incorporating a further integration (using (131.5)), taking 
+n = 2, a = k2 - a2, and b = k2- at Then (119.7) becomes 
+i i 
+(yp - m) e2 j d4k J dx J dz 
+o o 
+(yp + m)[2m - yp(l - x)]x(l - x) 
+[k2 - al + (p2 - m2)x(l - x)z]3 ’ 
+t Thus, in the process of renormalization “en route” (§110) we omit corrections to the renor¬ 
+malization constant Z\. The corresponding integrals are logarithmically divergent. If we use a ‘‘cut-off 
+parameter” A2>m2, p2, and limit the region of integration over d4k by the condition k2=^A2, the 
+correction can be explicitly calculated; the result is 
+Z, = 1 + Z\'\ ZV> —^glog^ + log^ + l]. (119.7a) 
+QE4 - 

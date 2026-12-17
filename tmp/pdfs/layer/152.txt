@@ -1,0 +1,36 @@
+138 
+Particles in an External Field 
+§36 
+where A' is another normalization constant, 
+"=z“e/p- ,3613> 
+the value of £ is real, since y2 + (Zae/p)2 = k2 + (Zamlp)2. 
+According to the formula 
+F(a, J3, z) = ezF(p - a, J3, -z) 
+(see QM, (d. 10)), we have 
+F(y + 1 - iV, 2y + 1, -2ipr) = e~2iprF(y + ii>, 2y + 1,2ipr) 
+= e~2iprF*(y - iv, 2y + 1, -2ipr). 
+Hence 
+/, g = 2iA'V(e ± m)(2pry ] im, re{6l(pr+^F(y - tV, 2y + 1, -2ipr)}. (36.14) 
+The normalization coefficient A' is found by comparing the asymptotic expression 
+for this function with the general formula (35.7) for a normalized spherical wave. The 
+resulting expression for the wave functions of the continuous spectrum (which we 
+shall afterwards verify) isf 
+= ,3/2 jm±e ijr(y + 1 + iv)| (:2pr)y 
+1,8 V S r(2y + l) r 
+x im, re{el(pr+i)F(y - iv, 2y + 1, -2ipr)}. (36.15) 
+The asymptotic expression for this function is derived by means of QM (d. 14), 
+where only the first term is now significant, the second decreasing as a higher 
+power of 1/r: 
+f,g = V2 Is ± m 
+r V e 
+sin, cos(pr + 8K + v log 2pr - \ Itt), 
+(36.16) 
+where 
+8k — £ — arg T(y + 1 + iv) — \i:y + \lir, 
+or 
+p2i8K = k - ivmie T(y + 1 - iV) 
+y — iv T(y + 1 + iv)e 
+(36.17) 
+(36.18) 
+For future reference, we shall give an expression for the phase in the ultra- 
+t The wave functions for a repulsive field are obtained by changing the sign of Za, i.e. that of v. 

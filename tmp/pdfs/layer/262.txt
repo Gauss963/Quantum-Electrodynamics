@@ -1,0 +1,37 @@
+The Scattering Matrix 
+248 
+§64 
+already present), and if the integration is taken over some large but finite volume V 
+and a time interval t, the result is Vt/(27r)4.f Thus we can write 
+|S/i|2 = (2t7)48(4)(P/ - Pi)|T}i|2Vf. 
+Dividing by t, we obtain the transition probability per unit time: 
+= (2tt)48(4\P^- Pi)\Tfi\2V. (64.5) 
+Each of the free particles, initial and final, is described by its own wave 
+function—a plane wave having some amplitude u (a bispinor for an electron, a 
+4-vector for a photon, and so on). The structure of the scattering amplitude Tfi is of 
+the form 
+Tfi = wf wf .. .Qu\U2 ..(64.6) 
+where on the left we have the amplitudes of wave functions of final particles, and 
+on the right those of initial particles; Q is some matrix relating to the indices of the 
+wave amplitude components of all the particles. 
+The most important cases are those where the initial state comprises only one 
+or two particles. Then we have respectively the decay of one particle or the 
+collision of two particles. 
+Let us first consider the decay of a particle into any number of other particles 
+having momenta p^, in an element n d3p'a of momentum space; the suffix a labels 
+the particles in the final state, so that 2 p'a = Pf. The number of states in this element 
+and in the normalization volumet V is 
+n v d3P'j(2TT?. 
+The expression (64.5) must be multiplied by this quantity: 
+dw = (277)48<4)(P/ - P,)|T/,|2V n (64.7) 
+The wave functions used in calculating the matrix element must be normalized 
+to “one particle in the volume V”. For an electron, e.g., the wave function is the 
+plane wave (23.1); for a particle with spin one it is (14.12); for a photon it is (4.3). 
+All these functions include the factor l/V(2eV), where e is the energy of the 
+particle. Henceforth, however, it will be convenient to omit such factors in the 
+wave functions, and include them in the expression for the probability. Thus the 
+t This can be shown in a different way by first calculating the integral over each coordinate in (64.4) 
+for a finite range and then making the limits tend to infinity by means of QM, (42.4): 
+.. sin2a£ */ v 
+lim —-—2— = 718(0;). 
+t For greater clarity, in the calculations in this section, we shall not take V to be unity. 

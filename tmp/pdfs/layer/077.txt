@@ -1,0 +1,38 @@
+§17 
+where 
+Four-dimensional Spinors 
+63 
+gap = (_J J). (17.4) 
+so that 
+^ = e, &=-€*. (i7.5) 
+Then the invariant becomes the scalar product £“3a, and |“3a = 
+£ OL 
+ba ' * 
+The properties so far stated are formally the same as those of three-dimensional 
+spinors. A difference arises, however, when complex-conjugate spinors are con¬ 
+sidered. 
+In the non-relativistic theory, the sum 
+^y* + ^V2*, (i7.6) 
+which determines the probability density for the localization of the particles in 
+space, must be a scalar, and the components i//a* must therefore be transformed as 
+the covariant components of a spinor; the transformation (17.1) must therefore be 
+unitary (a = 5*, ]8 = - y*). In the relativistic theory, however, the particle density 
+is not a scalar, but is the time component of a 4-vector. The above-mentioned 
+condition therefore no longer applies, and the transformation coefficients need 
+satisfy no condition other than (17.2). The four complex quantities a, /3, 7, 8 under 
+the condition (17.2) alone are equivalent to 8 - 2 = 6 real parameters, in accordance 
+with the number of angles which define a rotation of the 4-coordinate system 
+(rotations in six coordinate planes). 
+Thus complex-conjugate binary transformations are quite different, and in the 
+relativistic theory there exist two types of spinors. A special notation is customary, 
+in order to distinguish these two types: the indices of spinors which are trans¬ 
+formed by the complex conjugate formulae to (17.1) are written with dots over 
+them and are called dotted indices. Thus, by definition, 
+(17.7) 
+where the sign ~ denotes “is transformed as”. The transformation formulae for a 
+“dotted” spinor are therefore 
+V' = aV + P’V, Vif = y*V + SV. (17.8) 
+The operations of raising and lowering the dotted indices are carried out in the 
+same way as for the undotted indices: 
+Vi= V2> V2 = ~Vl- (17.9) 
+The behaviour of 4-spinors as regards spatial rotation is the same as that of 

@@ -1,0 +1,14 @@
+596 
+Radiative Corrections 
+§131 
+In the final expressions for the radiative corrections there is frequently a 
+transcendental function defined by the integral 
+F(^) = |log(l+x) dx (131.19) 
+0 
+sometimes called Spence’s function. Some of its properties (given here for 
+reference) are 
+F(£) + F(l/£) = in2 + 5 log2 (131.20) 
+F(-£) + F(-l + £) = -U2 + log£log(l-a (131.21) 
+F(1) = tW2, F(-l) = -U2. (131.22) 
+The expansion for small £ is 
+F(0 = t-k2 + k3-U4+---- (131.23) 

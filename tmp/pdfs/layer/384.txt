@@ -1,0 +1,41 @@
+§88 
+370 Interaction of Electrons with Photons 
+photons. Substituting in (88.4), we find the angular distribution of the annihilation 
+photons: 
+a - r^ml fg2 + P2(l + s^2 A) 2p4 sin4 0 1 A 
+a 4e|p| £2 p2 cos2 0 (£2- p2 cos2 6)2\ 
+(88.13) 
+In the ultra-relativistic case this has symmetrical maxima in the directions 6 = 0 
+and 6 = 7r. Near 6 = 0, we have 
+dc,~^WT^W) (ultra-relativistic). 
+The total cross-section is obtained from (88.6): 
+(88.14) 
+(88.15) 
+where v = |p|/e = V(£2- m2)le is the velocity of the colliding particles. 
+We shall not discuss here the details of the polarization effects in annihilation,! 
+but merely consider certain qualitative features of these effects in the limiting cases 
+where the velocity v of the colliding particles is large or small. The process will be 
+considered in the centre-of-mass system. 
+In the limit v -»0, only the state with orbital angular momentum of relative 
+motion l = 0 gives a non-zero contribution to the cross-section. But the S state of 
+the electron + positron system has negative parity (§27, Problem). In odd states of a 
+two-photon system, their polarizations are orthogonal (§9). The same must there¬ 
+fore be true of the annihilation photons in the non-relativistic case. 
+If the electron and positron are polarized, their annihilation is possible (again in 
+the non-relativistic case) only if their spins are antiparallel: since the annihilation 
+occurs in the S state, the total angular momentum of the system is equal to the 
+total spin of the particles, which is 1 when the spins are parallel. The two-photon 
+system, however, has no state with total angular momentum 1 (see §9). 
+In the ultra-relativistic limit (u -» 1), the annihilation of a longitudinally polarized 
+(helical) electron and positron is possible only when their helicities have opposite 
+signs.! In this limit, helical particles behave as neutrinos (see the end of §80), and 
+the electron and positron undergoing annihilation must be analogous to a neutrino 
+and an antineutrino, whence the result stated follows. 
+The annihilation of an electron and a positron with the same helicity occurs, in 
+the ultra-relativistic case, only when terms containing m are taken into account. The 
+amplitude of this process differs, in order of magnitude, by a factor mle from that 
+of the annihilation of a pair with parallel spins; the cross-section accordingly differs 
+by a factor (m/s)2. 
+t See W. H. McMaster, Reviews of Modem Physics 33, 8, 1961. 
+$ Since the directions of the particle momenta are also opposite (in the centre-of-mass system), 
+helicities of opposite sign correspond to parallel spins. 

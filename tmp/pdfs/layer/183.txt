@@ -1,0 +1,40 @@
+§46 
+Electric Multipole Radiation 
+169 
+In particular, for j = 1 we have 
+w\i=^fe2\(Q\%m)fi |2. (46.10) 
+The quantities Q{S are related to the components of the electric dipole moment 
+vector by 
+eQW = idz, eQtl, = +^(dx± id,). (46.11) 
+Summing (46.10) with respect to m, we naturally obtain the earlier formula (45.7) 
+for the total probability of dipole radiation. 
+The angular distribution of multipole radiation is given by formula (7.11). When 
+this is normalized to the total emission probability wjm, we have 
+dwim = |Y$(n)|2w/m do 
+= |(ffTjlvnyjm|2^. (46.12) 
+In particular, for j = 1, 
+cos 0, Yi,±i 
+sin 6 
+where 6 and <£ are the polar angle and azimuth of the direction n relative to the 
+z-axis. On calculating the gradient, we find that the angular distribution of dipole 
+radiation with a definite value of m is given by 
+dwio = Wio 3— sin2 6 do, 
+077 
+dw i,±i = Wl,±l 
+3 1 + cos2 6 
+871 2 
+do. 
+(46.13) 
+These expressions could also, of course, be obtained from formula (45.6) by putting 
+firstly (for m = 0) dx = dy = 0, dz = d, secondly (for m = ± 1) dy = + idx = d/V2, 
+d2 = 0. 
+If the order of magnitude of the dimensions of the system (atom or nucleus) is 
+a, then that of the electric multipole moments is, in general, C® ~ a]. The 
+probability of multipole radiation is 
+ak(ka)2}. (46.14) 
+When the multipole order increases by one, the probability decreases by a factor 
+~(ka)2. 
+The laws of conservation of angular momentum and parity imply certain 
+selection rules which restrict the possible changes in the state of the radiating 
+system. If the initial angular momentum of the system is Jh then, after emission of 
+a photon with angular momentum j, the angular momentum of the system can have 

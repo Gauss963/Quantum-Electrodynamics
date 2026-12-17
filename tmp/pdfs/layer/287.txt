@@ -1,0 +1,40 @@
+§69 Symmetry of Helicity Scattering Amplitudes 
+would lead only to the equation 
+273 
+(AbAc|SJ|Aa) — <Aa-|SJ|AbAc->, 
+in which the right-hand side refers to the process inverse to disintegration. We shall 
+see later (§71) that the condition of CPT invariance, together with unitarity 
+requirements, does lead to a relation, although a more restricted one, between the 
+disintegration probabilities for the particle and the antiparticle. 
+PROBLEMS 
+Problem 1. Using (69.6), obtain a classification of the possible states of a two-photon system. 
+Solution. In this case Ai, A2 = ±1. For even J (>0), according to (69.6), three states symmetric in Ai, 
+A2 are allowed: 
+(a) lf/JM 11, (b) (c) "h 1* 
+For odd J (>1), one antisymmetric state is allowed: 
+(d) lf/JM 1,-1 — if/JM-1, 1- 
+States (c) and (d) also have a definite parity (+1): according to (69.4), 
+P (IpJM 1,-1 ± 1, l) = ± (— -1 ± 1, l); 
+the factor ± (- 1)J - 1, since the upper sign refers to even values of J and the lower sign to odd values. States 
+(a) and (b) themselves have no definite parity, but even and odd states are obtained by taking the 
+combinations 
+(a') if/JMU + iffJM-1,-1, (b') ifjJMU — 
+When J = 0, only Ai = A2 is allowed by the condition |A1 - A2| ^ J, so that state (c) does not occur, leaving one 
+even and one odd state, (a') and (b'). Finally, if J = 1, state (d), which is the only possible state for odd J, is 
+forbidden because it has A = 2 > J. Thus we arrive at the table (9.5) for the permissible states. 
+Problem 2. In the non-relativistic approximation, the total angular momentum J of the system is 
+found by adding the spin S and the orbital angular momentum L. For a system of two particles, find the 
+relation between the states \JLSM) and |/MAiA2). 
+Solution. According to the rule for constructing wave functions when adding angular momenta, 
+we have 
+ijjJLSM = Si^a^sj^CTiCr^SMs^^LM^MLAfsI/M), (1) 
+where if/S(r are the eigenfunctions of the spin s with component or along a fixed z-axis, ifjLML those of the 
+orbital angular momentum L with component Ml; the expression in the braces corresponds to the 
+addition of si and S2 to give S, after which S is added to L to give J; the summation is over all m-type 
+indices. Let all functions be expressed in the momentum representation, as functions of the direction n 
+of the momentum p = pi, and let the functions i//S(T be expressed in terms of the functions i//„a of the 
+helicity states by means of QM, (58.7): 
+lffstcri ~ ^ DA|0-[(n)l//nAp 
+^s2<t2 = ^ D-t2<r2( 
+</>lml — Ylml( n) 
+For the function i{/lml, we have 

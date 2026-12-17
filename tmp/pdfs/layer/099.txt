@@ -1,0 +1,45 @@
+§23 Plane Waves 
+shall always normalize the bispinor amplitudes by the invariant conditions 
+85 
+UnUn = 2m, ] 
+(23.4) 
+u -pU-p = -2m, I 
+where the bar over a letter denotes, as usual, Dirac conjugation: u = u*y°. Multiplying 
+equations (23.3) on the left by u±p, we obtain (u±pyu±p)p = 2m2 = 2p2, whence 
+upyup = U-pyu~p = 2 p. (23.5) 
+It may be noted that the change from the formulae for up to those for U-p is made 
+by changing the sign of m. 
+The current density 4-vector is 
+J = 1I/±p7[1/±p 
+1 _ 
+2e m±pYm±p 
+p/e, 
+(23.6) 
+i.e. = (1, v), where v = p/e is the velocity of the particle. Hence we see that the 
+functions ij/p are “normalized to one particle in the volume V = 1”. 
+Equations (23.3) show that the components of the wave amplitude are related, 
+but the actual form of the relations depends, of course, on the specific represen¬ 
+tation of ijj. For the standard representation they are found as follows. 
+From equations (21.19) we have, for a plane wave, 
+(e — m)</> — p • arx = 0, 
+(e + m)x ~ p * ct(/> - 0. 
+(23.7) 
+From these we find the relation between </> and x in two equivalent forms: 
+</> = p ‘ cr 
+8 - m 
+X=JLJL 
+x e + m </>; 
+(23.8) 
+their equivalence is evident on multiplying the first form on the left by p • crl(e + m) 
+and using the results (p • cr)2 = p2 and e2-m2 = p2, which gives the second form. 
+The common factor in </> and x is chosen to satisfy the normalization condition 
+(23.4). Thus we obtain for up, and correspondingly for u-p, the expressions 
+un = /V(e + m)w 
+\V(e “ nt)(n • cr)w ), U-p = ( V(e - m)(n • cr)w' 
+V(e + m)w' 
+(23.9) 
+the second formula is obtained from the first by changing the sign of m and 
+replacing w by (n • or)w'. Here n is a unit vector in the direction of p, and w is an 
+arbitrary two-component quantity subject only to the normalization condition 
+w*w = 1. 
+(23.10) 

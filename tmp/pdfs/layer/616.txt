@@ -1,0 +1,49 @@
+602 
+Asymptotic Formulae of Quantum Electrodynamics 
+§133 
+we have 
+or 
+e 
+2 
+c 
+1 + (e5/37r)log(A2/m2)’ 
+(133.3) 
+1 - (c2/3tt) log(A2/m2)* 
+(133.4) 
+If we formally take the limit A->o° in (133.3), then c2->0 whatever the form of 
+the function e?(A). This “zeroizing” of the charge means, of course, that no 
+rigorous renormalization is possible. The limit cannot be taken, however, without 
+violating the assumptions made in deriving (133.3). It is seen from (133.4) that, as A 
+increases (for a given value of e2), e2 also increases; and the formulae cease to be 
+valid even when e2~ 1, since their derivation is based on the assumption that 
+e? 1 
+(133.5) 
+as the condition for perturbation theory to be applicable to the “intrinsic” 
+interaction. The failure of the inequality (133.5) to be satisfied as A increases is of 
+fundamental significance. It shows that quantum electrodynamics is logically in¬ 
+complete as a theory that is based on weak interaction. This essentially implies that the 
+existing theory as a whole is logically incomplete, since its entire formalism is based on 
+the possibility of treating the electromagnetic interaction as a weak perturbation. All 
+the quantities calculated by the theory are found as series in powers of e2, which are in 
+fact asymptotic series. In order for them to have a definite meaning when e\ is not 
+small, further arguments would be needed which do not follow from the general 
+principles of the existing theory. 
+It must also be emphasized, however, that in quantum electrodynamics these 
+difficulties cannot be more than theoretical ones. They arise at enormous energies 
+that are of no practical significance.! We may expect that in reality the elec¬ 
+tromagnetic interactions will very much sooner be “merged” with the weak and 
+strong interactions, so that pure electrodynamics is no longer meaningful.! 
+To conclude this section, we shall show how formulae (133.3) and (133.4) can be 
+derived by simple arguments based on the significance of renormalization and on 
+dimensional reasoning (M. Gell-Mann and F. E. Low, 1954). 
+Let us consider the square of the unrenormalized charge as a function of the 
+cut-off parameter, e2(A2), and define a function d as the ratio of the values of e2c for 
+two different arguments: e2c(Ai) = e2(A2) d. When A?, A2>m, the function d is 
+independent of m and, being dimensionless, can depend only on the likewise 
++ For example, the equation {a! it) log(e2/m2) = 1 is satisfied when e ~ 1093m. 
+t The opposite situation occurs in theories where the interaction between particles is mediated not 
+by the electromagnetic field but by Yang-Mills fields. The relation between the renormalized and 
+unrenormalized charges in such theories is given by an expression of the type (133.4), but with the 
+opposite sign in the denominator, so that, for a given value of e2, the unrenormalized charge el 
+decreases with increasing A. This is called asymptotic freedom of the theory. Such a theory is, of 
+course, fundamentally different from the theory with zeroized charge. 

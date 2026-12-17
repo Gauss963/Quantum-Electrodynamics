@@ -1,0 +1,44 @@
+§124 
+Radiative Shift of Mesic-atom Levels 
+551 
+by means of the formulae in §34, and leads to a dependence of the level shift on the 
+number j also. The result is 
+$Enij — 4 mc2Z4 
+3im3 
+Lni + 3 j(j + 1)-I(I + 1)- 
+8 l(l + l)(2i + l) 
+1*0. 
+(123.20) 
+Thus the radiative shift removes the last degeneracy which remains after the 
+spin-orbit interaction has been taken into account, namely the degeneracy of levels 
+having the same n and j but different l = j ±\. For example, the numerical value of 
+L2i is +0.030, and formulae (123.18)—(123.20) give as the difference of the 2si/2 and 
+2pi/2 levels of the hydrogen atom 
+-E 20(1/2) -E2i(i/2) — 0.41mc2a:5, 
+corresponding to a frequency of 1050 MHz. 
+§ 124. Radiative shift of mesic-atom levels 
+At the end of §118 the electron vacuum polarization has been shown to play an 
+important role in the (second-approximation) radiative correction to the magnetic 
+moment of the muon. This still more true (and even in the first approximation) as 
+regards the radiative level shift in i±-mesic hydrogen, a hydrogen-like system 
+consisting of a proton and a muon (A. D. Galanin and I. Ya. Pomeranchuk, 1952). 
+In calculating the level shift for an ordinary atom in §123, we took account, in 
+particular, of the electron vacuum polarization effect (the electron loop in the 
+diagram (121.2a)). If the muon vacuum polarization effect is similarly treated in the 
+mesic atom, the entire calculation can be applied to this case, simply replacing the 
+electron mass m = me by the muon mass mM. Since the relative shift (123.19) of the 
+levels does not depend on the electron mass, the same result is obtained for mesic 
+hydrogen. 
+It is easily seen that the electron vacuum polarization has a much stronger 
+effect on the level shift in the mesic atom, because the replacement of the muon 
+loop in the diagram by an electron loop implies the replacement of the muon 
+polarization operator by the electron polarization operator; and the polarization 
+operator SP(q2) is inversely proportional to the square of the particle mass for 
+non-relativistic values of q2. Hence the change mentioned must increase the effect 
+by a factor (mjme)2, and it is this contribution which determines the order of 
+magnitude of the level shift: 
+SEI\E\~ a\mjme)2, 
+or four orders of magnitude greater than in ordinary hydrogen.t The origin of this 
+effect can be more clearly seen by noting that the distortion of the Coulomb 
+t For a similar reason, the contribution of the muon vacuum polarization to the level shift in the 
+ordinary hydrogen atom is, conversely, negligible. 

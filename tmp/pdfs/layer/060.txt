@@ -1,0 +1,44 @@
+46 
+Bosons 
+§13 
+and a twofold repetition of the transformation would again yield an identity 
+(ip -»i//). All such definitions are equivalent, however. Since the properties of the 
+^-operators are unchanged on multiplication by a phase factor (cf. the end of §12), 
+we can simply write \peia/2 in place of i//, and thus again obtain the definition of 
+charge conjugation (13.6), (13.7). 
+Since charge conjugation replaces a particle by its antiparticle, which is not 
+identical with it, no new properties of a particle or a system of particles, as such, 
+will in general arise. 
+An exception is formed by systems comprising equal numbers of particles and 
+antiparticles. The operator C transforms such a system into itself, and so in this 
+case the operator has eigenstates, corresponding to*the eigenvalues C = ± 1 (since 
+C2 = 1). To describe the charge symmetry, we may regard the particle and the 
+antiparticle as two different “charge states” of the same particle, differing in the 
+value of the charge quantum number Q = ± 1. The wave function of the system is 
+the product of an orbital function and a “charge” function, and must be sym¬ 
+metrical with respect to simultaneous interchange of all the variables (coordinate 
+and charge) of any pair of particles. The symmetry of the “charge” function 
+determines the charge parity of the system (see the Problem at the end of this 
+section).t 
+The concept of charge parity, which arises in a natural manner for “strictly 
+neutral” systems, must apply also to strictly neutral “elementary” particles. In the 
+second quantization formalism, this concept is represented by the equation 
+4>c = ±4>, (13.8) 
+where the plus and minus signs correspond to charge-even and charge-odd particles 
+respectively. 
+Relativistic invariance implies invariance under 4-inversion (see §11). For a 
+scalar field operator (in the sense of 4-rotations) this means that 4-inversion must 
+give 
+r)->iK-t,-r) 
+with the right-hand side always positive. In terms of transformations of the 
+operators ap, bp, the transformation of ip(t, r) into i//(-t, -r) is obtained by inter¬ 
+changing the coefficients of e~lpx and eipx in (13.4), i.e. by making 
+ap->hp, hp-> ap. (13.9) 
+Since a-operators are replaced by b-operators, this involves interchange of parti¬ 
+cles and antiparticles. We see that, in the relativistic theory, there is a natural 
+requirement of invariance under a transformation in which spatial inversion (P) 
+and time reversal (T) are accompanied by charge conjugation (C); this is called the 
+CPT theorem.t 
+t In this discussion we are considering a particle with spin zero. The treatment given here can be 
+immediately generalized to other spin values; see, for instance, §27, Problem. 
+$ This theorem was enunciated by G. Liiders (1954) and W. Pauli (1955). 

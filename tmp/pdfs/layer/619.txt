@@ -1,0 +1,43 @@
+§134 
+Asymptotic Form of the Scattering Amplitudes 
+605 
+the energy increases: 
+s -»o°,\t\~ sO2 = constant, 0 ~ (|f|/s)l (134.6) 
+In such a case, dimensional arguments allow us to establish only that the combined 
+power of 1 Is and 1 It in da/dt is 2, and in the amplitude Mfi zero.t Hence, to find 
+the part of the cross-section that decreases least rapidly with increasing s, we have to 
+separate the factor that has the greatest power of 1 It. Such factors arise only if the 
+Feynman diagram can be divided into two parts between the ends 1, 3 and 2,4 by 
+cutting the lines of virtual particles. The total 4-momentum of such lines is px -p3, 
+and this leads to the factor that depends on t = (pi - p3)2. Thus the asymptotic form 
+of the diagram in the range (134.6) depends on the nature of the possible cuttings of 
+diagrams in the t channel. 
+Similarly, the asymptotic behaviour in the range 
+s-»o°, \u| ~ s(tt - 0)2 = constant, \tt - 0| ~ (\u\ls)\ (134.7) 
+corresponding to scattering through angles close to 7r, is governed by the nature of 
+the possible cuttings of diagrams in the u channel, i.e. between the ends 1,4 and 2, 3. 
+The simplest example is electron-electron scattering, described by the two 
+diagrams (73.13) and (73.14). The first of these allows cutting in the t channel at the 
+virtual photon line, and it determines the asymptotic form of the scattering amplitude 
+in the range (134.6). The virtual photon line corresponds to a D function that is 
+proportional to 1 It. The asymptotic forms of the amplitude and the differential 
+cross-section are 
+<x sit, da cc dt/t2. (134.8) 
+In the limit (134.7), close to the backward direction, the asymptotic form is deter¬ 
+mined by the “exchange” diagram (73.14); in that limit, 
+M/i oc slu, da du/u2. 
+For mutual scattering of different particles (electron and muon), there is no 
+exchange diagram, and so the cross-section for scattering through angles 6 ~ 7r 
+decreases in accordance with (134.3) and (134.4).$ 
+We shall show that these results for the asymptotic behaviour of electron- 
+electron scattering are unaffected by the inclusion of radiative corrections. To do 
+so, let us consider the corrections of various orders to the diagram (73.13). 
+It has already been shown that the diagrams which are corrections to the 
+internal D function (see (113.11)) or to the vertex parts (see (117.1)) lead only to 
+logarithmic corrections in the amplitude; they do not alter the power law (134.8). 
+We shall show that the same is true of the diagram allowing cutting at two (not one) 
+t These arguments assume a constant \t\> m2. The results thus obtained remain valid, as regards the 
+dependence on s (i.e. on the energy), even when |f| ~ m2. 
+t All these statements are, of course, in accordance with the results of §81; see (81.11) and Problem 
+6. 
+QE4 - NN 

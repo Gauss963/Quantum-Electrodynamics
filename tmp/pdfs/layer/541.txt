@@ -1,0 +1,39 @@
+§119 
+Calculation of the Mass Operator 
+527 
+As in the case of the photon propagator (cf. formulae (113.15) and (113.16) for the 
+polarization operator), the correction to G-1 is small only when the energy is so 
+small that 
+a 
+47T log-^2^ 1. 
+m 
+In the present case, however, the logarithmic increase is in a certain sense 
+fictitious, and can be eliminated by a suitable choice of gauge, i.e. of the function 
+D(0 in the photon propagator (L. D. Landau, A. A. Abrikosov and I. M. Khalat- 
+nikov, 1954). To achieve this, we put (in the notation of §103) 
+D(0 = 0, (119.12) 
+whereas formula (119.9) has been derived with the gauge 
+D(I) = D. (119.13) 
+This property of the gauge (119.12) makes it especially suitable for investigating the 
+theory when p2> m2, as we shall do in §132. 
+To prove the result stated, we note that, if only terms in e2 are concerned, the 
+transformation from the gauge (119.13) to (119.12) can be regarded as infinitesimal. 
+Accordingly, we can apply immediately the formula (105.14), with 
+dil\q) = -Dlq2 = -47rl(q2)2, 
+and also replace ^ in the integrand by G with the necessary accuracy. In the 
+integral over d4q, the important range is q > p, for which G(p - q) in the integrand 
+is much less than G(p) and can be neglected. Then 
+S»"1 = -G_2(p)S»(p) 
+= - ie2G-'(p) f dw(q) d V(2tt)4. 
+Finally, with the transformation (131.11) and (131.12), we have 
+89"'(p) ^ 
+4tt G 
+Q2) 
+e2 . A2 
+~4nypl°g72’ 
+where A is an upper limit, at which the divergence is removed by renormalization; 
+the renormalization consists in subtracting the same expression with p2«m2, 
+giving finally 
+1 e2 n2 
+477 m 
+This just cancels the difference 1 - G 1 in (119.11). 

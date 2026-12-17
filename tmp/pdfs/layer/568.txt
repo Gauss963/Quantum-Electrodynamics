@@ -1,0 +1,23 @@
+554 
+Radiative Corrections 
+§125 
+and a further five diagrams obtained from (125.4) by interchanging p_ and -p|. All 
+these include an extra power of e2 = a in comparison with (125.2), but we shall 
+show that in diagram (a) this extra order of smallness is cancelled by a denominator 
+which is also small when the electron and positron momenta are small. 
+All quantities will be taken in the centre-of-mass system, but, since the 
+4-momenta of the external lines in the diagrams are not assumed to be physical (i.e. 
+p2 /- m2), 8+/^ 8_ in this system, although p = -p_. Thus these 4-momenta are 
+P- = (e-,p), P+ = (e+,-p), 
+P- = (e-, P) pi = (ei,-pV (125.5) 
+8- + 8+ — £- + £+• 
+The binding energy of the electron and the positron in positronium is ~ ma2. Thus, 
+in the neighbourhood of the scattering-amplitude poles, with which we are con¬ 
+cerned, 
+|p| ~ |p'| ~ ma < m, 
+|e_ - m | ~ |e + - m| ~ p2/m ~ ma2,. . . (125.6) 
+The contribution to the vertex part from the diagram (125.4a) is 
+rffim = - ie4 J (ykG(q)y^)n(yvG(q - p_ - p+)yp)km x 
+x Dkp(q -p')D^(P- - q) d4ql(2tt)4. (125.7) 
+The important range of values of (q0, q) in the integral (125.7) is that which is 
+close to poles of both functions G simultaneously. In this range, |q| and |q0~ m \ are 

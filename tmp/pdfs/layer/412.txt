@@ -1,0 +1,41 @@
+398 Interaction of Electrons with Photons §92 
+Since the two particles (electrons) are identical, the matrix elements are calculated from the wave 
+functions 
+^ = V2(e""r *£ 'l’P' = Th(e""r±e~‘p'r) 
+where the signs + and - correspond to total spins 0 and 1 of the electrons (interchange of the electrons 
+corresponds to changing the sign of r). 
+The lengthy calculations lead to the following formula for the spectral distribution of the radiation: 
+do-u, = Bar2 jl7- 
+3x2 , 12(2-x)4-7(2-x)2x2-3x4 1 ]V(l-x) , 
+(2^7 +-(2-x)V(l-*)—cosh r~dx’ 
+where x = oj/e and e = p2/m is the initial energy of relative motion of the electrons; the cross-section is 
+averaged over values of the total spin of the electrons. The cross-section for energy loss by radiation is 
+e 
+(B. K. Fedyushin, 1952). 
+Problem 3. Determine the energy of the radiation resulting from the emission by a nucleus of a 
+non-relativistic electron in the s state. 
+Solution. The wave function of the emitted electron is an outgoing spherical s wave normalized 
+to unit total flux: 
+. 1 eipr 
+V(47tu) r ’ 
+see QM, (33.14). As the wave function of the final state of the electron (after emission of the photon), 
+we choose the plane wave 
+* - 
+The transition matrix element is 
+P fl = (P if)* = 
+P f -ip'-r+ipr d X 
+V(47tu) J r 
+477 p' 
+v p'" p 1 
+77 
+V ft)’ 
+the integral is calculated by means of (57.6a). The radiation energy is given by (45.8) on multiplying by 
+d3p'l(2tt)3 and integrating over the directions of p' (which is equivalent to multiplying by 477). The 
+spectral distribution of the emitted energy is then 
+dEa> = (2e2v'3l37rv) da>. 
+When (o -»0, the final velocity v' of the electron tends to u, and the formula agrees, as it should, with the 
+non-relativistic limit of the classical result; see Fields, §69, Problem. The total emitted energy is (in 
+ordinary units) 
+E = 4 
+I5ira 
+where e = imv2 is the initial energy of the electron. 

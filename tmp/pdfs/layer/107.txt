@@ -1,0 +1,41 @@
+§25 
+The Relation Between the Spin and the Statistics 
+93 
+An expression analogous to (25.5) is obtained for the momentum of the system, 
+i.e. the eigenvalues of the operator / d3x: 
+P = 2p(NpiJ + NpiJ). (25.6) 
+p, <J 
+The 4-current operator is 
+r = (25.7) 
+and the “charge” operator of the field is found to be 
+Q = J d3x 
+2 (Upo-Upcr + hpo-hpo-) 
+P 
+= 2 (Kcrdpcr ~ bpabpa + 1); (25.8) 
+P, & 
+its eigenvalues are 
+Q = 2 0V-Np<7). (25.9) 
+P, CT 
+Thus we again arrive at the concept of particles and antiparticles, and the whole 
+of the discussion of these in §11 is applicable. 
+But particles with spin \ are fermions, whereas those with spin zero are bosons. 
+An examination of the formal origin of this difference shows that it is due to the 
+different nature of the expressions for the “energy density” in the scalar and spinor 
+fields. In the scalar field the expression is positive-definite, and the terms a+a and 
+bb+ therefore both have a positive sign in the Hamiltonian (11.3). If the energy 
+eigenvalues are positive, the replacement of bb + by b+b must occur without change 
+of sign, i.e. in accordance with the Bose commutation rule. For the spinor field, 
+however, the “energy density” is not a positive-definite quantity, and hence the 
+term bb+ appears with the minus sign in the Hamiltonian (25.3); to obtain positive 
+eigenvalues, the replacement of bb+ must be accompanied by a change of sign, i.e. 
+must occur in accordance with the Fermi commutation rule. 
+The form of the energy density is directly related to the transformation 
+properties of the wave function and to the requirements of relativistic invariance. 
+In this sense we may say that the relation between the spin and the statistics 
+obeyed by the particles is likewise a direct consequence of these requirements. 
+The fact that particles with spin \ are fermions also leads to a general con¬ 
+clusion: all particles with half-integral spin are fermions, and those with integral 
+spin are bosons (including those with spin zero, as demonstrated in §ll).t 
+t The origin of the relation between the spin of a particle and the statistics which it obeys was first 
+elucidated by W. Pauli (1940). 
+QE4 - H 

@@ -1,0 +1,41 @@
+§51 Radiation from Atoms: The Zeeman and Stark Effects 189 
+§51. Radiation from atoms: the Zeeman and Stark effects 
+In an external magnetic field H (assumed weak), each atomic level with total 
+angular momentum J is split into 2J + 1 levels, 
+EM = E(0)+/iogMH, (51.1) 
+where E(0) is the unperturbed level, jjL0 the Bohr magneton, g the Lande factor, and 
+M the component of J in the direction of the field (see QM, §113). Thus the 
+degeneracy with respect to directions of the angular momentum is entirely 
+removed. 
+Spectral lines resulting from transitions between two split levels are cor¬ 
+respondingly split. The number of components of the line is determined by the 
+selection rule for the number M, according to which, for dipole radiation, we must 
+have 
+m=M-M' = 0,±1. 
+(51.2) 
+In addition to this rule, the transitions with M = M' = 0 are forbidden if also 
+J' = J. This is seen immediately from the general expressions (QM, (29.7)) for the 
+matrix elements of an arbitrary vector. 
+The components resulting from transitions with m = 0 and m = ± 1 are called tt 
+and a components respectively. Their frequencies are 
+ruov = h<om + fjioH(g-g')M, 
+h(oa = h(om> +tx()H[gM - g'(M ± 1)]. 
+(51.3) 
+In the particular case where g = g', we have 
+h(ov = ha)(0\ ha)* = ho)(0) + fiogH, (51.4) 
+whatever the value of M; thus, in this case, the line is split into a triplet with an 
+undisplaced tt component and two a components lying symmetrically on either 
+side of it (called the “normal” Zeeman effect). 
+The total probability (for all directions) of emission of radiation is proportional 
+to the squared modulus |(n'J'M'|d-m|nJM)|2. Hence, using formula (46.19) with 
+j = 1, we see that the relative probability of emission of each of the Zeeman 
+components of the spectral line is 
+l1' 1 J V (51.5) 
+VM' m -MJ' K } 
+In the particular case of the “normal” Zeeman effect there are only three 
+components, each arising from transitions with all initial values of M for given m. 
+Since 
+y (J' 1 
+mTm' W m 
+(51.6) 
+QE4 - 

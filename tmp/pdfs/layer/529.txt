@@ -1,0 +1,37 @@
+§116 
+Electromagnetic Form Factors of the Electron 
+515 
+Let us now consider the unitarity condition (111.12). In the scattering channel 
+(t < 0) there are no physical intermediate states in this case: one free electron 
+cannot change its momentum or give rise to any other particles. There are also, of 
+course, no intermediate states in the non-physical region. Hence, when t < 4m2, the 
+right-hand side of (111.12) is zero, so that the matrix Tfi (or, equivalently, Mfi) is 
+Hermitian: 
+Mfi = M1f. 
+The interchange of the initial and final states corresponds to the interchange of p2 
+and p i, and therefore to a reversal of the sign of k. Putting Mfi in the form (116.7), 
+we therefore have 
+Since sd(e\ - k) = s$(e)*(k), it follows that the transition-current matrix is also 
+Hermitian: 
+j/i=jt/ when t<4m2. (116.8) 
+Using the properties of the matrices y (21.7), we can easily prove that 
+(a2y^u{) = (Uiy^U2T, 
+(u2a^vUi) = - (wio-^w2)*- 
+Thus jt/ differs from jfi only in that the functions f(t) and g(t) are replaced by their 
+complex conjugates, and it then follows from (116.8) that these functions are real. 
+Thus 
+im f(t) = im g(t) = 0 when t<4m2. (116.9) 
+In the annihilation channel (t>4m2), the / state is a pair which can be 
+transformed into another pair with different momenta (elastic scattering) or into a 
+more complex system. The right-hand side of the unitarity condition is therefore 
+not zero, the matrix Mfi (and hence jfi) is not Hermitian, and so the form factors are 
+complex. 
+The analytical properties of the functions f(t) and g(t) are exactly similar to 
+those of the function 8P(t) discussed in §111, although it is difficult to prove them so 
+directly. These functions are analytic in the complex t-plane cut along the positive real 
+axis t > 4m2, with 
+/*(0 = /(**), g*(0 = £(**)• 
+The renormalization condition (110.19) applied to the vertex operator (116.6) 
+leads to the requirement 
+/(0)=1. 
+(116.10) 

@@ -1,0 +1,42 @@
+82 
+Fermions 
+§22 
+Since the matrices y have the same form in any frame of reference, the 
+quantities T are also independent of this frame, and they therefore form a tensor 
+which can be expressed entirely in terms of the metric tensor g^v, which has this 
+property. 
+From the tensor g^v of rank two, however, only tensors of even rank can be 
+constructed. Hence it follows immediately that the trace of the product of any odd 
+number of factors y is zero. In particular, the trace of each y is zero:t 
+tr y» = 0. (22.8) 
+The trace of a unit four-rowed matrix (which is implied on the right-hand side of 
+the commutation rule (22.1)) is 4. Thus, if we take the trace of both sides of (22.1), 
+we find 
+= g^v 
+(22.9) 
+The trace of the four-matrix product is 
+J'kpvp _ g^gVP — gkvgPP + gkpg^V 
+(22.10) 
+This formula may be derived, for instance, by “pulling” the factor yk in tr ykyilyvyp 
+to the right by means of the relation (22.1); after each interchange one of the terms 
+in (22.10) appears: 
+jxpvp _ 2g^jivp_t^p 
+— 2gkpigvp — 
+and so on. After all the interchanges there remains on the right -T^pA = -TkpiVp, 
+which we take to the left-hand side. The trace of a product of six y can similarly be 
+reduced to the traces of four-factor products, and so on. For instance, 
+XfjLvptn = gkprrvp(TT — gAvT^p<rT + gkp F^V(TT — gk(Tj'P/VpT + gkTTp 
+(22.11) 
+All the traces Tkp"'" are real, and they are non-zero only if each of the matrices 
+y°, y\ ... appears in the product an even number of times; both these results are 
+obvious from the above formulae. Hence we easily find that the trace is unchanged 
+when the order of the factors is reversed: 
+'j1 A jul ... per _ jap...pk 
+(22.12) 
+As already mentioned, the factors y usually appear as “scalar” products with 
+various 4-vectors. In such cases, formulae (22.9) and (22.10), for example, become 
+1 tr(ay)(by) = ab, 
+1 tr(ay)(by)(cy)(dy) = (ab)(cd) - (ac)(bd) + (ad)(bc). 
+(22.13) 
+t The trace of a matrix is invariant under the transformations y = UyU l. Thus the result (22.8) is 
+also evident from the expressions (21.3) for the matrices. 

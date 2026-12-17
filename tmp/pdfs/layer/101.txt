@@ -1,0 +1,35 @@
+§23 
+Plane Waves 
+87 
+As the two linearly independent solutions with “negative frequency” we take plane 
+waves in which the three-dimensional spinors are 
+w("}' - - = 2aiw(a); (23.16) 
+the significance of this choice will be shown in §26. 
+We can also find a representation of a plane wave such that in any frame of 
+reference (not only in the rest frame) the wave has only two components cor¬ 
+responding to definite values of the same physical property—the spin component in 
+the rest frame (L. Foldy and S. A. Wouthuysen, 1950). 
+Starting from the amplitude up (23.9) in the standard representation, we seek a 
+unitary transformation to such a representation in the form 
+Up= Uup, U = eWy'n, 
+where W is real; since y+ = -y, it follows that U+ = U~l. Expanding in series and 
+noting that (y • n)2 = -1, we put 
+U = cos W + y • n sin W; 
+cf. the derivation of (18.14) from (18.13). The condition that the second pair of 
+components in the transformed amplitude u'p should be zero gives 
+tan W = |p|l(m + e), 
+so that 
+TT m + s + (y • n)|p| 
+V[2e(e + m)] 
+In the new representation, 
+«; = V(2e)(£). 
+(23.17) 
+The Hamiltonian of the particle in this representation is 
+Hf = t/(a • p + /3m)U_1 = /3e, 
+(23.18) 
+where all the matrices /3, a and y belong to the standard representation. This 
+Hamiltonian commutes with the matrix 
+-ay 
+(o :)• 
+which is, in the new representation, the operator of a conserved quantity, the spin 
+in the rest frame. 

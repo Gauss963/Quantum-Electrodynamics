@@ -1,0 +1,43 @@
+64 
+Fermions 
+§18 
+3- spinors, for which, as we know, i//* ~ i/A According to the definition (17.7), the 
+4- spinor r]a therefore behaves under rotations in the same way as the contravariant 
+3-spinor if/a. The covariant components r\\ and rj2 therefore correspond, as the 
+components of the wave function of a particle with spin 2, to the eigenvalues \ and 
+of the spin component. 
+Spinors of higher rank are defined as sets of quantities which are transformed 
+as products of the components of a number of spinors of rank one. The indices of 
+these spinors of higher rank may be partly dotted and partly undotted. For 
+example, there exist three types of spinors of rank two: 
+In this respect, the statement of just the total rank of a spinor does not uniquely 
+define it; we shall therefore, where necessary, indicate the rank as a pair of 
+numbers (k, l), the numbers of undotted and dotted indices respectively. 
+Since the transformations (17.1) and (17.8) are algebraically independent, it is 
+not necessary to specify the sequence of dotted and undotted indices; in this sense 
+the spinors f and £^a, for example, are the same. 
+In order to be invariant, every spinor equation must have on each side the same 
+numbers of undotted and dotted indices, since otherwise the equation could not 
+remain valid when the frame of reference was changed. Here we must remember 
+that taking the complex conjugate implies interchanging dotted and undotted 
+indices. The relationship tj0^3 = (£a/3)* between two spinors is therefore invariant. 
+Spinors or their products can be contracted only.with respect to pairs of indices 
+of the same kind (dotted or undotted); summation with respect to two indices of 
+different kinds is not an invariant operation. Hence, from the spinor 
+£ala2 ■ ■ ■ akP;P2 ■ • • 0, 
+which is symmetrical in all k undotted indices and in all I dotted indices, we can 
+obtain no spinor of lower rank (since contraction with respect to a pair of indices in 
+which the spinor is symmetrical gives zero). Thus we cannot construct from the 
+quantities (17.10) a smaller number of linear combinations of them which in turn 
+are transformed into linear combinations of themselves by every transformation in 
+the group. That is, the symmetrical 4-spinors are realizations of the irreducible 
+representations of the proper Lorentz group. Each irreducible representation is 
+specified by the pair of numbers (k, l). 
+Each spinor index takes two values, and there are therefore k + 1 essentially 
+different sets of numbers oq, a2,..., au in (17.10) (containing 0, 1, 2,..., k ones and 
+k, k - 1,..., 0 twos) and l + 1 sets of numbers |3i, j32,... |3|. The symmetrical spinor 
+of rank (k, l) thus has a total of (k + l)(l 4- 1) independent components, and this is 
+also the dimension of the corresponding irreducible representation. 
+§18. The relation between spinors and 4-vectors 
+The spinor £a(3, with one dotted and undotted index, has 2x2 = 4 independent 
+components, the same as the number of a 4-vector. It is therefore clear that both 

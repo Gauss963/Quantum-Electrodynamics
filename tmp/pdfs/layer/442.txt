@@ -1,0 +1,43 @@
+428 
+Interaction of Electrons with Photons 
+§97 
+cross-section are almost comparable: 
+da(1) = %r2e^ log 
+0) 
+2 
+mco' 
+da(2) = far 
+2 d(x) . £ 
+3are-log —, 
+C0 CO 
+a) <m. 
+(97.5) 
+For formulae (97.2)-(97.5) to be valid, it is necessary that at least one of the 
+electrons should remain ultra-relativistic after emission of radiation, i.e. the photon 
+frequency must be sufficiently far from the hard boundary of the spectrum (the 
+maximum frequency a)max that can be emitted). The final energy of the electrons is 
+least, and the photon energy greatest, when both electrons move, after emission, in 
+the direction of the photon at equal speeds. The conservation laws then give 
+e + m = a)max + 2e', |p| = comax + 2|p'|. 
+Hence, eliminating e' and p', we have 
+(e + m - a>max)2 - (|p| - a)max)2 = 4m2 
+and 
+_ m(e - m) 
+&>max ~ m + s — |p|‘ 
+When e>m, a)max ~ e. Thus formulae (97.2)-(97.4) are valid if 
+(97.6) 
+o)max —co~e~o) > m. (97.1) 
+The cross-section (97.2) for emission by the fast electron is exactly equal to that 
+for electron-nucleus bremsstrahlung when the nucleus has Z = 1 (formula (93.17)). 
+This agreement is not fortuitous, and can be explained by considering the 
+significance of recoil in the emission process. 
+In deriving (93.17) we neglected the recoil of the fixed particle (the nucleus), 
+replacing it by a constant external field. This was equivalent to neglecting the time 
+component of the momentum transfer 4-vector q = p' - p + k (the recoil energy). 
+We shall show that, in the ultra-relativistic case, this treatment is permissible for 
+electron-electron as well as electron-nucleus bremsstrahlung. 
+We write 
+- q2 = - (e' + (o - e)2 + (pj + o> - pj)2 + (pi - px)2, (97.8) 
+where the subscripts indicate the components of the vectors p' and p (the initial and 
+final electron momenta) parallel and perpendicular to the direction of the photon k. 
+In the ultra-relativistic case the angles 6, O' between k and p, p' respectively are 

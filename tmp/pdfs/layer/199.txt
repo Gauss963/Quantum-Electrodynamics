@@ -1,0 +1,42 @@
+§49 
+Radiation from Atoms: The Electric Type 
+185 
+Thus the total intensity of all the lines in a spectral multiplet having a common 
+initial or final level is proportional to the statistical weight of that common level. 
+We may also consider the hyperfine structure of atomic spectral lines. The 
+hyperfine splitting of atomic levels is due to the interaction of the electrons with 
+the spin of the nucleus if the latter is non-zero (see QM, §122). The total angular 
+momentum F of the atom (including the nucleus) consists of the total electron 
+angular momentum J and the angular momentum I of the nucleus. Each component 
+of the hyperfine structure of the level n,J has a different value of the quantum 
+number F. 
+The rigorous law of conservation of angular momentum now leads to a rigorous 
+selection rule for the total angular momentum F: for electric dipole radiation, 
+|F'-F|^1^F + F'. (49.17) 
+But, in view of the extreme weakness of the interaction of the electrons with the 
+spin of the nucleus, this interaction may be neglected in calculating the matrix 
+elements of the electric (and magnetic) moments of the electron shell of the atom. 
+Thus the previous selection rules regarding the electron angular momentum J and 
+the electron parity remain valid also. In particular, the latter selection rule prohibits 
+electric dipole transitions between hyperfine structure components of the same 
+term: all these levels have the same parity, whereas such transitions can occur only 
+between states of different parity. 
+Since the dipole moment operator commutes with the nuclear spin, the depen¬ 
+dence of the matrix elements on the numbers I and F can be found explicitly, the 
+calculations differing only by an obvious change of notation from those given 
+above for LS coupling. The probability of emission, summed over the final values 
+of the component of the total angular momentum F, is 
+w (nJIF -> n'J'IF') = ^ ^fTT \<n’J’IF'Wd\\nJIF)\2 
+o) = a)(nJ -> n'J'), 
+and the square of the reduced matrix element is 
+(49.18) 
+Kn'J7F'||d||nJJF)|2 = (2F + l)(2F'+l){^ j}2|(n'J'||d||nJ>|2. (49.19) 
+PROBLEM 
+The majority of the lines in the spectra of the alkali metals can be described as resulting from 
+transitions of a single outer (optical) electron in the self-consistent field of the rest of the atom, which 
+forms a configuration of closed shells; the state of the atom is governed by LS coupling. Under these 
+conditions, determine the relative intensities of the fine structure components of the spectral lines. 
+Solution. The total angular momenta L and S = \ of the atom are equal to the orbital angular 
+momentum and spin of the optical electron. The parity of the state is therefore (-1)L (the parity of the 
+closed configuration of the rest of the atom being positive). The parity selection rules therefore forbid 
+the dipole transition with L' = L, and so only transitions with L' - L = ± 1 are possible. The transitions 

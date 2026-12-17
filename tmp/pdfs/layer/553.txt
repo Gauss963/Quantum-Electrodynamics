@@ -1,0 +1,35 @@
+§121 
+The Second Born Approximation 
+539 
+Instead of £1 and £2 we use the symmetrical combinations x = £1 + y = & - £2. 
+The integration over dy from 0 to x is elementary, and gives 
+i 
+j _ t7T2 f_ Xdx__ 
+1 2|pp J [bx2 - 2x +1 - (62/p2)x - iO][(l - x)2 - (62/p2)x - i0]1/2’ 
+o 
+where 
+b = (p2 + p • p')/2p2 
+= COS2 
+To calculate the integral over dx as 8-»0, we divide the range of integration 
+into two parts: 
+1 1 -8j 1 
+j • • • dx = j • • • dx + J • • • dx, 1 > 6i > 5/|p|. 
+0 0 1-8! 
+In the first integral we can put 6=0; thent 
+/ ■ dx = 2obj [lo8 bx!-2xfl - iol *' 
+0 
+= 2(1 - b) [log 1 -b + l7r\ 
+In the second integral we can put x = 1 everywhere except in the term (1 - x)2 and 
+8 = 0 in the first bracket in the denominator. Theni 
+1 8! 
+/ " ' dx = - 1 - b I [x,z - (S V) - i0]lh 
+1-8! 0 
+81 
+= ~T^ [ / [x'2-(52/p2)],,2 + 
+s/IpI 
+8/|p| ' 
++ i I [(8V)-x'!]',!] 
+t The term iO arises from the rule for avoiding the singularity, which gives the change in the argument of 
+the logarithm between 0 and 1 - 8i, namely from 0 to - tt as we pass below the branch point. 
+t Here again the singularity avoidance rule gives the sign of the square root as we go from positive to 
+negative values of the radicand. 

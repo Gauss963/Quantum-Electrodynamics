@@ -1,0 +1,39 @@
+140 
+Particles in an External Field 
+§37 
+Using (36.21) and determining from (35.11) the coefficient A0 (which will now be a 
+power function of r), we find the asymptotic form of the normalized wave function 
+of the discrete spectrum: 
+f = f (Zam/A - x)(m + e)A2 Tp -> 
+1 [2nr\Zam2r(2y + l + nr)j^ ’ r 
+(36.22) 
+This has already been used to determine the coefficient in (36.11). 
+§ 37. Scattering in a centrally symmetric field 
+The asymptotic expression for the wave function which describes the scattering 
+of particles in the field of a fixed centre of force may be written! 
+eipr 
+i// = uep eipz + u'ep> —. (37.1) 
+Here uep is the bispinor amplitude of the incident plane wave. The bispinor u'ep> is a 
+function of the direction of scattering n', and for any given value of n' its form (but 
+not, of course, its normalization) is the same as that of the bispinor amplitude of 
+the plane wave propagated in the direction n'. 
+We have seen in §24 that the bispinor amplitude of the plane wave is entirely 
+determined by specifying a two-component quantity, the three-dimensional spinor w, 
+which is the non-relativistic wave function in the rest frame of the particle. The flux 
+density is expressed in terms of the same spinor, and is proportional to w*w, with a 
+proportionality coefficient which depends only on the energy e and is therefore the 
+same for the incident and scattered particles. The scattering cross-section is 
+da = (w'* w'/w* w) do or, if as in §24 the incident wave is normalized by the condition 
+w*w = 1, 
+da = w'*w' do. 
+We define the scattering operator / by 
+w' = /w. (37.2) 
+Since the quantities w, w' have two components, the operator thus defined is 
+exactly analogous to the operator scattering amplitude which appears in the 
+non-relativistic scattering theory taking account of spin (QM, §140). We can 
+therefore apply immediately the formulae derived there which express the operator 
+in terms of the phase shifts of the wave functions in the scattering field. It is only 
+necessary to transform these phase shifts by expressing 8t and 8i from QM, §140, 
+in terms of the phase shift 8K which appears in the relativistic formula (35.7). The 
+phases 8t and 8i referred to states with orbital angular momentum / and total 
+t In §§37 and 38 p denotes |p|, and e and p will be written separately as suffixes to the amplitude. 

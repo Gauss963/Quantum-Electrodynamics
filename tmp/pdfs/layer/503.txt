@@ -1,0 +1,40 @@
+§110 
+Physical Conditions for Renormalization 
+489 
+Coulomb potential is 47re2/k2. Since 2 depends only on k2 = co2- k2, we finally 
+arrive at the condition 
+2-^4?r/k2 when k2^ 0, (110.5) 
+i.e. the coefficient in (110.2) must be Z = 1; the sign is obvious, since 2(k2) tends to 
+the free-photon propagator D(k2). The polarization operator $P(k2) must therefore 
+satisfy 
+9>(k2)lk2^ 0 when k2^ 0. (110.6) 
+This leads not only to the condition (110.3) given previously but also to the result 
+0>'(O) = O. (110.7) 
+It has been noted in § 103 that an effective external real-photon line corresponds 
+to the factor (103.15) or, using (103.16) and (103.20), 
+[l + ^(0)S(0)]^ 
+We now see from (110.5) and (110.6) that the correction term is zero. Thus we have 
+the important result that radiative corrections need not be considered in external 
+photon lines. 
+The natural physical requirements therefore lead to the establishment of 
+definite values (namely zero) for the quantities ^(0) and ^'(0). The calculation of 
+these quantities from the perturbation-theory diagrams would lead to divergent 
+integrals, and we see that the way to eliminate such infinities is to assign fixed 
+values a priori to the divergent expressions, these values being determined by 
+physical requirements. This procedure is called renormalization of the quantities 
+concerned.! 
+The procedure can also be formulated in a somewhat different manner. For 
+instance, in renormalizing the particle charge one can define a non-physical 
+intrinsic (bare or unrenormalized) charge ec as a parameter which appears in the 
+expression for the original electromagnetic interaction operator in formal pertur¬ 
+bation theory. The renormalization condition then becomes e22(k2)-^47re2/k2 
+(when k2-n>0), e being the actual physical charge. Hence we have the relation 
+e\Z = e2, which is used to eliminate the non-physical quantity ec from formulae 
+which concern observable effects. By putting immediately Z = 1, the renor¬ 
+malization is effected “en route”, and there is no need to use fictitious quantities 
+even in the intermediate steps. 
+Let us now investigate the conditions for renormalization of the electron pro¬ 
+pagator. To do so, we now consider a scattering process which can take place 
+t The idea of this approach was first put forward by H. A. Kramers (1947); the systematic 
+application of the renormalization method in quantum electrodynamics is due to Dyson, Tomonaga, 
+Feynman, and Schwinger. 

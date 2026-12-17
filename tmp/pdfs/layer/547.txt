@@ -1,0 +1,49 @@
+§120 
+Emission of Soft Photons with Non-zero Mass 
+533 
+this by putting q = 0. Using also the formula 
+pp' = e2-p • p' = m2 + \q2, 
+we get 
+da 
+1 (Uma) 
+■¥J* I 
+k2 d\k\ f_m2 + 2q2_nr 
+V(k2 + A2) i[m2 + q2x(l -x)]k2 + e2A2 ra2k2 + e2A 
+o o 
+(120.10) 
+The integration over d |k| calls for the calculation of integrals having the form 
+oim 
+I _k2 d|k|_ 
+(ak2 +A2)V(k2 + A2) 
+a 
+a 
+"max 
+/ 
+0 
+_djk_ 
+(ak2 +A2)V(k2 +A2) 
+If dz 
+a) (az2 + l)V(z2 + 1)* 
+In the second integral we have put Az for |k| and replaced the upper limit gw/A by 
+infinity; this is permissible, since the integral converges. 
+The integrals over dx which then occur in (120.10) cannot be expressed entirely 
+in terms of elementary functions. The result may be written in the form 
+wheret 
+da=a[F{^)log^r+F']d(Td’ 
+(120.11) 
+F(€) = \ [gvf^+i) lQg + V^2 + D) - l]. (120.12) 
+^ 2e , e + p 
+Fi = —j—r log-ltl- 
+ir p m 
+2m2 + q2 f dx ,__l + V(l-a) 
+aV(l-^)log V~a ’ 
+0 
+1 
+a = -p [m + q x(l - x)]. 
+(120.13) 
+t The function F(£) has already occurred in §98, Problems. This is not surprising, since (120.11) can 
+be derived with logarithmic accuracy by integrating the cross-section (98.8) for the emission of 
+zero-mass photons over da) from A to (omax. 
+If £ is replaced by a variable 0 such that £ = sinh|0, then 
+F(0) = (2M(0 coth 0 - 1). 
+(120.12a) 

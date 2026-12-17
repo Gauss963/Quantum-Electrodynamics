@@ -1,0 +1,41 @@
+30 
+Photons 
+§9 
+We shall consider the photons in their centre-of-mass system; their momenta 
+are k, = -k2 = k.t The wave function of the two-photon system (in the momentum 
+representation) can be written as a three-dimensional tensor of rank two Aik(n), 
+formed by a bilinear combination of the vector wave functions of the two photons; 
+each of the suffixes of this tensor corresponds to one of the photons (n being a unit 
+vector in the direction of k). The transversality of each photon is expressed by the 
+orthogonality of the tensor Aik to the vector n: 
+AuUi — 0, Aifc/tf — 0. (9.1) 
+An interchange of the photons corresponds to an interchange of the suffixes of 
+the tensor Aik and a simultaneous change in the sign of n. Since photons obey Bose 
+statistics, we have 
+Ajk(—n) = Afcj(n). (9.2) 
+The tensor Aik is not in general symmetrical with respect to its suffixes. It can 
+be resolved into symmetric and antisymmetric parts: Aik = sik + aik. The equation 
+(9.2), and the orthogonality conditions (9.1), must evidently apply to each part 
+separately. Hence we have 
+sut(-n) = Sjjt(n), 
+(9.3) 
+a,)c(-n) = -ai(t(n). 
+(9.4) 
+Inversion of the coordinates does not affect the sign of the components of a tensor 
+of rank two, but changes the sign of n. From (9.3), therefore, the wave function sik 
+is symmetrical under inversion, i.e. it corresponds to even states of the two-photon 
+system, while the wave function aik corresponds to odd states. 
+An antisymmetric tensor of rank two is equivalent (dual) to a certain axial 
+vector a, whose components are given in terms of those of the tensor by 
+Oi = 2 £ikldid, 
+eik[ being the antisymmetric unit tensor; see Fields, §6. The orthogonality of the 
+tensor aki and the vector n implies that the vectors a and n are parallel.t We can 
+therefore write a = n</>(n), where </> is a scalar; according to (9.4), we must have 
+a(-n) = -a(n), and therefore 
+<H~n) = </>(n). 
+This equation signifies that the scalar <f> can be formed linearly only from spherical 
+harmonic functions of even order L (including order zero). 
+f This frame of reference always exists except in the case of two photons moving in the same 
+direction. The total momentum ki + k2 and the total energy coi of such photons are related in the 
+same way as those of a single photon, and there is therefore no frame of reference in which ki 4- k2 = 0. 
+t For aik = eikiai, and the orthogonality condition gives aikttk = emam = (n x a), = 0. 

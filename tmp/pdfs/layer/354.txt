@@ -1,0 +1,46 @@
+340 
+Interaction of Electrons 
+§83 
+Finally, 
+I 
+4-7r(a • q)(b • q) 
+q2 
+In expanding the derivatives, it must be remembered that these expressions include 
+the delta function S(r). To separate this, we note that, after averaging over the 
+directions of r, 
+(a • V)(b • V)j = - |(a • b)A j = A-f (a • b)5(r). 
+Now expanding the derivatives in the usual manner, we find 
+/ 4,S(. flp ■•■D .- -0 , j,{, . „ - 3 (a^Kbll)} + <£ . . b8(r); (83.14) 
+on averaging over the directions of r, the first term vanishes and only the 
+delta-function term remains. 
+Using these formulae, we obtain the following final expression for the particle 
+interaction operator: 
+, e2 ire2h2 ( 1 
+2m\m2c r 
+1+n?) 
+1 2/ 
+r * (r * Pi)P21 
++ 
+e2h 
+TZJ 
+lC . 
+e2h2 
+Pl-P2+~ X\2rl/^] 
+23 
+e2h 
+r 
+e2h 
+\ rX p! • (Ti + 
++ 4m2c2r3 r X **2 a2 2mim2c2r 
+4 m2c2r3 
+{r x p, • a2 - r x p2 • cri} + 
+(83,5) 
+The total Hamiltonian of the two-particle system in this approximation is 
+H=HS0) + H^0)+U, (83.16) 
+where H(0) is the free-particle Hamiltonian (83.6). 
+TWO ELECTRONS 
+If the two particles are identical (two electrons), then the scattering amplitude 
+includes a second term which is represented by the “exchange” diagram 
+P2^ ^ P1 
+Pi 
+P2 

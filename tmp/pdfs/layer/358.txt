@@ -1,0 +1,44 @@
+344 
+Interaction of Electrons 
+§84 
+Here jm0 = etiUmc is the Bohr magneton, til = r x p is the orbital angular momentum 
+operator, S = 2(0++ cr-) the total spin operator of the system, whose square 
+S2 = 2(3 + 0 + • ct_). Vi includes all the purely orbital correction terms, V2 the spin- 
+orbit interaction, and V3 the spin-spin and “annihilation” interactions. 
+The “unperturbed” Hamiltonian 
+H = p2/m - e2\r 
+naturally differs from the Hamiltonian of the hydrogen atom only in that the 
+electron mass is replaced by the reduced mass \m. The energy levels of positronium 
+therefore have absolute values which are half those of hydrogen: 
+E = -me4/4ti2n2, (84.2) 
+where n is the principal quantum number. 
+The remaining terms in (84.1) cause a splitting of the levels (84.2), i.e. the 
+appearance of a fine structure. The resulting levels are classified primarily by the 
+values of the total angular momentum j. We also see that the particle spin operators 
+appear in the Hamiltonian (84.1) only through the sum S. This means that the 
+Hamiltonian commutes with the squared total spin operator S2, i.e. the value of the 
+total spin continues to be conserved in the approximation considered (the second 
+approximation with respect to 1/c). The energy levels of positronium can therefore 
+be classified by the total spin, which takes values S = 0 and S = 1. The levels with 
+spin 0 are called parapositronium levels, and those with spin 1 orthopositronium 
+levels. 
+It must be emphasized that the conservation of the total spin in positronium is 
+actually exact, and does not depend on any particular approximation with respect 
+to 1/c; it follows from the CP invariance of electromagnetic interactions. Posi¬ 
+tronium is a strictly neutral system, and its states therefore have definite charge 
+parity and combined parity. The latter is equal to (- l)s+1 (see §27, Problem); since S 
+can take only two values, 0 and 1, the conservation of combined parity is equivalent to 
+that of total spin. 
+When S = 0 the total angular momentum j is equal to the orbital angular 
+momentum, but when S = 1 and j is given, the number l can take the values j, j ± 1, 
+so that in general each level (n, j) of orthopositronium is split into three. Since the 
+values 1 = j and l = j ±1 correspond to opposite parities, the Hamiltonian has no 
+matrix elements between these states. But the perturbation operator (the first term 
+in V3) in general has non-diagonal elements between states with l = j + 1 and 
+l = j - 1; the number l then, of course, no longer has the strict significance of an 
+orbital angular momentum. 
+The Zeeman effect in positronium has some unusual features (V. B. Berestetski! 
+and I. Ya. Pomerachuk, 1949). 
+The orbital magnetic moment of positronium is always zero: since in posi¬ 
+tronium r+ x p+ = r_ x p_, we have the operator 
+IBli = j^o(r+ xp+-r x p_) = 0. 

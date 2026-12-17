@@ -1,0 +1,45 @@
+231 
+§60 
+Scattering by Freely Oriented Systems 
+by multiplying by the flux density of photons with momentum k and the number of photons with 
+momentum -k. 
+The flux density of photons having frequencies in the range doj is cl/wdw/2ftw, where Uwdw is the 
+energy density in the standing wave in the spectrum interval dco; the factor 2 appears because the energy 
+of the wave is equally divided between the photons moving in opposite directions. The momenta k of all 
+the photons forming the standing wave are parallel to a certain direction n (the “direction” of the 
+standing wave). In other words, the energy density as a function of the frequency and direction of the 
+photons n' is Uan' = I/wS(2)(n' - n). Accordingly, the number of -k photons is 
+/ N-k do' = SttV 
+hco3 
+Uco. 
+2 ’ 
+cf. (44.8). The electron scattering probability per unit time is then found to be 
+_ 27tV f tt2 j 
+w — —jrz—4 I U <0 do), 
+m n w J 
+The factor w~4 is taken outside the integral, since the non-monochromaticity Aw is assumed small. The 
+value of the integral is inversely proportional to Aw (for a given total intensity). 
+§ 60. Scattering by freely oriented systems 
+If an atomic energy level is not degenerate, the polarizability and intensity of 
+coherent scattering are determined by the same tensor aik = (cik)n. If the level is 
+degenerate, however, the observed values of these quantities are averaged over all 
+states belonging to the level in question. The polarizability must be defined as the 
+mean value 
+OLik ~ (C,lc)ii. 
+The observed scattering intensity is determined by the mean values 
+(Cik)ll(C/m)ll* 
+The relation between the polarizability and the scattering is therefore more in¬ 
+direct. 
+Although each of the quantities (cik)n may be complex, their mean values (in the 
+absence of absorption, with aik an Hermitian tensor) are real, since on averaging we 
+can choose arbitrarily the set of independent wave functions (corresponding to a 
+given degenerate level), and we can always ensure that all the functions are real. 
+For free atoms or molecules (not in an external field), the degeneracy of levels 
+is usually due to an angular momentum which is freely oriented in space. Let the 
+initial state in scattering have angular momentum J1, and the final state J2. As usual, 
+the scattering cross-section must be averaged over all values of the component Mi, 
+and summed over the values of M2. After the averaging, the cross-section is 
+independent of M2, and the summation is therefore equivalent to multiplying by 
+2J2+ 1. Thus the averaged scattering cross-section is 
+da = coco'3cjkfme'*eke'ie* do', 
+(60.1) 

@@ -1,0 +1,39 @@
+§ 140 The Low-energy Theorem for Bremsstrahlung 
+in contrast to those of the form 
+633 
+(140.3) 
+where the photon line comes from the internal parts of the diagram. A charac¬ 
+teristic feature of the diagrams (140.2) is that they can be divided into two parts by 
+cutting only one (initial or final) virtual-hadron line. Thus they illustrate an 
+important property: there exists a one-particle intermediate state with one hadron. 
+We have seen in §79 that, because of the unitarity conditions, this property 
+necessarily causes a pole singularity of the amplitude. 
+Let us assume for simplicity that only one (denoted by the subscript 1) of two 
+colliding hadrons has an electric charge and therefore can radiate, and that neither 
+hadron has any spin. The wave amplitudes u of such hadrons are scalars, which 
+will be taken as unity. Then the contribution of the pole part of the diagram 
+(140.2a) to the amplitude is 
+iMf = V(4ir)e*(2pf - k*) eF 
+1 
+(Pi -kf-M2 »T. 
+(140.4) 
+The first factor corresponds to the photon k (e^ being its polarization 4-vector). The 
+second factor corresponds to the electromagnetic hadron vertex (the black dot in 
+the diagram), and is written in the form (138.5), with F the hadron form factor. The 
+third factor is the propagator of the virtual hadron p\~k (M being its mass). 
+Finally, the factor iT denotes the whole remaining section. This differs from the 
+amplitude of the elastic process 
+(140.5) 
+in that the real hadron p\ is replaced by the virtual hadron p\-k. 
+The first few terms in the expansion of (140.4) in powers of o) include (1) terms 
+inversely proportional to w, (2) terms independent of a) but depending on the 
+direction of k, (3) terms independent of both co and k. The terms of the third kind 
+only are given also by non-singular diagrams of the type (140.3), which do not have 
+a pole singularity, and by the non-pole parts of the diagrams (140.2). We shall see 
+that all such terms of this sort are jointly and unambiguously given by the terms of 
+the first and second kinds when the condition of gauge invariance is applied, so that 
+no separate calculation of these terms is necessary. 
+The amplitude of the elastic process (140.5) depends only on two invariants: 
+s = (Pl + P2)2 = (Pi + P2)2, 
+t = (P 2 P2)2* 
+(140.6) 

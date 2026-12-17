@@ -1,0 +1,26 @@
+§144 
+Hadron Formation from an Electron-Positron Pair 
+647 
+therefore, ph(t) is also the spectral density of the hadron contribution to the 
+polarization operator: 
+im &h(t) = —irph(t). (144.9) 
+Using the dispersion relation (111.13) and expressing ph in terms of crh by (144.8), 
+we get 
+0>h(O = 
+f2 f ah(t') df 
+4ir2a J t'-t-iO’ 
+0 
+(144.10) 
+which expresses the hadron contribution to the polarization of the vacuum in terms 
+of the measured cross-section for annihilation into hadrons. 
+Note that we could, in exactly the same way, solve the problem of electron- 
+positron pair annihilation to form a muon pair (in the first approximation with 
+respect to a, only one such pair is formed). Corresponding to the formula (144.8), 
+the result is 
+ov = (4TT2a/t2)Pfl(0, (144.11) 
+where p^(t) is the spectral density of the muon polarization of the vacuum. It 
+differs from the electron polarization only in that the electron mass m is replaced 
+by the muon mass pu9 and, from (113.8), it is 
+p,(t) = (a/3ir)(t + 2/Lt2)V(l - 4p2lt). 
+Substitution in (144.11) brings us back to the result already derived in §81, Problem 
+8. 

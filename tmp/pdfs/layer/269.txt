@@ -1,0 +1,36 @@
+§65 Reactions involving Polarized Particles 
+and from a comparison with (65.9) 
+255 
+= P la. (65.10) 
+Thus the calculation of the cross-section as a function of the parameter £' also 
+gives the polarization 
+In more complex cases, when there is more than one initial or final electron, the 
+calculations are similar to the foregoing. 
+For instance, if there are two electrons both initially and finally, the form of the 
+scattering amplitude is 
+Mfi = (ufiAui)(u2Bu2) + (^Cwi)(u;Du2), 
+where U\, u2 are the bispinor amplitudes of the initial electrons, and uJ, u2 those of 
+the final electrons. The square \Mfi\2 includes terms of the forms 
+\U]Aui\2\u2Bu2\2 and (UiAuiXu^Bu^iu^Cu^iuiDu^. 
+The former reduce to products of two traces like (65.4); the latter reduce to traces 
+having the form 
+tr (pJApi Cp2Bp2D). 
+Positrons are described by amplitudes with “negative frequency” w(-p). For 
+reactions involving positrons, the only difference from the preceding analysis is 
+that the expressions to be used for the density matrices differ from (65.5), (65.6) as 
+regards the sign of m; cf. (29.16), (29.17). 
+Let us now consider the polarization states of photons participating in the 
+reaction. 
+The polarization of each initial photon appears linearly in the scattering am¬ 
+plitude in the form of a 4-vector e, and that of each final photon as e*. In each case 
+the 4-tensor e^e* occurs in the cross-section (i.e. in the square \Mfi\2). To obtain an 
+arbitrary partially polarized state, this tensor must be replaced by the four¬ 
+dimensional density matrix, the 4-tensor p^: 
+e^v-^Pfiv (65.11) 
+In particular, for an unpolarized photon, according to (8.15), 
+p»v = 2gfiv (65.12) 
+Thus averaging over polarizations of the photon is equivalent to contracting in 
+\Mfi\2 with respect to the corresponding two tensor indices p,, vA 
+If summation over the photon polarizations is desired, not averaging, then we 
+t The expression (65.12) as it were reduces the averaging over the two actually possible polariza¬ 
+tions of the photon to one over the four independent directions of the four-vector e. 

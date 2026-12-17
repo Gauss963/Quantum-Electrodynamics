@@ -1,0 +1,35 @@
+§48 Angular Distribution and Polarization of the Radiation 
+and using the polarization moments as defined by (48.10), we obtain 
+179 
+7 - , (W) „ 
+V[(2L + 1)(2J + 1)] ^ (48.14) 
+Photon polarization 
+When the matrices p(7) and p^, as well as p(l), are specified, formula (48.5) 
+determines the probability of a transition in which a photon is emitted, and the 
+nucleus left, in definite polarization states. Such states are essentially characteristic 
+not of the emission process as such, but of the detectors which record the photon 
+and the recoil nucleus and distinguish definite polarizations of these. There is 
+another and more natural formulation of the problem, in which the final state of the 
+“nucleus + photon” system is not specified from the start, and the polarization 
+density matrix of this state is to be determined, with only the direction of the 
+photon emission fixed. 
+The answer to this problem is given by the same formula (48.5). If this is written 
+as 
+w = w(n) 2 {Mr, nA|p|M}; ny)(y\p(y)\k){M'f\p(I)\Mf), (48.15) 
+(m) 
+then the expression (Mf; nAjp|M}; nA') is the required density matrix, since accord¬ 
+ing to the general rules of quantum mechanics the probability w of a transition to a 
+specified state is given by its “projection” on the given p(7), p^. The factor w(n) is 
+written in (48.15) so that this matrix shall be normalized by the usual condition, 
+2 (M/;nA|p|M/;nA)= 1. 
+A, Mf 
+If we want the polarization of the photon alone, a summation over Mf = M'f is 
+necessary: 
+(nA|p|nA') = X (Mf; nA|p|M/; nA'). 
+Using a derivation exactly similar to that of (48.9), we obtain 
+<n» |p|n* ■) = (-1) '*«*'< <2J+g^gl-+1) x 
+X £ (H)‘V(2L + !)(' 4, J! jr}2 (48. 16) 
+where A = A - A', and the summation is over all integral values of L which satisfy 
+the conditions (48.11). 
+In particular, circular polarization is determined by the Stokes parameter 
+6 = <nl|p|nl> - (n, -l|p|n, -1); 

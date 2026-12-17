@@ -1,0 +1,37 @@
+§129 
+Radiative Corrections to the Electromagnetic Field Equations 
+583 
+The relation between the fields E and H and the potentials A and (/> remains, by 
+definition, as before (129.6), and there is therefore also no change in the first pair of 
+Maxwell’s equations: 
+div H = 0, curl E = - (129.25) 
+at 
+The second pair of equations are obtained by varying the action 
+S = j (L0 + L')d4x 
+with respect to A and (/>, and can be written 
+curl(H-4i7M) = |-(E + 47rP), (129.26) 
+ot 
+div (E + 4ttP) = 0, (129.27) 
+with the notation 
+P - dL'/dE, M = 3L73H. (129.28) 
+Equations (129.25)—(129.27) agree in form with the macroscopic Maxwell’s equa¬ 
+tions for a field in matter.! Hence we see that P and M signify the electric and 
+magnetic polarization vectors of the vacuum. 
+Note that P and M are zero for the field of a plane wave, where both invariants 
+E2 - H2 and E • H are zero. For a plane wave, therefore, the non-linear corrections 
+are zero in a vacuum. 
+Lastly, let us consider the conditions for the above formulae to be valid. If the 
+fields are to be regarded as constant, their relative changes over distances or times 
+of the order of 1/m must be small; this ensures that the corrections to L0 arising 
+from the derivatives are small in comparison with L0 itself. For instance, if the field 
+is only time-dependent, this gives the obvious condition 
+co<m. (129.29) 
+For a weak field, however, there is also a more stringent condition. This occurs 
+because the fourth-order term (129.21) must be much larger than the correction to 
+L0 quadratic in the derivatives; otherwise, the fourth-order term would have no 
+meaning. For example, in an electric field depending only on the time, this leads to 
+the condition 
+a) m|e|E/m2, (129.30) 
+which is more stringent than (129.29). 
+t In making the comparison, it must be remembered that in macroscopic electrodynamics the mean 
+value of the magnetic field is denoted by B, not by H as here. 

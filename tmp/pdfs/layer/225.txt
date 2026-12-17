@@ -1,0 +1,38 @@
+§56 
+The Photoelectric Effect: Non-relativistic Case 
+211 
+where e in the denominator is the base of natural logarithms. The cross-section for 
+the photoelectric effect tends to a constant limit near the threshold, as it must for a 
+reaction forming charged particles (see QM, §147). 
+The case in which fno> I (still with hw < me2) corresponds to the Born 
+approximation {v = Ze2/hv < 1). Formula (56.12) becomes 
+(56-14> 
+where I0 = e4m/2h2 is the ionization energy of the hydrogen atom. 
+The process inverse to the photoelectric effect is the radiative recombination of 
+an electron with an ion at rest. The cross-section crrec for this process can be found 
+from that for the photoelectric effect (crph) by means of the principle of detailed 
+balancing (QM, §144). This principle states that the cross-sections for the processes 
+i -»/ and / -> i (with two particles in each of the states i and /) are related by 
+giPiOri->f — g/P/OT/->i, 
+where pt, pf are the momenta of the relative motion of the particles, and g„ gf the 
+spin statistical weights of the states i and /. Since g = 2 for the photon (which has 
+two possible directions of polarization), we find for the hydrogen atom ground state 
+0-rec = o-ph • 2kV, (56.15) 
+where p = mv is the momentum of the incident electron and k that of the emitted 
+photon. 
+PROBLEMS 
+Problem 1. Derive formula (56.14) by direct use of the Born approximation in the non-relativistic 
+case. 
+Solution. In the Born approximation, t(/' in (56.5) is simply the plane wave t(j' = elp r, and ip is 
+again the function (56.6). Then 
+v/, = Vi/ = m 
+d3x 
+P (Zc2m)3/2 ,„-Ze2mr^ 
+= m~V^(e )p' 
+The Fourier component is given by (57.6b), and so 
+V/, = 8 V irp -3m 3/2(Ze2)5,2n. 
+Substitution in (56.5) and integration over do leads to (56.14) (here, with sufficient accuracy, p2/2m ~ a>). 
+Problem 2. Determine the total cross-section for radiative recombination of a fast but non- 
+relativistic electron (I <§ mv2 <§ me2) with a nucleus having charge Z <§ 137. 
+Solution. The cross-section for capture to the K shell (principal quantum number n = 1) is obtained 
+by substituting (56.14) in (56.15): 

@@ -1,0 +1,35 @@
+§132 Asymptotic Form of the Photon Propagator for Large Momenta 
+599 
+Since the desired corrections to ^ and T* are logarithmic, their inclusion makes 
+these quantities differ from G and y* by slowly varying logarithmic factors. In the 
+exact integral (132.4), therefore, the important range will be the same one (132.7) as 
+in the approximate integral (132.6). However, we cannot simply put k = 0 in 
+P(p + k,p;k): since the integral is quadratically divergent, its regularization in¬ 
+volves also the next two terms in the expansion of F^(p + k, p; k) in powers of k. 
+Here we shall consider only the corrections to P*(p, p;0), which show sufficiently 
+clearly the importance of the choice of gauge and the difference in the nature of the 
+integrals arising from diagrams of different types. It may also be noted that a 
+similar analysis of is not needed, since the corrections fo F and are related by 
+Ward’s identity (108.8). 
+The first-order correction (with respect to a) to F(p, p;0) corresponds to the 
+diagram 
+l]c=0 
+and hence to the integral! 
+= -ia f yxG(pl)yttG(pl)yPDUp - p,)d4p,/(2n)4. (132.9) 
+In the ordinary gauge, 
+DXv(P -Pi) = gkv- 4ir/(p - Pi)2, 
+and the important range in the integral is p]>p2, where it is logarithmically 
+divergent. On calculating the integral 
+p-(,)= -4 irai J 
+/(ypib^YPibA d4pi 
+(P?)3 (2tt)4 
+(132.10) 
+and regularizing the logarithm, we get 
+lU) ; 
+j- log^i 
+47t m 
+In the Landau gauge, (132.10) is replaced by 
+P1™* -4-n-ai J {yA(ypi)yfl(ypi)yA - PiyM} d4p,/(p?)3(2t7)4. 
+t To avoid misunderstandings in a comparison with the results of §117, we may note that in §117 the 
+two electron ends of the diagram were assumed to be physical, whereas here we assume that 
+p2>\k2\ > m2, and these two lines are therefore certainly non-physical. 

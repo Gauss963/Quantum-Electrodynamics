@@ -1,0 +1,34 @@
+§34 Fine Structure of Levels of the Hydrogen Atom 
+number), the mean value is 
+127 
+p4 = 4m2(e0 + ^) . 
+This quantity, like the mean value of the second term in (34.1), is calculated by 
+means of the formulae (see QM, §36) 
+r”1 = maZ/n2, 
+7^ = (maZ)2ln\l+b, (34.2) 
+= (maZ)3/n3I(I + £)(J + 1), 
+the last of which is valid if 1^0; the eigenvalue is 
+i • s=lua—id +1) - 3i if i 
+I • s = 0 if l = 0. 
+Finally, the third term is averaged by means of the formulae 
+■ l=0; 
+<MO) = o, 
+l 7^ 0. 
+(34.3) 
+The result of a simple calculation using the above formulae may be written for 
+all cases (for all j and /) as 
+Ae = 
+m(Za)4/ 1 __3\ 
+2 n3 \j~+l 4 n)m 
+(34.4) 
+Formula (34.4) gives the required relativistic correction to the energy of the 
+hydrogen levels; that is, it gives the fine-structure energy.t In the non-relativistic 
+theory, there is both degeneracy with respect to spin direction and Coulomb 
+degeneracy with respect to /. The fine structure (spin-orbit interaction) removes 
+this degeneracy, but not completely: there remain levels with mutual double 
+degeneracy, having the same n and j but different l - j ± The levels with the 
+maximum possible value for j for a given n, 
+j max l max "l" 2 ^ 2? 
+are then not degenerate. Thus the sequence of hydrogen levels, with allowance for 
+t This formula, and the more exact formula (36.10), were first derived by A. Sommerfeld from the 
+old Bohr theory before the development of quantum mechanics. 

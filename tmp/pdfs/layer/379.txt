@@ -1,0 +1,42 @@
+§87 
+Scattering of a Photon by an Electron 
+365 
+We see that the scattering cross-section has its classical value at very small angles. 
+The approximate equality of da± and dcr\\ at angles which are not very small 
+signifies that in this range, in the ultra-relativistic case, the scattered radiation is 
+unpolarized; but it must be emphasized that this conclusion applies specifically to a 
+linearly polarized incident photon. From (87.17) it is evident that, for a circularly 
+polarized photon in the ultra-relativistic case, ^ ~ £2 * cos 
+Scattering by polarized electrons 
+For polarized electrons, the calculation of the traces in formula (87.10) becomes 
+very laborious, though not difficult in principle. Here we shall give only some of the 
+final results of the calculation^ 
+In general, the cross-section depends both on the polarization parameters | and 
+of the initial and final photons, and on the polarizations of the initial and final 
+electrons, described by vectors £ and The dependence on each of these 
+parameters is linear. The cross-section has the form 
+da = \da(t £') + lr2e(a>'la>)2 do'{t • «2 + f' • £& + g • £'& + g' • £'& + GikU'k + •••}, 
+(87.22) 
+where da(%9 £') is the cross-section (87.12). All the terms which contain products of 
+two polarization parameters have been written out in (87.22). Terms containing 
+products of three or four parameters have been omitted; they are unimportant as 
+regards correlations between the polarizations of only two particles, and disappear 
+when the polarization parameters of the other two particles are equated to zero. The 
+following are the values of some of the coefficients in the laboratory system: 
+f = - — (1 - cos t>)(k cos d + k'), 
+m 
+f' = - — (1 - cos t>)(k + k' cos t>), 
+m 
+8 = “ m (1 “ Co® #)[(k cos ^ + k') “ (! + cos 0) 2m (k “ k)]’ 
+8' = “ m (1 “ C°S d)[(k + k' C°S d)'"(1 + C0S o) -ai' + 'lm (k " k,) ] 
+(87.23) 
+The cross-section (87.22) contains no term of the form G • £. This signifies that 
+the polarization of the electron does not affect the total cross-section (summed 
+over I' and £') for the scattering of unpolarized photons. There is also no term of 
+the form G' • This signifies that, in the scattering of unpolarized photons, the 
+recoil electron is unpolarized. 
+We see also that the terms bilinear in the polarizations of the electron and 
+photon contain only the parameters £2 and £2 which correspond to circular 
+t Further details may be found in the review articles by H. A. Tolhoek, Reviews of Modem Physics 
+28, 271, 1956; W. H. McMaster, ibid. 33, 8, 1961. 
+QE4 - Y 

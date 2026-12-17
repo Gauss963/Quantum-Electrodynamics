@@ -1,0 +1,40 @@
+586 
+Radiative Corrections 
+§130 
+and D but leaves H and B unchanged); the second prevents the occurrence in eik 
+and fiik of terms antisymmetric and odd in Bo, of the form eikiB0i (since charge 
+conjugation changes the sign of all fields). 
+Since the problem under consideration has a distinctive plane, namely the 
+kb-plane, it is reasonable to take the linear polarizations in and normal to this plane 
+as the two independent polarizations of the photon. The subscripts ± and || will 
+denote polarizations in which the vector B' is respectively perpendicular to the 
+kb-plane and in that plane. 
+For perpendicular polarization, the vector H' is, like B', at right angles to the 
+kb-plane: 
+B"(1+4^B*)H' 
+The vectors E' and D' are in that plane. Then, from equations (130.2), we obtain the 
+photon dispersion relation k = n±cj, with the “refractive index” (in ordinary units) 
+n± = l + ^yBosin2^ (130.5) 
+where 6 is the angle between k and B0.t 
+In the second case, B' and H' are in the kb-plane, E' and D' perpendicular to it. 
+The refractive index is found to be 
+«I1 = 1 + 45^y Bo sin2 9. (130.6) 
+Note that n± ^ n\\. The equality occurs when 6 = 0, n± = n\\ = 1. 
+The most interesting manifestation of the non-linearity of Maxwell’s equations 
+with radiative corrections is the splitting of a photon into two in an external 
+magnetic field (S. L. Adler, J. N. Bahcall, C. G. Callan and M. N. Rosenbluth, 
+1970). 
+In a constant uniform field, this process occurs with conservation of energy and 
+momentum.t In the decay of a photon k into photons ki and k2, we have 
+co(k) = o)(ki) + co(k2), ki + k2 = k. (130.7) 
+For photons in a vacuum, in the absence of external fields, co = k and the equations 
+(130.7) can be satisfied only for three photons moving in the same direction. In that 
+case, however, the decay is rigorously forbidden by the invariance under charge 
+conjugation: Furry’s theorem (§79) shows that the sum of diagrams with three 
+photon free ends is zero. 
+t Expressing B' in terms of H' in the second equation (130.2), we substitute H' from there in the first 
+equation, and then take the projection of the latter on the direction of b. The product k • E' is expressed 
+in terms of b • E' by means of the equation k • D' = 0. 
+$ The conservation of momentum is due to the spatial uniformity of the field, but of course occurs 
+only for processes involving uncharged particles. The Lagrangian for charged particles contains not only 
+the fields but also the field potentials, which depend on the coordinates even in a uniform field. 

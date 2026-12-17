@@ -1,0 +1,43 @@
+606 
+Asymptotic Formulae of Quantum Electrodynamics 
+§134 
+internal photon lines: 
+P3 Pl + Q Pl 
+* I * I * 
+Wq ♦ *q (134.9) 
+X " p2 
+The scattering amplitude corresponding to this diagram differs from that cor¬ 
+responding to (73.13), in that the factor 1 It is replaced by 
+(y(pi + q))(y(P2-g)) ,4 
+(p 1 + qf(P2 - qfq\p 3 - Pl - qf q9 
+followed by integration over d4q. The important range of integration is the one 
+which gives rise to the lowest power of 1 Is. For this, q must always be small in 
+comparison with px and p2. Rejecting the terms which are then small (and also the 
+terms p\- p2 = m2), we can rewrite this expression as 
+_(ypiXypi)_d4 
+(PiQ)(P2q)q2(P3-pi~q)2 
+The denominator does not contain 5 if q0 and qx (with the x-axis along pi = -p2) are 
+oc 1/Vs; qy and qz may be V|t|; then the range of integration \/s. The order of 
+magnitude of the numerator is pip2<xs. Thus the replacement of one internal 
+photon line in the diagram by two does not affect the dependence of the diagram on 
+s (for a given t).t That is, the contribution of the diagram (134.9) to the scattering 
+amplitude has the same asymptotic behaviour (134.8) as that of the principal 
+diagram. The position is unaffected by adding other parallel internal photon lines in 
+the diagram, and also by including corrections to the internal electron lines. 
+This is a general result: any diagram which can be cut in the t or u channel into 
+two parts across any number of internal photon lines corresponds to an amplitude 
+contribution which has the asymptotic form Mfi oc s/t with t constant or s/u with u 
+constant (V. G. Gorshkov, V. N. Gribov, L. N. Lipatov and G. V. Frolov, 1967; H. 
+Cheng and T. T. Wu, 1969). 
+As a second example, let us consider Compton scattering described by the two 
+diagrams (74.12). These do not allow cutting in the t channel, but the second 
+diagram can be cut in the u channel at an internal electron line. In the notation of 
+the present section, it is 
+p -p 
+i 
+p 
+(134.10) 
+This means that the scattering is largely concentrated near the backward direction, as 
+t Let us mention again that only power-law asymptotic forms are under consideration, and so we 
+need not take account of logarithmic divergences in the integrations. Diagrams of the form (134.9) will 
+be further studied in §137. 

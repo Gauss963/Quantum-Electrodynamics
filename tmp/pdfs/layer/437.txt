@@ -1,0 +1,39 @@
+§96 
+Bremsstrahlung in the Ultra-relativistic Case 
+423 
+However, it should not be thought that this formula without the integration over 
+d2p would also give the directional distribution of the final electrons. The deviation 
+of the electron in motion in a classical path, which is uniquely determined by the 
+external field, is certainly not the same as the indeterminate quantum-mechanical 
+deviation (and the limit p'(°°) of the classical function p\t) is therefore also 
+different from the actual final momentum of the electron). Consequently, in order 
+to obtain the angular distribution of the electrons, we must re-expand their wave 
+function in plane waves. 
+It is seen from (96.11) that a(p) is the amplitude of photon emission in a passage 
+at impact parameter p. The expressions (96.5) and (96.6), however, define this 
+amplitude only to within a phase factor, which is easily seen to be e lk p: on 
+account of the time-independent term r±(oo) = p in r(t), this constant factor must 
+be present in V/,(t), and may be taken outside the time integral. Since it is not an 
+operator, it is not affected by the process of commutation, and the amplitude for 
+the emission process is thus 
+«_ik’pa(p), (96.12) 
+where a(p) is given by (96.9). 
+Now let the electron be described, as z -> - o°, by a plane wave with momentum 
+p along the z-axis. This means that the wave function of the electron as z -* - o°, as 
+a function of x and y, reduces to a constant, which can be taken as unity. Then the 
+wave function of the electron which has passed through the field is, for z-> oo,| 
+oo 
+■Moo) = S(p) = exp{- i J U(x, y, z) dzj. (96.13) 
+According to the significance of the transition amplitude (96.12), the wave function 
+of an electron which has passed through the field and emitted a photon is 
+*Tikpa(p)S(p). (96.14) 
+The amplitude for emission in which the electron goes to a state with definite 
+momentum p' is given by the corresponding Fourier component of (96.14), i.e. by 
+a(qj = J «_ip p «_ik pa(p)S(p) d2p 
+= J e-^ 'aipWp) d2p, (96.15) 
+where q± is the transverse component of the momentum transfer to the nucleus; cf. 
+t See QM (131.4); we have in mind the analogy between equation (39.5) (in which we put p2« e2) 
+and the non-relativistic Schrodinger’s equation (39.5a). Bearing in mind the difference in the significance 
+of the coefficients in these equations, it is easily seen that in our case the conditions QM (131.1) for the 
+formula QM (131.4) to be valid are in fact satisfied. The fact that this formula is not valid for arbitrarily 
+large z is unimportant, for the same reasons as in QM §131. 

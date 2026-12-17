@@ -1,0 +1,35 @@
+Exact Propagators and Vertex Parts 
+484 
+§109 
+present, this current need not be zero, because of the “vacuum polarization” 
+caused by the field. For instance, in the diagram 
+O) 
+p;p+k (109.10) 
+| 0,k=p-p' 
+.
+. .J.. 
+P2 e P P e Pi 
+the loop at the top corresponds to the factor 
++ (109.11) 
+Here, however, we must still specify the meaning of the integral over dco. This is 
+because the integration of the Fourier component of the function G(e)(r) with 
+respect to co amounts to taking the value of that function at t = 0, and G(e)(r) is 
+discontinuous at t = 0; we must therefore indicate which of its two limiting values 
+is to be taken. To resolve this question, we need only note that the integral (109.11) 
+arises from the contraction of ^-operators in the same current operator: 
+r = $ie)(t, r)y^(e)(t,r), 
+where is to the left of According to the definition of the propagator (109.4), 
+this order of factors for t = t' is obtained if t' is taken as t +0, i.e. if the limiting 
+value of the function G(e)(t - V) as f - f'-»-0 is taken. In other words, the integral 
+over dcollrr in (109.11) is to be taken as 
+J-e- iwT|^ for r-»-0. (109.12) 
+The mass operator in the external field is defined as in §105: -iM is the sum of 
+all the compact self-energy parts. It is now a function of the energy e and the 
+momenta pi and p2 at the ends of the external lines where they respectively enter 
+and leave the part in question: 
+-i.Xe,p2,pI) 
+(109.13) 
+Proceeding exactly as in the derivation of (105.6), we get the equation 
+«(e, p2, pi) - G(e)(e, p2, pi) 
+= Jf G(e\e, p2, pp", p')«(e, p\ 
+(109.14) 

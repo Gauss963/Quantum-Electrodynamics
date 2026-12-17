@@ -1,0 +1,42 @@
+582 
+Radiative Corrections 
+§129 
+Let us consider the limiting cases of formula (129.17). In weak fields (a<^l, 
+b < 1), the leading terms of the expansion are 
+L' = m4 (a2 - b2)2 + 7(ab)2 _ 
+8tt2 45 ^ 45 x 877 m" (4^2 + 7<S2). 
+(129.21) 
+In particular, when b = 0 the relative correction is 
+L'ILq = aa2l45rr. 
+The imaginary part of L' for a< 1 is obtained from the integral (129.17) by 
+taking half the residue at the pole of the cotangent nearest to the origin, i.e. at 
+17a = 77 - iO. From (129.20), this gives the probability of pair production by a weak 
+electric field: 
+w = 
+a2e 
+— rrla 
+or, in ordinary units, 
+w - 1 / eEh \2 me2 (mc\3 
+4t73 \m2c3 
+h \ ft / exp (- 
+umc\ 
+\e\hE )' 
+(129.22) 
+In a strong magnetic field (a = 0, b > 1), we start from (129.13), written (with 
+brj -> rj) as 
+L' = m4b2 f e-v,b [1 
+8772 J 7] _3 
+7] COth 7] — l 
+v2 
+When b > 1, the important range in this integral is 1 < 7] b, in which e~llb ~ 1 and 
+we can neglect the second term in the brackets, terminating the range of integration 
+(with logarithmic accuracy) at 17 ~ 1 and 17 ~ b. Then 
+L' = (m V/24tt2) log b; (129.23) 
+in a more exact result, log b becomes log b - 2.29. The ratio L'/L0 is here 
+L'/Lo-(o/3t7) log b, 
+from which we see that the radiative corrections to the field equations may become 
+of relative order unity only in exponentially strong fields: 
+H ~ (m2/|e|)e3ir/a. (129.24) 
+The corrections calculated above are, nevertheless, meaningful: they remove 
+the linearity of Maxwell’s equations, and thus lead to effects which are in principle 
+observable (e.g. scattering of light by light or in an external field). 

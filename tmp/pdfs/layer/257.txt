@@ -1,0 +1,49 @@
+§62 
+Natural Width of Spectral Lines 
+243 
+Tu which is made up of contributions from all possible modes of “decay” of the 
+quasi-stationary state considered.! 
+By a similar summation of the probability dw, we obtain the following final 
+formula for the frequency distribution of the emitted radiation: 
+dw = wt T i_dco 
+2lT (ci>12 — Co)2 + IF}’ 
+(62.10) 
+where wt = T^/Ti is the total relative probability of the transition 1 2. This is a 
+dispersion-type distribution. The shape of the spectral line that is given by formula 
+(62.10) is that which occurs for an isolated atom at rest, and is called the natural 
+shape.! 
+Now let the level E2 of the atom be also an excited level with a finite width T2. 
+We shall assume for simplicity that this width is due to transitions of the atom to 
+the ground state E0 with the emission of one photon; the final result (62.12) will not 
+depend on this assumption. The decay of state 1 can then be regarded as an 
+emission of two photons, discussed in §59. The matrix element for this process (not 
+yet taking account of the finite lifetime of state 2) is 
+<coo/0|V(2)|l> 
+(cucu/0lVlcu2)(cu2lVll), 
+Eq — E2 co' -H iO ’ 
+(62.11) 
+the state 2 in (59.2) becomes state 0, and in the sum over n the only remaining term 
+corresponding to the atom in state 2 is the one which is large by resonance when co' 
+is close to E2 - E0. If we now take account of the finite lifetime of state 2, this 
+simply changes E2 into E2-\iT2 in (62.11), giving 
+<oko'0|V(2)|1> 
+<cucu,Q|V|cu2)(cu2lVll) 
+Eq — E2 + to' + 2iT2 
+Substituting this value of the matrix element in the equation for aww2(t) (which 
+differs from (62.7) only as regards notation), we obtain by a derivation exactly 
+similar to that of (62.8) 
+(coco'0|y|co2)(co2|y|l) 
+(co' — Co 2o + 2iT2)(co + co' — cu io + i) 
+The probability of emission of the photons co and co' is 
+dw = |aWW'0(°°)|2 dco dco' 
+_ ri->2 r2^o_ dco dco'_ 
+2tt 2tt [(co' — co2o)2 + |r2][(co + co' — coio)2 + Iri] 
+(62.12) 
+t Formulae (62.6) and (62.9) can, of course, also be obtained by solving the equation for ai(t) 
+analogous to (62.7). 
+We may note that transitions to states of the continuous spectrum, causing a finite level width, do not 
+necessarily involve the emission of photons. Highly excited (X-ray) levels can decay with emission of an 
+electron and formation of a positive ion in the ground state (the Auger effect). 
+$ As distinct from the broadening caused by the interaction of the atom with other atoms (collision 
+broadening) or by the presence of atoms in the source which move with various velocities (Doppler 
+broadening). 

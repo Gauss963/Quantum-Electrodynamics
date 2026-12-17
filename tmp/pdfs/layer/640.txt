@@ -1,0 +1,39 @@
+626 
+Electrodynamics of Hadrons 
+§138 
+electron form factors: when q2<0, there are no intermediate states which could 
+appear on the right-hand side of the unitarity relation, and so the matrix Mfi (and 
+therefore Jfi) is Hermitian. 
+If q = 0, the initial and final states are the same, and Jfi becomes a diagonal 
+matrix element. In particular, = eF(0) is the charge density, which is 
+equal to the total charge Ze of the particle because of the normalization to one 
+particle per unit volume. 
+For an electrically neutral particle, F(0) = 0, but it must be emphasized that this 
+does not imply a strictly neutral particle. If a particle is strictly neutral and has a 
+definite charge parity, F(q2) = 0 for all q2; since the current operator is charge-odd 
+(§13), its matrix elements between two states of the same hadron are zero.t 
+Let us now go on to hadrons with spin 2. In this case the wave amplitudes uu u2 
+are bispinors, and the hadron current is 
+Jfi = u2Tui. (138.6) 
+From the bilinear combinations of u2 and u\ and the 4-vectors p i and p2, both true 
+4-vectors and pseudovectors (satisfying the condition (138.4)) can be constructed. 
+Hence the condition of P invariance of the interaction is not necessarily satisfied, 
+and must be imposed separately.4 As has been shown in §116, under this condition 
+the vertex operator contains two independent and (if q2 < 0) real form factors. We 
+shall now write it as 
+R = 2M(Fe-Fm)P + FmT'i 
+= (4M2Fe - q2Fm) (Fe - Fm)cr^, (138.7) 
+where Fe(q2) and Fm(q2) are invariant form factors (M being the mass of the 
+hadron). It is easily seen from the equation P2 + q2 = 4M2 and (116.5) that the three 
+expressions in (138.7) are equivalents 
+t This does not, of course, mean that such a hadron has no interaction with an electromagnetic field. 
+The product of two current operations, J(x)J(x'), is charge-even, and its matrix elements are non-zero 
+for transitions between states having the same charge parity. Thus a strictly neutral hadron can scatter a 
+photon or simultaneously emit two photons, i.e. can take part in processes of a higher order in a. 
+£ We shall not consider possible violations of parity conservation in electromagnetic interactions in 
+consequence of virtual weak interactions. 
+§ The convenience of defining the form factors as in (138.7) (R. Sachs, 1962) will be shown below. In 
+the literature, use is also made of form factors F\ and F2 defined similarly to / and g in (116.6): 
+T^ : 
+These are related to Fe and Fm by 
+Fe = F, + F2q2l4M\ Fm = F, + F2. 

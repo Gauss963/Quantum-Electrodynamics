@@ -1,0 +1,32 @@
+§121 
+The Second Born Approximation 
+535 
+It is easily seen that terms of the same order as this arise from the radiative 
+corrections. In the third order of perturbation theory, the radiative corrections to 
+the scattering amplitude are represented by the diagrams 
+(121.2) 
+Here M(3) ~ Ze2 • e2, and M(3) ~ M(2) (if Z ~ 1). 
+According to (64.26), the scattering cross-section is 
+da = |Mf + Mf + Mf\2 do'/W. (121.3) 
+In the squared amplitude we can retain not only \Mf\2 but also the interference 
+terms between Mf and Mf and between Mf and Mf. Thus the cross-section is 
+given, as far as the terms in e6, by the sum 
+da = da(1) + da(2) + dcrrad, (121.4) 
+where da(1) is the cross-section in the first Born approximation (§80), and the 
+corrections are 
+da(2) = 2 re Mf Mf* do 716tt2,1 
+darad = 2 re Mf Mf* do7167r2. ( 
+From §80, 
+Mf = \e\(U'y0umq), 
+where d>(q) is a Fourier component of the scalar potential of the constant external 
+field (d> = Af)e))> and we have used the fact that the electron charge e — -\e\. 
+The two expressions (121.5) can evidently be calculated independently. The first 
+will now be discussed, and the second in §122. 
+The second-approximation amplitude is given by the diagram (121.1) as the 
+integralt 
+Mf = -e2j {fi(p V lQ vVp)}<t>(p' - W- p) ^3- (121.7) 
+The “4-momenta” qi = f-p and q2 = p'~f of the constant external field have no 
+t Here it is necessary to apply the diagram-technique rule concerning a constant external field; see 
+rule 8 in §77. 
+(121.5) 
+(121.6) 

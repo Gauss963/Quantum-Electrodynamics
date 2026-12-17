@@ -1,0 +1,46 @@
+§82 Ionization Losses of Fast Particles 
+Then even the maximum energy transfer 
+335 
+mAmax - 2mp2/M2 = 2mv2y2 (y = e/M = 1/V(1 - v2)) (82.23) 
+is small in comparison with the initial kinetic energy of the incident particle 
+(mAmax^ e ” M). Correspondingly, the momentum transfer q is always small in 
+comparison with the initial momentum p of the particle. This enables us to regard 
+the motion of the particle as being unaltered by the collision, i.e. the particle itself 
+as having infinite mass. Then the scattering cross-section is found by simply 
+transforming the cross-section (80.7) for electron scattering by a fixed centre to the 
+laboratory system, in which the electron is initially at rest. This is easily done by 
+noting that, in the approximation used, 
+- q2 ~ q2 = 4p2 sin2 2$, do' = rrd|q2|/p2, 
+and the relative velocity is v in both systems. 
+da 
+4tr{ze2)21, \q2\ \d|q 
+4m2y2) \q" 
+2|2 ■ 
+The energy transfer A is expressed in terms of the same invariant q2: - q2 = 2m2A, 
+and thereforet 
+j 2rr(ze2)2 (t 2 A \ dA 
+da a =-1 - IT - -ry 
+m2v2 \ AmmJ A2 
+(82.24) 
+The contribution to the effective retardation from this range of momentum 
+transfers is found by integrating (82.21) from the limit |q2|i defined above to 
+Id2|max = 2m2Amax. The result is 
+27r(ze2)2Z /, 2A ma xTTl 
+'-'m? - llosn?r 
+(82.25) 
+Finally, adding the contributions (82.20) and (82.25), we have for the total 
+ionization losses by the fast heavy particle (in ordinary units) 
+. 47rZ(ze2)2 
+mv 
+(log- 
+2 mv2 
+’ 1(1 - v2lc2) 
+In the non-relativistic case, this reduces to QM, (150.10): 
+(82.26) 
+4'rrZ(ze2)21 2 mv2 
+k =-log —p—, 
+mv I 
+(82.27) 
+t In this expression, of course, no account is taken of the specific effects of strong interactions when 
+the heavy particle is a hadron. Such effects (corresponding to the hadron form factor) are, however, 
+important only when \q2\ 1/M2, and such momentum transfers are excluded by the condition (82.22). 

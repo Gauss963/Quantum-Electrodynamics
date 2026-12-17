@@ -1,0 +1,33 @@
+390 
+Interaction of Electrons with Photons 
+§92 
+with the normalization factors 
+At = ew/2T(l - iv), Af = e^Til + iV). (92.5) 
+Since 
+VF(iV, 1, i(pr - p • r)) = i(pr/r- p)F' 
+P 
+r 
+we can write the gradient Vif/i as 
+7* = A, 
+On multiplication by if/J and integration, the first term vanishes, because if/i and if/f 
+are orthogonal. The matrix element p/; is therefore 
+p/i - iAiAfpdJ/dp, 
+(92.6) 
+where J denotes the integral 
+J = J F(iv1, i(p'r + p' • r))F(ip, 1, i(pr- p • r)) d3x, 
+q=p'-p. 
+The symbol didp has been taken outside the integral, with the understanding that, in 
+the differentiation of J, the quantities v, v\ q are to be regarded as independent 
+parameters, v and q being expressed in terms of p only after the differentiation. 
+The integral is calculated by replacing the confluent hypergeometric functions 
+by their expressions as contour integrals. Here we shall give only the result:t 
+J = BF(iv', iv, 1, z) 
+B = 4tr ^"(-q2 - 2q • p)_lV(q2 ~ 2q • pTlV(q2)lV+lV'"1, 
+, _ 2 q2(pp+p • p> ~ 2(q • pXq • p') 
+(q - 2q • p')(q2 + 2q • p) 
+Here F(iV, iv, 1, z) is the complete hypergeometric function. 
+After differentiating in (92.6), we can put q = p' - p; then 
+z = ~2 P^p q2 = (p-p')2(l-z) 
+(92.8) 
+(92.9) 
+tThe calculations are given by A. Nordsieck, Physical Review 93, 785, 1954. 

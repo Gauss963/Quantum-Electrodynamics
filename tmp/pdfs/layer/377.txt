@@ -1,0 +1,41 @@
+§87 
+Scattering of a Photon by an Electron 
+363 
+In the laboratory system, formula (87.11) becomes 
+da = yeffl do'{F0 + F3(& + g) + F„g,£ [ + Fn&ti + F33&8}, 
+do' = sin cffr d</>, 
+(87.12) 
+where 
+F0 = — +-sin2 F3 = sin2 #, 
+CO CO 
+Fn = 2 cos 
+(-,+-) 
+\CO CO / cos F33 = 1 + cos2 
+(87.13) 
+(U. Fano, 1949). Although (87.12) shows no explicit dependence on the azimuth <\> 
+of the scattering plane, there is an implicit dependence, since the parameters £1, £2, 
+£3 are defined with respect to the axes xyz, which are fixed to the scattering plane. 
+The Jt-axis is the same for both photons and perpendicular to the scattering plane: 
+x||kxk'. 
+and the y-axes are in that plane: 
+y ||k x (kx k'), y'||k' x (k x k'). 
+Taking the sum of cross-sections differing in the sign of (i.e. putting £' = 0 and 
+doubling the result), we obtain the total cross-section (summed over polarizations 
+of the final photon) for scattering of a polarized photon by an unpolarized electron. 
+Denoting this cross-section by dcr(|), we have 
+d<T(£) = 12r2e((o'l(D)2Fdo', (87.14) 
+where 
+F = F„ + 6F3 = - (1 - &) sin2 #. (87.15) 
+CO CO 
+We see that the scattering cross-section for photons polarized perpendicular to the 
+scattering plane (£3 = 1) is greater than that for photons polarized in the scattering 
+plane (£3 = - 1). The cross-section is independent of circular polarization and of the 
+parameter £1. The scattering cross-section is therefore equal to that for unpolarized 
+photons if there is no linear polarization relative to the x and y axes (£3 = 0) or even 
+if there is polarization relative to directions at 45° to these axes. 
+The cross-section for scattering of unpolarized photons with detection of a 
+polarized photon has similar properties. This cross-section, which we denote by 
+da(%), is obtained from (87.12) by putting £ = 0: 
+da(r) = ?r2(a>7w)2F' do'. 
+f' = f0+i;f3. 
+(87.16) 

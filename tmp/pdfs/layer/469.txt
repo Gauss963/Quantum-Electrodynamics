@@ -1,0 +1,19 @@
+§101 
+Emission of a Photon by an Electron 
+455 
+In a crossed field f = g = 0, whereas in general all three invariants are non-zero. If 
+the electron is ultra-relativistic (p0>m), however, and the vector p makes angles 
+6>mlp0 with the fields E and H, then *2>/, g (that is, for an ultra-relativistic 
+particle any constant field appears to be a crossed field for almost all directions p). 
+If also the fields |E|, |H|<^m2/e (= m2c3/eft), then |/|, |g|<^l.t Under these con¬ 
+ditions the intensity calculated for a crossed field and expressed in terms of the 
+invariant x will apply also to the emission in any constant field. 
+The invariant x is given in terms of the fields E and H by 
+X2 = {(p x H + P°E)2 — (p • E)2}. 
+For a constant magnetic field, x is equal to the quantity (90.3), and the above 
+arguments are therefore another means of deriving the results in §90.$ 
+t And p in x may be regarded, with the same accuracy, as being the ordinary 4-momentum of the 
+particle. 
+t A detailed account of the theory of various processes in strong fields is given in the review papers 
+by A. I. Nikishov and V. I. Ritus in Proceedings (Trudy) of the P. N. Lebedev Physics Institute, Vol. 
+Ill, pp. 5 and 152. 

@@ -1,0 +1,38 @@
+§13 
+The Transformations C, P and T 
+45 
+formulated as a particular transformation of the particle annihilation and creation 
+operators, such as to lead to the result (13.2). It is easily seen that such trans¬ 
+formations are 
+P : dp-> ± u_p, hp-> ± b-p (13.3) 
+(and the same for the conjugate operators). For, on making these changes in the 
+operator 
+Ut, r) = S^(aP e-^'-'+G; (13.4) 
+and then changing the notation for the summation variable (p-» — p), we can bring it 
+to the form ±ij/(t, -r). Thus, if ij/p(t, r) denotes the operator after the substitutions 
+(13.3), we have 
+4>p(t,r) = ±ip(t, ~r). (13.5) 
+The transformation (13.3) is entirely reasonable, since inversion changes the sign of 
+the polar vector p, and particles with momentum p are therefore replaced by 
+particles with momentum -p. 
+In (13.3) the operators up and bp are transformed either both with the upper sign 
+or both with the lower sign. In the second quantization formalism, this expresses 
+the fact that particles and antiparticles (with spin zero) have the same internal 
+parity, a result which is evident because they are described by the same (scalar or 
+pseudoscalar) wave functions. 
+The i/z-operator (13.4) is also symmetrical under a transformation which has no 
+analogue in the non-relativistic theory, that of charge conjugation (the C trans¬ 
+formation). If all the operators up and bp are respectively interchanged: 
+C. Up > bp, bp ^ Up (13.6) 
+(i.e. if particles and antiparticles are interchanged), then \p becomes the charge- 
+conjugate operator i//c, where 
+^,r) = ^,r). (13.7) 
+This equation expresses the symmetry of the concepts of particles and antiparticles 
+in the theory. 
+There is an unimportant formal arbitrariness in the definition of the charge- 
+conjugation transformation. The significance of the transformation is unchanged if 
+an arbitrary phase factor is included in the definition (13.6): 
+Up —> elabp, bp-> e'iadp. 
+This would lead to 
+4f-*eia4f+, 
+QE4 - E 

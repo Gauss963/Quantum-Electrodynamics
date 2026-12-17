@@ -1,0 +1,32 @@
+512 
+Radiative Corrections 
+§115 
+in the original Feynman integral the substitution 
+p2 ~ 2iriS(p2 - m2) (115.9) 
+in the propagators which correspond to the loop lines intersected in the diagram 
+(113.1) (S. Mandelstam, 1958; R. E. Cutkosky, 1960). 
+The conditions (115.8) select the region of momentum space in which the lines 
+of virtual particles in the diagram correspond to real particles (the 4-momenta p 
+and p - k are then said to lie on the mass surface). Here we see clearly the 
+relationship to the unitarity-relation method, where these lines are replaced by lines 
+of intermediate-state real particles. 
+We also observe the mathematical reason for the absence of divergence in the 
+imaginary part of the diagram: the integration is over a finite region of the mass 
+surface, not over the whole of infinite momentum 4-space as in the original 
+Feynman integral. 
+In order to derive from (115.7) the formula obtained in §113, we return to the 
+frame of reference in which k = 0 and integrate over 
+d4p = |p|e de dp0 do. 
+The integration amounts to removing the delta functions, with 
+S(p2 - m2) dp0 = S(po ~ e2) dp8<^Po ~ e) dP°’ 
+and then 
+8[(p - kf- m2] de = 8[(po~ k0f ~ e2] de 
+= 5(-2ek04-ko) de 
+6(e -ifco) dc- 
+The result is 
+A^(t) = -~i7r2 j ^(L~^-')j4)(e,p)do, (115.10) 
+where t = k2 = ko; the value of $ is taken for 
+Po = e = 2k0, p2 = e2 - m2 = \kl - m2, 
+<Me, p) 
+(2m2 +1) 
+i.e. it is 

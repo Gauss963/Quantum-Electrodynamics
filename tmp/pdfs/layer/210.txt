@@ -1,0 +1,39 @@
+196 
+Radiation 
+§52 
+In the present case (l = 0), however, the magnetic moment is a purely spin quantity, and its matrix 
+element is zero if the spin-orbit interaction is neglected, because of the mutual orthogonality of the 
+orbital wave functions with different principal quantum numbers. This means that, to obtain a result 
+other than zero, the Pauli’s equation approximation is insufficient, and we must start from the complete 
+Dirac’s equation. 
+In the standard representation of the wave functions, the transition current ist 
+jfi = if/Jaif/i = <f>Jcrxi + 
+According to (35.1), (24.2) and (24.8), the wave functions of the states with / = 0, j = \ are 
+, /</>\ J_/ f(r)w(m) \ 
+^ \x) 4ir \- ig(r)(<r • n)w(m)/’ 
+where n = r/r, and w(m) is a real three-dimensional unit spinor corresponding to the spin projection value m. 
+Thus 
+jfi = {//giW/«r(<T • n)wi - g//iW/(a • n)aw;}. 
+Substituting this in (47.4) and carrying out the integration over the directions of n, we find 
+jjifi = — (el6i)\Vfor x arwj = - jewforwj 
+(from the Pauli matrix commutation rules, a x a = 2ia); here 
+I = J (ffgi +f>gf)r3 dr. 
+0 
+The photon emission probability (47.5), summed over the values of m/, is 
+(1) 
+w = (4e2o)3/27)H’iar2H’if2 = 4e Vl2/9. 
+(2) 
+From (35.4) we have, with k = — 1. 
+g =-— ~ --( e — m H— )-—2; 
+eTmTa/r 2m \ rJ4m 
+in the second term, the exact function / is replaced by the non-relativistic radial function R. With the 
+approximation g = R'/2m, the integral 
+1=2(R/R')>' dr = - ^ f RfR,r2 dr = 0, (3) 
+0 0 
+since Rf and Ri are orthogonal. In the next approximation, using (3), we find 
+I = ^ f (fffiYr3 dr + ^fpj {R',R,(e, -e,)-f (RfK)'}r3 dr. (4) 
+0 
+Since, from the orthogonality of the exact functions i/f, and ij/f, when k, = k/, 
+J (f,ff + m)r2 dr ~ 0, 
+0 
+t In this Problem, relativistic units are used. 

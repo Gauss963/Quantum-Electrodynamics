@@ -1,0 +1,40 @@
+§28 
+Bilinear Forms 
+101 
+invariant not only with respect to CPT but also with respect to each of the three 
+transformations separately. 
+In §19, inversion of spinors was defined to be a transformation for which 
+P2 = -1, and this definition has been used so far. The result derived above 
+concerning the relative parity of particles and antiparticles is easily seen to be, as it 
+should be, independent of the way in which inversion is defined. 
+If inversion is defined by the condition P2 = 1, then (27.1) becomes 
+P: €a^>Va,Vi^r- (27.5) 
+The charge-conjugate function is then transformed according to 
+r^-Va, Va^-r, 
+which differs in sign from (27.5). Accordingly, the three-dimensional spinors will 
+be transformed thus: 
+(p(^)« $(p)« _> - 
+and the product d>(e)d)(p) will again be a pseudoscalar. 
+The only possible difference in the physical consequences of the two views of 
+inversion is that with the definition (27.5) the condition for a strictly neutral field 
+would not be invariant under this transformation (or the transformation CP), 
+which would alter the relative sign of the sides of the equations (27.4). Actually, no 
+strictly neutral particle with spin \ is known, and we cannot yet say whether this 
+difference between the two definitions of inversion has any real physical meaning.! 
+PROBLEM 
+Find the charge parity of positronium (a hydrogen-like system consisting of an electron and a 
+positron). 
+Solution. The wave function of two fermions must be antisymmetric with respect to simultaneous 
+interchange of coordinates, spins and charge variables of the particles (cf. §13, Problem). The 
+interchange of the coordinates multiplies the function by (—l)1, that of the spins by (-l)1+s, where S (=0 
+or 1) is the total spin of the system, and that of the charge variables by the required parity C. The 
+condition 
+(-1)'(-1),+SC = -1 
+gives C = (~l),+s. Since the internal parities of the electron and the positron are opposite, the spatial parity 
+of the system is P = (—1),+1. The combined parity CP = (-l)s+1. 
+§ 28. Bilinear forms 
+Let us consider the transformation properties of various bilinear forms which 
+can be constructed from components of the functions if/ and if/*. Such forms are of 
+great importance in quantum mechanics. They include the current density 4-vector 
+(21.11). 
+t The incomplete equivalence of the two definitions of inversion was first noted by G. Racah (1937). 

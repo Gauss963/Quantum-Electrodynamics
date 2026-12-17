@@ -1,0 +1,39 @@
+§100 
+Pair Production in Collisions 
+447 
+low-frequency virtual photon (co = e+ + b_). Thus we return to the situation dis¬ 
+cussed in §98 for the emission of a real soft photon, and can use the formula (98.13) 
+derived there for the non-relativistic case (except that the amplitude V(47t)b* of 
+the real photon will be replaced by the virtual photon propagator).t Thus the 
+amplitude of the whole process of pair production becomes 
+Mfi = Mf±(2£-^^D*(k)[-ie{u-y*u+y\, (100.8) 
+where q = (0, q), q = M(v' - v). 
+As usual, the photon propagator in the non-relativistic case is to be taken in the 
+gauge (76.14). From the amplitude (100.8) we find the cross-section for the process: 
+da = daei • 
+Z2\2_d3p+ d3p__ 
+M2) 2e+ • 2e-(27r)6a)2(«>2 - k2)2 (4it)2|h-7 • Qu+|2, 
+(100.9) 
+where 
+co = e+ + e-, k = p+ 4- p~, Q = q-jk(q*k); 
+CO 
+do-gi is the cross-section for elastic scattering of one nucleus by the other, in their 
+centre-of-mass system, and is given by Rutherford’s formula:!: 
+do-d = 4(Z\Z2e2)2M2 do/q4 
+« 4(Z,Z2c2)2 (100.10) 
+v q 
+the last equation assumes that the deviation of the nuclei from their original 
+direction of motion (the x-axis) is small. Substituting this expression in (100.9) and 
+summing over polarizations of the pair in the usual manner, we obtain 
+da = (ZxZ2e2)2 (|^ ~ |jr) x 
+X tr{(yp_ + m)(7 • Q)(yp+ - m)(y • Q)> (1°°-11) 
+The remaining calculation is made in the approximation in which all the 
+t In the non-relativistic case, the photon momentum is small in comparison with the change in 
+momentum of the radiating particles (|5p| ~ co/v), and can therefore be neglected, in comparison with 5p, 
+even when the photon energy is not neglected. This applies a fortiori here to the virtual photon, for 
+which the four-dimensional square k2 = (p+ 4- p-)2 > 0, so that |k| < <*>. Under these conditions there is no 
+difference between real and virtual photons, and the use of formula (98.13) is thereby justified. 
+t The diagrams (100.6) are shown on the assumption of the Born approximation for scattering of 
+nuclei. But, since Rutherford’s formula is exact (for Coulomb interaction), the validity of the results 
+obtained does not in fact depend on the fulfilment of the condition for the Born approximation to be 
+valid. 

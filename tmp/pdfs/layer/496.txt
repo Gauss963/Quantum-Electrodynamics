@@ -1,0 +1,40 @@
+482 
+Exact Propagators and Vertex Parts 
+§109 
+If we proceed in the usual manner to the interaction representation, the 
+ordinary diagram technique is obtained, with external-field lines as well as virtual 
+photon lines. This technique is, however, unsuitable when the external field cannot 
+be regarded as a small perturbation, in particular when the particles may be in 
+bound states in the field. Now the electron propagator in an external field is in fact 
+required principally for the analysis of the properties of bound states, and in 
+particular for determining the energy levels with allowance for radiative cor¬ 
+rections. In order to derive such a propagator, we have to start from a represen¬ 
+tation of operators where the external field is exactly taken into account even in the 
+“zero-order” approximation with respect to the electron-photon interaction (W. H. 
+Furry, 1951). 
+We shall henceforward assume the external field to be independent of time. The 
+desired representation of the i//-operators is given by the formulae (32.9) for second 
+quantization in an external field: 
+*w(t, r) = 2 {anV:Xr)e"'4+>t + fctfXr)ete^}, 
+n 
+Pe,(t, r) = 2 {a^(n+)(r)e^+,, + 
+(109.2) 
+where i//(n±)(r) and e(n±} are the wave functions and energy levels of the electron and 
+the positron respectively, which are solutions of the “single-particle” problem, i.e. 
+of Dirac’s equation for a particle in a field. It is easily seen that the operators 
+(109.2) are i//-operators in a certain representation (the Furry representation) which 
+is, as it were, intermediate between the Heisenberg and interaction representations. 
+They may be written 
+ifj(e\t, r) = eiH'tilf(r)e~iH't, 
+A A . (109.3) 
+il/(e\t, r)-eiHl>(r)e“iHlf,J 
+where 
+H^Ho + eJ Ale)(x)t(x) dh. 
+The electromagnetic-field operator of course commutes with the second term in 
+Hi, and so the Furry representation is the same as the interaction representation 
+for this operator. 
+The electron propagator in the zero-order approximation, in the new represen¬ 
+tation, is defined as 
+GS?(x, x') = -i<OlT<t,<e>(x)tle,(x')IO). (109.4) 
+The operator tp(e)(t, r) satisfies Dirac’s equation in the external field: 
+[yp - eyAM(x) - m]4>(e\t, r) = 0, (109.5) 

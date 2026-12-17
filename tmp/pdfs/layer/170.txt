@@ -1,0 +1,39 @@
+156 
+Particles in an External Field 
+§41 
+field varies slowly, we neglect the term in Hf which involves derivatives of E (i.e. 
+the term in div E); the small term in p4 may also be omitted, since it is unrelated to 
+the field effects in question here. Thus H', in the absence of a magnetic field, 
+reduces to the non-relativistic Hamiltonian H' = p2/2m + ed>. 
+Formula (41.12) can also be derived from (41.9) without making direct use of 
+Dirac’s equation. This method will generalize it (in the quasi-classical case) to 
+particles with anomalous magnetic moment. 
+The equation of motion of the spin in an electric field, as far as first-order terms 
+in the velocity v, is obtained from (41.9) as 
+ft = (f* + **')£ X (E x V) = + 2^)e X (E x V). 
+If we impose the condition that this equation should be derived quantum- 
+mechanically by commuting the spin operator with the Hamiltonian (as in (41.3)), 
+then it is easily seen that we must put 
+H = H' - ' + 4^")or • E x p/m. (41.13) 
+This is the required expression. If p/ = 0, we again obtain (41.12). It should be 
+noted that the “normal” magnetic moment e/2m is multiplied by an extra factor \ in 
+comparison with the anomalous moment p/.t 
+PROBLEMS 
+Problem 1. Determine the change of the direction of polarization of a particle when it moves in a 
+plane perpendicular to a uniform magnetic field (vlH). 
+Solution. The right-hand side of equation (41.9) is reduced to its first term, and the vector £ 
+therefore precesses about the direction of H (the z-axis) with angular velocity 
+_2JLm+2M,(e-m)H = _g + v^ 
+The projection of £ on the xy-plane (denoted by £i) rotates in that plane with the same angular velocity. 
+The vector v rotates in that plane with angular velocity -eH/e, as can be seen from the equation of 
+motion p = ev = e\ x H. Hence £i rotates with angular velocity -2p,'H relative to the direction of v. 
+Problem 2. The same as Problem 1, but for motion parallel to the magnetic field. 
+Solution. When v and H are in the same direction, equation (41.9) reduces to 
+^ = 2MLtxH, 
+at e 
+so that { precesses about the common direction of v and H with angular velocity -2pmHle. 
+Problem 3. The same as Problem 1, but for motion in a uniform electric field. 
+Solution. Let the field E be along the x-axis, and let the motion be in the xy-plane (with 
+py = constant). According to (41.9), the vector £ precesses about the z-axis with instantaneous angular 
+t This is the “Thomas half” mentioned in the last footnote to §33. Its origin is clearly shown by 
+the derivation given here. 

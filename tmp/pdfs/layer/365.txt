@@ -1,0 +1,32 @@
+§85 The Interaction of Atoms at Large Distances 351 
+If the ground state is an S state, this tensor is simply a scalar, aik(tt) = a8ik, 
+where 
+«(«>) = 4s l<lon|2 (---^ +-JT-jA (85.13) 
+3 n \0)no—0) — W a)no+0) — W/ 
+If, however, the atom has an angular momentum, the same result is obtained on 
+averaging over the directions of this angular momentum, and it will be assumed that 
+this has been done; we are, of course, interested in the interaction of atoms 
+averaged over their mutual orientations. 
+Comparison of (85.12) with (59.17) shows that aik(<o) is the same as the tensor 
+for coherent scattering of a photon of frequency co by an atom. According to 
+(59.23), a(w) for o) >0 is the polarizability of the atom. Its values for co <0 are 
+expressed in terms of those for w>0 by means of the relation a(-w) = a(w), 
+which is obvious from (85.13). 
+Substitution of these expressions in (85.7) gives 
+<S(r» = 
+dt\... dt4 dlli dfl2 do)\ do)2 
+2tt 2tt 2tt 2tt 
+X 
+x a1(H1)a2(fl2)wiDl7C(wi, r)o)2Dik(co2, r) x 
+x exp{— io)\(t\ — f2) — i(o2(t3 ~ t4) — i£li(ti — t4) — ifl2(t2 ~~ ^3)}? 
+where r = 1*1 - r2, and we have used the fact that Dik(a), r) is an even function of r. 
+The integration over three times gives delta functions (whereby —Hi = fl2 = (o2 = 
+co 1), and that over the fourth time gives a factor t: 
+(S(r)) = -itU(r), 
+where 
+U(r) = \i J o)4ai(a))a2(o))[Dik((o, r)]2 dw/27r. (85.14) 
+This formula gives the energy of interaction of two atoms at any distance large 
+compared with the atomic dimensions a. We have now to find and insert an explicit 
+expression for Dik(<o, r). 
+Comparison of the expressions (76.14) and (76.8) shows that 
+Dik((o, k) = - («,» - ^)d(®, k), 

@@ -1,0 +1,29 @@
+§33 Expansion in Powers of 1/c 123 
+In the first approximation, only the term 2mc2\ is retained on the left-hand side 
+of (33.3), which gives 
+p-fAV (33-4) 
+(thus * ~ cpic). Substitution of this in (33.2) gives 
+For the Pauli matrices we have the relation 
+(a • a)(a • b) = a • b + icr • a x b, (33.5) 
+where a and b are arbitrary vectors (see (20.9)). In the present case, a = b = 
+p- eAlc, but the vector product a x b is not zero, since p and A do not commute: 
+(p-^A)x(p-jA)]^ = i^{AxV + VxAH 
+.eh T 
+= i — curl A • d>. 
+c 
+Thus 
+(a-(p-fA)) =(p-fA) -f a-H, (33.6) 
+where H = curl A is the magnetic field, and for c/> we obtain the equation 
+* !r=r(p - f A)’+" •H]* <33-7> 
+This is Pauli's equation. It differs from the non-relativistic Schrodinger’s 
+equation by the last term in the Hamiltonian, which has the form of the potential 
+energy of a magnetic dipole in the exterhal field (cf. QM, §111). Thus, in the first 
+approximation (with respect to 1/c), the electron behaves as a particle having both 
+a charge and a magnetic moment 
+p = — hs. (33.8) 
+me 
+The gyromagnetic ratio el me is twice its value for a magnetic moment due to 
+orbital motion.! 
+t This remarkable result was first derived by P. A. M. Dirac in 1928. The two-component wave 
+function satisfying equation (33.7) was introduced by W. Pauli (1927), before Dirac’s discovery of his 
+equation. 

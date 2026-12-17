@@ -1,0 +1,49 @@
+§81 
+Scattering of Electrons and Positrons by an Electron 
+327 
+QM, §137, Problem, with |£i| = |fc| = 1, 5i -fc = cos a, where a is the angle between the directions of 
+polarization of the electrons. 
+For the scattering of positrons by electrons, there is no dependence on the polarization in this 
+approximation (da = dao); this is easily seen by noticing that, in the non-relativistic limit, different pairs 
+of components are non-zero in the electron and positron amplitudes up and u~p. 
+Problem 2. In the non-relativistic case, determine the polarization of scattered electrons in the 
+scattering of an unpolarized beam by a polarized target. 
+Solution. We can calculate the scattering cross-section for given initial polarization £2 and 
+detected final polarization £1; only the polarization of one final electron is detected. By the same method 
+as in Problem 1, we find 
+da = 2"do-o !—£{•£: 2 cos 0(1 - cos 0)1 
+1 + 3 cos“ 0 
+The polarization vector of the scattered electron is therefore 
+r(/)_ p 2 COS 0(1 - COS 0) 
+£l 1 + 3cos2 8 ■ 
+Problem 3. In the non-relativistic case, determine the probability of spin reversal of a completely 
+polarized electron scattered by an unpolarized electron. 
+Solution. We similarly find the cross-section for given polarizations £1 and £1: 
+da 
+2.dao 1 + £1 
+, 2 cos 0(1 + cos 0)1 
+1 1 + 3 cos2 0 J 
+Putting £i • = -1, we then find the probability of reversal of the spin direction: 
+da _ (l-cos0)2_ 
+dao 2(1 + 3 cos2 0)‘ 
+Problem 4. Determine the ratio of the scattering cross-sections for helical electrons with parallel 
+and antiparallel spins, in the ultra-relativistic case. 
+Solution. In (81.4) we must put, according to (29.22), 
+pi =2(ypOO - 2Aiy5), pi = 2(yp2)(l - 2A2y5), 
+p{ = 27p(, pi^iyp'i, 
+where Ai, A2 = ±2. The traces are calculated by the formulae given in §22; in particular, 
+tr (y\ya)yp (yb)yv) tr (y5(yc)yfl(yd)yv) = i2(ep^l,apbK)(eirPTvC<irdT) 
+= 2(8P8KT - 8pT8<r)apbKc<rdT 
+= 2(ac)(bd)-2(ad)(bc). 
+The result is 
+da 
+dt 
+(s2+u2 s2 + t2 , 2s2\ , , (s2-u2 , s2-t2 , 2s2\ 
+—t—+-r- + —+4AiA2 .-7T-- +-?- + — . 
+\ t u tu ) \ t u tu ) 
+Since the momenta of the colliding electrons (in the centre-of-mass system) are opposite, antiparallel 
+spins correspond to like helicities (Ai = A2), and parallel spins to unlike helicities (Ai == -A2). Substituting s, t, 
+u from (81.8) (with p2 ~ e2), we find the required ratio: 
+da tt Ida tl =1(1+6 cos2 6 + cos4 6). 
+(1) 
+This has its least value, g, when 6 = \tt. 

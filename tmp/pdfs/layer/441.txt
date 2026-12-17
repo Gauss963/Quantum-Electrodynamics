@@ -1,0 +1,50 @@
+§97 
+Electron-Electron Bremsstrahlung 
+427 
+and four “exchange” diagrams obtained from those shown by interchanging p \ and 
+p 2. Here we shall give the results of the calculations for the ultra-relativistic case 
+(G. Altarelli and F. Buccella, 1964; V. N. Baler, V. S. Fadin and V. A. Khoze, 
+1966).t 
+In the laboratory system (the rest frame of one of the initial electrons, say the 
+second), the emission cross-section integrated over the directions of the photon can 
+be written as a sum da = da(l) + da(2\ where 
+da(l) = Aar 
+2 da) e — a) /_s_ + ^zi»_2U 2£l£I^L)_l\ 
+\e — (o e 3/\ ma> 2/ 
+j a) 2 2md(o ((A m . m2\. 2e 2m 5m2l - i 
+da{Z) = -3ari-r i (4-Fj-j ) log —- 2 +-for (o^2m, 
+o) LV o) 4(o J m a) oo) J 
+e_ 
+(X) 
+do* = lari ^ + 
+a) t \ m m / i 
+-(i-?a)iog(i-^)[f4-|4+—-2+-1 
+V m) \ m/L4o) 2(o co m J 
+m2 3m , , 2w 4a)2l , i 
+- ^—2 + ^ 2 H-t 1 for a) ^ 2m 
+2(o 2(o mm J 
+(97.2) 
+(97.3) 
+(97.4) 
+(e being the initial energy of the first electron). 
+These formulae are accurate as far as terms of relative order m/e. To this 
+accuracy, it is found that the contributions to the cross-section from different 
+diagrams do not interfere, and in this sense da(1) and da(2) correspond to emission 
+by each of the two electrons: the fast electron and the recoil electron respectively, 
+diagrams (97.1a) and (97.1b). 
+The “exchange” diagrams give the same contribution to the cross-section as do 
+the “direct” diagrams. Since the electrons are identical, the total contribution from 
+the direct and exchange diagrams has to be halved, and we may therefore consider 
+only the contribution of the direct diagrams and ignore the identity of the particles. 
+For electron-positron collisions the exchange diagrams are replaced by annihilation 
+diagrams, but their relative contribution is of order m/e and therefore negligible. 
+Hence the bremsstrahlung cross-sections are the same, to the accuracy indicated, 
+in electron-electron and electron-positron collisions. 
+For o) > m, the ratio 
+da(2) m . 
+dcr(1) (o 
+1, 
+i.e. the emission from the recoil electron is small compared with that from the fast 
+electron; when this ratio becomes of the order of m/e, formula (97.3) is of course 
+no longer meaningful. When (o <m, on the other hand, the two parts of the 
+t The calculations are given in the book by Baier et al. cited in §93. 

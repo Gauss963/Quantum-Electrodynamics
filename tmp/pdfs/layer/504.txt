@@ -1,0 +1,32 @@
+490 
+Exact Propagators and Vertex Parts 
+§110 
+through a one-particle intermediate state with one virtual electron. The amplitude 
+of such a process must have a pole when the square of the total 4-momentum Pt of 
+the initial particles is equal to the squared mass of the real electron, i.e. when 
+P] = m2. The pole term in the amplitude arises from a diagram of the form 
+(110.8) 
+and when radiative corrections are taken into account the thick line is the exact 
+electron propagator. This means that the function ^(p) must have a pole at 
+p2 = m2, i.e. its limiting form there must be 
++ when p2^m2, (110.9) 
+Zi being a scalar constant and g(p) remaining finite as p2^m2. The matrix 
+structure of the pole term in (110.9) (proportional to yp + m) is a consequence of 
+the same unitarity condition that causes the existence of the pole. We shall prove 
+this statement and at the same time elucidate the important question of the 
+renormalization conditions for the external electron lines. 
+If ^(p) has the limiting form (110.9), the inverse matrix is 
+^ \p) ~ (TP ~ m) - (yp - m)g(yp - m) when p2-^ m2. (110.10) 
+The mass operator is 
+M = G1 - ~ (l ”m) + (7P ~™)g(yP ~~m) when p2^>m2. 
+(110.11) 
+The effective external (say incoming) electron line corresponds (cf. (103.15)) to a 
+factor 
+°U(p) = u(p) + cS(p)M(p)u(p), (110.12) 
+where w(p) is the ordinary amplitude of the electron wave function, which satisfies 
+Dirac’s equation (yp - m)u = 0. Because of the requirements of relativistic in¬ 
+variance (% like u, is a bispinor), the limiting value of °lt(p) for p2^>m2 can differ 
+from that of u(p) only by a constant scalar factor: 
+°U(p) = Z'u(p). (110.13) 
+This factor Z' is related in a definite manner to the factor Z\, but the relation 
+cannot be determined simply by substituting (110.10) and (110.11) in (110.12), 

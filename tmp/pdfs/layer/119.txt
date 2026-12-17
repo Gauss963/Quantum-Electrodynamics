@@ -1,0 +1,38 @@
+§28 
+Bilinear Forms 
+105 
+The last of these shows that the matrices yA are linearly independent. Since their 
+number is equal to the number (4 x 4) of elements of a four-rowed matrix, the 
+matrices yA form a complete set in terms of which an arbitrary four-rowed matrix 
+T may be expressed: 
+r = 2cAyA, cA = UryAr, (28.10) 
+A 
+or, in explicit form, with matrix suffixes i, k = 1, 2, 3, 4, 
+Tik 4 rImymiyAik• 
+A 
+Assuming, in particular, that in the matrix T only the element F(m is non-zero, we 
+obtain the required relation (the “completeness condition”): 
+= 4 2 7Aik7ml- (28.11) 
+A 
+Multiplying both sides of this equation by iwe have 
+(*V)(*V) - i 2 (rjA^Xry^l (28.12) 
+A 
+This is one equation of the type mentioned above, reducing the product of two 
+scalar bilinear forms to products of forms involving other pairs of factors.! 
+Other equations of the same type may be obtained from (28.12) by the changes 
+using the expansion 
+yAyB =2 cRyR, cR = 4 tr jajbjr 
+R 
+(see the Problem). 
+Here we may also give for future reference, the relation for two-rowed matrices 
+which corresponds to (28.11). The complete set of linearly independent two-rowed 
+matrices crA (A = 1, 2, 3,4) is 
+1) 0"x, 0"y, 
+These have the properties 
+tr crA = 0 (o-V 1), 
+2 tr crAcrB = 5ab* 
+(28.13) 
+(28.14) 
+t It should be mentioned, to avoid any misunderstanding, that we are referring here to forms 
+constructed from ^-functions. The sign of the transformation would be opposite for forms constructed 
+from the anticommuting ^-operators. 

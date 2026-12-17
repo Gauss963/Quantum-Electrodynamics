@@ -1,0 +1,38 @@
+§95 
+Exact Theory of Pair Production 
+417 
+For then q<m, so that the second term in the braces in (95.16) can be omitted 
+because of the extra factor (q/m)4 as*compared with the first term, and in the first 
+term we have (since 1 - z ~ q2!m2< l)t 
+F(z)->F(1)^F(-iV,iV,1,1) 
+1 
+T(1 - iv)T(l + iv) 
+— SMih '7TV 
+7TV 
+(95.17) 
+so that the similar factor in front of the braces is cancelled. 
+Let us now consider the integration of the cross-section over the directions of 
+emission of the pair. The integration over angles is divided into two regions I and 
+II, in which we have respectively 
+(I) l-z>l~z1, (II) 1 z < 1 Zi, 
+where zx is a certain value such that 1 > 1 - zx > (m/e)2. Since in region II 1 — z 1, 
+q2<m2, it follows from the above discussion that in this region dcr ~ dcrB = dav=o, 
+where daB is the cross-section in the Born approximation. The integral over angles 
+is therefore 
+dae+ = j dcr = j dor + J dav->o 
+i ii 
+= (dcre+)B + j (da - dav-+0), 
+(95.18) 
+where (dae+)B is the Born cross-section (94.5) integrated over angles. 
+In region I we have 
+q2lm2 «=* 6+ + + 28+8- cos </>. 
+We shall change from the variables 8+, 5_, </> to £+, £-, z. A direct calculation of the 
+Jacobian for this transformation gives 
+5+ d8+ • 8~ d8~ • d<p 
+e+£- d%+ d£- d(j> 
+8m2 (£+£-)3 sin 4>’ 
+where 
+1 - z = (q2/m2)^+^_ 
+= «+ + «-- + 2V[^4-d - £+Xl - £-)] cos 4>- 
+t This value of the function can be obtained from QM, (e.7), which relates hypergeometric functions 
+with arguments z and 1 - z. 

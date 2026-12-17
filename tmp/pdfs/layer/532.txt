@@ -1,0 +1,43 @@
+518 
+Radiative Corrections 
+§117 
+or, in expanded form, 
+y»f(k2)- 2m g(k2)^x = I 
+iV(p) d4p 
+(p2 - m2)[(p - k)2 - m2Y 
+(117.3) 
+with the notation 
+»(r>\ = _ -2 yv(yp + mh^iyp -yk + m)y„ 
+{P) 4ir3(p- — p)2 
+(117.4) 
+and omitting for brevity the factors w(p_), n(-p+); it is understood that both sides of 
+the equations below are placed between these factors. 
+The horizontal dotted line divides the diagram (117.1) into two parts, in such a 
+way as to indicate the intermediate state which would figure in a calculation of the 
+imaginary part of the form factor by means of the unitarity condition, namely the 
+state of an electron-positron pair with momenta differing from p_, p+. The 
+intersection also shows where the pole factors are to be replaced in the integral 
+(117.2) in order to use the rule (115.9) in the calculation (in (117.3), these factors 
+have been separated in the integrand). 
+The integral in (117.3) has the same form as that in (115.2), and we can therefore 
+immediately write the result of the transformation as in (115.10): 
+2y»imf(t)-^a»%img(t) = -\Tr2yl(^y^)j V(p) dop, (117.5) 
+where t = k2, the integration is over the directions of the vector p, and the 4-vectors 
+p_ = p and p[ = k-p in the definition of the function <^(p) (117.4) become the 
+4-momenta of real (not virtual) particles. The expression (117.5) relates to a frame 
+of reference in which k = 0, i.e. the centre-of-mass system of the pair p-, p+ (and 
+hence of the “intermediate” pair p_, p j). In this frame, therefore, k = (k0,0), 
+P- = (2JC0, p ), P+ = (2JC0, ~P-)> P = (2^0, p), and it is easy to verify that 
+f2 = (p~ P-)2 = ~ 2p2(l - cos 0) = - \{t - 4m2)(l - cos 0), (117.6) 
+where 6 is the angle between p and p- (and p2 = p2). Not substituting (117.4) in 
+(117.5) and eliminating the matrices yv... yv in the integrand by means of (22.6), we 
+have 
+y'* im f(t) - ^ o-^K im g(t) 
+e2 f dov_ 
+4 V[l(( - 4m2)] J 2'tt(1 - cos 6) 
+e2 f dot 
+4V[l(t-4m2)] J 2ir(l - cos 6) 
+yv{yp + m)y*(yp -yk + m)y„ 
+[-2 m2y'i +4 m(P'i +2/'i)+ 
++ 2(yp+ - y/)y'i(yp- + y/)], 
+(117.7) 

@@ -1,0 +1,34 @@
+462 
+Exact Propagators and Vertex Parts 
+§103 
+given by the zero-order approximation, gives only an unimportant phase factor, 
+which cannot affect any physical results. 
+The change from the coordinate representation to the momentum representation 
+is made in the usual way. For example, in the second-order approximation of 
+perturbation theory, the propagator -i^(k), which will be shown by a thick 
+broken line, is the sum 
+p+k 
+-- ~ -- +--b- (103.9) 
+k k k k 
+P 
+in which all the diagrams are calculated by the general rules given in §77 except 
+that factors -iD^(k) are assigned to the external as well as the internal photon lines. 
+In analytical form, we therefore havet 
+9V,(fc) - D^k) + ie2D,u(k) f tr 7X G(p + k)y»G(p) 0 Dp,(k); (103.10) 
+the bispinor indices of the matrices y and G are, as usual, omitted. 
+The terms in subsequent approximations are constructed in a similar manner, 
+and are represented by sets of diagrams having two external photon lines and the 
+appropriate number of vertices. For example, the terms in e4 correspond to the 
+following four-vertex diagrams: 
+The diagram 
+o-o 
+Q 
+(103.11) 
+also has four vertices; its upper part is a loop formed py a single “self-closed” 
+electron line. Such a loop corresponds to the contraction i//(x)yi//(x), i.e. to the value 
+of the current averaged over the vacuum: (0|j(x)|0). But, by the definition of the 
+vacuum, this quantity must be zero identically, and the identity cannot of course be 
+altered by any further radiative corrections to such a loop.t Thus no diagrams 
+having “self-closed” electron lines need be considered in any approximation. 
+t The factor -1 from the closed electron loop must be taken into account when deriving the signs. 
+$ Although a direct calculation from the diagrams would lead to divergent integrals. 

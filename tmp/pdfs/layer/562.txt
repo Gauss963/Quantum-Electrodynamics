@@ -1,0 +1,39 @@
+548 
+Radiative Corrections 
+§123 
+stationary, but only quasi-stationary. A complex energy value can be assigned to 
+such a state, its imaginary part being - Jw if w is the decay probability of the state, 
+in this case the total photon emission probability (see QM, §134). In the non- 
+relativistic approximation there is dipole radiation, and from (45.7) 
+im 8ES = - \ws = - \ ^ |dssf(£s - Ey)3, 
+s' 
+where the summation is over all the lower levels (Es < Es), or, equivalently, 
+im 8ES = -if dw • 2 |<U2(ES - Es )38(Es - E,-<o). (123.11) 
+0 
+In order to find the real part of 8ES, we must regard Es as a complex variable 
+and use analytical continuation. This may be done by treating the delta functions as 
+originating from poles. The rule for the avoidance of poles is, as usual, specified by 
+adding a negative imaginary part to the masses of the virtual particles—in this case, 
+to the masses ms> of the electron in the intermediate states of the atom. These are 
+ms> = m + ES’, and so we must put 
+ES>-*ES'- i0, 
+whence 
+S(Es 
+co) = 
+1 . 
+- im Es — Es> co 4" iO’ 
+(123.12) 
+cf. (111.3). 
+Thus, substituting (123.12) in (123.11), we find 
+im 8ES = im J do • ^ |ds 
+|2 (Es - Erf 
+Es — ES' ~ o) + iO 
+The required analytical continuation is now obtained by simply omitting the symbol 
+im, but we must take from 8ES only the part due to the contribution from 
+frequencies in region II (co < k). To do so, we need only replace the upper limit of 
+integration by k. The result of the integration is 
+(123.13) 
+because of the inequality (123.4), the difference Es - Es is neglected in comparison 
+with k at the upper limit. We shall henceforward be concerned only with the real 
+part of the level, which is obtained by using k/|Es -Es| as the argument of the 
+logarithm in (123.13). 

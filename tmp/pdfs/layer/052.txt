@@ -1,0 +1,45 @@
+38 
+Bosons 
+§11 
+The coefficients ap, ap are then to be regarded as the annihilation and creation 
+operators dp, dp of particles in the corresponding states.t 
+Here, however, we immediately encounter a difference of principle as compared 
+with the non-relativistic theory. In a plane wave which is a solution of equation 
+(10.5), the energy e need satsify (for a given momentum p) only the condition 
+g2 = p2 4- m2, i.e. it can have two values, ±V(p2 4- m2). Only positive values of e can 
+have the physical significance of the energy of a free particle. But the negative 
+values cannot be simply omitted: the general solution of the wave equation can be 
+obtained only by superposing all its independent particular solutions. This shows 
+that the interpretation of the expansion coefficients for if/ and in the second 
+quantization method must be somewhat different. 
+We may write the expansion in the form 
+V(2e) flp 
+(+) i(p • r-ef) +2 V(2e) a 
+(-) i(p-r+ef) 
+(11.1) 
+where the first sum contains plane waves with positive “frequency”, normalized 
+according to (10.16), and the second sum contains those with negative “frequency”, 
+g always denoting the positive quantity +V(p2 + m2). In the second quantization, 
+the coefficients ap+) in the first sum are replaced as usual by the particle annihilation 
+operators dp. In the second sum, we note that, in the subsequent derivation of the 
+matrix elements, the time dependence of the terms will correspond to particle 
+creation, not annihilation: the factor elet = (e~let)* corresponds to one extra particle 
+with energy e in the final state (cf. the end of §2). Accordingly, the coefficients ap-) 
+are replaced by creation operators b-p relating to other particles. If the summation 
+variable p in the second sum in (11.1) is replaced by -p in order to put the 
+exponential factor in the form e~l(p'r-e°, the ^-operators are obtained as 
+(11.2) 
+Thus all the operators dp, bp are multiplied by functions with the “correct” time 
+dependence (~e~lEt), while the operators ap, bp are multiplied by the complex 
+conjugate functions. This makes it possible to interpret the former operators, in 
+accordance with the general rules, as annihilation operators for particles with 
+momentum p and energy £, and the latter as creation operators for these particles. 
+In this way we arrive at the concept of particles of two types which occur 
+simultaneously and on an equal footing. These are called particles and antiparti¬ 
+cles ; the significance of the names will be shown later. One type corresponds to the 
+operators dp, ap in the second quantization formalism, and the other type to bp, bp. 
+The two types of particle have the same mass, since their operators appear in the 
+same ^-operator. 
+t The if/ function is given the 4-momentum p as suffix, since we intend to denote the functions with 
+“negative frequency” by if/-p. The operators a and a+ are given the three-dimensional momentum p as 
+suffix, since this entirely defines the state of an actual particle. 

@@ -1,0 +1,41 @@
+§83 
+Breit’s Equation 
+341 
+There is, however, no need to calculate the contribution of this term to the 
+interaction operator. The reason is that the description of a system of identical 
+particles by means of Schrodinger’s equation can be achieved with an interaction 
+operator similar to that for non-identical particles, if the solutions of the equation 
+are appropriately symmetrized. In particular, for particle scattering this sym- 
+metrization will automatically take account of the contributions to the amplitude 
+which correspond to the two Feynman diagrams. 
+Thus the Hamiltonian of the two-electron system is obtained from formulae 
+(83.15), (83.16) by simply putting mi = m2:f 
+A = 2+ pil “ gP?<W + pS + C"Pl' p>-r)' 
+U(P„ i>>, r> = 7- »(^) 8(r>- J^p-r (t:' + 
+\mc ) 
+e 
+2 m2clr 
+e2ti 
+-*■ 4^W {—(cfi + 2a2) • r x P! + (a2 + 2<n) • r x p2} + 
++ -4 'r)~T 8(4 <8317) 
+The presence of terms in S(r) does not, of course, imply that there is a particularly 
+strong interaction. The value of all the correction terms after integration is of the 
+same order, and according to the sense of the expansion used they are all to be 
+regarded as small compared with the first term (the Coulomb interaction). 
+The different groups of terms in the interaction operator (83.17) are of different 
+types. The first three terms have a purely orbital origin. The next term is linear in the 
+spin operators of the particles, and corresponds to the spin-orbit interaction. The last 
+term, which is quadratic in the spin operators, describes the spin-spin interaction.t 
+Electron and positron 
+The electron-positron system needs special consideration. The scattering am¬ 
+plitude in this case consists of two terms: 
+Mn = -e2[u{p-)y*u(p-)]Dll„(p--pL)[a(-p+)yvu(-pl)] + 
++ e2[M(-p+)/yftM(p-)]DM>,(p- + p+)[M(pI)y"M(-p+)]; (83.18) 
+the first term corresponds to the scattering diagram and the second to the anni¬ 
+hilation diagram. Since the wave function of the “electron + positron” system need 
+t The wave equation with the Hamiltonian (83.17) was first derived by G. Breit (1929); a consistent 
+quantum-mechanical derivation was given by L. D. Landau (1932). 
+$ This interaction has been mentioned in QM, §72, in connection with the fine structure of the 
+atomic levels, and the spin-spin interaction between the electrons and the nucleus is considered in QM, 
+§121, in connection with the hyperfine structure of levels. In particular, the formula QM (121.9) 
+corresponds to the delta-function term in the spin-spin interaction operator. 

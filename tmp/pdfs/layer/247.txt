@@ -1,0 +1,41 @@
+§60 Scattering by Freely Oriented Systems 233 
+On substituting (60.4)-(60.6) in (60.1), we obtain for the scattering cross-section 
+dd = oMo'3{G2i|e'* • e|2 + iijGi,(l + |e' • e|2 - ||e'* • e|2) + jGf,( 1 - |e' • e|2)} do’. 
+(60.7) 
+This formula shows explicitly the angular dependences and polarization properties 
+of the scattering. 
+The total cross-section for scattering in any direction, summed over the 
+polarization of the final photon and averaged over the polarization and direction of 
+incidence of the initial photon, is easily obtained directly from (60.1) by noting that 
+3 bik 
+if the averaging is over both the polarization and the direction of propagation of the 
+photon; summation over these would give a corresponding result larger by a factor 
+2 x 4it. The result is 
+87T ,3 (21) 
+(r=ya)0)McS^ 
+= ^ a>a>'3(3GS, + GJ, + Gf,). (60.8) 
+It has already been mentioned that the selection rules for scattering are the 
+same as those for the matrix elements of an arbitrary tensor of rank two. Because 
+of the separation of the scattering intensity into three independent parts, it is 
+convenient to state the rules for each part separately. 
+The selection rules for symmetric scattering are the same as those for electric 
+quadrupole radiation, since the latter is likewise determined by an irreducible 
+symmetric tensor (the quadrupole moment tensor). For antisymmetric scattering, 
+the selection rules are the same as those for magnetic dipole radiation, since both 
+are determined by an axial vector (an antisymmetric tensor is equivalent, or dual, 
+to an axial vector).! There is a difference here, however, in that the diagonal matrix 
+elements, which in the case of emission give the mean values of the electric or 
+magnetic moments (and do not correspond to radiative transitions), are important 
+in the case of scattering, since they relate to coherent scattering. 
+For scalar scattering the selection rules are the same as those for the matrix 
+elements of a scalar. This means that only transitions between states of the same 
+symmetry are possible. In particular, the values of the total angular momentum J 
+and its component M must be the same, and the matrix elements diagonal in M are 
+independent of M; see QM, (29.3). For Rayleigh scattering, therefore, states 1 and 
+2 must coincide completely (as regards M as well as energy), and so scalar 
+Rayleigh scattering is entirely coherent. Conversely, since in scalar scattering all 
+states always combine with themselves, it follows that in coherent scattering there 
+is always a scalar part. 
+t This refers, of course, to the selection rules based on symmetry, and not due to the specific form 
+of the axial vector in the case of emission; the magnetic moment vector includes a spin part, whereas in 
+scattering we have the matrix elements of orbital (coordinate) quantities. 

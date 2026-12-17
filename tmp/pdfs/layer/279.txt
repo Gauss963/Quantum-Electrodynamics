@@ -1,0 +1,30 @@
+§68 
+Expansion in Partial Amplitudes 
+265 
+u =0 s = 0 
+corresponds (for a given total energy e) to a definite value of the total angular 
+momentum of the particles J in their centre-of-mass system.t 
+These partial amplitudes are, therefore, elements of the S-matrix in the angular 
+momentum representation: 
+(eJ'M'\S\eJM). 
+Since the angular momentum J and its component M along a specified z-axis are 
+conserved, the S-matrix is diagonal with respect to these numbers (and also with 
+respect to the energy e). Because of the isotropy of space, the diagonal elements are 
+independent of the value of M. For given J, M and e, the scattering matrix is still a 
+matrix with respect to the spin quantum numbers; the elements of this matrix will be 
+written in a more concise form: 
+<eJMA'|S|eJMA> s <A'|SJ(e)|A>, (68.2) 
+where A and A' are the sets of spin quantum numbers. These can most naturally be 
+taken to be the helicities of the particles. The helicity, unlike the spin component along 
+an arbitrary axis in space, is conserved for a free particle, and it commutes with both 
+the momentum and the angular momentum of the particle (§16). The helicities may 
+therefore be used in both the momentum and the angular momentum representation of 
+the scattering matrix. 
+The elements of the S-matrix with respect to the helicity indices will be called the 
+helicity scattering amplitudes, and A, A' will be taken to include the helicities of the 
+initial and final particles respectively: 
+A = (Aa, A*,), A' = (Ac, Ad). 
+In the momentum representation, the scattering matrix elements are defined with 
+respect to the states |snA) (where n = p/|p| is the direction of the momentum of relative 
+motion in the centre-of-mass system); in the angular momentum representation, they 
+f Most of the results in §§68 and 69 are due to M. Jacob and G. C. Wick (1959). 

@@ -1,0 +1,34 @@
+§25 
+The Relation Between the Spin and the Statistics 
+91 
+are 
+<Mp') = (£7) f Yt'^jda. 
+The integral is equal to the coefficient of the spherical harmonic function in the 
+definition (24.2) of the spherical harmonic spinors, and together with the factor 
+Yimip'lp') it yields the same spherical harmonic spinor, but with argument p'Ip': 
+<Mp') = Hp' - p)rl(ijim (^7). 
+Applying this result to the bispinor wave function (24.10), we obtain the 
+momentum representation 
+</'pjlm(p')= S(p'-p) (2n)2 /V(e + m)t 'Ojim(p7p') \ 
+pV(2e) \V(e - m)rrQjrm(p'/p')/ 
+(24.13) 
+The states |pjlm) are the same as the states |pjm|A|) (with |A| = 2) discussed in 
+§16: both have definite values of pjm and the parity. The spherical harmonic spinors 
+fljim are therefore related in a certain way to the functions (both with argument 
+p/p). When p -> 0, the wave functions (24.13) reduce to the three-dimensional spinors 
+fljim, the parity of which is P = tj (-1)' (where rj = i is the “internal parity” of the 
+spinor). A comparison with the results of §16 gives the formula 
+ftjta = »" ± ^)D$) 
+(24.14) 
+where l = j + \, and the w(A) are the three-dimensional spinors (23.14). 
+§25. The relation between the spin and the statistics 
+The second quantization of a field of particles with spin \ (a spinor field) is 
+carried out in a similar way to that of a scalar field in §11. 
+Without repeating the arguments, we shall immediately write down expressions 
+for the field operators, which are exactly analogous to (11.2): 
+4> = S yj(2e) U”''e m + bp-w p- "e'PX)> 
+$ - <p+y° = 2 (d+paupaeipx + bpau.p^e^xy, 
+(25.1) 
+the summation is over all values of the momentum p and over a = ± i The 
+antiparticle annihilation operators bpa (like the particle annihilation operators dp<T) 
+appear as the coefficients of functions whose coordinate dependence (elp r) 

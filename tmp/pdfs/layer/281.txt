@@ -1,0 +1,36 @@
+§68 
+Expansion in Partial Amplitudes 
+267 
+Substituting these coefficients in (68.5), we have 
+7 T _L 1 * 
+(nA'\S\nk)=2^^D%(n’)D%(n){\'\SJ\\), 
+J,M 477 
+A = Aa — A/,, A' = Ac — A d. 
+(68.10) 
+with the abbreviated notation (68.2). If the direction n is taken as that of the z-axis, 
+then 
+D)tU n) = 8. AM? 
+and (68.10) becomes 
+<n'A'|S|nA> = 2 ^IId'/VKA'IS^A). (68.11) 
+We see that the expansion in partial amplitudes has the functions D{1\ as 
+coefficients. For a reaction of the form (68.1), it is convenient to define the scattering 
+amplitude / in such a way that the cross-section (in the centre-of-mass system) is 
+da = |(n'A'|/|nA)|2 do'; (68.12) 
+by comparison with (64.19), we can relate this amplitude to the matrix element Mfi. The 
+expansion of the amplitude in partial amplitudes may be written 
+(n'X'l/InX) = 2 (2J + (68.13) 
+J,M 
+or, taking the z-axis in the direction n, 
+<n'X'|/|nX> = 2 (2/ + l)D&(n')<X'|/J|X>. (68.14) 
+J 
+This is a generalization of the usual expansion in partial amplitudes for the scattering 
+of spinless particles; see QM, (123.14). Since = PL(cos 0), (68.14) reduces in the 
+case of zero spins to an expansion in Legendre polynomials 
+/(0) = 2(2L + 1)/lPl(cos 0). 
+L 
+The cross-section (68.12) is valid when all the particles have definite helicities. If 
+they are in mixed polarization states, the cross-section is found by averaging the 
+product 
+<AcAd|/|AaAb)(A'Ad|/|A'Ai)* 
+over the polarization density matrices of the particles, 
+<Aa |p(a)| A a)<Aj, [p<b>| A t,)<A c|p<c)| AC><A d|p(d)| A^); 

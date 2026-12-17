@@ -1,0 +1,42 @@
+§53 
+Radiation from Diatomic Molecules: Electronic Spectra 
+197 
+the first term in (4) may be written, after integration by parts, as 
+"2hiflfirl Ar = h\ ^ dr ~ SnP j 'j2 dr- 
+0 0 0 
+A calculation of the integral, with the functions 
+Rf = 2 (ma)V“ R, = (1/V2)(ma)3(l 
+(see QM, §36) and the energy difference 
+a) = £i — Ef — inia2(l — 1/22) = Ima2, 
+gives I = 23/2a2/9m. Hence the transition probability is (in ordinary units) 
+~5 5*2 3 2 11 
+2 a n ft) me a _ , 6 _i 
+w=iv?r=2i^=5'6x10 sec • 
+The corresponding lifetime of the 2s\ state is very long, and in practice it is much more likely that 
+de-excitation will occur by the simultaneous emission of two photons; see the next-to-last footnote to 
+§59. 
+§53. Radiation from diatomic molecules: electronic spectra 
+The specific features of molecular spectra are mainly due to the partition of the 
+energy of the molecule into electronic, vibrational and rotational parts, each of the 
+latter two being small compared with the previous one. The level structure of 
+diatomic molecules has been described in detail in QM, Chapter XI. Here we shall 
+consider the resulting pattern of the spectrum and the calculation of line strengths.t 
+Let us take first the general case, in which the electronic state of the molecule 
+(and therefore also, in general, the vibrational and rotational states) changes in the 
+transition. The frequencies of such transitions lie in the visible and ultra-violet 
+regions of the spectrum. They are spoken of collectively as the electronic spectrum 
+of the molecule. We shall always be considering electric dipole transitions; those of 
+other types are of little importance in molecular spectroscopy. 
+As with dipole transitions in any system, the following selection rule applies to 
+the total angular momentum J of the molecule: 
+\j'-j\^i*zj + r. (53.i) 
+In the present case, the strict selection rule regarding the parity of the system 
+corresponds to a selection rule regarding the sign of the level. (In the customary 
+terminology of molecular spectroscopy, states having wave functions which do or 
+do not change sign on inversion, i.e. when the coordinates of the electrons and the 
+nuclei change sign, are called negative and positive states respectively.) Thus we 
+have the rigorous rule 
+H-> —,-> . 
+(53.2) 
+t The discussion below is based on QM, §§78 and 82-88. For brevity, we shall not make constant 
+reference to those sections. 

@@ -1,0 +1,35 @@
+92 
+Fermions 
+§25 
+corresponds to a state having momentum p.t 
+To calculate the Hamiltonian of the spinor field, it is not necessary to determine 
+the energy-momentum tensor (as we did for the scalar field), since in this case 
+there exists a particle Hamiltonian which can be used to derive the wave equation 
+(Dirac’s equation) (21.12). The mean energy of the particle in a state with wave 
+function if/ is the integral 
+J i(/*Hi(/d3x = i J d3x 
+= ijh°^d3x. (25.2) 
+It should be noticed that the “energy density” (the integrand) is here not a 
+positive-definite quantity. 
+Replacing the functions if/ and t// in (25.2) by (//-operators, using the ortho¬ 
+gonality of the wave functions with different p or a, and also using the relation 
+u±p(Ty0u±p(T = 2e for the wave amplitudes, we obtain the field Hamiltonian in the 
+form 
+H = X ^(dpcdp 
+hpo-hpo-). 
+(25.3) 
+Hence it is seen that in this case Fermi quantization must be used: 
+{^po-? o-}+ 1) {hpo-? bpo-}+ 1, (25.4) 
+and all other pairs of operators a, a+, b, b+ anticommute (see QM, §65), since then 
+the Hamiltonian (25.3) may be written 
+H = 2) eCa^ap^ + - 1), 
+and the energy eigenvalues are (with the usual omission of an infinite additive 
+constant) 
+E = 'Ze(NvtT + NptT), (25.5) 
+p, tr 
+and are positive-definite, as they should be. With Bose quantization, we should 
+obtain from (25.3) the eigenvalues 
+2 e(Npcr-Npa), 
+which are not positive-definite and have no meaning. 
+t The two functions also correspond to the. same value a of the spin component in the rest frame; 
+for the functions if/-P-(T this will be proved in §26 (see (26.10)). 

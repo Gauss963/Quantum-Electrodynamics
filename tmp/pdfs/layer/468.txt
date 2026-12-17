@@ -1,0 +1,47 @@
+454 
+Interaction of Electrons with Photons 
+§101 
+Wo = e2m2e 
+Po /<n^K)h 1 + u 
+0 
+e2m2ij4 [1 | 1 4 2 1 
+Po U 3mi mi Mi 2(1 + 2m0 
+-( 2m 
+log(l +2m,)]. 
+(101.18) 
+The leading term in Ws for fairly small s is proportional to £2s. 
+Let us now consider the opposite case (£ > 1). The parameter £ can be made 
+large, for instance, by decreasing the frequency o> with a fixed field strength; 
+evidently £ = eF/mco, where F is the amplitude of the field strength. It is therefore 
+clear that the case £ > 1 essentially refers to processes in a constant and uniform 
+field where E and H are orthogonal and equal in magnitude; this will be called a 
+crossed field. The probability of emission in this field can be found by taking the 
+limit £ -> oo, but it is simpler to assume a constant field in the calculations, taking the 
+4-potential in the form 
+A* = a^cf), (j> = kx, ak = 0 
+(101.19) 
+(so that F^v = k^av - kva^ = constant). The exact wave function of the electron in 
+this field is obtained by substituting (101.19) in (40.7), (40.8): 
+(yk)(ya) 
+2 (kp) *] 
+(ap) 
+2 (kp) 
+<f>2+ ie2 6 (kp) 4> -ipxj. 
+(101.20) 
+The result given by using this function is exact for emission by an electron with 
+any energy in a crossed field. However, in the ultra-relativistic case this result 
+(when put in the appropriate form; see below) applies to emission by an electron 
+not only in a crossed field but in any constant and uniform electromagnetic field, 
+including a constant magnetic field as discussed in §90. 
+To formulate this assertion we note that the state of a particle in any constant 
+and uniform field is defined by as many quantum numbers as the state of a free 
+particle, and these may always be so chosen as to become, when the field is 
+removed, those of a free particle, i.e. its 4-momentum p11 (p2= m2). Thus the state 
+of a particle in a constant field is described by a constant 4-vector p. 
+The total intensity of emission, being an invariant, depends only on the 
+invariants which can be constructed from the constant 4-tensor F^v and the 
+constant 4-vector p*\ Since F^ can appear in the intensity only in combination with 
+the charge e, we obtain three dimensionless invariants: 
+X2=--^6 (*VP vf = - ^6 a2(kp)2, 
+f = e2(F„p)2lm4, 
+(101.21) 

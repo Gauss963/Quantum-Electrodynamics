@@ -1,0 +1,41 @@
+§95 
+we have 
+Exact Theory of Pair Production 
+415 
+qI + 2e+I+ + 2e_I_ = 0. (95.8) 
+We average \Mfi\2 over polarizations of the incident photon, and sum over direc¬ 
+tions of the electron and positron spins.t This is done by the tensor substitution 
+e{e% i(Sik - ntnk), n = k/co, 
+and changing the bispinor products according to 
+u±u±—> 2p± = (e±y° - p± • y + m). 
+Putting also a = yuy, we find 
+\Mfi\2->(N2l2e+£-){tr p_Q • p+Q-tr p_(n • Q)p+(n • Q)}, 
+Q = yl- y°y(y • 1+) - y°(y • I-)y, 
+Q = yl* - y°(y • I?)y - y°y(y • I*). 
+The final result, obtained after making the appropriate approximations, for the 
+ultra-relativistic case at small angles 
+0± ~ m/e 1, 
+will be given here. We define the auxiliary vectors 
+(95.9) 
+1 
+8± = -(P±)„ 
+S+ = — 6. 
+m 
+(95.10) 
+where the suffix 1 denotes the component perpendicular to the direction of k. Then 
+m2(o2 |T,2 
+2 siei 
++ 2 
+2 
++ 2 
+2e+ 
+'it-'" 
+(95.11) 
+where we have used the fact that I ~ el±lq ~ el±/m (as is seen from (95.8)), and 
+terms of higher order in m/e are omitted. 
+The integrals I± may be expressed as 
+2e± 3p±’ 
+J = J ~— F(-iv, 1, i(p+r + p+ • r))F(iv, 1, i(p_r + p_ • r)) dyx. 
+(95.12) 
+t Calculations with allowance for the polarizations of all the particles are given by H. Olsen and L. 
+C. Maximon, Physical Review 114, 887, 1959, and in the book by Baier et al. cited in §93. 

@@ -1,0 +1,39 @@
+188 
+Radiation 
+§50 
+Transitions between hyperfine structure components of one level (whose 
+frequencies are in the radio wave range) cannot occur as electric dipole transitions, 
+since all the components have the same parity. E2 and Ml transitions involve no 
+change of parity. But, owing to the relatively very small intervals in the hyperfine 
+structure, E2 radiation has a low probability compared with Ml (cf. (50.1)), so that 
+these transitions occur as magnetic dipole transitions. 
+PROBLEMS 
+Problem 1. Find the probability of an Ml transition between hyperfine structure components of a 
+single level. 
+Solution. The transition probability is given by formulae (49.18), (49.19), in which the diagonal 
+reduced matrix element (nJ\\jji\\nJ) of the magnetic moment will now appear. Its value can be written 
+down immediately by noting that the total (not reduced) matrix element (nJM|jaz|nJM) determines the 
+splitting of the relevant level by the Zeeman effect (see QM, §113), and is -jaogM, where g is the Lande 
+factor. The reduced matrix element is (see QM, (29.7)) 
+<nJ|H|nJ> = ~ V[J(J + 1)(2J + l)KreJM||nz|reJM) 
+= - ju.0gV[J(/ + 1)(2J + 1)]. 
+The required probability is thus found to bet 
+2F + 1 
+w(nJIF -> nJI, F - 1) = =^-7 w(nJI, F - 1 -> nJIF) 
+Zr — 1 
+= JhP^+ljF (J + I + F + 1)(J + I-F + l)(F + J~ I)(F -J + I). 
+This expression differs from (50.8) only by an obvious change of notation and the extra factor g2. 
+Problem 2. Find the probability of an Ml transition between Zeeman components of a single 
+atomic level. 
+Solution. This is a transition M—>M - 1 with the values of n and J unchanged; the transition 
+frequency is (see (51.3) below) h(o = jJiogH, where g is the Lande factor. The matrix element of the 
+spherical component fi~\ of the vector n is 
+\(nJ, M - 
+= - /nog V[2(J - M + 1)(J + M)] 
+(see QM, (27.12), and Problem 1). The transition probability is 
+w = I(nJ, M - l|jii-,|nJM>|2 
+t An interesting example is the transition between the hyperfine structure components of the ground 
+level (lsj) of the hydrogen atom, where both El and E2 transitions are strictly forbidden, the latter by 
+the rule which prohibits a quadrupole transition with J + J'=l. This transition has a frequency 
+(o = 27t x 1.42 x 109 sec-1 (wavelength A = 21 cm). Putting g - 2, I = 2, J = 2, F = 1, F' = 0, we obtain 
+w = 4o)Vo/3ftc3 = 2.85 x 1(T15 sec“\ 

@@ -1,0 +1,53 @@
+338 
+Interaction of Electrons 
+§83 
+the equation 
+Hm<f>sch = (e - mc2)(f>sch, 
+8m c 
+p = -iV, 
+(83.6) 
+which includes the next term in the expansion of the relativistic expression for the 
+kinetic energy. The (spinor) amplitude of this plane wave will be denoted by w, 
+which tends to w(0) as 1/c -»0. The required scattering amplitude must be expressed 
+in terms of these amplitudes, in order to determine from its form the “Schrodinger” 
+interaction potential of the particles in the approximation considered. 
+In accordance with formula (33.11), the bispinor amplitude u of the free particle 
+can be expressed in terms of the “Schrodinger” amplitude w, with sufficient 
+accuracy, by 
+u = 
+(l-p2/8m2c2)w 
+(a • p/2mc)w )• 
+(83.7) 
+This formula gives 
+u[y°Ui = mJ*Mi 
+= 2m{1 ~8^) Wl*W' + 2^P w:*(a ‘ pi)(tF ‘ p,)Wl 
+= 2miw[*\ 1 
+;*{i —Vj + 
+8mJP 
+2m\C 
+4m2c2 J Wi, 
+u [yu\ = u[*au\ 
+= (l/c)wi*{cr(cr • pO + (a • piMwj 
+= (l/c)\Vi*{icr x q + 2pi + q}wu 
+where q = pI“Pi = P2-P2. The corresponding expressions for (u2y°U2) and (u2yu2) 
+differ in that the suffix 1 is replaced by 2 and q by -q. 
+We now substitute these expressions in (83.3). Since the product (u[yui)(u2yu2) 
+already contains the factor 1/c2, the term co2/c2 in the denominator of Dik may be 
+neglected. The scattering amplitude is then 
+Mfi = ~2mx • 2m2(w!*W2*Lr(p1, p2, q)wi w2), (83.8) 
+where 
+U(pi,p2, q) — 47rc fl_1 
+lq2 8 m‘ 
+8m2c2 
+Sm2c2 + 
+(q * Pi)(q * P2) 
+mim2q4 
+JIIP2 
+mim2q2 + icrl- qxp! icrrqXp; icr2- qxp2 
+„ 2 ~ 2^,2 „2~"5 a 2 ~ 2 _2 
+2m im2ciq^ 
+4m jc q 
+| itr2 • q x pi | (<rt • q)(tr2 • q) ff i • ff2 ). 
+2m]ni2C1q1 4mlmiC2q2 4mim2c2J’ 
+4m2c2qJ + 
+(83.9) 

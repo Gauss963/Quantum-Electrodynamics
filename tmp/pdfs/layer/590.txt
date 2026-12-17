@@ -1,0 +1,44 @@
+576 
+Radiative Corrections 
+§129 
+writtenf 
+*o=-2e£. (129.1) 
+p,fT 
+where - e(pJ are the negative frequencies of the solutions of Dirac’s equation. This 
+constant itself has no physical meaning, since the vacuum energy is, by definition, 
+zero. When an electromagnetic field is present, however, the energy levels e(p“} will 
+change. The changes are finite and are physically significant. They describe the field 
+dependence of the properties of space, and alter the equations of the electromag¬ 
+netic field in a vacuum. 
+The changes in the field equations correspond to the change in the field 
+Lagrangian. The density L of the Lagrangian is a relativistic invariant, and 
+therefore can depend only on the invariants E2 - H2 and E • H. The usual expression 
+Lo = (E2-H2)/8tt (129.2) 
+is the first term in the expansion of the general expression in powers of the 
+invariants. 
+Let us derive the Lagrangian for the case where the fields E and H vary so 
+slowly in space and time that they can be regarded as uniform and constant. Then 
+L may be assumed not to involve the derivatives of the fields. The necessary 
+conditions for this will be discussed at the end of the section. 
+However, if the problem stated is to be meaningful, we must also assume the 
+electric field to be sufficiently weak. The reason is that a uniform electric field can 
+generate pairs from the vacuum. The field itself can be treated as a closed system 
+only if the pair production probability is sufficiently small: 
+|E|<^m2/|e| ( = m2c3l\e\h), (129.3) 
+i.e. the change in the energy of a charge e over a distance hi me must be small in 
+comparison with me2. We shall see below (cf. also Problem 2) that the pair 
+production probability is then exponentially small. 
+If there is a magnetic field as well as an electric field, it is in general possible to 
+choose a frame of reference in which E and H are parallel. Then the magnetic field 
+does not influence the motion of the charge in the direction of E. The condition 
+(129.3) is to be satisfied in this frame, which will be the one used in the subsequent 
+calculations. 
+The calculation of the Lagrangian begins with that of the change W' in the 
+vacuum energy. This is given by the change in the “zero energy” (129.1) due to the 
+field. From this, however, we must subtract the mean values of the potential energy 
+of the electrons in the “states” of negative energy. The subtraction simply makes 
+the total charge of the vacuum zero by definition. 
+The zero energy in the presence of the field is 
+?o=-E = 2 f K'* ■ i £ (129.4) 
+p,a p,cr J 01 
+t Here we shall write % in place of E, to avoid confusion with the electric field. 

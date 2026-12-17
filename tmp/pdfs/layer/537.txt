@@ -1,0 +1,37 @@
+§118 
+Anomalous Magnetic Moment of the Electron 
+523 
+see (117.6). When this integral and then 
+g$a,(0) = - f im gpolarXO^T (118.8) 
+7T J l 
+4m2 
+are calculated, the result is 
+g|2,ar.(0) = -p (^-^2) = 0.016^, (118.9) 
+which is about 5% of the total quantity (118.3). 
+It has already been noted at the end of §114 that vacuum polarization for other 
+particles may also make a contribution to the radiative corrections. The con¬ 
+tribution of the muon vacuum to the anomalous magnetic moment of the electron is 
+obtained from the same formulae (118.6)—(118.8), in which m is again the electron 
+mass me (this applies also to the definition of the variable f2) but the parameter m 
+in the expression for 2P(f2) must be the muon mass m^. The function &(f2)lf2 
+depends only on the ratio /2/m2. In the integral (118.8) the important values of t 
+(and therefore of /2) are those comparable with m2; hence the ratio /2/m2~ 
+(nielm^)2 <11, and in evaluating the integrals we can use the limiting formula 
+(113.14), according to which 
+ff(/2)= a f2 
+f2 157rm2‘ 
+From this we see that the contribution to g2(0) from the muon vacuum polarization 
+contains the extra small factor (mjm^)2. 
+The opposite situation, however, occurs for the corrections to the magnetic 
+moment of the muon. Since the particle mass does not appear in (118.3), this value 
+of g2(0) is valid for the muon also, and it takes into account the contribution of the 
+muon vacuum polarization. But the contribution from the vacuum polarization of 
+other particles, namely the electrons, is here considerably greater. It can be 
+calculated from formulae (118.6)—(118.8), with for m and the electron polariza¬ 
+tion operator for $P(t). Unlike the previous case, the important range of values is 
+now given by /2/m2 ~ (mjme)2> 1, and 0*(/2) must be taken as the limiting 
+expression (113.15): 
+The calculation of the integrals gives 
+[g2(0)]dectr.polar.= (-) (3 — 36) 
+= 1.09 a2 hr2 (118.10) 
+(H. Suura and E. H. Wichmann, 1957; A. Petermann, 1957). 
