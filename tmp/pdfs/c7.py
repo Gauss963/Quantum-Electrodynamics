@@ -9,4 +9,33 @@ edit(268,(r"\{ \gamma p' + m \} A(\gamma p + m) \bar{A}",r"\{(\gamma p' + m) A(\
 edit(269,("'_i A u_1","'_1 A u_1"),(r'\zeta',r'\bm{\zeta}'),(r'e_\mu e^*$',r'e_\mu e_\nu^*$'))
 for n in (268,269,270):edit(n,(r'\beta',r'\bm{\beta}'))
 page(270,lambda t:re.sub(r'\\xi(?!_)',r'\\bm{\\xi}',t).replace('(III)',r'(\mathrm{III})').replace('(II)',r'(\mathrm{II})').replace('(I)',r'(\mathrm{I})'))
+edit(273,('q_i^','q_1^'),('e_{i0ki}','e_{i0kl}'),('q_3^i','q_3^l'),('{cccc}','{ccc}'),(r'\tag{67.6}\]',r'\tag{67.6}\]'+'\n(T. W. B. Kibble, 1960).\n'))
+edit(276,('(IV) 1',r'(\mathrm{IV})\quad 1'))
+# Place figures next to the problems for which they were drawn.
+a=[]
+for n in (278,279):
+ f=re.search(r'\\begin\{figure\}.*?\\end\{figure\}\n',pages[n],re.S)[0]
+ a.append(f)
+ edit(n,(f,''))
+edit(278,(r'\section{Expansion', ''.join(a)+r'\clearpage'+'\n'+r'\section{Expansion'))
+edit(280,(r'\mathbf{v}',r'\bm{\nu}'))
+edit(281,(r"\lambda_c' \rho",r"\lambda_c' | \rho"),(r"\lambda_d' \rho",r"\lambda_d' | \rho"))
+for n in (281,283):
+ page(n,lambda t:re.sub(r'(D_|\\delta_)\{\\lambda([^}]+)\}',lambda m:m[0].replace(r'\lambda',r'\Lambda'),t))
+line(428,lambda t:t.replace(r'\[',r'\[\begin{gathered}').replace(r'\tag',r'\end{gathered}\tag'))
+edit(282,(r'\Lambda\Lambda',r"\Lambda'\Lambda"),(r'^{(J)*}',r"^{(J')*}"),('$48$',r'\S{}48'),('$69$',r'\S{}69'),('u_p^{(-',r'u_{-\mathbf{p}}^{(-'),('u_p^',r'u_{\mathbf{p}}^'))
+for n in range(281,297):page(n,lambda t:t.replace(r'\lambda_\dd',r'\lambda_d'))
+edit(282,(r'u_{-\mathbf{p}}',r'u_{\mathbf{p}}'))
+line(517,lambda t:t.split('=')[0]+'='+re.sub(r'\\lambda_([abc])',r'\\lambda_{\\bar{\1}}',t.split('=')[1]))
+edit(287,(r'\lambda = 2',r'\Lambda = 2'),(r'\psi_{s_\sigma}',r'\psi_{s\sigma}'),(r'\psi_{n',r'\psi_{\mathbf{n}'),('i^L',r'\ii^L'))
+edit(288,(r'\psi_{n',r'\psi_{\mathbf{n}'),('(-i)',r'(-\ii)'))
+for n in (576,588,600):line(n,lambda t:r'\subsection*{'+t.split('$')[0].capitalize()+'$'+t.split('$')[1]+'$}')
+edit(289,("k''u",r"k'^\nu u"),(r'$\hat{\psi}',r'$\hat{\bar{\psi}}'),(r"'\gamma u",r"'\bm{\gamma} u"),('K^0, K',r'K^0, \mathbf{K}'),('K^0, -K',r'K^0, -\mathbf{K}'))
+edit(290,('$K = 0$',r'$\mathbf{K} = 0$'))
+line(627,lambda t:t.replace(r'\[',r'\[\begin{aligned}').replace(' = ',' &= ').replace(' + G_2',r' \\ &\quad {}+ G_2').replace(r'\tag',r'\end{aligned}\tag'))
+edit(293,(r"\mathbf{p}''$, $\mathbf{p}''",r"\mathbf{p}''_1$, $\mathbf{p}''_2"),(r"p'' \dd^3 p''",r"p''_1 \dd^3 p''_2"),(r"\varepsilon'' \varepsilon''",r"\varepsilon''_1 \varepsilon''_2"),(' i(2',r' \ii(2'),('iV^2',r'\ii V^2'))
+edit(294,('i|',r'\ii|'))
+edit(295,(r"\sum_{\lambda'}",r"\sum_{\lambda''}"),(r'T_{i\bar{f}}',r'T_{\bar{i}\bar{f}}'))
+edit(296,('T_{if}',r'T_{\bar{i}\bar{i}}'),(r'\sim 1 \sim e^2',r'- 1 \sim e^2'),(r'S_{\pi\pi}^* = 0',r'S_{\gamma\pi}^* = 0'),(r' i \e^',r' \ii \e^'))
+for n in [295,296]:page(n,lambda t:t.replace('2i|',r'2\ii|').replace(r'e^{2i\delta',r'\e^{2\ii\delta').replace(r'^{i\delta',r'^{\ii\delta').replace(r'(2i\delta',r'(2\ii\delta'))
 save()

@@ -580,28 +580,30 @@ File: tikzlibrary3d.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 (tikzlibraryintersections.code.tex (pgflibraryintersections.code.tex
 (pgflibraryfpu.code.tex)
 \pgf@intersect@solutions=\count319
-))) (pgfplots.sty (pgfplots.revision.tex)
+)) (tikzlibrarydecorations.pathreplacing.code.tex
+(pgflibrarydecorations.pathreplacing.code.tex))) (pgfplots.sty
+(pgfplots.revision.tex)
 Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
-
-(pgfplots.code.tex (pgfplotscore.code.tex
+ (pgfplots.code.tex (pgfplotscore.code.tex
 \t@pgfplots@toka=\toks42
 \t@pgfplots@tokb=\toks43
 \t@pgfplots@tokc=\toks44
 \pgfplots@tmpa=\dimen289
 \c@pgfplots@coordindex=\count320
 \c@pgfplots@scanlineindex=\count321
- (pgfplotssysgeneric.code.tex))
-(pgfplotslibrary.code.tex) (pgfplotsoldpgfsupp_loader.code.tex)
-(pgfplotsutil.code.tex (pgfplotsliststructure.code.tex)
-(pgfplotsliststructureext.code.tex) (pgfplotsarray.code.tex
+
+(pgfplotssysgeneric.code.tex)) (pgfplotslibrary.code.tex)
+(pgfplotsoldpgfsupp_loader.code.tex) (pgfplotsutil.code.tex
+(pgfplotsliststructure.code.tex) (pgfplotsliststructureext.code.tex)
+(pgfplotsarray.code.tex
 \c@pgfplotsarray@tmp=\count322
-)
-(pgfplotsmatrix.code.tex) (pgfplotstableshared.code.tex
+) (pgfplotsmatrix.code.tex)
+(pgfplotstableshared.code.tex
 \c@pgfplotstable@counta=\count323
 \t@pgfplotstable@a=\toks45
-)
-(pgfplotsdeque.code.tex) (pgfplotsbinary.code.tex (pgfplotsbinary.data.code.tex
-)) (pgfplotsutil.verb.code.tex) (pgflibrarypgfplots.surfshading.code.tex
+) (pgfplotsdeque.code.tex)
+(pgfplotsbinary.code.tex (pgfplotsbinary.data.code.tex))
+(pgfplotsutil.verb.code.tex) (pgflibrarypgfplots.surfshading.code.tex
 \c@pgfplotslibrarysurf@no=\count324
 
 (pgflibrarypgfplots.surfshading.pgfsys-xetex.def
@@ -614,8 +616,6 @@ Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
 (pgfplots.scaling.code.tex) (pgfplotscoordprocessing.code.tex)
 (pgfplots.errorbars.code.tex) (pgfplots.markers.code.tex)
 (pgfplotsticks.code.tex) (pgfplots.paths.code.tex)
-(tikzlibrarydecorations.pathreplacing.code.tex
-(pgflibrarydecorations.pathreplacing.code.tex))
 (tikzlibrarypgfplots.contourlua.code.tex)
 \pgfplots@numplots=\count326
 \pgfplots@xmin@reg=\dimen290
@@ -900,32 +900,32 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
  (ch11.aux)
 \openout1 = `ch11.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 155.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 167.
 LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 1
-55.
+67.
 
 (ts1cmr.fd
 File: ts1cmr.fd 2019/12/16 v2.5j Standard LaTeX font definitions
 )
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -961,11 +961,11 @@ LaTeX Font Info:    ... okay on input line 155.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 155.
-Package microtype Info: Applying patch `item' on input line 155.
-Package microtype Info: Applying patch `toc' on input line 155.
-Package microtype Info: Applying patch `eqnum' on input line 155.
-Package microtype Info: Applying patch `footnote' on input line 155.
+LaTeX Info: Redefining \microtypecontext on input line 167.
+Package microtype Info: Applying patch `item' on input line 167.
+Package microtype Info: Applying patch `toc' on input line 167.
+Package microtype Info: Applying patch `eqnum' on input line 167.
+Package microtype Info: Applying patch `footnote' on input line 167.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
 Package microtype Info: No adjustment of tracking.
@@ -982,7 +982,7 @@ Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring OFF on input line 155.
+Package hyperref Info: Link coloring OFF on input line 167.
 (nameref.sty
 Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
  (refcount.sty
@@ -992,9 +992,9 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 )
 \c@section@level=\count360
 )
-LaTeX Info: Redefining \ref on input line 155.
-LaTeX Info: Redefining \pageref on input line 155.
-LaTeX Info: Redefining \nameref on input line 155.
+LaTeX Info: Redefining \ref on input line 167.
+LaTeX Info: Redefining \pageref on input line 167.
+LaTeX Info: Redefining \nameref on input line 167.
  (ch11.out) (ch11.out)
 \@outlinefile=\write4
 \openout4 = `ch11.out'.
@@ -1058,10 +1058,18 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 
 
 
-] [2] [3] [4] [5] [6] [7] [8] [9] [10]
-[11] [12] [13] [14] [15] [16] [17] [18] [19] [20] [21] [22] [23] [24] [25]
-[26] [27] [28]) [29] [30] (ch11.aux)
+] [2] [3] (figures/eq103-8
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10> on input line 3.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7> on input line 3.
+) [4]
+(figures/numerator103) (figures/denominator103) (figures/quotient103)
+(figures/eq103-9) (figures/eq103-11) [5] (figures/tadpole103)
+(figures/compact103) (figures/series103) [6] [7] (figures/selfenergy104)
+[8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [19] [20] [21] [22]
+[23] [24] [25] [26] [27] [28] [29]) [30] [31] (ch11.aux)
 Package rerunfilecheck Info: File `ch11.out' has not changed.
 (rerunfilecheck)             Checksum: 84A2FE5E65496CA27C0B5D7BADDB75F4;2689.
  )
-Output written on ch11.xdv (30 pages, 814464 bytes).
+Output written on ch11.xdv (31 pages, 862640 bytes).

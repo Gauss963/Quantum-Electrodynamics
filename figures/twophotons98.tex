@@ -1,0 +1,12 @@
+\begin{tikzpicture}[qed]
+\foreach \x/\a/\b in {0/1/2,6.15/2/1}{
+ \begin{scope}[xshift=\x cm]
+ \draw[fermion] (2,0) -- node[below=2pt] {$p$} (.7,0);
+ \draw[fermion] (.7,0) -- node[below=2pt] {$p-k_\a$} (-.7,0);
+ \draw[fermion] (-.7,0) -- node[below=2pt] {$p-k_1-k_2$} (-2.6,0);
+ \draw[photon] (.7,0)--(-.15,1.04) node[left] {$k_\a$};
+ \draw[photon] (-.7,0)--(-1.55,1.04) node[left] {$k_\b$};
+ \end{scope}
+}
+\node at (2.76,0) {and};
+\end{tikzpicture}

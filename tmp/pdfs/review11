@@ -1,4 +1,3 @@
-numbering 103 [1, 2, 3, 4, 5, 6, 7, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
 numbering 105 [1, 2, 3, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
 numbering 106 [1, 2, 3, 5, 6, 9, 13, 14, 15, 16, 17]
 numbering 107 [2, 4, 5, 6]
@@ -15,19 +14,19 @@ math 470 e^2
 math 473 e^2
 474 alnt pint fint eiad dfnt oitairi aint | aligned
 math 474 e^2
-475 proximation tran sition | 
+475 proximation tran sition | quotient
 math 475 e^2
-476 havet | have
-math 476 \mathcal{D}_{\mu\nu}(k) \approx D_{\mu\nu}(k) + ie^2 D_{\mu\lambda}(k) \int \tr  \gam
+476 havet | have tadpole
+math 476 \mathscr{D}_{\mu\nu}(k) \approx D_{\mu\nu}(k) + \ii e^2 D_{\mu\lambda}(k) \int \tr  \
 math 476 e^4
 477 jair | aligned
 478 cerned vdkv | concerned aligned
-479 gaugeinvariant djxx | 
-480 xdld tafnt afnt mutation tjfl heisen berg schrodinger | commutation aligned heisenberg schr dinger
-math 480 \Pi_{\mu\nu}(x - x') = 4\pi i e^2 \langle 0 | T j_\mu(x) j_\nu(x') | 0 \rangle.\tag{1
-math 480 \begin{aligned} \Pi(x - x') &= \frac{4\pi}{3} i e^2 \langle 0 | T j_\mu(x) j^\mu(x') 
+479 gaugeinvariant djxx | selfenergy
+480 xdld tafnt afnt mutation tjfl heisen berg schrodinger | commutation aligned gathered heisenberg schr dinger
+math 480 \Pi_{\mu\nu}(x - x') = 4\pi \ii e^2 \langle 0 | \mathrm{T} j_\mu(x) j_\nu(x') | 0 \ra
+math 480 \begin{aligned} \Pi(x - x') &= \frac{4\pi}{3} \ii e^2 \langle 0 | \mathrm{T} j_\mu(x)
 481 irpj eirp fdojf | aligned
-math 481 \Pi(\xi) = \frac{4\pi i e^2}{3} \sum_n \langle 0|j_\mu(0)|n\rangle \langle n|j^\mu(0)
+math 481 \Pi(\xi) = \frac{4\pi \ii e^2}{3} \sum_n \langle 0|j_\mu(0)|n\rangle \langle n|j^\mu(
 math 481 \rho(k^2) = -\frac{4\pi e^2}{3} (2\pi)^3 \sum_n \langle 0|j_\mu(0)|n\rangle \langle 0
 482  | aligned
 483 fint mrrjxwnxisio imik | 
@@ -37,23 +36,20 @@ math 483 e^4
 484 perturbationtheory transfromation stuv tdmx writtent | aligned perturbation theory written
 485 ssftfj dpdld teie | aligned
 math 485 \begin{aligned} & \langle 0 | T \e^{ie\delta\chi(x)} \e^{-ie\delta\chi(x')} | 0 \rang
-math 485 \mathcal{G} \rightarrow \mathcal{G} + \delta\mathcal{G}, \quad \delta\mathcal{G} = ie
-math 485 \delta\mathcal{G}(p) = ie^2 \int d^{(i)}(q) [\mathcal{G}(p) - \mathcal{G}(p - q)] \fr
-math 485 \begin{aligned} f(p) &= \int f(x) e^{\ii px} \dd^4 x \\ &= \iint \int \dd^4 x \frac{\
+math 485 \mathscr{G} \rightarrow \mathscr{G} + \delta\mathscr{G}, \quad \delta\mathscr{G} = \i
+math 485 \delta\mathscr{G}(p) = \ii e^2 \int d^{(i)}(q) [\mathscr{G}(p) - \mathscr{G}(p - q)] 
 486 tauxi | 
-math 486 (2\pi)^4 \delta^{(4)}(p_1 + k - p_2) K_{ik}^{\mu}(p_2, p_1; k) = \iint K_{ik}^{\mu}(x
 487 ierv | 
 489 kikjm kimm irnr rkum | aligned
 490 scat tering imfi ieyik irreduci | 
 491 becomest iksi ieyvkik | becomes aligned
-math 491 \begin{aligned} \mathcal{M}(p) &= G^{-1}(p) - \mathcal{G}^{-1}(p) \\ &= -ie^2 \int \g
-math 491 \begin{aligned} \frac{\mathcal{P}_{\mu\nu}(k)}{4\pi} &= D^{-1}_{\mu\nu}(k) - \mathcal
+math 491 \begin{aligned} \mathcal{M}(p) &= G^{-1}(p) - \mathscr{G}^{-1}(p) \\ &= -\ii e^2 \int
+math 491 \begin{aligned} \frac{\mathscr{P}_{\mu\nu}(k)}{4\pi} &= D^{-1}_{\mu\nu}(k) - \mathscr
 492 infinitesi | aligned
-math 492 \begin{aligned} \int K^\mu(p+k, p; k) \frac{\dd^4k}{(2\pi)^4} &= \int K^\mu(0, 0, x_3
-math 492 G^{-1}(p)\mathcal{G}(p) = 1 - ie^2 \int \gamma^\nu \mathcal{G}(p+k) \Gamma^\mu(p+k, p
+math 492 G^{-1}(p)\mathscr{G}(p) = 1 - \ii e^2 \int \gamma^\nu \mathscr{G}(p+k) \Gamma^\mu(p+k
 494 trans formation lldp | transformation
 495 airier differen tiating wdfc ieis | differentiating
-math 495 ie^2\mathcal{S}
+math 495 \ii e^2\mathcal{S}
 496 rections represen tation fctfxr tilf eihl ihlf eyam | corrections aligned
 497 represen tation | 
 math 497 e^2
@@ -62,10 +58,10 @@ math 497 e^2
 500 schrodinger electronpositron integrodifferential eyaw ifjv | schr dinger cases integro differential
 501 eyau elec trodynamics inter mediate | electrodynamics intermediate
 math 502 U = e^2/r
-math 502 e^2\mathcal{D}(k^2)
+math 502 e^2\mathscr{D}(k^2)
 503 pertur bation renor malization pagator | 
 math 503 4\pi e^2/k^2
-math 503 e_c^2 \mathcal{D}(k^2) \rightarrow 4\pi e^2/k^2
+math 503 e_c^2 \mathscr{D}(k^2) \rightarrow 4\pi e^2/k^2
 math 503 e_c^2 Z = e^2
 504 variance | invariance
 505 mlnm wheremfn mfnu | 
@@ -73,6 +69,6 @@ math 503 e_c^2 Z = e^2
 509 kdllen kallen servation tfnt | aligned conservation
 510 fimp fimff | 
 512 dptl | 
-math 512 -4\pi ie^2 \int \frac{\gamma^\nu(\gamma f)\gamma^\mu(\gamma f)\gamma_\nu}{f^2 \cdot f
+math 512 -4\pi \ii e^2 \int \frac{\gamma^\nu(\gamma f)\gamma^\mu(\gamma f)\gamma_\nu}{f^2 \cdo
 513 feyn firstapproximation unam biguous | unambiguous
-11 514 144 tags 11 sections 0 problems 0 solutions
+11 514 147 tags 11 sections 0 problems 0 solutions

@@ -1,19 +1,6 @@
 note: Running TeX ...
 note: Rerunning TeX because "ch10.out" changed ...
 note: Running xdvipdfmx ...
-note: Writing `tmp/pdfs/chapters/ch10.pdf` (535.1552734375 KiB)
-note: Writing `tmp/pdfs/chapters/ch10.log` (36.80859375 KiB)
+note: Writing `tmp/pdfs/chapters/ch10.pdf` (548.66015625 KiB)
+note: Writing `tmp/pdfs/chapters/ch10.log` (36.076171875 KiB)
 note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
-warning: chapter10:45: Overfull \hbox (12.30612pt too wide) detected at line 45
-warning: chapter10:680: Overfull \hbox (1.71033pt too wide) in paragraph at lines 679--680
-warning: chapter10:865: Overfull \hbox (16.87015pt too wide) detected at line 865
-warning: chapter10:1125: Overfull \hbox (164.58557pt too wide) detected at line 1125
-warning: chapter10:1813: Overfull \hbox (100.71198pt too wide) detected at line 1813
-warning: chapter10:1848: Overfull \hbox (49.42957pt too wide) detected at line 1848
-warning: chapter10:45: Overfull \hbox (12.30612pt too wide) detected at line 45
-warning: chapter10:680: Overfull \hbox (1.71033pt too wide) in paragraph at lines 679--680
-warning: chapter10:865: Overfull \hbox (16.87015pt too wide) detected at line 865
-warning: chapter10:1125: Overfull \hbox (164.58557pt too wide) detected at line 1125
-warning: chapter10:1813: Overfull \hbox (100.71198pt too wide) detected at line 1813
-warning: chapter10:1848: Overfull \hbox (49.42957pt too wide) detected at line 1848
-warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.

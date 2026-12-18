@@ -1,8 +1,7 @@
 261 venient | convenient
 262 volumet | 
 263 ivffi malization | normalization aligned
-math 263 \psi = ue^{-\ii px}, \quad \bar{u}u = 2m,\tag{64.8}
-math 263 A = \sqrt{4\pi} ee^{-\ii kx}, \quad ee^* = -1, \quad ek = 0.\tag{64.9}
+math 263 A = \sqrt{4\pi} e\e^{-\ii kx}, \quad ee^* = -1, \quad ek = 0.\tag{64.9}
 264 poim transfor mations | transformations
 265 pipi eiei ipiip crosssection | aligned
 266 sief itfi | 
@@ -10,14 +9,13 @@ math 263 A = \sqrt{4\pi} ee^{-\ii kx}, \quad ee^* = -1, \quad ek = 0.\tag{64.9}
 268 iiyp | 
 269 ufiaui uiauixu iuidu pjapi plitude pfiv gfiv polariza tions | 
 math 269 e^*
-math 269 e_\mu e^*
 math 269 e_\mu e^*_\nu \rightarrow \rho_{\mu\nu}.\tag{65.11}
 270 ponents | components array
 math 270 e^{(1)}
 math 270 e^{(2)}
 271 fiji scatter dependent servation | conservation aligned
 272  | aligned
-273 papb mamb eiouq kibble | aligned array cccc
+273 papb mamb eiouq | aligned array
 277 raie problems | aligned
 278  | aligned
 279 ejma | 
@@ -45,9 +43,6 @@ math 291 e^{(1)\lambda} e^{(2)\mu}
 293 isni tfnt nftn there fore twoparticle msnwndo | aligned therefore
 294 atdo mali substitut | substituting
 295 plitudes diagonaliz jjkj | diagonalizing
-math 295 f_n^J = \frac{1}{2i|\mathbf{p}|} (e^{2i\delta_{Jn}} - 1) = \frac{1}{|\mathbf{p}|} \e^
 296 disin tegration snysty ieis | 
-math 296 S_{\gamma\gamma} \sim 1 \sim e^2
-math 296 e^{2i\delta_\pi}
-math 296 S_{\pi\gamma}/S_{\pi\gamma}^* = -e^{2i\delta_\pi},
+math 296 S_{\gamma\gamma} - 1 \sim e^2
 7 296 128 tags 8 sections 5 problems 6 solutions

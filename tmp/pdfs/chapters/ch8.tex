@@ -60,7 +60,19 @@
 \raggedbottom
 \setlength{\headheight}{14pt}
 \newcommand{\shortmark}[1]{\markright{\S\thesection.\enspace #1}}
-\renewcommand{\sectionmark}[1]{\shortmark{#1}}
+\renewcommand{\sectionmark}[1]{%
+  \ifcsname head\thesection\endcsname
+    \shortmark{\csname head\thesection\endcsname}%
+  \else\shortmark{#1}\fi}
+\newcommand{\runningtitle}[2]{\expandafter\def\csname head#1\endcsname{#2}}
+\runningtitle{39}{Continuous-spectrum functions for Coulomb scattering}
+\runningtitle{54}{Vibrational and rotational spectra of diatomic molecules}
+\runningtitle{101}{Photon emission in a strong electromagnetic wave}
+\runningtitle{115}{Imaginary part of the polarization operator}
+\runningtitle{121}{Electron scattering in the second Born approximation}
+\runningtitle{122}{Radiative corrections to electron scattering}
+\runningtitle{135}{Double-logarithmic terms in the vertex operator}
+\runningtitle{137}{Double-logarithmic electron-muon scattering amplitude}
 \renewcommand{\chaptermark}[1]{\markboth{\thechapter.\enspace #1}{}}
 \captionsetup{font=small,labelfont=sc,labelsep=period}
 

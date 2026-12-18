@@ -1,0 +1,16 @@
+\begin{tikzpicture}[qed,font=\normalsize,inner sep=0pt]
+\node[left] at (-.33,0) {$(74.3) = {}$};
+\foreach \shift in {0,4.52}{
+ \begin{scope}[xshift=\shift cm]
+ \node at (0,0) {$a_2$};
+ \node at (1.01,0) {$(\bar\psi\gamma^\mu\psi)$};
+ \node at (2.42,0) {$(\bar\psi'\gamma^\nu\psi')$};
+ \node at (3.52,0) {$a_1^+$};
+ \end{scope}}
+\node at (4.02,0) {$+$};
+\node at (8.37,0) {$.$};
+\draw[FieldTeal] (0,-.21)--++(0,-.12)-|(.64,-.21)
+ (2.8,-.21)--++(0,-.12)-|(3.52,-.21)
+ (4.52,-.21)--++(0,-.12)-|(6.56,-.21);
+\draw[BodyBlue] (5.88,.25)--++(0,.12)-|(8.04,.25);
+\end{tikzpicture}

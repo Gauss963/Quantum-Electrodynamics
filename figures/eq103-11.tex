@@ -1,0 +1,25 @@
+\begin{tikzpicture}[qed]
+\foreach \x in {-3.88,0,3.88}{
+ \draw[virtual] (\x-1.72,0)--(\x-.83,0) (\x+.83,0)--(\x+1.72,0);}
+\begin{scope}[xshift=-3.88cm]
+ \draw[fermion] (-.83,0) to[bend left=52] (.83,0);
+ \draw[fermion] (.83,0) to[bend left=12] (.34,-.44);
+ \draw[fermion] (.34,-.44) to[bend left=65] (-.34,-.44);
+ \draw[fermion] (-.34,-.44) to[bend left=12] (-.83,0);
+ \draw[virtual] (-.34,-.44) to[bend left=62] (.34,-.44);
+\end{scope}
+\draw[fermion] (.83,0) to[bend left=52] (-.83,0);
+\draw[fermion] (-.83,0) to[bend left=12] (-.34,.44);
+\draw[fermion] (-.34,.44) to[bend left=65] (.34,.44);
+\draw[fermion] (.34,.44) to[bend left=12] (.83,0);
+\draw[virtual] (.34,.44) to[bend left=62] (-.34,.44);
+\begin{scope}[xshift=3.88cm]
+ \draw[fermion] (-.83,0)--(0,.76);
+ \draw[fermion] (0,.76)--(.83,0);
+ \draw[fermion] (.83,0)--(0,-.76);
+ \draw[fermion] (0,-.76)--(-.83,0);
+ \draw[virtual] (0,-.76)--(0,.76);
+\end{scope}
+\qedloop{-1.25}{-2}\qedloop{1.25}{-2}
+\draw[virtual] (-3,-2)--(-1.91,-2) (-.59,-2)--(.59,-2) (1.91,-2)--(3,-2);
+\end{tikzpicture}
