@@ -1,9 +1,9 @@
 from config import *
 from collections import Counter
 out=[]
-for c in range(1,13):
+for c in range(1,15):
  s=Path(f'chapter{c}.tex').read_text()
- sec=sp.index(starts[c-1])
+ sec=sp.index(starts[c])
  for j,line in enumerate(s.splitlines(),1):
   if line.startswith('% Source PDF '):n=int(line.split()[-1])
   if line.startswith(r'\section'):sec+=1

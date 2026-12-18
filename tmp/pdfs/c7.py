@@ -1,0 +1,12 @@
+from base import *
+edit(261,(' i(2',r' \ii(2'))
+edit(262,('u^* u^*','u_1^* u_2^*'),(r'\Pi \dd',r'\prod_a \dd'),(r'\Sigma \mathbf',r'\sum_a \mathbf'))
+page(262,lambda t:movenote(t,'normalization volume $V$','For greater clarity'))
+edit(263,(r'\epsilon_a}',r"\epsilon'_a}"),('ue^{-',r'u\e^{-'),(' ee^{-',r' e\e^{-'))
+edit(265,('= i ',r'= \ii '))
+edit(266,('= iT',r'= \ii T'))
+edit(268,(r"\{ \gamma p' + m \} A(\gamma p + m) \bar{A}",r"\{(\gamma p' + m) A(\gamma p + m) \bar{A}\}"),(r'\xi',r'\bm{\zeta}'),(r'\sigma \cdot',r'\bm{\sigma} \cdot'))
+edit(269,("'_i A u_1","'_1 A u_1"),(r'\zeta',r'\bm{\zeta}'),(r'e_\mu e^*$',r'e_\mu e_\nu^*$'))
+for n in (268,269,270):edit(n,(r'\beta',r'\bm{\beta}'))
+page(270,lambda t:re.sub(r'\\xi(?!_)',r'\\bm{\\xi}',t).replace('(III)',r'(\mathrm{III})').replace('(II)',r'(\mathrm{II})').replace('(I)',r'(\mathrm{I})'))
+save()

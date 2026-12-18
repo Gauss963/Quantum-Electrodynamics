@@ -24,3 +24,14 @@
 % Wigner symbols. Keep the two rows together in displays.
 \newcommand{\threej}[6]{\begin{pmatrix}#1&#2&#3\\#4&#5&#6\end{pmatrix}}
 \newcommand{\sixj}[6]{\begin{Bmatrix}#1&#2&#3\\#4&#5&#6\end{Bmatrix}}
+
+% Complex-plane integration contours and poles.
+\tikzset{
+  plane/.style={circle,draw=Guide,inner sep=2pt,minimum size=6mm},
+  pole/.style={circle,fill=ForceRed,inner sep=1.65pt},
+  contour/.style={BodyBlue,thick},
+  deformed/.style={FieldTeal,thick},
+  forward/.style={postaction={decorate},decoration={markings,
+    mark=at position .14 with {\arrow{Stealth}},
+    mark=at position .87 with {\arrow{Stealth}}}}
+}

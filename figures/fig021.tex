@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+  \node[plane] at (-3.85,1.74) {$p_0$};
+  \draw[contour,forward] (-4,0)--(4,0);
+  \draw[deformed,dashed,motion=.8] (-3.7,-1.7) .. controls (-1,-1.7) and (-.62,-1.29) .. (0,0)
+    .. controls (.62,1.29) and (1,1.7) .. (3.7,1.7);
+  \foreach \x/\y/\p/\t in {-3/.54/above/a',-1/.54/above/b,1/-.54/below/a,3/-.54/below/b'}{
+    \node[pole,label=\p:{$\t$}] at (\x,\y) {};}
+  \draw[Guide] (-1.75,-.08)--(-1.75,.08);
+\end{tikzpicture}

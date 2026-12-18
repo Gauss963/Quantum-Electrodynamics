@@ -38,3 +38,31 @@ def common(s):
  s=re.sub(r'(?<![A-Za-z\\])i(?=e_|f_|m\\phi|\\xi|\\rho|\\sqrt|\^l|\\lambda|\(-1\)|\(\\rho)',r'\\ii ',s)
  s=s.replace(r'\frac{i}{',r'\frac{\ii}{').replace(r'e^{\pm \ii',r'\e^{\pm \ii')
  return _normal(s)
+# The printed edition repeats the operator across a line break.
+common0=common
+def common(s):
+ s=re.sub(r' ([+-]) *\\\\\s*&?\s*(?=\1)',r' \\\\ &{}',s)
+ s=re.sub(r'(?<!\\)e\^\{([+-]?)i(?=[^a-zA-Z])',r'\\e^{\1\\ii ',s)
+ return common0(s)
+common1=common
+def common(s):
+ s=common1(s)
+ s=re.sub(r"(?<![\\a-zA-Z])e\^\{([+-]?)\\ii\b",r"\\e^{\1\\ii",s)
+ s=re.sub(r"\\e\^\{([+-]?)i(?=[(mpkt\\])",r"\\e^{\1\\ii ",s)
+ s=s.replace(r'\sqrt{(2\varepsilon)}',r'\sqrt{2\varepsilon}')
+ s=re.sub(r"^\\section\{([^{}]+)\}\\fn\{([^\n]*)\}$",r"\\section[\1]{\1\\protect\\footnotemark}\\footnotetext{\2}",s,flags=re.M)
+ s=re.sub(r"(?<![a-zA-Z\\])i(?= *\\(?:nabla|left|psi|frac|delta|gamma)\b|\[\\|m\^2\\psi)",r'\\ii ',s)
+ s=re.sub(r"'_(\\[A-Za-z]+)(?= *\^)",r"_\1'",s)
+ s=re.sub(r"\^\{([^{}]*)\}'\s*\^(\*)",r"^{\1\\prime *}",s)
+ return final(s)
+common2=common
+def common(s):
+ s=re.sub(r'\\lead\{(It|In|So)\} (HAS|THE|FAR)\b',lambda m:r'\lead{'+m[1]+' '+m[2].lower()+'}',s)
+ return common2(s)
+common3=common
+def common(s):
+ s=common3(s)
+ s=s.replace(r'\par\medskip\centerline{\scshape Problem}',r'\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}')
+ s=re.sub(r'\\begin\{gathered\}(.*?)\\end\{gathered\}',lambda m:m[0].replace(r'\\ &{}',r'\\ {}') if 'begin{' not in m[1] else m[0],s,flags=re.S)
+ s=re.sub(r'\\times\s*\\\\\s*(&?(?:\\quad)?)\s*\\times',r'\\\\ \1{}\\times',s)
+ return s

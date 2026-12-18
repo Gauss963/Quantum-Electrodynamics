@@ -1,0 +1,776 @@
+% Source PDF 470
+\chapter{Exact Propagators and Vertex Parts}
+\origpage{456}%
+\section{Field operators in the Heisenberg representation}
+
+\lead{Hitherto}, in considering various specific processes in electrodynamics, we have used only the first non-vanishing approximation of perturbation theory. We shall now go on to discuss the effects which occur in higher approximations. These are called \emph{radiative corrections}.
+
+A better understanding of the structure of the higher approximations can be obtained by first examining some general properties of exact scattering amplitudes (i.e.~those which have not been expanded in powers of $e^2$). We have seen in \S{}72 that the successive terms of the series in perturbation theory can be expressed in terms of the field operators in the interaction representation, whose time dependence is determined by the Hamiltonian $\hat{H}_0$ of a system of free particles. The exact scattering amplitudes, however, are more conveniently expressed in terms of the field operators in the Heisenberg representation, where the time dependence is determined by the exact Hamiltonian $\hat{H} = \hat{H}_0 + \hat{V}$ of a system of interacting particles.
+
+The general rule for constructing the Heisenberg operators gives
+\[\hat{\psi}(x) \equiv \hat{\psi}(t, \mathbf{r}) = \e^{\ii \hat{H}t} \hat{\psi}(\mathbf{r}) \e^{-\ii \hat{H}t},\tag{102.1}\]
+and similarly for $\hat{\psi}(x)$ and $\hat{A}(x)$, $\hat{\psi}(\mathbf{r})$, etc., being time-independent (Schrödinger) operators.\fn{In this chapter, operators with a time argument belong to the Heisenberg representation; those in the interaction representation will be given the suffix int.} It may be noted immediately that the Heisenberg operators for a given time obey the same commutation rules as the operators in the Schrödinger representation or the interaction representation: for example,
+\[\{\hat{\psi}_i(t, \mathbf{r}) \hat{\hat{\psi}}_k(t, \mathbf{r}')\}_t = \e^{\ii \hat{H}t} \{\hat{\psi}_i(\mathbf{r}), \hat{\hat{\psi}}_k(\mathbf{r}')\}_+ \e^{-\ii \hat{H}t} = \gamma_{ik}^0 \delta(\mathbf{r} - \mathbf{r}');\tag{102.2}\]
+cf.~(75.6). Similarly, the operators $\hat{\psi}(t, \mathbf{r})$ and $\hat{A}(t, \mathbf{r}')$ commute:
+\[\{\hat{\psi}_i(t, \mathbf{r}), \hat{A}(t, \mathbf{r}')\}_- = 0,\]
+but this does \emph{not} hold good for operators pertaining to different times.
+
+The ``equation of motion'' satisfied by the Heisenberg $\psi$-operator can be derived from the general formula \emph{QM}, (13.7):
+\[-i \frac{\partial \hat{\psi}(x)}{\partial t} = \hat{H} \hat{\psi}(x) - \hat{\psi}(x) \hat{H}.\tag{102.3}\]
+% Source PDF 471
+\origpage{457}%
+The Schrödinger and Heisenberg representations are the same as regards the Hamiltonian, which is expressed in the same way in terms of the field operators. Here, to calculate the right-hand side of (102.3), we may omit from the Hamiltonian the part which depends only on the operator $\hat{A}(x)$ (the Hamiltonian of the free electromagnetic field), since this part commutes with $\hat{\psi}(x)$. According to (21.13) and (43.3),
+\[\begin{aligned}\hat{H} &= \int \hat{\psi}^*(t, \mathbf{r})(\bm{\alpha} \cdot \hat{\mathbf{p}} + \beta m)\hat{\psi}(t, \mathbf{r}) \dd^3x + e \int \hat{\psi}(t, \mathbf{r})(\gamma \hat{A}(t, \mathbf{r}))\hat{\psi}(t, \mathbf{r}) \dd^3x \\ &= \int \hat{\psi}(t, \mathbf{r})\{\gamma \hat{p} + m + e(\gamma \hat{A}(t, \mathbf{r}))\}\hat{\psi}(t, \mathbf{r}) \dd^3x.\end{aligned}\tag{102.4}\]
+When the commutator $\{\hat{H}, \hat{\psi}(t, \mathbf{r})\}_-$ is calculated from (102.2) and the delta function is eliminated by integration over $\dd^3x$, we get
+\[(\gamma \hat{p} - e\gamma \hat{A} - m)\hat{\psi}(t, \mathbf{r}) = 0.\tag{102.5}\]
+As we should expect, the operator $\hat{\psi}(t, \mathbf{r})$ satisfies an equation which is formally the same as Dirac's equation.
+
+The equation for the electromagnetic field operator $\hat{A}(t, \mathbf{r})$ is obvious from the correlation with the classical case. When that case applies, i.e.~when the occupation numbers are large (cf.~\S{}5), the operator equation must become the classical Maxwell's equation for the potentials, \emph{Fields} (30.2), after averaging over the state of the field. It is therefore clear that the equation for the operator is simply the same as Maxwell's equation, so that we have (for an arbitrary gauge)
+\[\partial^\nu \partial_\mu \hat{A}^\mu(x) - \partial^\mu \partial_\mu \hat{A}^\nu(x) = -4\pi e \hat{j}^\nu(x),\tag{102.6}\]
+where $\hat{j}^\nu(x) = \hat{\psi}(x) \gamma^\nu \hat{\psi}(x)$ is the current operator, satisfying identically the equation of continuity
+\[\partial_\nu \hat{j}^\nu(x) = 0.\tag{102.7}\]
+It is important to note that the equations (102.6) are linear in $\hat{A}^\mu$ and $\hat{j}^\mu$, and the question of the sequence of these operators therefore does not arise.
+
+Like the similar equations for wave functions, the operator equations (102.6) and (102.7) are invariant under the gauge transformation
+\[\left. \begin{aligned}\hat{A}_\mu(x) &\rightarrow \hat{A}_\mu(x) - \partial_\mu \hat{\chi}(x), \\ \hat{\psi}(x) &\rightarrow \hat{\psi}(x) \e^{ie\hat{\chi}}, \\ \hat{\psi}(x) &\rightarrow \e^{-ie\hat{\chi}} \hat{\psi}(x),\end{aligned} \right\}\tag{102.8}\]
+where $\hat{\chi}(x)$ is any Hermitian operator which commutes (at a particular time) with $\hat{\psi}$.\fn{This refers specifically to the Heisenberg $\psi$-operators. In the interaction representation, the gauge transformation of the electromagnetic potentials does not affect the $\psi$-operators.}
+
+% Source PDF 472
+\origpage{458}%
+Let us now ascertain the relationship between the operators in the Heisenberg representation and those in the interaction representation. To simplify the discussion, it is convenient to make the formal assumption (which will not affect the final result) that the interaction $\hat{V}(t)$ is adiabatically ``switched on'' from $t = -\infty$ to finite times. Then the Heisenberg and interaction representations are the same for $t \rightarrow -\infty$, and the wave functions of the system, $\Phi$ and $\Phi_{\text{int}}$, are the same:
+\[\Phi_{\text{int}}(t = -\infty) = \Phi.\tag{102.9}\]
+But the wave function in the Heisenberg representation is independent of time (since the whole of the time dependence is in the operators); in the interaction representation, the time dependence of the wave function is given by (72.7):
+\[\Phi_{\text{int}}(t) = \hat{S}(t, -\infty)\Phi_{\text{int}}(-\infty),\tag{102.10}\]
+where
+\[\hat{S}(t_2, t_1) = T \exp \left\{ -i \int_{t_1}^{t_2} \hat{V}(t') \dd t' \right\},\tag{102.11}\]
+and the following properties of $\hat{S}$ are obvious:
+\[\left. \begin{aligned} \hat{S}(t, t_1)\hat{S}(t_1, t_0) &= \hat{S}(t, t_0), \\ \hat{S}^{-1}(t, t_1) &= \hat{S}(t_1, t). \end{aligned} \right\}\tag{102.12}\]
+Comparison of (102.10) and (102.9) gives
+\[\Phi_{\text{int}}(t) = \hat{S}(t, -\infty)\Phi\tag{102.13}\]
+as the relation between the wave functions in the two representations. The operator transformation formula is similarly
+\[\begin{aligned} \hat{\psi}(t, \mathbf{r}) &= \hat{S}^{-1}(t, -\infty)\hat{\psi}_{\text{int}}(t, \mathbf{r})\hat{S}(t, -\infty) \\ &= \hat{S}(-\infty, t)\hat{\psi}_{\text{int}}(t, \mathbf{r})\hat{S}(t, -\infty), \end{aligned}\tag{102.14}\]
+and likewise for $\hat{\psi}$ and $\hat{A}$.
+
+One further general remark may be added. It has already been mentioned more than once that, in relativistic quantum theory, the physical significance of the field operators is very limited because the zero-point fluctuations are infinite. This is even more true of operators in the Heisenberg representation, which contain also divergences due to the interaction. In this chapter, \S{}\S{}102--109 deal with the formal theory, which ignores the question of eliminating these singularities and which treats all quantities as if they were finite. The results thus obtained have mainly heuristic value: they lead to a fuller understanding of the significance of the expansions given by perturbation theory, and they may also remain valid in some form in a future theory which is free from the present difficulties.
+
+% Source PDF 473
+\origpage{459}%
+\section{The exact photon propagator}
+
+The concepts of exact propagators play a central role in the formalism of the exact theory (i.e.~without expansion in powers of $e^2$).\fn{These concepts were introduced by F. J. Dyson (1949), who also developed essentially the whole of the treatment given in this chapter.}
+
+The \emph{exact photon propagator} (denoted by the script letter $\mathcal{D}$) is defined by
+\[\mathcal{D}_{\mu\nu}(x - x') = i\langle 0 | T A_\mu(x) A_\nu(x') | 0 \rangle,\tag{103.1}\]
+where $\hat{A}_\mu(x)$ are Heisenberg operators, in contrast to the definition (76.1):
+\[D_{\mu\nu}(x - x') = i\langle 0 | T A_\mu^{\text{int}}(x) A_\nu^{\text{int}}(x') | 0 \rangle,\tag{103.2}\]
+in which the operators in the interaction representation were used. The function (103.2) may be called the \emph{free} (or \emph{bare})-photon propagator to distinguish it from the exact propagator (103.1).
+
+Since the mean value in (103.1) cannot be exactly calculated, it is impossible to obtain an exact analytical expression for $\mathcal{D}_{\mu\nu}$, although the definition does lead to some general properties of this function, as will be discussed in \S{}111; here we shall consider the calculation of $\mathcal{D}_{\mu\nu}$ by perturbation theory, using the diagram technique. For this purpose, we must express $\mathcal{D}_{\mu\nu}$ in terms of the operators in the interaction representation. in the interaction representation.
+
+First, let $t > t'$. Using the relationship between $\hat{A}(x)$ and $\hat{A}_{\text{int}}(x)$ (cf.~102.14), we can write
+\[\begin{aligned} \mathcal{D}_{\mu\nu}(x - x') &= i\langle 0 | A_\mu(x) A_\nu(x') | 0 \rangle \\ &= i\langle 0 | S(-\infty, t) A_\mu^{\text{int}}(x) S(t, -\infty) S(-\infty, t') \times \\ &\quad \times A_\nu^{\text{int}}(x') S(t', -\infty) | 0 \rangle. \end{aligned}\]
+According to (102.12) we can make the substitutions
+\[\begin{aligned} \hat{S}(t, -\infty) \hat{S}(-\infty, t') &= \hat{S}(t, t'), \\ \hat{S}(-\infty, t) &= \hat{S}(-\infty, +\infty) \hat{S}(\infty, t). \end{aligned}\]
+Then
+\[\mathcal{D}_{\mu\nu}(x - x') = i\langle 0 | S^{-1}[S(\infty, t) A_\mu^{\text{int}}(x) S(t, t') A_\nu^{\text{int}}(x') S(t', -\infty)] | 0 \rangle,\tag{103.3}\]
+with
+\[\hat{S} \equiv \hat{S}(+\infty, -\infty).\tag{103.4}\]
+Since, according to the definition (102.11), $\hat{S}(t_2, t_1)$ includes only operators for times
+% Source PDF 474
+\origpage{460}%
+between $t_1$ and $t_2$ arranged in chronological sequence, it is evident that all the operator factors in the brackets in (103.3) are in order of decreasing time from left to right. If the time-ordering symbol $T$ is placed before the bracket, we can rearrange the factors in any manner, since the operator $T$ will automatically put them in the necessary order. Then we write the bracket as
+\[\begin{aligned} [\cdot \cdot \cdot] &= T[\hat{A}_\mu^{\text{int}}(x)\hat{A}_\nu^{\text{int}}(x')\hat{S}(\infty, t)\hat{S}(t, t')\hat{S}(t', -\infty)] \\ &= T[\hat{A}_\mu^{\text{int}}(x)\hat{A}_\nu^{\text{int}}(x')\hat{S}]. \end{aligned}\]
+Thus
+\[\mathcal{D}_{\mu\nu}(x - x') = i\langle 0 | S^{-1} T[A_\mu^{\text{int}}(x)A_\nu^{\text{int}}(x')S] | 0 \rangle.\tag{103.5}\]
+It is easily shown by a similar argument that this formula is also valid if $t < t'$.
+
+We shall now prove that the factor $\hat{S}^{-1}$ can be taken outside the averaging over the vacuum to form a phase factor. To do so, we recall that the Heisenberg vacuum wave function $\Phi$ is the same as the value $\Phi_{\text{int}}(-\infty)$ of the wave function of the same state in the interaction representation (see (102.9)). From (72.8),
+\[\hat{S}\Phi_{\text{int}}(-\infty) \equiv \hat{S}(+\infty, -\infty)\Phi_{\text{int}}(-\infty) = \Phi_{\text{int}}(+\infty).\]
+The vacuum is a strictly stationary state, in which no spontaneous processes of particle generation can occur. In other words, in the course of time the vacuum remains the vacuum; this means that $\Phi_{\text{int}}(+\infty)$ can differ from $\Phi_{\text{int}}(-\infty)$ only by a phase factor $\e^{\ii \alpha}$. Hence
+\[\hat{S}\Phi_{\text{int}}(-\infty) = \e^{\ii \alpha}\Phi_{\text{int}}(-\infty) = \langle 0 | S | 0 \rangle \Phi_{\text{int}}(-\infty),\tag{103.6}\]
+or, taking the complex conjugate and using the unitarity of the operator $\hat{S}$,
+\[\Phi_{\text{int}}^*(-\infty)\hat{S}^{-1} = \langle 0 | S | 0 \rangle^{-1}\Phi_{\text{int}}^*(-\infty).\]
+Hence it is clear that (103.5) can be written
+\[\mathcal{D}_{\mu\nu}(x - x') = i \frac{\langle 0 | TA_\mu^{\text{int}}(x)A_\nu^{\text{int}}(x')S | 0 \rangle}{\langle 0 | S | 0 \rangle}.\tag{103.7}\]
+Substituting in the numerator and the denominator the expansion (72.10) for $\hat{S}$ and averaging by means of Wick's theorem (\S{}77), we get an expansion of $\mathcal{D}_{\mu\nu}$ in powers of $e^2$.
+
+In the numerator of (103.7), the quantities to be averaged differ from the matrix elements of the type (77.1) only in that the ``external'' photon creation and annihilation operators are replaced by $\hat{A}_\mu^{\text{int}}(x)$ and $\hat{A}_\nu^{\text{int}}(x')$. Since all the factors in the products to be averaged are preceded by the time-ordering symbol, the pairwise contractions of these operators with the ``internal'' operators $\hat{A}^{\text{int}}(x_1), \hat{A}^{\text{int}}(x_2), \dots$ will give the photon propagators $D_{\mu\nu}$. Thus the results of the averaging are expressed by sets of diagrams with two free ends, constructed in accordance with the rules in \S{}77,
+% Source PDF 475
+\origpage{461}%
+except that propagators $D_{\mu\nu}$, not the amplitudes $e$ of real photons, correspond to external (and internal) photon lines. In the zero-order approximation, with $\hat{S} = 1$, the numerator of (103.7) is simply $D_{\mu\nu}(x-x')$. The next non-zero terms will be of the order of $e^2$. They are represented by a set of diagrams having two free ends and two vertices:
+
+The second of these diagrams consists of two disconnected parts: a broken line (corresponding to $-iD_{\mu\nu}$) and a closed loop. The separation of the parts of the diagram signifies that the corresponding analytical expression separates into two independent factors. On adding to the diagrams (103.8) the zero-order approximation diagram (a single broken line) and ``taking it outside the brackets'', we find that the numerator in (103.7) is, as far as second-order terms,
+
+The expression $\langle 0|S|0\rangle$ in the denominator of (103.7) is the amplitude of the ``transition'' from the vacuum to the vacuum. Its expansion therefore contains only diagrams without free ends. In the zero-order approximation, $\langle 0|S|0\rangle = 1$, and as far as second-order terms we have
+
+When the numerator is divided by the denominator we get, to the same order, the expression
+
+Thus the diagram with the detached loop does not occur in the result. This is a general theorem. Having regard to the way in which the diagrams are constructed which correspond to the numerator and denominator in (103.7), we can easily see that the role of the denominator $\langle 0|S|0\rangle$ is simply to ensure that in all orders of perturbation theory the exact propagator $\mathcal{D}_{\mu\nu}$ will be represented only by diagrams which do not contain separated parts.
+
+The diagrams with no free ends, forming closed loops, have no physical significance and need not be taken into account, quite apart from the fact that they disappear when the propagator $\mathcal{D}$ is formed. Such loops represent radiative corrections to the diagonal element of the $S$-matrix for a vacuum--vacuum transition; but, according to (103.6), the sum of all these loops, together with the unity
+% Source PDF 476
+\origpage{462}%
+given by the zero-order approximation, gives only an unimportant phase factor, which cannot affect any physical results.
+
+The change from the coordinate representation to the momentum representation is made in the usual way. For example, in the second-order approximation of perturbation theory, the propagator $-i\mathcal{D}_{\mu\nu}(k)$, which will be shown by a thick broken line, is the sum
+
+in which all the diagrams are calculated by the general rules given in \S{}77 except that factors $-iD_{\mu\nu}(k)$ are assigned to the external as well as the internal photon lines. In analytical form, we therefore have\fn{The factor $-1$ from the closed electron loop must be taken into account when deriving the signs. 
+  }
+\[\mathcal{D}_{\mu\nu}(k) \approx D_{\mu\nu}(k) + ie^2 D_{\mu\lambda}(k) \int \tr  \gamma^\lambda G(p+k) \gamma^\rho G(p) \frac{\dd^4 p}{(2\pi)^4} D_{\rho\nu}(k);\tag{103.10}\]
+the bispinor indices of the matrices $\gamma$ and $G$ are, as usual, omitted.
+
+The terms in subsequent approximations are constructed in a similar manner, and are represented by sets of diagrams having two external photon lines and the appropriate number of vertices. For example, the terms in $e^4$ correspond to the following four-vertex diagrams:
+
+The diagram
+
+also has four vertices; its upper part is a loop formed by a single ``self-closed'' electron line. Such a loop corresponds to the contraction $\hat{\psi}(x)\gamma\hat{\psi}(x)$, i.e.~to the value of the current averaged over the vacuum: $\langle 0|j(x)|0\rangle$. But, by the definition of the vacuum, this quantity must be zero identically, and the identity cannot of course be altered by any further radiative corrections to such a loop.\fn{Although a direct calculation from the diagrams would lead to divergent integrals.} Thus no diagrams having ``self-closed'' electron lines need be considered in any approximation.
+
+% Source PDF 477
+\origpage{463}%
+The part of a diagram which lies between two (external or internal) photon lines is called a \emph{photon self-energy part}. In the general case, it can itself be divided into parts joined in pairs by a single photon line, i.e.~it has a structure of the form
+
+where the circles denote parts which cannot be further subdivided in the same manner; such parts are said to be \emph{compact} or \emph{proper}. For example, the first three of the four fourth-order self-energy parts (103.11) are compact.
+
+Let $i\mathcal{P}_{\mu\nu}/4\pi$ denote the sum of the infinity of compact self-energy parts. The function $\mathcal{P}_{\mu\nu}(k)$ is called the \emph{polarization operator}. When the diagrams are classified by the number of compact parts which they contain, the exact propagator $\mathcal{D}_{\mu\nu}$ can be put in the form of a series
+
+where $i\mathcal{P}_{\mu\nu}/4\pi$ corresponds to each shaded circle. The analytical form of this series is
+\[\begin{aligned} \mathcal{D} &= D + D \frac{\mathcal{P}}{4\pi} D + D \frac{\mathcal{P}}{4\pi} D \frac{\mathcal{P}}{4\pi} D + \cdots \\ &= D \left\{ 1 + \frac{\mathcal{P}}{4\pi} \left[ D + D \frac{\mathcal{P}}{4\pi} D + \cdots \right] \right\}, \end{aligned}\tag{103.12}\]
+where the indices are omitted, for brevity. The series in the brackets is again $\mathcal{D}$. Hence
+\[\mathcal{D}_{\mu\nu}(k) = D_{\mu\nu}(k) + D_{\mu\lambda}(k) \frac{\mathcal{P}^{\lambda\rho}(k)}{4\pi} \mathcal{D}_{\rho\nu}(k).\tag{103.13}\]
+Multiplying this equation on the left by the inverse tensor $(D^{-1})^{\gamma\mu}$ and on the right by $(\mathcal{D}^{-1})^{\sigma\nu}$, and renaming the indices, we get the equivalent form
+\[\mathcal{D}^{-1}_{\mu\nu} = D^{-1}_{\mu\nu} - \frac{1}{4\pi} \mathcal{P}_{\mu\nu}.\tag{103.14}\]
+It must be emphasized that writing $\mathcal{D}$ in the form (103.12) assumes that the diagrams can be broken down into simpler parts calculated by the general rules of the diagram technique, and that the combination of such parts gives the correct expressions for the entire diagrams. The admissibility of this breakdown of the diagrams is an important and by no means trivial feature of the diagram technique, which arises from the fact that the overall numerical factor in the diagram does not depend on the order of the diagram.
+
+% Source PDF 478
+\origpage{464}%
+The same property enables us to use the function $\mathcal{D}$ (assumed known) to simplify the calculations of the radiative corrections to the amplitudes of various scattering processes: instead of treating afresh each time the diagrams with different corrections to the internal photon lines, we can simply make these lines thick, i.e.~assign to them the propagators $\mathcal{D}$ (instead of $D$) in the appropriate approximation.
+
+If the photon line corresponds to a real and not a virtual photon, i.e.~if it is a free end of the whole diagram, the application to it of all the self-energy corrections gives what is called an \emph{effective external line}. It corresponds to the expression obtained from (103.13) by replacing the factor $D$ by the polarization amplitude of the real photon:
+\[e_\mu + \mathcal{D}_{\mu\rho}(k) \frac{\mathcal{D}^{\rho\lambda}(k)}{4\pi} e_\lambda.\tag{103.15}\]
+For an external-field line, $e_\mu$ in this expression is to be replaced by $A_\mu^{(e)}$.
+
+The discussion in \S{}76 of the tensor structure and the gauge non-uniqueness of the approximate propagator $D_{\mu\nu}$ applies to the exact function $\mathcal{D}_{\mu\nu}$ also. Considering only the relativistically invariant representations of this function, we can write it in the general form
+\[\mathcal{D}_{\mu\nu}(k) = \mathcal{D}(k^2) \left( g_{\mu\nu} - \frac{k_\mu k_\nu}{k^2} \right) + \mathcal{D}^{(0)}(k^2) \frac{k_\mu k_\nu}{k^2};\tag{103.16}\]
+the first term corresponds to the Landau gauge, and in the second term $\mathcal{D}^{(0)}$ is a gauge-arbitrary function. The corresponding form of the approximate propagator\fn{In this formula $D^{(0)}$ is not the same as in (76.3).} is
+\[D_{\mu\nu}(k) = D(k^2) \left( g_{\mu\nu} - \frac{k_\mu k_\nu}{k^2} \right) + D^{(0)}(k^2) \frac{k_\mu k_\nu}{k^2}.\tag{103.17}\]
+The longitudinal part $\mathcal{D}^{(0)}$ of the propagator is related to the longitudinal part of the potential 4-vector, which has no physical significance. It is therefore not concerned in the interaction and is unaffected by the latter, so that
+\[\mathcal{D}^{(0)}(k^2) = D^{(0)}(k^2).\tag{103.18}\]
+The inverse tensors must, by definition, satisfy the equations
+\[\mathcal{D}^{-1}_{\mu\nu} \mathcal{D}^{\lambda\nu} = \delta_\mu^\lambda, \quad D^{-1}_{\mu\nu} D^{\lambda\nu} = \delta_\mu^\lambda.\]
+When the original tensors have the form (103.16) or (103.17), the inverse tensors are, from (103.18),
+\[\left. \begin{aligned} \mathcal{D}^{-1}_{\mu\nu} &= \frac{1}{\mathcal{D}} \left( g_{\mu\nu} - \frac{k_\mu k_\nu}{k^2} \right) + \frac{1}{D^{(0)}} \frac{k_\mu k_\nu}{k^2}, \\ D^{-1}_{\mu\nu} &= \frac{1}{D} \left( g_{\mu\nu} - \frac{k_\mu k_\nu}{k^2} \right) + \frac{1}{D^{(0)}} \frac{k_\mu k_\nu}{k^2}. \end{aligned} \right\}\tag{103.19}\]
+% Source PDF 479
+\origpage{465}%
+From these, it follows that the polarization operator $\mathcal{P}_{\mu\nu}$ is a transverse tensor:
+\[\mathcal{P}_{\mu\nu} = \mathcal{P}(k^2) \left( g_{\mu\nu} - \frac{k_\mu k_\nu}{k^2} \right),\tag{103.20}\]
+where $\mathcal{P} = k^2 - 4\pi/\mathcal{D}$, or
+\[\mathcal{D}(k^2) = \frac{4\pi}{k^2[1 - \mathcal{P}(k^2)/k^2]}.\tag{103.21}\]
+Thus the polarization operator, unlike the photon propagator itself, is a gauge-invariant quantity.
+
+\section{The self-energy function of the photon}
+
+In order to examine further the analytical properties of the photon propagator, it is useful to define, as well as the polarization operator, another auxiliary function $\Pi_{\mu\nu}(k)$, called the \emph{self-energy function of the photon}: $i\Pi_{\mu\nu}/4\pi$ is defined as the sum of all self-energy photon parts (not only the compact ones). If this sum is represented in the diagram by a square, we can write the exact propagator as the sum
+\[-\frac{1}{k} - \frac{1}{k} = -\frac{1}{k} - + -\frac{1}{k} - \boxed{\phantom{00}} - \frac{1}{k} -\]
+i.e.
+\[\mathcal{D}_{\mu\nu} = D_{\mu\nu} + D_{\mu\lambda} \frac{\Pi^{\lambda\rho}}{4\pi} D_{\rho\nu}.\tag{104.1}\]
+Hence, expressing $\Pi_{\mu\nu}$ as
+\[\frac{1}{4\pi} \Pi_{\mu\nu} = D^{-1}_{\mu\lambda} \mathcal{D}^{\lambda\rho} D^{-1}_{\rho\nu} - D^{-1}_{\mu\nu}\]
+and substituting (103.16) and (103.19) followed by (103.21), we get
+\[\Pi_{\mu\nu} = \Pi(k^2) \left( g_{\mu\nu} - \frac{k_\mu k_\nu}{k^2} \right), \quad \Pi = \frac{\mathcal{P}}{1 - \mathcal{P}/k^2}.\tag{104.2}\]
+Thus $\Pi_{\mu\nu}$, like $\mathcal{P}_{\mu\nu}$, is a gauge-invariant tensor.
+
+The usefulness of $\Pi_{\mu\nu}$ arises from the expression for it in the coordinate representation. This is easily found by noting that the equation
+\[\frac{1}{4\pi} \Pi_{\mu\nu}(k) = D^{-1}_{\mu\lambda} D^{-1}_{\rho\nu} \{ \mathcal{D}^{\lambda\rho}(k) - D^{\lambda\rho}(k) \},\]
+% Source PDF 480
+\origpage{466}%
+in which the tensor $\mathcal{D}^{\lambda\rho} - D^{\lambda\rho}$ is transverse by (103.18), can be written in the coordinate representation
+\[\Pi_{\mu\nu}(x - x') = \frac{1}{4\pi} (\partial_\mu \partial_\lambda - g_{\mu\lambda} \partial_\sigma \partial^\sigma) (\partial'_\nu \partial'_\rho - g_{\nu\rho} \partial'_\sigma \partial^{\prime \sigma}) \{ \mathcal{D}^{\lambda\rho}(x - x') - D^{\lambda\rho}(x - x') \}.\]
+In order to carry out the differentiation, we must substitute
+\[\mathcal{D}^{\lambda\rho}(x - x') - D^{\lambda\rho}(x - x') = i \langle 0 | T A^\lambda(x) A^\rho(x') - T A^\lambda_{\text{int}}(x) A^\rho_{\text{int}}(x') | 0 \rangle.\tag{104.3}\]
+In \S{}75 we have seen that the differentiation of a $T$ product generally demands caution, because the product has discontinuities. But the difference that is to be averaged in (104.3) is continuous, and so are its first derivatives, since the commutation rules are the same for the components of the operators $\hat{A}^\lambda(x)$ and $\hat{A}^\lambda_{\text{int}}(x)$ for a given time, and the corresponding discontinuities cancel out (cf.~\S{}75). The difference in (104.3) may therefore be differentiated under the symbol $T$. According to (102.6) and the corresponding equation with zero on the right for the free electromagnetic field operators $\hat{A}^\mu_{\text{int}}(x)$, the result is
+\[\Pi_{\mu\nu}(x - x') = 4\pi i e^2 \langle 0 | T j_\mu(x) j_\nu(x') | 0 \rangle.\tag{104.4}\]
+This shows explicitly the gauge-invariance of $\Pi_{\mu\nu}$, since the current operators are gauge-invariant.
+
+From (104.4) we can derive an important integral form of this function. According to (104.2), it is sufficient to consider the scalar function $\Pi = \frac{1}{3} \Pi_\mu^\mu$. In the coordinate representation,
+\[\begin{aligned} \Pi(x - x') &= \frac{4\pi}{3} i e^2 \langle 0 | T j_\mu(x) j^\mu(x') | 0 \rangle \\ &= \frac{4\pi}{3} i e^2 \left\{ \sum_n \langle 0 | j_\mu(x) | n \rangle \langle n | j^\mu(x') | 0 \rangle \quad \text{for } t > t', \right. \\ &\quad \left. \sum_n \langle 0 | j_\mu(x') | n \rangle \langle n | j^\mu(x) | 0 \rangle \quad \text{for } t < t', \right\} \end{aligned}\tag{104.5}\]
+where $n$ labels the states of the system electromagnetic field + electron-positron field.\fn{The current operator conserves charge; hence the states $|n\rangle$ in (104.5) can contain only the same numbers of electrons and positrons.} Since the current operator $\hat{j}(x)$ depends on $x^\mu = (t, \mathbf{r})$, its matrix elements also depend on $x$. The relationship can be found explicitly by taking as the states $|n\rangle$ states which have definite values of the total 4-momentum.
+
+The time dependence of the current matrix elements, like that of any Heisenberg operator, is given by
+\[\langle n | j^\mu(t, \mathbf{r}) | m \rangle = \langle n | j^\mu(\mathbf{r}) | m \rangle \e^{-i(E_m - E_n)t},\]
+where $E_n$ and $E_m$ are the energies of the states $|n\rangle$ and $|m\rangle$, and $\hat{j}(\mathbf{r})$ is the Schrödinger operator.
+
+% Source PDF 481
+\origpage{467}%
+To determine the coordinate dependence of the matrix elements, we consider the operator $\hat{j}(\mathbf{r})$ as being the result of transforming the operator $\hat{j}(0)$ by a parallel translation over the distance $\mathbf{r}$. The operator of this translation is $\exp(\ii \mathbf{r} \cdot \hat{\mathbf{P}})$, where $\hat{\mathbf{P}}$ is the total momentum operator of the system (see \emph{QM}, (15.15)). Using the general rule for the transformation of the matrix elements (see \emph{QM}, (12.7)), we therefore have
+\[\begin{aligned}\langle n|j^\mu(\mathbf{r})|m\rangle &= \langle n|\e^{-\ii \mathbf{r} \cdot \mathbf{P}}j^\mu(0)\e^{\ii \mathbf{r} \cdot \mathbf{P}}|m\rangle \\ &= \langle n|j^\mu(0)|m\rangle \e^{i(\mathbf{P}_m - \mathbf{P}_n) \cdot \mathbf{r}}.\end{aligned}\]
+Together with the previous formula, this gives finally
+\[\langle n|j^\mu(t, \mathbf{r})|m\rangle = \langle n|j^\mu(0)|m\rangle \e^{-i(P_m - P_n)x}.\tag{104.6}\]
+The matrix $\langle n|j^\mu(0)|m\rangle$ is Hermitian, like the matrix (104.6) of the entire operator $\hat{j}^\mu(t, \mathbf{r})$, and according to the equation of continuity (102.7) it satisfies the transversality condition
+\[(P_n - P_m)^\mu \langle n|j_\mu(0)|m\rangle = 0.\tag{104.7}\]
+Let us now calculate the function $\Pi(x - x')$. Substitution of (104.6) in (104.5) gives
+\[\Pi(\xi) = \frac{4\pi i e^2}{3} \sum_n \langle 0|j_\mu(0)|n\rangle \langle n|j^\mu(0)|0\rangle e^{\mp i P_n \xi} \quad \text{for } \tau \geq 0,\tag{104.8}\]
+where $x - x' = \xi = (\tau, \xi)$. We use the notation
+\[\rho(k^2) = -\frac{4\pi e^2}{3} (2\pi)^3 \sum_n \langle 0|j_\mu(0)|n\rangle \langle 0|j^\mu(0)|n\rangle^* \delta^{(4)}(k - P_n).\tag{104.9}\]
+The sum is taken over all systems of real electron--positron pairs and photons that can be generated by a virtual photon having 4-momentum $k = (\omega, \mathbf{k})$ ($\omega > 0$), and for each such system there is summation over the internal variables (the polarizations and momenta of the particles in the centre-of-mass system).\fn{This definition of the states $|n\rangle$ is evidently identical with their definition as states for which the matrix elements $\langle 0|j|n\rangle$ of a charge-odd operator are non-zero.} After this summation, the function $\rho$ can depend only on $k$, and since it is a scalar it can depend only on $k^2$. In particular, it does not depend on the direction of $\mathbf{k}$. Using these properties of $\rho$, we can rewrite (104.8) as
+\[\begin{aligned}\Pi(\xi) &= -i \int_0^\infty \dd \omega \int \frac{\dd^3k}{(2\pi)^3} \rho(k^2) \e^{\ii \mathbf{k} \cdot \xi - \ii \omega|\tau|} \\ &= -i \int \frac{\dd^3k}{(2\pi)^3} \int_0^\infty \int_0^\infty \dd \omega \dd (\mu^2) \delta(\mu^2 - k^2) \rho(\mu^2) \e^{\ii \mathbf{k} \cdot \xi - \ii \omega|\tau|}.\end{aligned}\]
+% Source PDF 482
+\origpage{468}%
+The momentum representation is obtained by substituting
+\[\e^{-\ii \omega|\tau|} = 2\ii \omega \int_{-\infty}^{\infty} \e^{-\ii k_0\tau} \frac{1}{k_0^2 - \omega^2 + \ii 0} \frac{\dd k_0}{2\pi}\tag{104.10}\]
+(see \S{}76); the result is
+\[\Pi(k^2) = \int_0^{\infty} \dd (\mu^2) \int_0^{\infty} \dd (\omega^2) \delta(\mu^2 + \mathbf{k}^2 - \omega^2) \frac{\rho(\mu^2)}{k_0^2 - \omega^2 + \ii 0},\]
+or, finally,\fn{The formal calculations analogous to those given above require caution, on account of the presence of the divergences previously mentioned. These give rise, in particular, to the occurrence on the right of (104.11) of further divergent terms which do not have an explicitly relativistically invariant form, called \emph{Schwinger terms}. They will not be written out here, since they in any case disappear on renormalization (\S{}110) and do not affect the subsequent results.}
+\[\Pi(k^2) = \int_0^{\infty} \frac{\rho(\mu^2) \dd \mu^2}{k^2 - \mu^2 + \ii 0}\tag{104.11}\]
+The coefficient $\rho$ in this integral form is called the \emph{spectral density} of the function $\Pi(k^2)$, and has the properties
+\[\left. \begin{aligned} \rho(k^2) = 0 & \text{ for } k^2 < 0, \\ \rho(k^2) > 0 & \text{ for } k^2 > 0, \end{aligned} \right\}\tag{104.12}\]
+since the 4-momentum $k$ of a virtual photon which can generate a system of real particles must necessarily be time-like; $k^2$ is equal to the square of the total energy of the particles in their centre-of-mass system. The transversality condition (104.7) gives
+\[P_n^\mu \langle 0|j_\mu(0)|n \rangle = 0.\]
+The 4-vector $\langle 0|j|n \rangle$ is orthogonal to the time-like 4-vector $P_n$ and must be space-like:
+\[\langle 0|j_\mu(0)|n \rangle \langle 0|j^\mu(0)|n \rangle^* < 0;\]
+thus, from the definition (104.9), $\rho > 0$.
+
+\section{The exact electron propagator}
+
+The exact electron propagator, similarly to that of the photon, is defined by
+\[\mathcal{G}_{ik}(x - x') = -i \langle 0| T \psi_i(x) \bar{\psi}_k(x') |0 \rangle\tag{105.1}\]
+% Source PDF 483
+\origpage{469}%
+where $i$ and $k$ are bispinor indices, which differs from the definition (75.1) of the free-particle propagator
+\[G_{ik}(x-x') = -i\langle 0|T\psi_i^{int}(x)\bar{\psi}_k^{int}(x')|0\rangle\tag{105.2}\]
+in that the $\psi$-operators in the interaction representation are replaced by Heisenberg operators.
+
+The same arguments as were used to derive (103.7) lead to
+\[\mathcal{G}_{ik}(x-x') = -i \frac{\langle 0|T\psi_i^{int}(x)\bar{\psi}_k^{int}(x')S|0\rangle}{\langle 0|S|0\rangle}\tag{105.3}\]
+The expansion of this expression in powers of $e^2$ puts the $\mathcal{G}$ function in the form of a set of diagrams with two external electron lines and various numbers of vertices. The denominator in (105.3) again has the function of retaining only the diagrams which do not have detached ``vacuum loops''. For example, as far as the terms in $e^4$, the graphical representation of the propagator $\mathcal{G}$ (denoted by a thick continuous line) is\fn{It has already been shown in \S{}103 that there is also no need to take account of diagrams which contain ``self-closed'' lines; these would here appear in the second order:}
+
+The thick continuous line corresponds to the function $i\mathcal{G}(p)$ in the momentum representation, and the sets of continuous and broken lines in the diagrams on the right of the equation correspond to the free-particle propagators $iG$ and $-iD$ respectively.
+
+The section between two electron lines is called an \emph{electron self-energy part}. As with the photon, it is said to be \emph{compact} if it cannot be further subdivided into two self-energy parts by cutting a single electron line. The sum of all possible compact parts will be denoted by $-i\mathcal{M}_{ik}$; the function $\mathcal{M}_{ik}(p)$ is called the \emph{mass operator}. For example, as far as the terms in $e^4$,
+% Source PDF 484
+\origpage{470}%
+By a summation exactly similar to the derivation of (103.13), we find
+\[\mathcal{G}(p) = G(p) + G(p)\mathcal{M}(p)\mathcal{G}(p)\tag{105.6}\]
+(omitting the bispinor indices) or, for the inverse matrices,
+\[\begin{aligned} \mathcal{G}^{-1}(p) &= G^{-1}(p) - \mathcal{M}(p) \\ &= \gamma p - m - \mathcal{M}(p). \end{aligned}\tag{105.7}\]
+It has already been noted in \S{}102 that the Heisenberg $\psi$-operators (unlike those in the interaction representation) are altered by a gauge transformation of the electromagnetic potentials. The exact electron propagator $\mathcal{G}$ is therefore also not gauge-invariant. Its gauge transformation behaviour may be derived as follows (L. D. Landau and I. M. Khalatnikov, 1952).
+
+The change in $\mathcal{G}$ under the gauge transformation must evidently be expressed in terms of the same quantity $D^{(1)}$ as is added to the photon propagator by this transformation. This is clear, since in the calculation of $\mathcal{G}$ by the perturbation-theory diagrams each term of the series is expressed in terms of the functions $D$, and no other electromagnetic quantities are involved. The analysis can therefore be simplified: any special assumptions can be made regarding the properties of the arbitrary operator $\hat{\chi}$ in the transformation (102.8), provided that the result is expressed in terms of $D^{(1)}$.
+
+The transformation (102.8) brings the propagators $\mathcal{D}$ (103.1) and $\mathcal{G}$ (105.1) into the following forms:
+\[\left. \begin{aligned} \mathcal{D}_{\mu\nu} &\rightarrow i\langle 0 | T[A_\mu(x) - \partial_\mu \chi(x)][A_\nu(x') - \partial'_\nu \chi(x')] | 0 \rangle, \\ \mathcal{G}_{ik} &\rightarrow -i\langle 0 | T\psi_i(x) \e^{ie\chi(x)} \e^{-ie\chi(x')} \bar{\psi}_k(x') | 0 \rangle. \end{aligned} \right\}\tag{105.8}\]
+We shall now suppose that the operators $\hat{\chi}$ are averaged independently of all the remaining operators in the $T$ product. This is a reasonable assumption, since the ``field'' $\hat{\chi}$ takes no part in the interaction, because of the gauge invariance. We also assume that the mean value, over the vacuum, of the operator $\hat{\chi}$ is zero: $\langle 0 | \chi | 0 \rangle = 0$. Then the terms in $\hat{\chi}$ in (105.8) can be separated, and the result is
+\[\mathcal{D}_{\mu\nu} \rightarrow \mathcal{D}_{\mu\nu} + i\langle 0 | T \partial_\mu \chi(x) \cdot \partial'_\nu \chi(x') | 0 \rangle,\tag{105.9}\]
+\[\mathcal{G}_{ik} \rightarrow \mathcal{G}_{ik} \langle 0 | T \e^{ie\chi(x)} \e^{-ie\chi(x')} | 0 \rangle.\tag{105.10}\]
+The rest of the derivation will be given for the case of an infinitesimal transformation, and we shall emphasize this by writing $\delta\hat{\chi}$ in place of $\hat{\chi}$.
+
+The transformation (105.9) may be written\fn{Formula (105.11) can be derived from (105.9) if the function $d^{(1)}$ and its derivative with respect to $t$ are continuous at $t = t'$; if they are discontinuous, the right-hand sides of these expressions differ by delta-function terms (cf.~the derivation of (75.2)). In the momentum representation, this condition is equivalent to assuming that $d^{(1)}(q)$ decreases more rapidly than $1/q^2$ as $|q^2| \rightarrow \infty$.} (independently of the smallness of
+% Source PDF 485
+\origpage{471}%
+$\delta\hat{\chi}$) as
+\[\mathcal{D}_{\mu\nu} \rightarrow \mathcal{D}_{\mu\nu} + \delta\mathcal{D}_{\mu\nu}, \quad \delta\mathcal{D}_{\mu\nu} = \partial_\mu \partial'_\nu d^{(i)}(x - x'),\tag{105.11}\]
+where
+\[d^{(i)}(x - x') = i\langle 0 | T \delta\chi(x) \delta\chi(x') | 0 \rangle.\tag{105.12}\]
+Hence it is clear that $d^{(i)}$ determines the change caused by the gauge transformation in the longitudinal part $\mathcal{D}^{(i)}$ of the photon propagator. The assumption that $d^{(i)}$ depends only on $x - x'$ implies, of course, a certain limitation on the properties of the operator $\delta\hat{\chi}$; in the general case of a completely arbitrary gauge transformation, the propagator may cease to be homogeneous in space and time.
+
+In the transformation (105.10), we expand the exponential factors in powers of $\delta\hat{\chi}$ as far as the quadratic terms:
+\[\begin{aligned} & \langle 0 | T \e^{ie\delta\chi(x)} \e^{-ie\delta\chi(x')} | 0 \rangle \\ & \approx -\frac{1}{2} e^2 \langle 0 | \delta\chi^2(x) + \delta\chi^2(x') - 2T\delta\chi(x)\delta\chi(x') | 0 \rangle. \end{aligned}\]
+Using the definition (105.12), we thus find the following transformation rule for the electron propagator:
+\[\mathcal{G} \rightarrow \mathcal{G} + \delta\mathcal{G}, \quad \delta\mathcal{G} = ie^2 \mathcal{G}(x - x') [d^{(i)}(0) - d^{(i)}(x - x')].\tag{105.13}\]
+In the momentum representation, we have
+\[\delta\mathcal{G}(p) = ie^2 \int d^{(i)}(q) [\mathcal{G}(p) - \mathcal{G}(p - q)] \frac{\dd^4 q}{(2\pi)^4};\tag{105.14}\]
+$d^{(i)}(q)$ is related to the change in the function $\mathcal{D}^{(i)}$ by
+\[\delta\mathcal{D}^{(i)}(q) = q^2 d^{(i)}(q).\tag{105.15}\]
+ If the function $f(x) = f_1(x)f_2(x)$, its Fourier components are
+\[\begin{aligned} f(p) &= \int f(x) e^{\ii px} \dd^4 x \\ &= \iint \int \dd^4 x \frac{\dd^4 q_1 \dd^4 q_2}{(2\pi)^8} \e^{ix(p-q_1-q_2)} f_1(q_1) f_2(q_2) \\ &= \iint \int \frac{\dd^4 q_1 \dd^4 q_2}{(2\pi)^4} \delta^{(4)}(p - q_1 - q_2) f_1(q_1) f_2(q_2) \\ &= \int \frac{\dd^4 q}{(2\pi)^4} f_1(q) f_2(p - q). \end{aligned}\]
+In deriving (105.14) from (105.13), we also use the result
+\[f(x = 0) = \int f(q) \frac{\dd^4 q}{(2\pi)^4}.\]
+
+% Source PDF 486
+\origpage{472}%
+An integral expression analogous to (104.11) could be derived for the electron propagator, using the expressions
+\[\psi_{nm}(x) = \psi_{nm}(0)\e^{-i(P_m - P_n)x}\tag{105.16}\]
+for the matrix elements of the $\psi$-operator, similarly to the expressions (104.6) for the current matrix elements. Unlike the current, however, the $\psi$-operators are not gauge-invariant. The coordinate dependence (105.16) is therefore not general, but applies only to some particular gauge. The same is true as regards the integral representation based on (105.16). The deeper physical reason for this situation is that the zero photon mass leads to the infra-red catastrophe (\S{}98). In consequence, the electron emits an infinite number of soft quanta during the interaction, and this means that the ``single-particle'' propagator (105.1) loses much of its direct significance.
+
+\section{Vertex parts}
+
+In complicated diagrams it is possible to distinguish both self-energy parts and sections of another type which are not equivalent to them. An important class of such sections is found by considering the function
+\[K_{ik}^{\mu}(x_1, x_2, x_3) = \langle 0 | T A^{\mu}(x_1) \psi_i(x_2) \bar{\psi}_k(x_3) | 0 \rangle\tag{106.1}\]
+which has one 4-vector index and two bispinor indices; since space-time is homogeneous, this function depends only on the differences of the arguments $x_1, x_2, x_3$. When expressed in terms of the operators in the interaction representation, the function $K$ has the form
+\[K_{ik}^{\mu}(x_1, x_2, x_3) = \frac{\langle 0 | T A_{int}^{\mu}(x_1) \psi_i^{int}(x_2) \bar{\psi}_k^{int}(x_3) S | 0 \rangle}{\langle 0 | S | 0 \rangle}.\tag{106.2}\]
+The momentum representation is obtained by using the formula
+\[(2\pi)^4 \delta^{(4)}(p_1 + k - p_2) K_{ik}^{\mu}(p_2, p_1; k) = \iint K_{ik}^{\mu}(x_1, x_2, x_3) e^{-\ii kx_1 + \ii p_2 x_2 - \ii p_1 x_3} \dd^4 x_1 \dd^4 x_2 \dd^4 x_3.\tag{106.3}\]
+In the diagram technique, the functions $K_{ik}^{\mu}$ correspond to three-ended (one photon and two electron) sections of the form
+% Source PDF 487
+\origpage{473}%
+where the momenta are related by the conservation law
+\[p_1 + k = p_2.\tag{106.5}\]
+The zero-order term in the expansion of this function is zero; the first-order term is
+\[K^\mu(x_1, x_2, x_3) = e \int G(x_2 - x) \gamma_\nu G(x - x_3) \cdot D^{\nu\mu}(x_1 - x) \dd^4x\]
+in the coordinate representation, and
+\[K^\mu(p_2, p_1; k) = e G(p_2) \gamma_\nu G(p_1) \cdot D^{\nu\mu}(k)\tag{106.6}\]
+in the momentum representation (omitting the bispinor indices); the corresponding diagram is
+
+In the subsequent approximations, the diagrams are complicated by the addition of new vertices, but not all such diagrams provide essentially new information. For instance, in the third order we have the diagrams
+
+The first three of these can be cut (across one photon or electron line) into a simple vertex (106.7) and a second-order self-energy part; the fourth diagram cannot be thus treated. This is a general situation. The corrections of the first kind simply replace the factors $G$ and $D$ in (106.6) by the exact propagators $\mathcal{G}$ and $\mathcal{D}$. The remaining terms in the expansion give a new quantity to replace the factor $\gamma^\mu$ in (106.6). Denoting this quantity by $\Gamma^\mu$, we thus have by definition
+\[K^\mu(p_2, p_1; k) = \{i\mathcal{G}(p_2)[-ie\Gamma_\nu(p_2, p_1; k)]i\mathcal{G}(p_1)\}[-i\mathcal{D}^{\nu\mu}(k)].\tag{106.9}\]
+A section joined to other parts of the diagram by one photon line and two electron lines is called a \emph{vertex part} if it cannot be divided into parts joined by only one (electron or photon) line. The quantity $\Gamma^\mu$ is the sum of an infinity of vertex parts, including the simple vertex $\gamma^\mu$, and is called a \emph{vertex operator} or \emph{vertex function}.
+
+% Source PDF 488
+\origpage{474}%
+The following are all the vertex-operator diagrams as far as the fifth-order quantities:
+
+the black dot denoting the exact vertex operator $-ie\Gamma$.
+
+The operator $\Gamma$ (like the operator $\gamma$ of the simple vertex) has two matrix (bispinor) indices and one 4-vector index; it is a function of two electron momenta ($p_1, p_2$) and one photon momentum ($k$). The three momenta cannot all relate to real particles simultaneously: the diagram (106.4) in itself (not as part of a larger diagram) would correspond to the absorption of a photon by a free electron, but this process is incompatible with the conservation of the 4-momentum of real particles. Hence at least one of the three free ends of the diagram must pertain to a virtual particle (or to an external field).
+
+The vertex parts may also be classified as \emph{reducible} and \emph{irreducible}. The irreducible ones are those which do not contain self-energy corrections to internal lines and in which it is not possible to separate parts which constitute (lower-order) corrections to internal vertices. For example, of the diagrams in (106.10), the only irreducible ones are (b) and (d) (apart from the simple vertex (a)). Diagrams (g), (h) and (i) contain self-energy parts; in diagram (c) the upper broken horizontal line may be regarded as a correction to the upper vertex, and in diagrams (e) and (f) the lateral broken lines may be regarded as corrections to the lateral vertices.
+
+When the internal lines in irreducible diagrams are replaced by corresponding thick lines, and the vertices by black dots, i.e.~when the approximate propagators $D$ and $G$ are replaced by the exact propagators $\mathcal{D}$ and $\mathcal{G}$, and the approximate vertex operators $\gamma$ by the exact ones $\Gamma, \dagger$ we evidently obtain the set of all vertex parts. Thus the expansion of the vertex operator may be written
+
+This equation is an integral equation for $\Gamma$, with an infinity of terms on the right.
+
+From the above discussion we can easily derive the general principle of construction of the exact expressions for sections having any number of ends.\fn{The resulting diagrams are called \emph{skeleton diagrams}.}
+
+% Source PDF 489
+\origpage{475}%
+They are obtained as vacuum mean values of $T$ products of Heisenberg operators, with one operator $\hat{\psi}(x)$ for each initial electron, one $\hat{\psi}(x)$ for each final electron, and one $\hat{A}(x)$ for each photon.
+
+A further example is given by diagrams of the form
+
+with four external electron lines. These are obtained from the function
+\[K_{ik,lm}(x_1, x_2; x_3, x_4) = \langle 0 | T \psi_i(x_1) \psi_k(x_2) \bar{\psi}_l(x_3) \bar{\psi}_m(x_4) | 0 \rangle,\tag{106.13}\]
+which, of course, depends only on the differences of the four arguments. Its Fourier components may be written
+\[\begin{aligned} & \int K_{ik,lm}(x_1, x_2; x_3, x_4) \e^{i(p_3 x_1 + p_4 x_2 - p_1 x_3 - p_2 x_4)} \dd^4 x_1 \dd^4 x_2 \dd^4 x_3 \dd^4 x_4 \\ & = (2\pi)^4 \delta^{(4)}(p_1 + p_2 - p_3 - p_4) K_{ik,lm}(p_3, p_4; p_1, p_2), \end{aligned}\tag{106.14}\]
+with
+\[\begin{aligned} & K_{ik,lm}(p_3, p_4; p_1, p_2) \\ & = (2\pi)^4 \delta^{(4)}(p_1 - p_3) \mathcal{G}_{il}(p_1) \mathcal{G}_{km}(p_2) - (2\pi)^4 \delta^{(4)}(p_2 - p_3) \mathcal{G}_{im}(p_1) \mathcal{G}_{kl}(p_2) \\ &{}+ \mathcal{G}_{in}(p_3) \mathcal{G}_{kr}(p_4) [-i \Gamma_{nr,sl}(p_3, p_4; p_1, p_2)] \mathcal{G}_{sl}(p_1) \mathcal{G}_{lm}(p_2). \end{aligned}\tag{106.15}\]
+In the latter expression, the first two terms exclude from the definition of the function $\Gamma(p_3, p_4; p_1, p_2)$ diagrams which fall into two disconnected parts, each having two free ends:
+
+In the third term the $\mathcal{G}$ factors exclude from the definition of $\Gamma$ those parts of diagrams which are corrections to external electron lines.
+
+From the properties of the $T$ product of the Fermi $\psi$-operators, it follows that the functions $\Gamma(p_3, p_4; p_1, p_2)$ are antisymmetric:
+\[\begin{aligned} \Gamma_{ik,lm}(p_3, p_4; p_1, p_2) & = -\Gamma_{ki,lm}(p_4, p_3; p_1, p_2) \\ & = -\Gamma_{ik,ml}(p_3, p_4; p_2, p_1). \end{aligned}\tag{106.16}\]
+If the momenta $p_1, p_2, p_3, p_4$ correspond to real particles, the non-separating (i.e.
+
+% Source PDF 490
+\origpage{476}%
+connected) diagrams (106.12) represent the scattering of two electrons. The scattering amplitude is found by assigning the wave amplitudes of the particles (instead of the propagators $\Psi$) to the free ends of the diagram:\fn{It will be seen later (\S{}110) that the self-energy parts in the free ends can be ignored in deriving the amplitudes of real processes.}
+\[iM_{fi} = \bar{u}_i(p_3)\bar{u}_k(p_4)[-ie\Gamma_{ik,lm}(p_3, p_4; p_1, p_2)]u_i(p_1)u_m(p_2).\tag{106.17}\]
+According to (106.16) this amplitude must have the appropriate antisymmetry with respect to interchanges of electrons.
+
+\section{Dyson's equations}
+
+The exact propagators and the vertex part satisfy certain integral relations, the origin of which is particularly clear if the diagram technique is used.
+
+The concepts of reducibility and irreducibility defined in \S{}106 can be applied not only to vertex parts but also to any other diagrams or parts thereof. Let us consider from this aspect the compact self-energy electron diagrams.
+
+It is easily seen that only one diagram out of this infinity is irreducible, namely the second-order diagram
+
+Any complication of this diagram can be regarded as the application of further corrections to its internal (electron or photon) lines or to one of its vertices. Here it is important to note that, owing to the obvious symmetry of the diagram, any vertex correction need be assigned only to either one or the other vertex.\fn{For clarity, it should be emphasized that, although all the required diagrams are found by applying corrections to only one vertex, for any particular diagram the structure of the correction section in general depends on the vertex to which it is assigned, for example
+where, in identical diagrams, the squares enclose sections which form the vertex part when it is assigned to the right-hand and left-hand vertices respectively.}
+
+Since, therefore, only one of the compact self-energy electron parts is irreducible, the ensemble of all such parts (i.e.~the mass operator $\mathcal{M}$) is represented by only one skeleton diagram:
+% Source PDF 491
+\origpage{477}%
+In analytical form, this graphical equation becomes\fn{If the exact vertex part is assigned to the left-hand vertex in (107.1), the factors $\gamma$ and $\Gamma$ are interchanged in (107.2). The two forms of the equation are, of course, essentially equivalent.}
+\[\begin{aligned} \mathcal{M}(p) &= G^{-1}(p) - \mathcal{G}^{-1}(p) \\ &= -ie^2 \int \gamma^\nu \mathcal{G}(p+k) \Gamma^\mu(p+k, p; k) \cdot \mathcal{D}_{\mu\nu}(k) \frac{\dd^4k}{(2\pi)^4}. \end{aligned}\tag{107.2}\]
+A similar expression can be derived for the polarization operator $\mathcal{P}$. Again only one of the compact self-energy photon parts is irreducible, and $\mathcal{P}$ is therefore represented by a single skeleton diagram:
+
+The corresponding analytical equation is
+\[\begin{aligned} \frac{\mathcal{P}_{\mu\nu}(k)}{4\pi} &= D^{-1}_{\mu\nu}(k) - \mathcal{D}^{-1}_{\mu\nu}(k) \\ &= ie^2 \tr  \int \gamma_\mu \mathcal{G}(p+k) \Gamma_\nu(p+k, p; k) \mathcal{G}(p) \frac{\dd^4p}{(2\pi)^4}; \end{aligned}\tag{107.4}\]
+the bispinor indices are omitted from (107.2) and (107.4).
+
+The relations (107.2) and (107.4) are called \emph{Dyson's equations}; they can also be obtained by direct calculation. For example, to derive (107.2) we consider the quantity
+\[(\gamma\hat{p} - m)_{ii} \mathcal{G}_{ik}(x - x') = -i(\gamma\hat{p} - m)_{ii} \langle 0 | T \psi_l(x) \bar{\psi}_k(x') | 0 \rangle,\]
+where $\hat{p} = \ii \partial$ is the operator of differentiation with respect to $x$, which is found from (102.5) in exactly the same way as was done when deriving (75.7) for the free-particle propagator. The result is
+\[\begin{aligned} &(\gamma\hat{p} - m)_{ii} \mathcal{G}_{ik}(x - x') \\ &= -ie\gamma_{ii}'' \langle 0 | T A_\nu(x) \psi_l(x) \bar{\psi}_k(x') | 0 \rangle + \delta_{ik} \delta^{(4)}(x - x'); \end{aligned}\]
+the delta-function term on the right is the same as in (75.7), since the commutation properties at $t = t'$ are the same for $\psi$-operators in the Heisenberg and interaction representations. The first term is $-ie\gamma_\nu K_{ik}''(x, x, x')$, and we can thus write (again omitting the bispinor indices)
+\[(\gamma\hat{p} - m) \mathcal{G}(x - x') = -ie\gamma^\mu K_\mu(x, x, x') + \delta^{(4)}(x - x').\tag{107.5}\]
+To obtain the Fourier components we note that, if the definition (106.3) is
+% Source PDF 492
+\origpage{478}%
+integrated over $\dd^4k \dd^4p_2/(2\pi)^8$, the result is
+\[\begin{aligned} \int K^\mu(p+k, p; k) \frac{\dd^4k}{(2\pi)^4} &= \int K^\mu(0, 0, x_3) e^{-\ii px_3} \dd^4x_3 \\ &= \int K^\mu(x, x, x') \e^{ip(x-x')} \dd^4(x-x'), \end{aligned}\tag{107.6}\]
+from which it is seen that the integral on the left is the Fourier component of $K^\mu(x, x, x')$. Thus, by taking the Fourier components of both sides of (107.5), and using the definition (106.9) and the formula $\gamma p - m = G^{-1}(p)$, we find
+\[G^{-1}(p)\mathcal{G}(p) = 1 - ie^2 \int \gamma^\nu \mathcal{G}(p+k) \Gamma^\mu(p+k, p; k) \mathcal{G}(p) D_{\mu\nu}(k) \frac{\dd^4k}{(2\pi)^4}.\]
+Finally, multiplying this on the right by $\mathcal{G}^{-1}(p)$, we obtain (107.2).
+
+\section{Ward's identity}
+
+Another relationship between the photon propagator and the vertex part, simpler than Dyson's equation, follows from gauge invariance. To derive, it, we apply the gauge transformation (102.8), assuming that $\chi(x) \equiv \delta\chi(x)$ is an infinitesimal non-operator function of the 4-coordinates $x$. Then the change in the electron propagator is
+\[\delta\mathcal{G}(x, x') = ie\mathcal{G}(x-x')[\delta\chi(x) - \delta\chi(x')].\tag{108.1}\]
+Note that this gauge transformation violates the homogeneity of space-time, and the function $\delta\mathcal{G}$ depends on the arguments $x$ and $x'$ separately, not only on the difference $x - x'$. Its Fourier expansion must therefore be made in the variables $x$ and $x'$ separately. Thus, in the momentum representation $\delta\mathcal{G}$ is a function of two 4-momenta:
+\[\delta\mathcal{G}(p_2, p_1) = \iint \delta\mathcal{G}(x, x') \e^{\ii p_2x - \ii p_1x'} \dd^4x \dd^4x'.\]
+Substituting (108.1) and integrating over $\dd^4x \dd^4\xi$ or $\dd^4\xi \dd^4x'$ ($\xi = x - x'$), we get
+\[\delta\mathcal{G}(p+q, p) = ie\delta\chi(q)[\mathcal{G}(p) - \mathcal{G}(p+q)].\tag{108.2}\]
+With the same gauge transformation, the operator $\hat{A}_\mu(x)$ is augmented by the function
+\[\delta A_\mu^{(e)}(x) = -\frac{\partial}{\partial x^\mu} \delta\chi,\tag{108.3}\]
+which may be regarded as an infinitesimal external field. In the momentum
+% Source PDF 493
+\origpage{479}%
+representation,
+\[\delta A_\mu^{(e)}(q) = iq_\mu \delta\chi(q).\tag{108.4}\]
+The quantity $\delta\mathcal{G}$ can also be calculated as the change in the propagator under the action of this field. As far as quantities of the first order in $\delta\chi$, this change can evidently be represented by a single skeleton diagram:
+
+The thick broken line is the effective external-field line, corresponding to the factor (see (103.15))
+\[\delta A_\mu^{(e)}(q) + \delta A_\lambda^{(e)}(q) \frac{\mathcal{P}^{\lambda\nu}(q)}{4\pi} \mathcal{D}_{\nu\mu}(q).\]
+The 4-vector $\delta A_\lambda^{(e)}(q)$ is longitudinal (with respect to $q$) and the tensor $\mathcal{P}^{\lambda\nu}$ is transverse. The second term is therefore zero, leaving
+
+where the thin broken line corresponds, in the usual manner, to the field $\delta A^{(e)}$ simply. In the analytical form,
+\[\delta\mathcal{G} = e\mathcal{G}(p + q)\Gamma^\mu(p + q, p; q)\mathcal{G}(p) \cdot \delta A_\mu^{(e)}.\tag{108.6}\]
+Substituting (108.4) and comparing with (108.2), we get
+\[\mathcal{G}(p + q) - \mathcal{G}(p) = -\mathcal{G}(p + q)\Gamma^\mu(p + q, p; q)\mathcal{G}(p) \cdot q_\mu\]
+or, in terms of the inverse matrices,
+\[\mathcal{G}^{-1}(p + q) - \mathcal{G}^{-1}(p) = q_\mu \Gamma^\mu(p + q, p; q)\tag{108.7}\]
+(H. S. Green, 1953).
+
+Taking the limit of this equation as $q \rightarrow 0$ and equating coefficients when $q_\mu$ is infinitesimal, we get
+\[\frac{\partial}{\partial p_\mu} \mathcal{G}^{-1}(p) = \Gamma^\mu(p, p; 0).\tag{108.8}\]
+This is Ward's identity (J. C. Ward, 1950). We see that the momentum derivative of
+% Source PDF 494
+\origpage{480}%
+$\mathcal{G}^{-1}(p)$ is equal to the vertex operator with zero momentum transfer.\fn{In the zero-order approximation, i.e.~for the free-particle propagator, this identity is obvious: $G^{-1}(p) = \gamma p - m$, and therefore $\partial G^{-1}/\partial p_\mu = \gamma^\mu$.} The derivative of the function $\mathcal{G}(p)$ itself is
+\[-\frac{\partial}{\partial p_\mu} i\mathcal{G}(p) = i\mathcal{G}(p)[-i\Gamma^\mu(p, p; 0)]i\mathcal{G}(p).\tag{108.9}\]
+The higher derivatives could be found similarly by continuing the calculations to higher orders in $\delta\chi$, but we shall not need these expressions.
+
+Let us now consider the derivative $\partial\mathcal{P}(k)/\partial k_\mu$ of the polarization operator. Unlike $\mathcal{G}(p)$, $\mathcal{P}(k)$ is gauge-invariant and is unchanged by the application of the fictitious external field (108.4). Its derivative therefore cannot be calculated in the same way, but a diagram expression can be obtained for this derivative too. To do so, we consider the first diagram in the definition of $\mathcal{P}$: the second-order diagram
+
+The continuous lines correspond to the factors $iG(p)$ and $iG(p+k)$. Differentiation with respect to $k$ replaces the second factor by $\ii \partial G(p+k)/\partial k$, and according to the identity (108.9) this change is equivalent to adding a further vertex on the electron line:
+
+We see that, in the first non-vanishing order, the required derivative has been expressed in terms of a diagram having three photon ends. It must be stressed immediately that this diagram does not itself give the amplitude for the transformation of one photon into two. The amplitude of this process is the sum of (108.11) and a similar diagram in which the loop is traversed in the other direction, and the sum is zero by Furry's theorem. The diagram (108.11) is not itself zero.
+
+In a similar manner, we can differentiate more complicated diagrams by successively adding vertices with $k' = 0$ on all the electron lines which depend on $k$. There are, however, diagrams in which the dependence on $k$ occurs in the internal photon lines also, for instance the diagram on the left in the next equation:
+% Source PDF 495
+\origpage{481}%
+The derivative of the diagram in the braces is shown here in diagram form by means of a new graphical symbolism, a fictitious three-particle photon vertex, i.e.~a point where three broken lines meet, corresponding to the quantity
+\[4\pi i \frac{\partial D^{-1}}{\partial k^\mu} = 2\ii k_\mu \equiv v_\mu.\tag{108.12}\]
+We can now differentiate any diagram by adding, to the lines depending on $k$, vertices $v_\mu$ or $\gamma_\mu$ and continuing in accordance with the general rules. Summation of these higher-order corrections gives
+\[-\frac{1}{4\pi} \frac{\partial \mathcal{P}_{\mu\nu}}{\partial k^\lambda} = \mathcal{V}_{\mu\lambda\nu},\tag{108.13}\]
+where $ie\mathcal{V}_{\mu\lambda\nu}$ is the sum of the internal parts of all the diagrams with three photon ends thus obtained.
+
+We shall also need the second derivative of the polarization operator. Differentiating the equation (108.13) once more in a similar manner, we have
+\[\frac{1}{4\pi} \frac{\partial^2 \mathcal{P}_{\mu\nu}}{\partial k^\rho \partial k^\sigma} = \mathcal{S}_{\mu\rho\sigma\nu} + \mathcal{S}_{\mu\sigma\rho\nu},\tag{108.14}\]
+where $ie^2\mathcal{S}$ is the sum of the internal parts of all the diagrams with four photon ends such as
+
+including, of course, those containing the fictitious three-particle vertices (108.12).
+
+\section{Electron propagators in an external field}
+
+If a system is in a given external field $A^{(e)}(x)$, the exact electron propagator is expressed by the same formula (105.1), but in the Hamiltonian $\hat{H} = \hat{H}_0 + \hat{V}$ which converts to the Heisenberg representation of operators we have also the interaction between the electrons and the external field:
+\[\hat{V} = e \int \hat{A}_\mu \hat{j}^\mu \dd^3x + e \int A_\mu^{(e)} \hat{j}^\mu \dd^3x.\tag{109.1}\]
+Since the external field makes space and time no longer homogeneous, the propagator $\mathcal{G}(x, x')$ will now depend on the two arguments $x$ and $x'$ separately and not only on the difference $x - x'$.
+
+% Source PDF 496
+\origpage{482}%
+If we proceed in the usual manner to the interaction representation, the ordinary diagram technique is obtained, with external-field lines as well as virtual photon lines. This technique is, however, unsuitable when the external field cannot be regarded as a small perturbation, in particular when the particles may be in bound states in the field. Now the electron propagator in an external field is in fact required principally for the analysis of the properties of bound states, and in particular for determining the energy levels with allowance for radiative corrections. In order to derive such a propagator, we have to start from a representation of operators where the external field is exactly taken into account even in the ``zero-order'' approximation with respect to the electron--photon interaction (W. H. Furry, 1951).
+
+We shall henceforward assume the external field to be independent of time. The desired representation of the $\psi$-operators is given by the formulae (32.9) for second quantization in an external field:
+\[\left. \begin{aligned} \hat{\psi}^{(e)}(t, \mathbf{r}) &= \sum_n \{\hat{a}_n \psi_n^{(+)}(\mathbf{r}) \e^{-i\varepsilon_n^{(+)}t} + \hat{b}_n^+ \psi_n^{(-)}(\mathbf{r}) \e^{i\varepsilon_n^{(-)}t}\}, \\ \hat{\psi}^{(e)}(t, \mathbf{r}) &= \sum_n \{\hat{a}_n^+ \bar{\psi}_n^{(+)}(\mathbf{r}) \e^{i\varepsilon_n^{(+)}t} + \hat{b}_n \bar{\psi}_n^{(-)}(\mathbf{r}) \e^{-i\varepsilon_n^{(-)}t}\}, \end{aligned} \right\}\tag{109.2}\]
+where $\psi_n^{(\pm)}(\mathbf{r})$ and $\varepsilon_n^{(\pm)}$ are the wave functions and energy levels of the electron and the positron respectively, which are solutions of the ``single-particle'' problem, i.e.~of Dirac's equation for a particle in a field. It is easily seen that the operators (109.2) are $\psi$-operators in a certain representation (the \emph{Furry representation}) which is, as it were, intermediate between the Heisenberg and interaction representations. They may be written
+\[\left. \begin{aligned} \hat{\psi}^{(e)}(t, \mathbf{r}) &= \e^{\ii \hat{H}_1 t} \hat{\psi}(\mathbf{r}) \e^{-\ii \hat{H}_1 t}, \\ \hat{\bar{\psi}}^{(e)}(t, \mathbf{r}) &= \e^{\ii \hat{H}_1 t} \hat{\bar{\psi}}(\mathbf{r}) \e^{-\ii \hat{H}_1 t}, \end{aligned} \right\}\tag{109.3}\]
+where
+\[\hat{H}_1 = \hat{H}_0 + e \int A_\mu^{(e)}(x) \hat{j}^\mu(x) \dd^3x.\]
+The electromagnetic-field operator $\hat{A}_\mu$ of course commutes with the second term in $\hat{H}_1$, and so the Furry representation is the same as the interaction representation for this operator.
+
+The electron propagator in the zero-order approximation, in the new representation, is defined as
+\[G_{ik}^{(e)}(x, x') = -i\langle 0 | T \psi_i^{(e)}(x) \bar{\psi}_k^{(e)}(x') | 0 \rangle.\tag{109.4}\]
+The operator $\hat{\psi}^{(e)}(t, \mathbf{r})$ satisfies Dirac's equation in the external field:
+\[[\gamma \hat{p} - e \gamma A^{(e)}(x) - m] \hat{\psi}^{(e)}(t, \mathbf{r}) = 0,\tag{109.5}\]
+% Source PDF 497
+\origpage{483}%
+and the function $G^{(e)}$ correspondingly satisfies the equation
+\[[\gamma\hat{p} - e\gamma A^{(e)}(x) - m]G^{(e)}(x, x') = \delta^{(4)}(x - x');\tag{109.6}\]
+cf.~the derivation of (107.5).
+
+The diagram technique, which expresses the exact propagator $\mathcal{G}$ as a series in powers of $e^2$, is obtained by changing from the Heisenberg to the Furry representation, in exactly the same way as the earlier change to the interaction representation. The resulting diagrams are of the same form, with the continuous lines now corresponding to factors $iG^{(e)}$ instead of $iG$.
+
+One slight difference in the rules for writing the analytical expressions for the diagrams arises because in the coordinate representation $G^{(e)}$ is not a function of the difference $x - x'$ only. In a constant external field, however, the homogeneity of time is preserved, and so the times $t$ and $t'$ will again appear only as the difference $t - t' \equiv \tau$:
+\[G^{(e)} = G^{(e)}(\tau, \mathbf{r}, \mathbf{r}').\]
+The momentum representation is obtained by a Fourier expansion with respect to each of the arguments of the function:
+\[G^{(e)}(\tau, \mathbf{r}, \mathbf{r}') = \iint \int \e^{i(\mathbf{p}_2 \cdot \mathbf{r} - \mathbf{p}_1 \cdot \mathbf{r}' - \varepsilon\tau)} G(\varepsilon, \mathbf{p}_2, \mathbf{p}_1) \frac{\dd \varepsilon}{2\pi} \frac{\dd^3p_1}{(2\pi)^3} \frac{\dd^3p_2}{(2\pi)^3}.\tag{109.7}\]
+Each line corresponding to the factor $iG^{(e)}(\varepsilon, \mathbf{p}_2, \mathbf{p}_1)$ must now be assigned one value of the virtual energy $\varepsilon$ and two values of the momentum, the initial value $\mathbf{p}_1$ and the final value $\mathbf{p}_2$:
+\[iG^{(e)}(\varepsilon, \mathbf{p}_2, \mathbf{p}_1) = \underline{\mathbf{p}_2} \cdot \underline{\varepsilon} \underline{\mathbf{p}_1}.\tag{109.8}\]
+This leads to the rule for writing the analytical expressions, in which the integration over $\dd \varepsilon/2\pi$ is normal, but those over $\dd^3p_1/(2\pi)^3$ and $\dd^3p_2/(2\pi)^3$ are independent, the conservation of momentum at each vertex being taken into account. For example,
+
+It is important to note that in this technique one must also take account of diagrams with ``self-closed'' electron lines, which in the ordinary technique are rejected as being associated with a ``vacuum current''. When an external field is
+% Source PDF 498
+\origpage{484}%
+present, this current need not be zero, because of the ``vacuum polarization'' caused by the field. For instance, in the diagram
+
+the loop at the top corresponds to the factor
+\[i \iint G^{(e)}(\omega, \mathbf{p} + \mathbf{k}, \mathbf{p}) \frac{\dd^3 p}{(2\pi)^3} \frac{\dd \omega}{2\pi}.\tag{109.11}\]
+Here, however, we must still specify the meaning of the integral over $\dd \omega$. This is because the integration of the Fourier component of the function $G^{(e)}(\tau)$ with respect to $\omega$ amounts to taking the value of that function at $\tau = 0$, and $G^{(e)}(\tau)$ is discontinuous at $\tau = 0$; we must therefore indicate which of its two limiting values is to be taken. To resolve this question, we need only note that the integral (109.11) arises from the contraction of $\psi$-operators in the same current operator:
+\[\hat{j}^\mu = \hat{\psi}^{(e)}(t, \mathbf{r}) \gamma^\mu \hat{\psi}^{(e)}(t, \mathbf{r}),\]
+where $\hat{\psi}^{(e)}$ is to the left of $\hat{\psi}^{(e)}$. According to the definition of the propagator (109.4), this order of factors for $t = t'$ is obtained if $t'$ is taken as $t + 0$, i.e.~if the limiting value of the function $G^{(e)}(t - t')$ as $t - t' \rightarrow -0$ is taken. In other words, the integral over $\dd \omega/2\pi$ in (109.11) is to be taken as
+\[\int \cdots \e^{-\ii \omega\tau} \frac{\dd \omega}{2\pi} \quad \text{for} \quad \tau \rightarrow -0.\tag{109.12}\]
+The mass operator in the external field is defined as in \S{}105: $-i\mathcal{M}$ is the sum of all the compact self-energy parts. It is now a function of the energy $\varepsilon$ and the momenta $\mathbf{p}_1$ and $\mathbf{p}_2$ at the ends of the external lines where they respectively enter and leave the part in question:
+
+Proceeding exactly as in the derivation of (105.6), we get the equation
+\[\begin{aligned} \mathcal{G}(\varepsilon, \mathbf{p}_2, \mathbf{p}_1) - G^{(e)}(\varepsilon, \mathbf{p}_2, \mathbf{p}_1) \\ = \iint G^{(e)}(\varepsilon, \mathbf{p}_2, \mathbf{p}'') \mathcal{M}(\varepsilon, \mathbf{p}'', \mathbf{p}') \mathcal{G}(\varepsilon, \mathbf{p}', \mathbf{p}_1) \frac{\dd^3 p'}{(2\pi)^3} \frac{\dd^3 p''}{(2\pi)^3}. \end{aligned}\tag{109.14}\]
+% Source PDF 499
+\origpage{485}%
+This can be put in a more natural form by returning to the coordinate representation in terms of the spatial variables, using the function
+\[\mathcal{G}(\varepsilon, \mathbf{r}, \mathbf{r}') = \iint \mathcal{G}(\varepsilon, \mathbf{p}_2, \mathbf{p}_1) \e^{i(\mathbf{p}_2 \cdot \mathbf{r} - \mathbf{p}_1 \cdot \mathbf{r}')} \frac{\dd^3 p_1 \dd^3 p_2}{(2\pi)^6},\tag{109.15}\]
+and similarly for the other quantities. Taking the inverse Fourier transform of (109.14), we obtain
+\[\begin{aligned} \mathcal{G}(\varepsilon, \mathbf{r}, \mathbf{r}') - G^{(e)}(\varepsilon, \mathbf{r}, \mathbf{r}') \\ = \iint G^{(e)}(\varepsilon, \mathbf{r}, \mathbf{r}_2) \mathcal{M}(\varepsilon, \mathbf{r}_2, \mathbf{r}_1) \mathcal{G}(\varepsilon, \mathbf{r}_1, \mathbf{r}') \dd^3 x_1 \dd^3 x_2. \end{aligned}\]
+Next we apply to both sides the operator
+\[\gamma^0 \varepsilon - \gamma \cdot \hat{\mathbf{p}} - e \gamma^\mu A_\mu^{(e)}(x),\]
+where $\varepsilon$ is a number, and $\hat{\mathbf{p}} = -i \nabla$ is the operator of differentiation with respect to the coordinates $\mathbf{r}$. Here it must be noted that, by (109.6),
+\[[\gamma^0 \varepsilon - \gamma \cdot \hat{\mathbf{p}} - e \gamma A^{(e)}(x)] G^{(e)}(\varepsilon, \mathbf{r}, \mathbf{r}') = \delta(\mathbf{r} - \mathbf{r}').\tag{109.16}\]
+The resulting equation is
+\[[\gamma^0 \varepsilon - \gamma \cdot \hat{\mathbf{p}} - e \gamma A^{(e)}(x)] \mathcal{G}(\varepsilon, \mathbf{r}, \mathbf{r}') - \int \mathcal{M}(\varepsilon, \mathbf{r}, \mathbf{r}_1) \mathcal{G}(\varepsilon, \mathbf{r}_1, \mathbf{r}') \dd^3 x_1 = \delta(\mathbf{r} - \mathbf{r}').\tag{109.17}\]
+The function $\mathcal{G}(\varepsilon, \mathbf{r}, \mathbf{r}')$ has the especially valuable property that its poles determine the energy levels of the electron in the external field. We shall prove this first for the approximate function $G^{(e)}(\varepsilon, \mathbf{r}, \mathbf{r}')$. Substituting the operators (109.2) in the definition of the propagator (109.4), we obtain, in exact analogy to formulae (75.12) for the free-particle propagator,
+\[G_{ik}^{(e)}(t - t', \mathbf{r}, \mathbf{r}') = \begin{cases} -i \sum_n \psi_{ni}^{(+)}(\mathbf{r}) \bar{\psi}_{nk}^{(+)}(\mathbf{r}') \exp\{-i\varepsilon_n^{(+)}(t - t')\}, & t > t', \\ i \sum_n \psi_{ni}^{(-)}(\mathbf{r}) \bar{\psi}_{nk}^{(-)}(\mathbf{r}') \exp\{i\varepsilon_n^{(-)}(t - t')\}, & t < t', \end{cases}\tag{109.18}\]
+and the Fourier time component is
+\[G_{ik}^{(e)}(\varepsilon, \mathbf{r}, \mathbf{r}') = \sum_n \left\{ \frac{\psi_{ni}^{(+)}(\mathbf{r}) \bar{\psi}_{nk}^{(+)}(\mathbf{r}')}{\varepsilon - \varepsilon_n^{(+)} + \ii 0} + \frac{\psi_{ni}^{(-)}(\mathbf{r}) \bar{\psi}_{nk}^{(-)}(\mathbf{r}')}{\varepsilon + \varepsilon_n^{(-)} - \ii 0} \right\}.\tag{109.19}\]
+We see that $G^{(e)}(\varepsilon, \mathbf{r}, \mathbf{r}')$, as an analytic function of $\varepsilon$, has poles on the positive real axis which coincide with the electron energy levels, and poles on the negative real axis which coincide with the positron energy levels. The values $\varepsilon_n^{(\pm)} > m$ form a
+% Source PDF 500
+\origpage{486}%
+continuous spectrum,\fn{We assume that the external field is zero at infinity.} and the corresponding poles form two cuts in the $\varepsilon$-plane, from $-\infty$ to $-m$ and from $m$ to $\infty$. The segment $|\varepsilon| < m$ contains poles which give the discrete energy levels.
+
+For the exact propagator $\mathcal{G}(\varepsilon, \mathbf{r}, \mathbf{r}')$ we can obtain a similar expansion by expressing it in terms of the matrix elements of Schrödinger operators; the matrix elements of Heisenberg $\psi$-operators are related to these by
+\[\langle m | \psi(t, \mathbf{r}) | n \rangle = \langle m | \psi(\mathbf{r}) | n \rangle \e^{-i(E_n - E_m)t}.\tag{109.20}\]
+Here the $E_n$ are the exact energy levels (i.e.~with all radiative corrections) of the system in the external field. The operator $\hat{\psi}$ increases the charge of the system by 1 (i.e.~by $+|e|$), and $\hat{\psi}$ decreases it by one. This means that in the matrix elements $\langle n | \psi | 0 \rangle$ and $\langle 0 | \bar{\psi} | n \rangle$ the states $|n\rangle$ must correspond to a charge of the system of $+1$, i.e.~they can contain, besides a single positron, only a certain number of electron-positron pairs and a certain number of photons; the energies of these states will be denoted by $E_n^{(-)}$. Similarly, in the matrix elements $\langle 0 | \psi | n \rangle$ and $\langle n | \bar{\psi} | 0 \rangle$ the states $|n\rangle$ contain one electron and some pairs and photons (energy $E_n^{(+)}$). Instead of (109.18) we now have
+\[\mathcal{G}_{ik}(t - t', \mathbf{r}, \mathbf{r}') = \begin{cases} -i \sum_n \langle 0 | \psi_i(\mathbf{r}) | n \rangle \langle n | \bar{\psi}_k(\mathbf{r}') | 0 \rangle \exp\{-iE_n^{(+)}(t - t')\}, & t > t', \\ i \sum_n \langle 0 | \bar{\psi}_k(\mathbf{r}') | n \rangle \langle n | \psi_i(\mathbf{r}) | 0 \rangle \exp\{iE_n^{(-)}(t - t')\}, & t < t', \end{cases}\tag{109.21}\]
+and hence
+\[\mathcal{G}_{ik}(\varepsilon, \mathbf{r}, \mathbf{r}') = \sum_n \left\{ \frac{\langle 0 | \psi_i(\mathbf{r}) | n \rangle \langle n | \bar{\psi}_k(\mathbf{r}') | 0 \rangle}{\varepsilon - E_n^{(+)} + \ii 0} + \frac{\langle 0 | \bar{\psi}_k(\mathbf{r}') | n \rangle \langle n | \psi_i(\mathbf{r}) | 0 \rangle}{\varepsilon + E_n^{(-)} - \ii 0} \right\}.\tag{109.22}\]
+Let $\varepsilon$ be close to one of the discrete energy levels $E_n^{(+)}$ (or $-E_n^{(-)}$). Then only the corresponding pole term need be retained in the sum (109.22). Substitution in (109.17) shows that the factors which depend on the second argument $\mathbf{r}'$ (when $\mathbf{r} \neq \mathbf{r}'$) do not appear in the equation. The result is a homogeneous integro-differential equation for the function $\langle 0 | \psi(\mathbf{r}) | n \rangle$ (or $\langle n | \psi(\mathbf{r}) | 0 \rangle$), which we denote for brevity by $\Psi_n(\mathbf{r})$.\fn{When radiative corrections are neglected, the $\Psi_n(\mathbf{r})$ are the same (for states with one electron or positron) as the wave functions $\psi_n^{(+)}$ or $\psi_n^{(-)}$ which are solutions of Dirac's equation.} Omitting the subscript $n$, we have
+\[[\gamma^0 \varepsilon + \ii \gamma \cdot \nabla - e\gamma A^{(e)}(\mathbf{r})]_{ik} \Psi_k(\mathbf{r}) - \int \mathcal{M}_{ik}(\varepsilon, \mathbf{r}, \mathbf{r}_1) \Psi_k(\mathbf{r}_1) \dd^3x_1 = 0\tag{109.23}\]
+(J. Schwinger, 1951). The discrete energy levels $E_n$ now appear as the eigenvalues of this equation. Thus (109.23) becomes the regular basis for determining these levels.
+
+% Source PDF 501
+\origpage{487}%
+For example, it can be used to determine the correction, in the first order with respect to $\mathcal{M}$, to the discrete electron energy level $\varepsilon_n$ given by solving Dirac's equation:
+\[[\gamma^0 \varepsilon_n + \ii \gamma \cdot \nabla - e\gamma A^{(e)}(\mathbf{r})]\psi_n(\mathbf{r}) = 0;\tag{109.24}\]
+let the wave function $\psi_n(\mathbf{r})$ be normalized by the condition
+\[\int \psi_n^* \psi_n \dd^3x = 1.\tag{109.25}\]
+The eigenfunction of equation (109.23) may be written
+\[\Psi_n(\mathbf{r}) = \psi_n(\mathbf{r}) + \psi_n^{(1)}(\mathbf{r}),\tag{109.26}\]
+where $\psi_n^{(1)}$ is the correction to $\psi_n(\mathbf{r})$. Substituting (109.26) in (109.23), multiplying on the left by $\bar{\psi}_n(\mathbf{r})$ and integrating\fn{In the integration we use the fact that the differential operator in (109.24) is self-conjugate, and thus transfer its action from $\psi_n^{(1)}$ to $\bar{\psi}_n$.} over $\dd^3x$, we get the required expression
+\[E_n - \varepsilon_n \approx \iint \bar{\psi}_{ni}(\mathbf{r}) \mathcal{M}_{ik}(\varepsilon_n, \mathbf{r}, \mathbf{r}_1) \psi_{nk}(\mathbf{r}_1) \dd^3x \dd^3x_1.\tag{109.27}\]
+\section{Physical conditions for renormalization}
+
+The theory discussed so far in this chapter has been largely formal. We have treated all quantities as if they were finite, and have deliberately passed over any infinities which occur in the theory. In the practical calculation of the functions $\mathcal{D}$, $\mathcal{G}$ and $\Gamma$ by perturbation theory, however, divergent integrals arise, which cannot be assigned any definite values without further consideration. These divergences are a manifestation of the logical incompleteness of the existing quantum electrodynamics. It will be seen below, nevertheless, that in this theory it is possible to establish certain rules which allow an unambiguous ``subtraction of infinities'', and thus to obtain finite values for all quantities which have a direct physical meaning. These rules are based on obvious physical requirements that the photon mass is zero and the electron charge and mass are equal to their observed values.
+
+Let us first ascertain the conditions to be imposed on the photon propagator, and consider a scattering process which can occur through one-particle intermediate states having one virtual photon. The amplitude of such a process must have a pole when the square of the total 4-momentum $P$ of the initial particles is equal to the squared mass of the real photon, i.e.~when $P^2 = 0$; we have seen in \S{}79 that this requirement follows from the general condition of unitarity. The pole term
+% Source PDF 502
+\origpage{488}%
+in the amplitude arises from a diagram of the form (79.1):
+
+and when radiative corrections are taken into account the two parts of the diagram must be joined by a thick broken line (the exact photon propagator). This means that the function $\mathcal{D}(k^2)$ must have a pole at $k^2 = 0$, i.e.~must be such that
+\[\mathcal{D} \rightarrow 4\pi Z/k^2 \quad \text{when} \quad k^2 \rightarrow 0,\tag{110.2}\]
+$Z$ being a constant. Hence, for the polarization operator $\mathcal{P}(k^2)$, (103.21) gives
+\[\mathcal{P}(0) = 0.\tag{110.3}\]
+The coefficient in (110.2) is given by
+\[\frac{1}{Z} = \left[ 1 - \frac{\mathcal{P}(k^2)}{k^2} \right]_{k^2 \rightarrow 0}.\]
+Further restrictions on the function $\mathcal{P}(k^2)$ can be derived from an analysis of the physical definition of the particle's electric charge: two classical (i.e.~infinitely heavy) particles at rest at a large distance apart must interact in accordance with Coulomb's law, $U = e^2/r$. (These are distances much greater than $1/m$, where $m$ is the electron mass.) This interaction can also be represented by the diagram
+
+in which the upper and lower lines correspond to classical particles. The photon self-energy corrections are taken into account in the virtual photon line. All other corrections, affecting the heavy-particle lines, would make the diagram equal to zero: the addition of any further internal lines in the diagram (110.4), for example a photon line joining the lines a and c or a and b, would produce lines of virtual heavy particles, with corresponding propagators. But the propagator of a particle has its mass $M$ in the denominator, and tends to zero as $M \rightarrow \infty$.
+
+The form of the diagram (110.4) makes it clear (cf.~\S{}83) that the factor $e^2\mathcal{D}(k^2)$ in it must be (apart from the sign) the Fourier transform of the particle interaction potential. Since the interaction is steady, the virtual-photon frequency $\omega = 0$, and large distances correspond to small wave vectors $\mathbf{k}$. The Fourier transform of the
+% Source PDF 503
+\origpage{489}%
+Coulomb potential is $4\pi e^2/k^2$. Since $\mathcal{D}$ depends only on $k^2 = \omega^2 - k^2$, we finally arrive at the condition
+\[\mathcal{D} \rightarrow 4\pi/k^2 \quad \text{when} \quad k^2 \rightarrow 0,\tag{110.5}\]
+i.e.~the coefficient in (110.2) must be $Z = 1$; the sign is obvious, since $\mathcal{D}(k^2)$ tends to the free-photon propagator $D(k^2)$. The polarization operator $\mathcal{P}(k^2)$ must therefore satisfy
+\[\mathcal{P}(k^2)/k^2 \rightarrow 0 \quad \text{when} \quad k^2 \rightarrow 0.\tag{110.6}\]
+This leads not only to the condition (110.3) given previously but also to the result
+\[\mathcal{P}'(0) = 0.\tag{110.7}\]
+It has been noted in \S{}103 that an effective external real-photon line corresponds to the factor (103.15) or, using (103.16) and (103.20),
+\[\left[ 1 + \frac{1}{4\pi} \mathcal{P}(0)\mathcal{D}(0) \right] e_\mu.\]
+We now see from (110.5) and (110.6) that the correction term is zero. Thus we have the important result that radiative corrections need not be considered in external photon lines.
+
+The natural physical requirements therefore lead to the establishment of definite values (namely zero) for the quantities $\mathcal{P}(0)$ and $\mathcal{P}'(0)$. The calculation of these quantities from the perturbation-theory diagrams would lead to divergent integrals, and we see that the way to eliminate such infinities is to assign fixed values a priori to the divergent expressions, these values being determined by physical requirements. This procedure is called \emph{renormalization} of the quantities concerned.\fn{The idea of this approach was first put forward by H. A. Kramers (1947); the systematic application of the renormalization method in quantum electrodynamics is due to Dyson, Tomonaga, Feynman, and Schwinger.}
+
+The procedure can also be formulated in a somewhat different manner. For instance, in renormalizing the particle charge one can define a non-physical intrinsic (bare or unrenormalized) charge $e_c$ as a parameter which appears in the expression for the original electromagnetic interaction operator in formal perturbation theory. The renormalization condition then becomes $e_c^2 \mathcal{D}(k^2) \rightarrow 4\pi e^2/k^2$ (when $k^2 \rightarrow 0$), $e$ being the actual physical charge. Hence we have the relation $e_c^2 Z = e^2$, which is used to eliminate the non-physical quantity $e_c$ from formulae which concern observable effects. By putting immediately $Z = 1$, the renormalization is effected `en route', and there is no need to use fictitious quantities even in the intermediate steps.
+
+Let us now investigate the conditions for renormalization of the electron propagator. To do so, we now consider a scattering process which can take place
+% Source PDF 504
+\origpage{490}%
+through a one-particle intermediate state with one virtual electron. The amplitude of such a process must have a pole when the square of the total 4-momentum $P_i$ of the initial particles is equal to the squared mass of the real electron, i.e.~when $P_i^2 = m^2$. The pole term in the amplitude arises from a diagram of the form
+
+and when radiative corrections are taken into account the thick line is the exact electron propagator. This means that the function $\mathcal{G}(p)$ must have a pole at $p^2 = m^2$, i.e.~its limiting form there must be
+\[\mathcal{G}(p) \approx Z_1 \frac{\gamma p + m}{p^2 - m^2 + \ii 0} + g(p) \quad \text{when } p^2 \rightarrow m^2,\tag{110.9}\]
+$Z_1$ being a scalar constant and $g(p)$ remaining finite as $p^2 \rightarrow m^2$. The matrix structure of the pole term in (110.9) (proportional to $\gamma p + m$) is a consequence of the same unitarity condition that causes the existence of the pole. We shall prove this statement and at the same time elucidate the important question of the renormalization conditions for the external electron lines.
+
+If $\mathcal{G}(p)$ has the limiting form (110.9), the inverse matrix is
+\[\mathcal{G}^{-1}(p) \approx \frac{1}{Z_1} (\gamma p - m) - (\gamma p - m)g(\gamma p - m) \quad \text{when } p^2 \rightarrow m^2.\tag{110.10}\]
+The mass operator is
+\[\mathcal{M} = G^{-1} - \mathcal{G}^{-1} \approx \left(1 - \frac{1}{Z_1}\right) (\gamma p - m) + (\gamma p - m)g(\gamma p - m) \quad \text{when } p^2 \rightarrow m^2.\tag{110.11}\]
+The effective external (say incoming) electron line corresponds (cf.~(103.15)) to a factor
+\[\mathcal{U}(p) = u(p) + \mathcal{G}(p)\mathcal{M}(p)u(p),\tag{110.12}\]
+where $u(p)$ is the ordinary amplitude of the electron wave function, which satisfies Dirac's equation $(\gamma p - m)u = 0$. Because of the requirements of relativistic invariance ($\mathcal{U}$, like $u$, is a bispinor), the limiting value of $\mathcal{U}(p)$ for $p^2 \rightarrow m^2$ can differ from that of $u(p)$ only by a constant scalar factor:
+\[\mathcal{U}(p) = Z'u(p).\tag{110.13}\]
+This factor $Z'$ is related in a definite manner to the factor $Z_1$, but the relation cannot be determined simply by substituting (110.10) and (110.11) in (110.12),
+% Source PDF 505
+\origpage{491}%
+because there is an indeterminacy; the result depends on the order in which the limits of the various factors in (110.12) are taken.
+
+It is, however, possible to avoid the problem of the correct method of taking the limit, by using instead the unitarity condition for the reaction shown by the diagram (110.8). The unitarity relation generally applies to amplitudes of processes as a whole, not to individual diagrams. But when $p^2 \rightarrow m^2$ the pole diagram (110.8) gives the main contribution to the corresponding amplitude $M_{fi}$, so that the other diagrams which pertain to the same reaction can be ignored.
+
+As has been shown in \S{}79, the unitary conditions require that a one-particle intermediate state should produce in the reaction amplitude an imaginary part with a delta function:
+\[\ii \pi\delta(p^2 - m^2) \sum_{\text{polar.}} M_{fn} M_{in}^*,\tag{110.14}\]
+where the subscript $n$ refers to a state having one real electron, and the summation is over the latter's polarizations; to avoid additional complications we assume, as in \S{}79, that both sides of the unitarity relation are symmetrized with respect to the helicities of the initial and final particles, so that $M_{fi} = M_{if}$. The amplitude $M_{fn}$ corresponds to a process represented by the diagram
+
+and is
+\[M_{fn} = (M'_{fn} \mathcal{U}) = Z'(M'_{fn} u),\]
+where $M'_{fn}$ is a factor with one free bispinor index.\fn{One point should be clarified here. The electron, a stable particle, cannot really be transformed into an assembly of real particles, but we may formally take as the latter certain fictitious particles whose masses are such as to allow this transformation. The resulting relationship is then to be taken as an analytical continuation to real masses.} Similarly, the structure of the amplitude $M_{in}^*$ is
+\[M_{in}^* = (\bar{\mathcal{U}} M_{in}^{\prime *}) = Z'(\bar{u} M_{in}^{\prime *}).\]
+Summation over the polarizations of the electron replaces the product $(M'_{fn} u) \times (\bar{u} M_{in}^{\prime *})$ by $M'_{fn}(\gamma p + m) M_{in}$, and so the term (110.14) in the amplitude $M_{fi}$ becomes
+\[Z^{\prime 2} \ii \pi\delta(p^2 - m^2) \{M'_{fn}(\gamma p + m) M_{in}^{\prime *}\}.\]
+Using this term in the imaginary part, we can reconstruct the entire pole term in the scattering amplitude; from (79.5),
+\[M_{fi} = - \frac{Z^{\prime 2} \{M'_{fn}(\gamma p + m) M_{in}^{\prime *}\}}{p^2 - m^2 + \ii 0}, \quad p^2 \rightarrow m^2.\]
+
+% Source PDF 506
+\origpage{492}%
+Calculation of the same amplitude directly from the diagram (110.8) gives
+\[\ii \mathbf{M}_{fi} = \ii \mathbf{M}'_{fn} \cdot i\mathcal{G}(p) \cdot \ii \mathbf{M}^{\prime *}_{in}.\]
+A comparison of the two formulae confirms the limiting expression written above for $\mathcal{G}(p)$ (the first term in (110.9)), and shows that
+\[Z' = \sqrt{Z_1}. \tag{110.15}\]
+We shall now show that, when the limiting form of the electron propagator is known, there is no need to establish any further conditions for the vertex operator. Let us consider the diagram
+
+which represents the scattering of an electron in an external field $A^{(e)}(k)$, in the first order with respect to the field, and taking account of all radiative corrections. In the limit $k \rightarrow 0$, $p_2 \rightarrow p_1 \equiv p$, the self-energy corrections to the external-field line are zero (since they vanish for any $k^2 = 0$). Then the diagram corresponds to the amplitude
+\[\mathbf{M}_{fi} = -e\bar{\mathcal{U}}(p)\Gamma(p, p; 0)\mathcal{U}(p) \cdot A^{(e)} \quad (k \rightarrow 0), \tag{110.17}\]
+i.e.~the product of the potential $A^{(e)}$ and the electron transition current $\bar{\mathcal{U}}\Gamma\mathcal{U}$. But when $k \rightarrow 0$ the potential $A^{(e)}(x)$ reduces to a constant independent of coordinates and time. No physical field corresponds to this potential (a particular case of gauge invariance), which therefore can cause no change in the electron current. Thus, in the limit considered, the transition current $\bar{\mathcal{U}}\Gamma\mathcal{U}$ must be simply the free current $\bar{u}\gamma u$:
+\[\begin{aligned} \bar{\mathcal{U}}(p)\Gamma^\mu(p, p; 0)\mathcal{U}(p) &= Z_1\bar{u}(p)\Gamma^\mu u(p) \\ &= \bar{u}(p)\gamma^\mu u(p). \end{aligned} \tag{110.18}\]
+This is essentially also a definition of the physical charge on the electron. It is easily seen to be necessarily satisfied, whatever the value of $Z_1$: substituting $\mathcal{G}^{-1}(p)$ from (110.10) in Ward's identity (108.8), we find
+\[\Gamma^\mu(p, p; 0) = \frac{1}{Z_1} \gamma^\mu - \gamma^\mu g(p)(\gamma p - m) - (\gamma p - m)g(p)\gamma^\mu,\]
+and (110.18) is satisfied, since $(\gamma p - m)u = 0$, $\bar{u}(\gamma p - m) = 0$.
+
+We see that, when the amplitude of the physical process is calculated, the ``renormalization constant'' $Z_1$ disappears. Moreover, by using the indeterminacy
+% Source PDF 507
+\origpage{493}%
+that arises from divergences in the calculation of $\Gamma$, we can simply require that
+\[\bar{u}(p)\Gamma^\mu(p, p; 0)u(p) = \bar{u}(p)\gamma^\mu u(p) \quad \text{when } p^2 = m^2,\tag{110.19}\]
+i.e.~put $Z_1 = 1$.
+
+The convenience of this definition lies in the fact that there is no need to apply corrections to the external electron lines: we have simply
+\[\mathcal{U}(p) = u(p).\]
+This can also be deduced directly by noticing that for $Z_1 = 1$ the mass operator (110.11) is
+\[\mathcal{M} = (\gamma p - m)g(\gamma p - m)\tag{110.20}\]
+and the second term in (110.12) obviously vanishes. Thus there is no need to ``renormalize'' the external lines of any real particles, either photons or electrons.\fn{In renormalizing the photon propagator, the condition $Z = 1$ arose as a necessary physical condition, after which the corrections to the external photon lines disappear automatically. Formally, however, the situation is similar for both photon and electron external lines: when $Z \neq 1$, the wave amplitude $e_\mu$ of a real photon, with corrections, would be multiplied by $\sqrt{Z}$.}
+
+\section{Analytical properties of photon propagators}
+
+It is convenient to begin the study of the analytical properties of the photon propagator with the function $\Pi(k^2)$. The reason is that the direct use of the definition (103.1) for this purpose is difficult because the operators $\hat{A}^\mu(x)$ are gauge-ambiguous and their properties are therefore indeterminate.
+
+The integral representation of the function $\Pi(k^2)$ (104.11) was derived from the expression for the photon self-energy function in terms of the matrix elements of the gauge-invariant current operator. Denoting the variable $k^2$ by $t$, let us consider the properties of the function $\Pi(t)$ in the complex $t$-plane.
+
+From the integral representation
+\[\Pi(t) = \int_0^\infty \frac{\rho(t') \dd t}{t - t' + \ii 0}\tag{111.1}\]
+we see that $\Pi(t)$ is real on the negative real axis, and elsewhere in the plane satisfies the symmetry relation
+\[\Pi(t^*) = \Pi^*(t).\tag{111.2}\]
+The function $\Pi(t)$ can have singularities only at singular points of $\rho(t)$. These are at values of $t = k^2$ which are threshold values for the creation of various groups\fn{Not to be confused with the symbol for the time.}
+
+% Source PDF 508
+\origpage{494}%
+of real particles by a virtual photon. At these values, new types of intermediate states ``come into play'' in the sum (104.9). Their contribution is zero below the threshold, but not zero above the threshold, and this causes the singularity at the threshold itself. These threshold values are, of course, real and non-negative.\fn{For example, the point $k^2 = 0$ is a threshold for the production of three (or a higher odd number of) real photons; $k^2 = 4m^2$ is a threshold for electron--positron pair production, and so on.} The singularities of $\Pi(t)$ therefore also lie on the positive real $t$-axis. If a cut is made along this axis, the function $\Pi(t)$ is analytic throughout the cut plane.
+
+The term $+\ii 0$ in the denominator of the integrand in (111.1) shows that we must pass below the pole $t' = t$. This means that the value of $\Pi(t)$ for real $t$ must be taken as its value on the upper edge of the cut. Using the rule (75.18):
+\[\frac{1}{x \pm \ii 0} = P \frac{1}{x} \mp \ii \pi\delta(x),\tag{111.3}\]
+we find that for real $t$
+\[\operatorname{im} \Pi(t) \equiv \operatorname{im} \Pi(t + \ii 0) = -\pi\rho(t).\tag{111.4}\]
+On the lower edge of the cut, $\operatorname{im} \Pi$ has the opposite sign; re $\Pi$ is the same on both edges. Thus the discontinuity of $\Pi(t)$ at the cut is
+\[\Pi(t + \ii 0) - \Pi(t - \ii 0) = -2\pi \ii \rho(t).\tag{111.5}\]
+The integral representation (111.1) itself can in this way be regarded simply as Cauchy's formula for the analytic function $\Pi(t)$: applying this formula
+\[\Pi(t) = \frac{1}{2\pi i} \int_c \frac{\Pi(t') \dd t'}{t' - t}\tag{111.6}\]
+to the contour
+
+which passes around the cut, and assuming that $\Pi(t)$ decreases sufficiently rapidly at infinity, we find that the integral along the large circle is zero, and those along the edges of the cut give the following \emph{dispersion relation} between $\Pi(t)$ and its
+% Source PDF 509
+\origpage{495}%
+imaginary part:
+\[\begin{aligned}\Pi(t) &= \frac{1}{\pi} \int_0^\infty \frac{\operatorname{im} \Pi(t' + \ii 0)}{t' - t} \dd t' \\ &= \frac{1}{\pi} \int_0^\infty \frac{\operatorname{im} \Pi(t')}{t' - t - \ii 0} \dd t'.\end{aligned}\tag{111.8}\]
+Substitution of (111.4) then gives (111.1).\fn{Dispersion relations were first used in quantum field theory by M. Gell-Mann, M. L. Goldberger and W. E. Thirring (1954).}
+
+The analytical properties of the functions $\mathcal{P}(t)$ and $\mathcal{D}(t)$ are the same as those of $\Pi(t)$, in terms of which they are expressed by the simple formulae (104.2) and (103.21). For $\mathcal{D}(t)$ we have
+\[\mathcal{D}(t) = \frac{4\pi}{t} \left( 1 + \frac{\Pi(t)}{t} \right).\tag{111.9}\]
+On the positive real $t$-axis, we must take $t$ as $t + \ii 0$, as shown above. The imaginary part of $\mathcal{D}(t)$ can then be calculated from (111.3) and (111.4), bearing in mind that $\Pi(t)/t \rightarrow 0$ when $t \rightarrow 0$, by (110.6). We thus find
+\[\begin{aligned}\operatorname{im} \mathcal{D}(t) &= -4\pi^2 \delta(t) + (4\pi/t^2) \operatorname{im} \Pi(t) \\ &= -4\pi^2 \delta(t) - (4\pi^2/t^2) \rho(t).\end{aligned}\tag{111.10}\]
+Now, applying to $\mathcal{D}(t)$ a dispersion relation of the form (111.8), we obtain the integral representation
+\[\mathcal{D}(t) = \frac{4\pi}{t + \ii 0} + 4\pi \int_0^\infty \frac{\rho(t')}{t^{\prime 2}} \frac{\dd t'}{t - t' + \ii 0},\tag{111.11}\]
+called the \emph{Källén--Lehmann expansion} (G. Källén, 1952; H. Lehmann, 1954).
+
+There is a close relationship between the position of the cut for the function $\mathcal{D}(t)$ (and therefore its imaginary part on the cut) and the unitarity condition for the amplitude of the process $a + b \rightarrow c + d$ represented by the diagram (110.4); this reaction is, of course, a purely imagined one, but it does not violate the conservation laws, and the unitarity condition is formally valid for it.
+
+In the initial state $i$ of this process there are two ``classical'' particles $a$ and $b$, and in the final state there are two other such particles $c$ and $d$. The unitary condition is (71.2)\fn{The amplitudes $T_{fi}$ differ from the $M_{fi}$ only by the factors shown in (64.10).}
+\[T_{fi} - T_{if}^* = i(2\pi)^4 \sum_n T_{fn} T_{in}^* \delta^{(4)}(P_f - P_i);\tag{111.12}\]
+% Source PDF 510
+\origpage{496}%
+the summation on the right is taken over all the physical ``intermediate'' states $n$. In the present case these states are evidently those of the systems of real pairs and photons which can be created by the virtual photon $k$, i.e.~the states which occur in the matrix elements in the definition (104.9) of the function $\rho(k^2)$. The amplitudes $M_{fi}$ and $M_{if}^*$ include the factors $\mathcal{D}(k^2)$ and $\mathcal{D}^*(k^2)$ respectively, and their difference contains $\text{im } \mathcal{D}(k^2)$. We see, therefore, that the relation given by (111.4) between an imaginary part of $\mathcal{D}$ and the existence of these intermediate states is a consequence of the necessary requirements of unitarity.
+
+We shall see later that it is convenient, in practical calculations of $\mathcal{D}(t)$ (or, equivalently, $\mathcal{P}(t)$) by perturbation theory, to begin by finding the imaginary part of $\mathcal{P}$, which does not involve divergent expressions. But if $\mathcal{P}(t)$ is then calculated from a dispersion relation of the type (111.8), the integral diverges and further subtraction operations are necessary in order to satisfy the conditions $\mathcal{P}(0) = 0$ and $\mathcal{P}'(0) = 0$. This subtraction can, however, be effected without the explicit use of divergent integrals. To do so, we need only apply the dispersion relation (111.8) not to $\mathcal{P}(t)$ itself but to $\mathcal{P}(t)/t^2$. Then we have
+\[\mathcal{P}(t) = \frac{t^2}{\pi} \int_0^\infty \frac{\text{im } \mathcal{P}(t')}{t^{\prime 2}(t' - t - \ii 0)} \dd t'.\tag{111.13}\]
+This integral is convergent, and the function $\mathcal{P}(t)$ thus obtained must necessarily satisfy the required conditions. A relationship such as (111.13) is called a ``double-subtraction'' dispersion relation. The significance of the change to $\mathcal{P}(t)/t^2$ becomes especially clear if (111.13) is written in the form
+\[\mathcal{P}(t) = \frac{1}{\pi} \int_0^\infty \frac{\text{im } \mathcal{P}(t')}{t' - t - \ii 0} \dd t' - \frac{1}{\pi} \int_0^\infty \frac{\text{im } \mathcal{P}(t')}{t'} \dd t' - \frac{t}{\pi} \int_0^\infty \frac{\text{im } \mathcal{P}(t')}{t^{\prime 2}} \dd t'.\]
+If the first (``non-regularized'') integral is denoted by $\bar{\mathcal{P}}(t)$, the right-hand side is $\bar{\mathcal{P}}(t) - \bar{\mathcal{P}}(0) - t\bar{\mathcal{P}}'(0)$.
+
+\section{Regularization of Feynman integrals}
+
+The physical conditions of renormalization discussed in \S{}110 enable us, in principle, to derive a unique finite value for the amplitude of any electrodynamic process in any approximation of perturbation theory.
+
+Let us first of all ascertain the nature of the divergences that occur in the integrals derived directly from Feynman diagrams. This is considerably facilitated by counting the powers of the virtual 4-momenta which appear in the integrands.
+
+Let us consider a diagram of order $n$ (i.e.~one containing $n$ vertices), with $N_e$ external electron lines and $N_\gamma$ external photon lines; $N_e$ is even, and the electron lines form $\frac{1}{2}N_e$ continuous sequences, each beginning and ending at a free end. The number of internal electron lines in each such sequence is one less than the number of vertices in it; the total number of internal electron lines in the diagram is
+% Source PDF 511
+\origpage{497}%
+therefore $n - \frac{1}{2}N_e$. One photon line comes to each vertex: at $N_y$ vertices the photon line is external, and at the other $n - N_y$ it is internal. Since each internal photon line joins two vertices, the total number of such lines is $\frac{1}{2}(n - N_y)$.
+
+Each internal photon line is associated with a factor $D(k)$, which contains $k$ to the power $-2$. Each internal electron line is associated with a factor $G(p)$, which contains $p$ to the power $-1$ (when $p^2 \gg m^2$). Thus the total power of the 4-momenta in the denominator of the diagram is $2n - \frac{1}{2}N_e - N_y$.
+
+The number of integrations (over $\dd^4p$ or $\dd^4k$) in the diagram is equal to the number of internal lines minus the number $(n - 1)$ of additional conditions imposed on the virtual momenta (of the $n$ conservation laws at the vertices, one relates the momenta at the free ends of the diagram). Multiplying by 4, we obtain the number of integrations over all the 4-momentum components, $2(n - N_e - N_y + 2)$.
+
+Lastly, the difference $r$ between the number of integrations and the power of the momenta in the denominator of the integrand is
+\[r = 4 - \frac{3}{2}N_e - N_y,\tag{112.1}\]
+and is independent of the order $n$ of the diagram.
+
+The condition $r < 0$ for the diagram as a whole is not in general sufficient for convergence of the integral: the corresponding numbers $r'$ for the internal sections which can be taken from the diagram must also be negative. The existence of sections having $r' > 0$ would make them divergent although the other integrals in the diagram would converge ``with something to spare''. The condition $r < 0$ is, however, sufficient for the convergence of the simplest diagrams, in which $n = N_e + N_y$, and there is only one integration over $\dd^4p$.
+
+If $r \geq 0$, the integral always diverges. The order of divergence is at least $r$ if $r$ is even, and at least $r - 1$ if $r$ is odd; the decrease by one in the latter case is due to the vanishing of the integrals over all 4-space of products of an odd number of 4-vectors. The order of divergence may be higher if there are internal sections with $r' > 0$.
+
+Since $N_e$ and $N_y$ are positive integers, we see from (112.1) that there exist only a few pairs of values of $N_e$ and $N_y$ for which $r \geq 0$. The simplest diagrams of each such type may be enumerated, omitting the cases $N_e = N_y = 0$ (vacuum loops) and $N_e = 0, N_y = 1$ (mean value of the vacuum current), since they have no physical meaning and the corresponding diagrams must be rejected, as already shown in \S{}103. The remaining cases are:
+% Source PDF 512
+\origpage{498}%
+In (a) the divergence is quadratic; in all the others ($r = 0$ and $r = 1$) it is logarithmic.
+
+The diagram (112.2d) is the first correction to the vertex operator. It must satisfy the condition (110.19), which we shall here write as
+\[\bar{u}(p)\Lambda^\mu(p, p; 0)u(p) = 0 \quad \text{when} \quad p^2 = m^2,\tag{112.3}\]
+with
+\[\Lambda^\mu = \Gamma^\mu - \gamma^\mu.\tag{112.4}\]
+Let $\bar{\Lambda}^\mu(p_2, p_1; k)$ be the Feynman integral as derived directly from the diagram. This integral is logarithmically divergent, and does not itself satisfy the condition (112.3), but we can obtain a quantity which does satisfy this condition by taking the difference
+\[\Lambda^\mu(p_2, p_1; k) = \bar{\Lambda}^\mu(p_2, p_1; k) - [\bar{\Lambda}^\mu(p_1, p_1; 0)]_{p_1^2=m^2}.\tag{112.5}\]
+The leading divergent term in $\bar{\Lambda}^\mu(p_2, p_1; k)$ is obtained by taking the virtual photon 4-momentum $f$ in the integrand to be arbitrarily large. It is\fn{The complete expression for the integral is given in (117.2).}
+\[-4\pi ie^2 \int \frac{\gamma^\nu(\gamma f)\gamma^\mu(\gamma f)\gamma_\nu}{f^2 \cdot f^2 \cdot f^2} \frac{\dd^4f}{(2\pi)^4}\]
+and is independent of the 4-momenta of the external lines. In the difference (112.5) the divergence therefore cancels, leaving a finite quantity. This operation of removing the divergence by subtraction is called \emph{regularization} of the integral.
+
+It must be emphasized that the integral $\bar{\Lambda}^\mu(p_2, p_1; k)$ can be regularized by one subtraction because here the divergence is only logarithmic, i.e.~as weak as it can be. If the integral involved divergences of various orders, a single subtraction with $k = 0$ might be insufficient to eliminate all the divergent terms.
+
+When the first correction in $\Gamma^\mu$ (i.e.~the first term in the expansion of $\Lambda^\mu$) has been determined, the first correction in the electron propagator (the diagram (112.2a)) can be calculated from Ward's identity (108.8), which may also be written in the form
+\[\partial \mathcal{M}(p)/\partial p_\mu = \Lambda^\mu(p, p; 0),\tag{112.6}\]
+with the mass operator $\mathcal{M}$ in place of $\mathcal{G}$, and $\Lambda^\mu$ in place of $\Gamma^\mu$. This equation is to be integrated with the boundary condition
+\[\bar{u}(p)\mathcal{M}(p)u(p) = 0 \quad \text{for} \quad p^2 = m^2,\tag{112.7}\]
+which follows from (110.20).
+
+Finally, to calculate the first term in the expansion of the polarization operator, we use the identity (108.14), which after contraction with respect to two pairs of
+% Source PDF 513
+\origpage{499}%
+indices gives
+\[\frac{3}{4\pi} - \frac{\partial^2 \mathcal{P}}{\partial k_\sigma \partial k^\sigma} = 2\mathcal{I},\]
+a relation between the scalar functions $\mathcal{P} = \frac{1}{3}\mathcal{P}_\mu^\mu$ and $\mathcal{I} = \mathcal{I}_{\mu\rho}^{\rho\mu}$. Both these functions depend only on the scalar variable $k^2$, and so we have
+\[2k^2\mathcal{P}''(k^2) + \mathcal{P}'(k^2) = \frac{4\pi}{3}\mathcal{I}(k^2),\tag{112.8}\]
+the primes denoting differentiation with respect to $k^2$. With the condition $\mathcal{P}'(0) = 0$, this equation shows that
+\[\mathcal{I}(0) = 0.\tag{112.9}\]
+In the first approximation of perturbation theory, $\mathcal{I}(k^2)$ is given by the diagram (112.2e), with the free ends having 4-momenta $k, k, 0, 0$. The corresponding Feynman integral $\bar{\mathcal{I}}(k^2)$ diverges logarithmically, and can be regularized by a single subtraction, using the condition (112.9):
+\[\mathcal{I}(k^2) = \bar{\mathcal{I}}(k^2) - \bar{\mathcal{I}}(0).\]
+Then $\mathcal{P}(k^2)$ is found by solving equation (112.8) with the boundary conditions $\mathcal{P}(0) = 0, \mathcal{P}'(0) = 0$.
+
+In the next approximation of perturbation theory, the correction to the vertex operator $\Lambda_\mu^{(2)}$ is determined by the diagrams (106.10, (c)--(i)). The irreducible diagrams (d)--(f) are calculated by a similar regularization of the integrals, using a single subtraction as in (112.5), in the same way as in calculating the first-approximation correction $\Lambda_\mu^{(1)}$. In the reducible diagrams, the internal self-energy and vertex parts of lower order are immediately replaced by the already known (regularized) first-approximation quantities ($\mathcal{P}^{(1)}, \mathcal{M}^{(1)}, \Lambda_\mu^{(1)}$), after which the integrals obtained are again regularized in accordance with (112.5).\fn{In diagrams for still higher approximations, it may be necessary to replace the four-ended sections $\mathcal{I}$ also by already regularized values.} The corrections $\mathcal{P}^{(2)}$ and $\mathcal{M}^{(2)}$ can then be calculated from (112.6) and (112.8).
+
+This systematic procedure will in principle enable us to derive finite values for $\mathcal{P}, \mathcal{M}$ and $\Lambda_\mu$ in any approximation of perturbation theory. It thus becomes possible to calculate the amplitudes of physical scattering processes that are described by diagrams containing $\mathcal{P}, \mathcal{M}$ and $\Lambda_\mu$ as constituent sections.
+
+The physical conditions derived in \S{}111 are therefore sufficient for an unambiguous regularization of all the Feynman diagrams occurring in the theory. This \emph{renormalizability} is a far from trivial property of quantum electrodynamics.\fn{A different approach to renormalization theory in quantum electrodynamics is given by N. N. Bogoliubov and D. V. Shirkov, \emph{Introduction to the Theory of Quantized Fields}, Wiley, New York, 1980.}
+
+In a practical calculation of radiative corrections, the above procedure may, however, not be the simplest and most rational. In Chapter XII we shall see, in
+% Source PDF 514
+\origpage{500}%
+particular, that a convenient treatment may start by calculating the imaginary parts of the corresponding quantities; these are given by integrals which do not involve divergences. The quantity itself is then found by analytical continuation, using the dispersion relations. It thus becomes possible to avoid the lengthy calculations which are needed in a direct regularization by subtractions.

@@ -1,0 +1,97 @@
+note: Running TeX ...
+warning: chapter5:822: Overfull \hbox (19.25705pt too wide) detected at line 822
+warning: chapter5:1063: Overfull \hbox (1.27837pt too wide) detected at line 1063
+warning: chapter7:428: Overfull \hbox (230.60497pt too wide) detected at line 428
+warning: chapter8:102: Overfull \hbox (126.1472pt too wide) detected at line 102
+warning: chapter8:104: Overfull \hbox (37.54907pt too wide) detected at line 104
+warning: chapter8:136: Overfull \hbox (75.53998pt too wide) detected at line 136
+warning: chapter8:445: Overfull \hbox (341.74174pt too wide) detected at line 445
+warning: chapter8:449: Overfull \hbox (283.87285pt too wide) detected at line 449
+warning: chapter9:96: Overfull \hbox (197.41246pt too wide) detected at line 96
+warning: chapter9:108: Overfull \hbox (86.62828pt too wide) detected at line 108
+warning: chapter9:114: Overfull \hbox (185.54309pt too wide) detected at line 114
+warning: chapter9:136: Overfull \hbox (88.89949pt too wide) detected at line 136
+warning: chapter9:146: Overfull \hbox (59.4406pt too wide) detected at line 146
+warning: chapter9:171: Overfull \hbox (13.05765pt too wide) detected at line 171
+warning: chapter9:659: Overfull \hbox (86.56548pt too wide) detected at line 659
+warning: chapter10:45: Overfull \hbox (12.30612pt too wide) detected at line 45
+warning: chapter10:680: Overfull \hbox (1.71033pt too wide) in paragraph at lines 679--680
+warning: chapter10:865: Overfull \hbox (16.87015pt too wide) detected at line 865
+warning: chapter10:1125: Overfull \hbox (164.58557pt too wide) detected at line 1125
+warning: chapter10:1813: Overfull \hbox (100.71198pt too wide) detected at line 1813
+warning: chapter10:1848: Overfull \hbox (49.42957pt too wide) detected at line 1848
+warning: chapter12:162: Overfull \hbox (6.13412pt too wide) has occurred while \output is active
+warning: chapter12:208: Overfull \hbox (6.13412pt too wide) has occurred while \output is active
+warning: chapter12:1025: Overfull \hbox (262.72615pt too wide) detected at line 1025
+warning: chapter12:1029: Overfull \hbox (27.85237pt too wide) detected at line 1029
+warning: chapter12:1037: Overfull \hbox (2.0492pt too wide) detected at line 1037
+warning: chapter13:223: Overfull \hbox (20.32906pt too wide) in paragraph at lines 222--223
+warning: chapter13:342: Overfull \hbox (30.45251pt too wide) detected at line 342
+warning: chapter14:108: Overfull \hbox (142.68217pt too wide) detected at line 108
+note: Rerunning TeX because "main.out" changed ...
+warning: chapter5:822: Overfull \hbox (19.25705pt too wide) detected at line 822
+warning: chapter5:1063: Overfull \hbox (1.27837pt too wide) detected at line 1063
+warning: chapter7:428: Overfull \hbox (230.60497pt too wide) detected at line 428
+warning: chapter8:102: Overfull \hbox (126.1472pt too wide) detected at line 102
+warning: chapter8:104: Overfull \hbox (37.54907pt too wide) detected at line 104
+warning: chapter8:136: Overfull \hbox (75.53998pt too wide) detected at line 136
+warning: chapter8:445: Overfull \hbox (341.74174pt too wide) detected at line 445
+warning: chapter8:449: Overfull \hbox (283.87285pt too wide) detected at line 449
+warning: chapter9:96: Overfull \hbox (197.41246pt too wide) detected at line 96
+warning: chapter9:108: Overfull \hbox (86.62828pt too wide) detected at line 108
+warning: chapter9:114: Overfull \hbox (185.54309pt too wide) detected at line 114
+warning: chapter9:136: Overfull \hbox (88.89949pt too wide) detected at line 136
+warning: chapter9:146: Overfull \hbox (59.4406pt too wide) detected at line 146
+warning: chapter9:171: Overfull \hbox (13.05765pt too wide) detected at line 171
+warning: chapter9:659: Overfull \hbox (86.56548pt too wide) detected at line 659
+warning: chapter10:45: Overfull \hbox (12.30612pt too wide) detected at line 45
+warning: chapter10:680: Overfull \hbox (1.71033pt too wide) in paragraph at lines 679--680
+warning: chapter10:865: Overfull \hbox (16.87015pt too wide) detected at line 865
+warning: chapter10:1006: Overfull \vbox (1.88489pt too high) has occurred while \output is active
+warning: chapter10:1125: Overfull \hbox (164.58557pt too wide) detected at line 1125
+warning: chapter10:1813: Overfull \hbox (100.71198pt too wide) detected at line 1813
+warning: chapter10:1848: Overfull \hbox (49.42957pt too wide) detected at line 1848
+warning: chapter12:189: Overfull \hbox (6.13412pt too wide) has occurred while \output is active
+warning: chapter12:240: Overfull \hbox (6.13412pt too wide) has occurred while \output is active
+warning: chapter12:1025: Overfull \hbox (262.72615pt too wide) detected at line 1025
+warning: chapter12:1029: Overfull \hbox (27.85237pt too wide) detected at line 1029
+warning: chapter12:1037: Overfull \hbox (2.0492pt too wide) detected at line 1037
+warning: chapter13:223: Overfull \hbox (20.32906pt too wide) in paragraph at lines 222--223
+warning: chapter13:342: Overfull \hbox (30.45251pt too wide) detected at line 342
+warning: chapter14:108: Overfull \hbox (142.68217pt too wide) detected at line 108
+note: Rerunning TeX because "main.toc" changed ...
+warning: chapter5:822: Overfull \hbox (19.25705pt too wide) detected at line 822
+warning: chapter5:1063: Overfull \hbox (1.27837pt too wide) detected at line 1063
+warning: chapter7:428: Overfull \hbox (230.60497pt too wide) detected at line 428
+warning: chapter8:102: Overfull \hbox (126.1472pt too wide) detected at line 102
+warning: chapter8:104: Overfull \hbox (37.54907pt too wide) detected at line 104
+warning: chapter8:136: Overfull \hbox (75.53998pt too wide) detected at line 136
+warning: chapter8:445: Overfull \hbox (341.74174pt too wide) detected at line 445
+warning: chapter8:449: Overfull \hbox (283.87285pt too wide) detected at line 449
+warning: chapter9:96: Overfull \hbox (197.41246pt too wide) detected at line 96
+warning: chapter9:108: Overfull \hbox (86.62828pt too wide) detected at line 108
+warning: chapter9:114: Overfull \hbox (185.54309pt too wide) detected at line 114
+warning: chapter9:136: Overfull \hbox (88.89949pt too wide) detected at line 136
+warning: chapter9:146: Overfull \hbox (59.4406pt too wide) detected at line 146
+warning: chapter9:171: Overfull \hbox (13.05765pt too wide) detected at line 171
+warning: chapter9:659: Overfull \hbox (86.56548pt too wide) detected at line 659
+warning: chapter10:45: Overfull \hbox (12.30612pt too wide) detected at line 45
+warning: chapter10:680: Overfull \hbox (1.71033pt too wide) in paragraph at lines 679--680
+warning: chapter10:865: Overfull \hbox (16.87015pt too wide) detected at line 865
+warning: chapter10:1006: Overfull \vbox (1.88489pt too high) has occurred while \output is active
+warning: chapter10:1125: Overfull \hbox (164.58557pt too wide) detected at line 1125
+warning: chapter10:1813: Overfull \hbox (100.71198pt too wide) detected at line 1813
+warning: chapter10:1848: Overfull \hbox (49.42957pt too wide) detected at line 1848
+warning: chapter12:189: Overfull \hbox (6.13412pt too wide) has occurred while \output is active
+warning: chapter12:240: Overfull \hbox (6.13412pt too wide) has occurred while \output is active
+warning: chapter12:1025: Overfull \hbox (262.72615pt too wide) detected at line 1025
+warning: chapter12:1029: Overfull \hbox (27.85237pt too wide) detected at line 1029
+warning: chapter12:1037: Overfull \hbox (2.0492pt too wide) detected at line 1037
+warning: chapter13:223: Overfull \hbox (20.32906pt too wide) in paragraph at lines 222--223
+warning: chapter13:342: Overfull \hbox (30.45251pt too wide) detected at line 342
+warning: chapter14:108: Overfull \hbox (142.68217pt too wide) detected at line 108
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `tmp/pdfs/build/main.log` (56.61328125 KiB)
+note: Writing `tmp/pdfs/build/main.pdf` (2.6617870330810547 MiB)
+note: Skipped writing 4 intermediate files (use --keep-intermediates to keep them)

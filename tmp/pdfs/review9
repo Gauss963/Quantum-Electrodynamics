@@ -1,0 +1,128 @@
+numbering 80 [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+numbering 83 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24]
+numbering 85 [1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+331 aoexq | aligned
+332 eatfxq whence | aligned hence
+math 332 \dd \sigma = \frac{e^2 |A_0^{(e)}(\mathbf{q})|^2}{4\pi^2} \varepsilon^2 \left(1 - \fr
+math 332 \dd \sigma = \dd o' \frac{4(Ze^2)^2 \varepsilon^2}{\mathbf{q}^4} \left(1 - \frac{\mat
+333 doru relativis daldaru dcrru quasiclassical | aligned quasi
+math 333 \begin{aligned} \dd \sigma_{\text{Ru}} &= \dd o \frac{4(Ze^2)^2 \varepsilon^2}{q^4} \
+math 333 e^2/\hbar v \ll 1
+math 333 \dd \sigma = \frac{4(Ze^2)^2}{\varepsilon^2 \theta^4} \dd o'.\tag{80.10}
+math 333 Ze^2 \ll 1
+math 333 Ze^2 \sim 1
+math 333 Ze^2
+334  | aligned
+math 334 |M_{fi}|^2 \rightarrow e^2 |A_0^{(e)}(\mathbf{q})|^2 \tr  \rho (A - B \bm{\nu} \cdot 
+335 dependent miyf | independent aligned
+math 335 f_3(t, u) = 4\pi e^2/t
+math 335 M_{fi} = 4\pi e^2 \left\{ \frac{1}{t} (\bar{u}'_2 \gamma^\mu u_2) (\bar{u}'_1 \gamma_
+336 ipiy jmtj yppytr mation | aligned
+math 336 |M_{fi}|^2 \rightarrow 16\pi^2 e^4 \left\{ \frac{1}{t^2} \tr (\rho'_2 \gamma^\mu \rho
+math 336 \left. \begin{aligned} \dd \sigma &= \dd t \frac{4\pi e^4}{s(s - 4m^2)} \{f(t, u) + g
+337 lsin | 
+math 337 \dd \sigma = r_e^2 \frac{4\pi m^2 \dd t}{s(s-4m^2)} \left\{ \frac{1}{t^2} [\frac{1}{2
+math 337 r_e = e^2/m
+math 337 e^2/v (= e^2/\hbar v) \ll 1
+math 337 \dd \sigma = r_e^2 \frac{\pi m^4 \dd t}{\mathbf{p}^2} \left( \frac{1}{t^2} + \frac{1}
+math 337 \dd \sigma = r_e^2 \frac{m^2(\varepsilon^2 + \mathbf{p}^2)^2}{4\mathbf{p}^4\varepsilo
+math 337 \dd \sigma = r_e^2 \frac{m^2(3 + \cos^2\theta)^2}{\varepsilon^2 \sin^4\theta} \dd o \
+338 irri electronelectron crosssection | section
+math 338 \dd \sigma = 2\pi r_e^2 \frac{\dd \Delta}{\gamma^2 - 1} \left\{ \frac{(\gamma - 1)^2 
+math 338 \dd \sigma = 2\pi r_e^2 \frac{\gamma^2}{\gamma^2 - 1} \frac{\dd \Delta}{\Delta^2} = \
+math 338 \dd \sigma = r_e^2 \frac{4\pi m^2 \dd t}{u(u - 4m^2)} \left\{ \frac{1}{t^2} [\frac{1}
+339 dcree | gathered
+math 339 \dd \sigma = \left( \frac{e^2}{mv^2} \right)^2 \frac{\dd o}{\sin^4 \frac{1}{2}\theta}
+math 339 \dd \sigma = \dd o \frac{r_e^2}{16} \frac{m^2}{\varepsilon^2} \left\{ \frac{(\varepsi
+340 lirrl problems dcro | aligned polar
+math 340 \dd \sigma = 2\pi r_e^2 \frac{\dd \Delta}{\gamma^2 - 1} \left\{ \frac{\gamma^2}{\Delt
+math 340 \begin{aligned} \sum_{\text{polar.}} |M_{fi}|^2 &= 16\pi^2 e^4 \cdot 4m^4 \left\{ \le
+341 ypoo apbk eirptvc irdt apbkc | aligned
+math 341 \begin{aligned} \tr (\gamma^5(\gamma a)\gamma^\mu(\gamma b)\gamma^\nu) \tr (\gamma^5(
+math 341 \mathbf{p}^2 \approx e^2
+342 piyv kpep pepj phif pepn pepe pepi | aligned
+math 342 |M_{fi}|^2 \rightarrow 16\pi^2 e^4 \left\{ \frac{1}{t^2} \tr  (\rho' - \gamma^\mu \rh
+math 342 \begin{aligned} \dd \sigma &= \frac{\pi e^4 \dd t}{(p_e p_\mu)^2 - m^2 \mu^2} f(t, u)
+math 342 \dd \sigma = \frac{e^4 \dd o}{8(\varepsilon_e + \varepsilon_\mu)^2 \mathbf{p}^4 \sin^
+math 342 \mathbf{p}^2 = \varepsilon_e^2 - m^2 = \varepsilon_\mu^2 - \mu^2
+math 342 \dd \sigma = \frac{e^4}{8\mathbf{p}^4} \frac{1 + \cos^4 \frac{1}{2}\theta}{\sin^4 \fr
+343 dcrtt dcrtj proximations | approximations aligned
+math 343 \dd \sigma = 2\pi \left( \frac{e^2}{m} \right)^2 \frac{\dd \Delta}{v_\mu^2 \Delta^2} 
+math 343 \begin{aligned} \dd \sigma &= \frac{4\pi e^4 \dd s}{(t - 4m^2)t} f(t, u) \\ &\approx 
+math 343 \sigma = \frac{4\pi}{3} r_e^2 \frac{m^2}{t} \left( 1 - \frac{4\mu^2}{t} \right)^{\fra
+math 343 \varepsilon_+ - \varepsilon_t \sim \mu e^4
+344 responding | corresponding
+math 344 M_{fi}^{(n)} = e^2 J_{n0}^\mu(-q) J_{p'p}^\nu(q) D_{\mu\nu}(q),\tag{82.2}
+345 dplde econ irze | 
+math 345 M_{fi}^{(n)} = -\frac{4\pi z e^2}{q^2} \left\langle n \left| \frac{\varepsilon}{\omeg
+346 conofnq iptrta econo cuno atomst cojmtff irfi nolv coiqm | 
+math 346 M_{fi}^{(n)} = -\frac{8\pi ze^2}{q} \{\varepsilon(\e^{-\ii \mathbf{q} \cdot \mathbf{r
+math 346 |M_{fi}^{(n)}|^2 = \frac{64\pi^2(ze^2)^2}{(q^2)^2} \{\varepsilon^2|(\e^{-\ii \mathbf{
+math 346 \kappa = 4\pi(ze^2)^2 \sum_n \int \left\{ |(\e^{-\ii \mathbf{q} \cdot \mathbf{r}})_{n
+347 onom | aligned
+math 347 \begin{aligned} & 4\pi(ze^2)^2 \sum_n \int_{|q^2|_{\min}}^{|q^2|_0} \left\{ \frac{1}{
+math 347 \frac{2\pi(ze^2)^2 Z}{mv^2} \left[ \log \frac{|q^2|_0 \mathbf{p}^2}{M^2 I^2} - v^2 \r
+348 dcra zmkdcra | 
+math 348 \frac{2\pi Z(ze^2)^2}{mv^2} \log \frac{|\mathbf{q}|_1}{|\mathbf{q}|_0}.
+math 348 \frac{2\pi Z(ze^2)^2}{mv^2} \left[ \log \frac{|\mathbf{q}|_1 \mathbf{p}^2}{M^2 I^2} -
+349 mamax thereforet ammj amax xttl llosn | formula becomes therefore
+math 349 \dd \sigma = \frac{4\pi(ze^2)^2}{v^2} \left( 1 - \frac{|q^2|}{4m^2\gamma^2} \right) \
+math 349 \dd \sigma_\Delta = \frac{2\pi(ze^2)^2}{m^2v^2} \left( 1 - v^2 \frac{\Delta}{\Delta_{
+math 349 \frac{2\pi(ze^2)^2 Z}{mv^2} \left( \log \frac{2\Delta_{\max} m}{|q^2|_1} - v^2 \right
+math 349 \kappa = \frac{4\pi Z(ze^2)^2}{mv^2} \left( \log \frac{2mv^2}{I(1-v^2/c^2)} - \frac{v
+math 349 \kappa = \frac{4\pi Z(ze^2)^2}{mv^2} \log \frac{2mv^2}{I},\tag{82.27}
+350 problems irze trzea irzea schrodinger | schr dinger
+math 350 \kappa = \frac{4\pi Z(ze^2)^2}{mc^2} \left( \log \frac{2mc^2}{I(1-v^2/c^2)} - 1 \righ
+math 350 \kappa = \frac{2\pi Ze^4}{mv^2} \left[ \log \frac{m^2(\gamma^2 - 1)(\gamma - 1)c^4}{2
+math 350 \kappa = \frac{2\pi Ze^4}{mc^2} \left( \log \frac{m^2 c^4 \gamma^3}{2I^2} + \frac{1}{
+math 350 \kappa = \frac{2\pi Ze^4}{mc^2} \left( \log \frac{2m^2 c^4 \gamma^3}{I^2} - \frac{23}
+351 pagator myku schrodinger | propagator schr dinger
+math 351 M_{fi} = e^2(\bar{u}'_1\gamma^\mu u_1)D_{\mu\nu}(q)(\bar{u}'_2\gamma^\nu u_2), \quad 
+math 351 e^2
+math 351 -e^2
+math 351 M_{fi} = e^2\{(\bar{u}'_1\gamma^0 u_1)(\bar{u}'_2\gamma^0 u_2)D_{00} + (\bar{u}'_1\ga
+math 351 U(\mathbf{q}) = 4\pi e^2/\mathbf{q}^2,\tag{83.5}
+math 351 U(r) = e^2/r
+352 schrodinger pimwj jiip icrl icrrqxp mlmic | aligned schr dinger
+math 352 \begin{aligned} U(\mathbf{p}_1, \mathbf{p}_2, \mathbf{q}) &= 4\pi e^2 \left\{ \frac{1
+353 feiq eiqr | aligned
+354 kbll | aligned
+math 354 \begin{aligned} \hat{U}(\hat{\mathbf{p}}_1, \hat{\mathbf{p}}_2, \mathbf{r}) &= \frac{
+355 schrodinger plitude yftm anni hilation | schr dinger aligned annihilation
+math 355 \begin{aligned}
+ \hat{H} &= \frac{1}{2m} (\hat{p}_1^2 + \hat{p}_2^2) - \frac{1}{8m^3c
+math 355 \begin{aligned}
+ M_{fi} &= -e^2[\bar{u}(p')\gamma^\mu u(p_-)]D_{\mu\nu}(p_- - p')[\ba
+356 irlm cryw | pmatrix aligned
+math 356 M_{fi}^{(\text{ann})} = -e^2 \frac{\pi}{m^2 c^2} (2m)^2 (w^* \sigma w_-) (w_-^{\prime
+357 berestetskii electronpositron iftv tila | aligned berestetski
+math 357 M_{fi}^{(\text{ann})} = -4m^2 \left( w^{\prime *} w^{\prime *} \left[ \frac{\pi e^2}{
+math 357 \hat{U}^{(\text{ann})}(\mathbf{r}) = \frac{\pi \hbar^2 e^2}{2m^2 c^2} (3 + \sigma_+ \
+math 357 \left. \begin{aligned} \hat{H} &= \frac{\hat{\mathbf{p}}^2}{m} - \frac{e^2}{r} + \hat
+358 etiumc spinorbit posi tronium berestetski ibli | orbit berestetskii
+math 358 \hat{H} = \hat{\mathbf{p}}^2/m - e^2/r
+math 358 E = -me^4/4\hbar^2n^2,\tag{84.2}
+359 kand xssz jaoh jizff | aligned
+360 problems schrodinger eksperimentavnoi | eksperimental schr dinger aligned
+math 360 E_{nl} = -\frac{1}{4n^2} - \alpha^2 \frac{me^4}{\hbar^2} \frac{1}{2n^3} \left( \frac{
+361 ecsi quantummechanical culated pared | quantum mechanical calculated
+math 361 E(^3S_1) - E(^1S_0) = \frac{7}{12} \alpha^2 \frac{me^4}{\hbar^2} = 8.2 \times 10^{-4}
+362 assump tions inter mediate | assumptions intermediate
+math 362 \hat{V} = -\hat{\mathbf{E}}(\mathbf{r}_1) \cdot \hat{\mathbf{d}}_1 - \hat{\mathbf{E}}
+math 362 \hat{\mathbf{d}}_1, \hat{\mathbf{d}}_2
+math 362 \hat{\mathbf{d}}_1
+math 362 \hat{\mathbf{d}}_2
+363 lfdt oxaifccoakta ijpdik ddik | aligned
+math 363 \hat{\mathbf{d}}_1
+math 363 \hat{\mathbf{d}}_2
+math 363 \hat{\mathbf{d}}_1
+math 363 \hat{\mathbf{d}}_2
+364 dcollir atik emtaik eiwt dxoei ddomu cono | aligned
+math 364 \alpha_{ik}(t) = \int_{-\infty}^{\infty} e^{-\omega t} \alpha_{ik}(\omega) \dd \omega
+365 dlli widl | aligned
+math 365 \alpha(\omega) = \frac{1}{3} \sum_n |\mathbf{d}_{0n}|^2 \left( \frac{1}{\omega_{n0} -
+366 dxidxk xjxk | 
+math 366 U(r) = \frac{\ii}{\pi r^2} \int_0^\infty \omega^4 \alpha_1(\omega) \alpha_2(\omega) e
+math 366 U(r) = - \frac{2}{3r^6} \sum_{n,n'} \frac{|\mathbf{d}_{0n}|^2 |\mathbf{d}_{0n'}|^2}{\
+367 icor hcai | 
+9 367 111 tags 6 sections 12 problems 11 solutions

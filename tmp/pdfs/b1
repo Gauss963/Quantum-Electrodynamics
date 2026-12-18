@@ -1,0 +1,42 @@
+/n/10.95 j\OML/lmm/m/it/10.95 M[]\OMS/lmsy/m/
+n/10.95 ih\OML/lmm/m/it/10.95 M[]\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 ^^Z[]
+\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 M[]\OMS/lmsy/m/n/10.95 ih\OML/lmm/m/it
+/10.95 ^^U[]\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 ^^Z[]\OMS/lmsy/m/n/10.95 j
+\OML/lmm/m/it/10.95 ^^U\OMS/lmsy/m/n/10.95 i\OML/lmm/m/it/10.95 :
+[13] [14] [15] [16] [17] [18]
+! Extra alignment tab has been changed to \cr.
+<template> ...w@strut \hfil $\relax $\endtemplate 
+                                                  
+l.490 ...2 = (2J+1)(2J'+1) \begin{cases} L' & J' &
+                                                   S \\ J & L & 1 \end{cases...
+Output written on ch5.xdv (18 pages, 427244 bytes).
+Transcript written on ch5.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+6 21 pages 5 sections 26 anchors
+14 18 pages 7 sections 24 anchors
+Overfull \hbox (142.68217pt too wide) detected at line 108
+pgfplots notification 'compat/show suggested version=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+(nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter10
+Chapter X.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1]
+! Extra alignment tab has been changed to \cr.
+<template> $\MT_gathered_post: \endtemplate 
+                                            
+l.36 ...o + \gamma k)(\gamma k - \gamma\rho') \\ &
+                                                  {}+ m^2(\gamma\rho)(\gamma...
+Output written on ch10.xdv (1 page, 20076 bytes).
+Transcript written on ch10.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+

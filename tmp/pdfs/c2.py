@@ -1,0 +1,26 @@
+from base import *
+edit(49,(r'+ \Delta\right',r'+ \nabla^2\right'))
+edit(54,(r'\hat{b}_p^+ \hat{b}_p^+) =',r'\hat{b}_p \hat{b}_p^+) ='))
+for i in range(51,63):
+ page(i,lambda s:re.sub(r'(?<!\\psi)_p\b',r'_{\\mathbf{p}}',s).replace(r'\hat{a}_{-p}',r'\hat{a}_{-\mathbf p}').replace(r'\hat{b}_{-p}',r'\hat{b}_{-\mathbf p}'))
+edit(55,(r'\hat{E}',r'\hat{\mathbf E}'),(r'\hat{H}',r'\hat{\mathbf H}'))
+edit(57,(r'\hat{J}',r'\hat{j}'))
+edit(58,('transformations C, P and T','transformations \\textit{C}, \\textit{P} and \\textit{T}'))
+for i,a in [(62,'j'),(63,'A')]:
+ page(i,lambda s:s.replace(r'\hat{'+a+'})',r'\hat{\mathbf{'+a+'}})').replace('t,r}',r't,\mathbf r}').replace('t,-r}',r't,-\mathbf r}'))
+edit(62,(r'vector $\hat{j}$',r'vector $\hat{\mathbf j}$'))
+edit(64,(r'\eta_{\alpha\beta}',r'\eta_{\dot\alpha\dot\beta}'),(r'$\xi^{\alpha\beta}$, where',r'$\zeta^{\alpha\dot\beta}$, where'))
+edit(65,(r'g^{\mu\nu}} + \frac',r'g^{\mu\nu}{}_{,\lambda}} + \frac'),(r'$d \log',r'$\dd \log'))
+page(65,lambda t:movenote(t,r'$\psi_{\mu\nu}^*$.','If the variation').rstrip()+'\n')
+edit(66,(r'i(\psi^{0k} * \psi_k - \psi^{0k} * \psi^*)',r'\ii(\psi^{0k*}\psi_k-\psi^{0k}\psi_k^*)'),(r'_{p,',r'_{\mathbf p,'),(r'_{p\alpha}',r'_{\mathbf p\alpha}'))
+for i in range(65,69):
+ page(i,lambda t:re.sub(r'\\psi\^(\{[^}]+\}|\\mu) *\*',lambda m:r'\psi^{'+m[1].strip('{}')+'*}',t).replace(r'= i(\psi',r'= \ii(\psi'))
+edit(68,('Thd difference','The difference'),(r'\quad \psi_{\dots \mu \dots} = 0',r'\quad \psi_{\dots\mu\,\cdot}{}^\mu{}_{\dots}=0'),(r'u^{*\mu\nu\dots}',r'u^*_{\mu\nu\dots}'))
+for i in [70,73]:page(i,lambda t:t.replace(r'\mathbf{v}',r'\bm{\nu}'))
+edit(70,(r'}(8.2)$',r'}$ (8.2)'))
+edit(71,(r'\nu',r'\bm{\nu}'),(r'o_\bm{\nu}',r'o_{\bm{\nu}}'),(r'^{(j_1)} *',r'^{(j_1)*}'),(r' $\bullet$',''),('as.\n','as\n'))
+edit(72,(r'\xi$-axis',r'\zeta$-axis'),(r'\xi$-component',r'\zeta$-component'),(r'and $\xi$ components',r'and $\zeta$ components'),(r'replacing $\psi_{jm}$',r"replacing $\psi_{jm'}$"),('of QM (58.7),','of QM (58.7)),'),('of rank 2s','of rank $2s$'))
+edit(73,(r'|\psi_{jm|\lambda|}^{(\pm)}\rangle',r'\psi_{jm|\lambda|}^{(\pm)}'),(r'-i e_{ikl}',r'-\ii e_{ikl}'))
+edit(74,(r'D_{lm}',r'D_{1m}'),(r'D_{-l,m}',r'D_{-1,m}'),(r'^{(\lambda)} = \mathbf{n} \times',r"^{(\lambda)'} = \mathbf{n} \times"),('i(0,',r'\ii(0,'),(r'\pm i,',r'\pm \ii,'))
+for i in [74,75]:page(i,lambda t:t.replace('i^{j-1}',r'\ii^{j-1}'))
+save()

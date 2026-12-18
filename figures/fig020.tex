@@ -1,0 +1,8 @@
+\begin{tikzpicture}[mechanics]
+  \node[plane] at (1.35,2.84) {$y$};
+  \draw[Guide] (0,-1.4)--(0,3.1);
+  \draw[contour,forward] (-3,0)--(3,0);
+  \draw[ForceRed,thick] (0,1.15) node[pole]{}--(0,3.1);
+  \node[right] at (.42,1.15) {$2\ii m$};
+  \draw[deformed,forward] (-.17,3.1)--(-.17,1.44445) arc(120:420:.34)--(.17,3.1);
+\end{tikzpicture}

@@ -79,7 +79,7 @@ The vectors $\mathbf{A}_{\mathbf{k}\alpha}$ are mutually orthogonal, in the sens
 \[\int \mathbf{A}_{\mathbf{k}\alpha} \cdot \mathbf{A}_{\mathbf{k}'\alpha'}^* \dd^3x = \frac{2\pi}{\omega} \delta_{\alpha\alpha'} \delta_{\mathbf{k}\mathbf{k}'}.\tag{2.21}\]
 % Source PDF 23
 \origpage{9}%
-For, if $\mathbf{A}_{\mathbf{k}\alpha}$ and $\mathbf{A}_{\mathbf{k}'\alpha'}^*$ belong to different wave vectors, then their product contains a factor $\e^{i(\mathbf{k}-\mathbf{k}')\cdot\mathbf{r}}$, which gives zero on integration over the volume; if they differ only in polarization, $\mathbf{e}^{(\alpha)} \cdot \mathbf{e}^{(\alpha')*} = 0$, since the two independent directions of polarization are mutually orthogonal. Similar arguments apply to the vectors $\mathbf{E}_{\mathbf{k}\alpha}$ and $\mathbf{H}_{\mathbf{k}\alpha}$. They are conveniently normalized by imposing the condition
+For, if $\mathbf{A}_{\mathbf{k}\alpha}$ and $\mathbf{A}_{\mathbf{k}'\alpha'}^*$ belong to different wave vectors, then their product contains a factor $\e^{\ii (\mathbf{k}-\mathbf{k}')\cdot\mathbf{r}}$, which gives zero on integration over the volume; if they differ only in polarization, $\mathbf{e}^{(\alpha)} \cdot \mathbf{e}^{(\alpha')*} = 0$, since the two independent directions of polarization are mutually orthogonal. Similar arguments apply to the vectors $\mathbf{E}_{\mathbf{k}\alpha}$ and $\mathbf{H}_{\mathbf{k}\alpha}$. They are conveniently normalized by imposing the condition
 \[\frac{1}{4\pi} \int (\mathbf{E}_{\mathbf{k}\alpha} \cdot \mathbf{E}_{\mathbf{k}'\alpha'}^* + \mathbf{H}_{\mathbf{k}\alpha} \cdot \mathbf{H}_{\mathbf{k}'\alpha'}^*) \dd^3x = \omega \delta_{\mathbf{k}\mathbf{k}'} \delta_{\alpha\alpha'}.\tag{2.22}\]
 Substituting the operators (2.19) in (2.10), and carrying out the integration by means of (2.22), we obtain the field Hamiltonian expressed in terms of the operators $\hat{c}$, $\hat{c}^+$:
 \[\hat{H} = \sum_{\mathbf{k}, \alpha} \frac{1}{2} \omega (\hat{c}_{\mathbf{k}\alpha} \hat{c}_{\mathbf{k}\alpha}^+ + \hat{c}_{\mathbf{k}\alpha}^+ \hat{c}_{\mathbf{k}\alpha}).\tag{2.23}\]
@@ -194,12 +194,12 @@ these operators thus become the commuting classical quantities $c_{\mathbf{k}\al
 
 The condition for the field to be quasi-classical needs to be made more precise, however, since, if all the numbers $N_{\mathbf{k}\alpha}$ are large, the energy of the field is certainly infinite on summation over all the states $\mathbf{k}$, $\alpha$, and the condition then becomes meaningless.
 
-A physically meaningful statement of the problem as to the conditions for a quasi-classical field can be based on a consideration of values of the field averaged over some short time interval $\Delta t$. If the classical electric field $\mathbf{E}$ (or magnetic field $\mathbf{H}$) is represented as a Fourier integral expansion with respect to the time, then, when it is averaged over the time interval $\Delta t$, only those Fourier components whose frequencies are such that $\omega \Delta t \leq 1$ will make a significant contribution to the mean value $\bar{\mathbf{E}}$, since otherwise the oscillating factor $\e^{-\ii \omega t}$ almost vanishes on averaging. Thus, in determining the condition for the averaged field to be quasi-classical, we need consider only those quantum oscillators whose frequency $\omega \leq 1/\Delta t$. It is sufficient that the quantum numbers of these oscillators should be large.
+A physically meaningful statement of the problem as to the conditions for a quasi-classical field can be based on a consideration of values of the field averaged over some short time interval $\Delta t$. If the classical electric field $\mathbf{E}$ (or magnetic field $\mathbf{H}$) is represented as a Fourier integral expansion with respect to the time, then, when it is averaged over the time interval $\Delta t$, only those Fourier components whose frequencies are such that $\omega \Delta t \lesssim 1$ will make a significant contribution to the mean value $\bar{\mathbf{E}}$, since otherwise the oscillating factor $\e^{-\ii \omega t}$ almost vanishes on averaging. Thus, in determining the condition for the averaged field to be quasi-classical, we need consider only those quantum oscillators whose frequency $\omega \lesssim 1/\Delta t$. It is sufficient that the quantum numbers of these oscillators should be large.
 
 The number of oscillators having frequencies between zero and $\omega \sim 1/\Delta t$ (for a volume $V = 1$) is, in order of magnitude,\fn{In this section, ordinary units are used.}
 \[(\omega/c)^3 \sim 1/(c\Delta t)^3.\tag{5.1}\]
-The total field energy per unit volume is proportional to $\bar{\mathbf{E}}^2$. Dividing this by the number of oscillators and by some mean value of the energy of a single photon ($\sim \hbar\omega$), we find as the order of magnitude of the numbers of photons
-\[N_{\mathbf{k}} \sim \bar{\mathbf{E}}^2 c^3 / \hbar\omega^4.\]
+The total field energy per unit volume is proportional to $\overline{\mathbf{E}^2}$. Dividing this by the number of oscillators and by some mean value of the energy of a single photon ($\sim \hbar\omega$), we find as the order of magnitude of the numbers of photons
+\[N_{\mathbf{k}} \sim \overline{\mathbf{E}^2} c^3 / \hbar\omega^4.\]
 With the condition that this number should be large, we obtain the inequality
 \[|\mathbf{E}| \gg \frac{\sqrt{\hbar c}}{(c\Delta t)^2}.\tag{5.2}\]
 This is the required condition, which allows the field averaged over time intervals $\Delta t$ to be treated as classical. We see that the field must reach a certain strength, which increases as the averaging time $\Delta t$ decreases. For variable fields, this time must not, of course, exceed the time during which the field changes appreciably. Thus variable fields, if sufficiently weak, can never be quasi-classical. Only for static (time-independent) fields can we make $\Delta t \rightarrow \infty$, so that the right-hand side of the inequality (5.2) tends to zero. Thus a static field is always classical.
@@ -425,8 +425,8 @@ Finally, the parameter $\xi_2$ represents the degree of circular polarization: a
 \[\xi_2 = \ii \mathbf{e} \times \mathbf{e}^* \cdot \mathbf{n}.\tag{8.10}\]
 The quantities $\xi_2$ and $\sqrt{(\xi_1^2 + \xi_3^2)}$ are invariant under Lorentz transformations (see \emph{Fields}, \S{}50).
 
-We shall later encounter the problem of the behaviour of the Stokes parameters under the operation of time reversal. It is easily seen that they are invariant. This property is evidently independent of the state of polarization, and therefore need be proved only for a pure state. In quantum mechanics, time reversal corresponds to replacing the wave function by its complex conjugate (\emph{QM}, \S{}18). For a plane-polarized wave, this implies the changes\fn{The change in the sign of $\mathbf{e}$ is necessary because time reversal changes the sign of the vector potential of the electromagnetic field. The scalar potential, however, does not change sign, and the effect of time reversal on the 4-vector $\mathbf{e}$ is therefore as follows:
-\[(e_0, \mathbf{e}) \rightarrow (e^*, -\mathbf{e}^*).\tag{8.11a}\]}
+We shall later encounter the problem of the behaviour of the Stokes parameters under the operation of time reversal. It is easily seen that they are invariant. This property is evidently independent of the state of polarization, and therefore need be proved only for a pure state. In quantum mechanics, time reversal corresponds to replacing the wave function by its complex conjugate (\emph{QM}, \S{}18). For a plane-polarized wave, this implies the changes\fn{The change in the sign of $\mathbf{e}$ is necessary because time reversal changes the sign of the vector potential of the electromagnetic field. The scalar potential, however, does not change sign, and the effect of time reversal on the 4-vector $e$ is therefore as follows:
+\[(e_0, \mathbf{e}) \rightarrow (e_0^*, -\mathbf{e}^*).\tag{8.11a}\]}
 \[\mathbf{k} \rightarrow -\mathbf{k}, \quad \mathbf{e} \rightarrow -\mathbf{e}^*.\tag{8.11}\]
 Under this transformation, the symmetrical part
 \[\frac{1}{2}(e_\alpha e_\beta^* + e_\beta e_\alpha^*)\]
@@ -447,11 +447,11 @@ where the $\chi_\mu$ are arbitrary functions. Putting
 we obtain instead of (8.13) the simple four-dimensional expression
 \[\rho_{\mu\nu} = -\frac{1}{2}g_{\mu\nu}.\tag{8.15}\]
 The four-dimensional form of the density matrix for a partially polarized photon is easily found by first writing the two-dimensional tensor (8.9) in three-dimensional form:
-\[\begin{aligned} \rho_{ik} = & \frac{1}{2}(e_i^{(1)}e_k^{(1)} + e_i^{(2)}e_k^{(2)}) + \frac{1}{2}\xi_1(e_i^{(1)}e_k^{(2)} + e_i^{(2)}e_k^{(1)}) - \\ & - \frac{1}{2}\ii \xi_2(e_i^{(1)}e_k^{(2)} - e_i^{(2)}e_k^{(1)}) + \frac{1}{2}\xi_3(e_i^{(1)}e_k^{(1)} - e_i^{(2)}e_k^{(2)}), \end{aligned}\]
+\[\begin{aligned} \rho_{ik} = & \frac{1}{2}(e_i^{(1)}e_k^{(1)} + e_i^{(2)}e_k^{(2)}) + \frac{1}{2}\xi_1(e_i^{(1)}e_k^{(2)} + e_i^{(2)}e_k^{(1)}) \\ &{}- \frac{1}{2}\ii \xi_2(e_i^{(1)}e_k^{(2)} - e_i^{(2)}e_k^{(1)}) + \frac{1}{2}\xi_3(e_i^{(1)}e_k^{(1)} - e_i^{(2)}e_k^{(2)}), \end{aligned}\]
 where $\mathbf{e}^{(1)}$ and $\mathbf{e}^{(2)}$ are unit vectors along the $\xi$ and $\eta$ axes. The required generalization is obtained on replacing these 3-vectors by real space-like unit 4-vectors $e^{(1)}$, $e^{(2)}$ which are orthogonal to each other and to the photon 4-momentum $k$:
 \[\left. \begin{aligned} e^{(1)2} = e^{(2)2} &= -1, \\ e^{(1)}e^{(2)} &= 0, \\ e^{(1)}k &= e^{(2)}k = 0. \end{aligned} \right\}\tag{8.16}\]
 In one particular frame of reference, $e^{(1)} = (0, \mathbf{e}^{(1)})$ and $e^{(2)} = (0, \mathbf{e}^{(2)})$. Thus the four-dimensional density matrix of the photon is
-\[\begin{aligned} \rho_{\mu\nu} = & \frac{1}{2}(e_\mu^{(1)}e_\nu^{(1)} + e_\mu^{(2)}e_\nu^{(2)}) + \frac{1}{2}\xi_1(e_\mu^{(1)}e_\nu^{(2)} + e_\mu^{(2)}e_\nu^{(1)}) - \\ & - \frac{1}{2}\ii \xi_2(e_\mu^{(1)}e_\nu^{(2)} - e_\mu^{(2)}e_\nu^{(1)}) + \frac{1}{2}\xi_3(e_\mu^{(1)}e_\nu^{(1)} - e_\mu^{(2)}e_\nu^{(2)}). \end{aligned}\tag{8.17}\]
+\[\begin{aligned} \rho_{\mu\nu} = & \frac{1}{2}(e_\mu^{(1)}e_\nu^{(1)} + e_\mu^{(2)}e_\nu^{(2)}) + \frac{1}{2}\xi_1(e_\mu^{(1)}e_\nu^{(2)} + e_\mu^{(2)}e_\nu^{(1)}) \\ &{}- \frac{1}{2}\ii \xi_2(e_\mu^{(1)}e_\nu^{(2)} - e_\mu^{(2)}e_\nu^{(1)}) + \frac{1}{2}\xi_3(e_\mu^{(1)}e_\nu^{(1)} - e_\mu^{(2)}e_\nu^{(2)}). \end{aligned}\tag{8.17}\]
 % Source PDF 43
 \origpage{29}%
 The convenience of any specific choice of the 4-vectors $e^{(1)}, e^{(2)}$ depends on the conditions of the problem concerned.
@@ -465,8 +465,8 @@ The following formal device is useful in calculations with 4-tensors of the form
 and the coefficients $\rho^{(ab)}$ as a two-rowed matrix:
 \[\rho = \begin{pmatrix} \rho^{(11)} & \rho^{(12)} \\ \rho^{(21)} & \rho^{(22)} \end{pmatrix}.\]
 This, like any two-rowed Hermitian matrix, can be written in terms of four independent two-rowed matrices: the Pauli matrices $\sigma_x, \sigma_y, \sigma_z$ and the unit matrix 1. The result is
-\[\rho = \frac{1}{2}(1 + \xi \cdot \sigma), \quad \xi = (\xi_1, \xi_2, \xi_3),\tag{8.18}\]
-as is easily seen by direct comparison with (8.17), using the expressions (18.5) for the Pauli matrices. The combination of the three quantities $\xi_1, \xi_2, \xi_3$ into a ``vector'' $\xi$ is, of course, purely formal and is done only for convenience of notation.
+\[\rho = \frac{1}{2}(1 + \bm{\xi} \cdot \bm{\sigma}), \quad \bm{\xi} = (\xi_1, \xi_2, \xi_3),\tag{8.18}\]
+as is easily seen by direct comparison with (8.17), using the expressions (18.5) for the Pauli matrices. The combination of the three quantities $\xi_1, \xi_2, \xi_3$ into a ``vector'' $\bm{\xi}$ is, of course, purely formal and is done only for convenience of notation.
 
 \par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
 
@@ -515,11 +515,11 @@ The wave function $A_{ik}$ of the two-photon system determines the correlation b
 % Source PDF 46
 \origpage{32}%
 simultaneously have definite polarizations $\mathbf{e}_1$ and $\mathbf{e}_2$ is proportional to
-\[A_{ik} \mathbf{e}_i^* \mathbf{e}_k^*.\]
+\[A_{ik} e_{1i}^* e_{2k}^*.\]
 Thus, if the polarization $\mathbf{e}_1$ of one photon is given, the polarization $\mathbf{e}_2$ of the other is
-\[e_{2k} \propto A_{ik} \mathbf{e}_i^*.\tag{9.6}\]
+\[e_{2k} \propto A_{ik} e_{1i}^*.\tag{9.6}\]
 In odd states of the system, $A_{ik}$ is equal to the antisymmetric tensor $a_{ik}$, and
-\[\mathbf{e}_2 \cdot \mathbf{e}_1^* \propto a_{ik} \mathbf{e}_i^* \mathbf{e}_k^* = 0,\]
+\[\mathbf{e}_2 \cdot \mathbf{e}_1^* \propto a_{ik} e_{1i}^* e_{2k}^* = 0,\]
 so that the polarizations of the two photons are orthogonal. For linear polarization this means that the directions of polarization are perpendicular; for circular polarization, that the directions of rotation are opposite.
 
 An even state with $J = 0$ corresponds to a symmetric tensor which reduces to a scalar,

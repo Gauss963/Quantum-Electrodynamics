@@ -1,0 +1,163 @@
+1 22 pages 8 sections 28 anchors
+2 23 pages 7 sections 29 anchors
+3 44 pages 15 sections 56 anchors
+x
+(mt-LatinModernRoman.cfg)
+Package pgfplots notification 'compat/show suggested version=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+(nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter4
+Chapter IV.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1] [2] [3] [4] [5] [6] [7] [8] [9] [10]
+[11]
+! Double superscript.
+<recently read> ^
+                 
+l.298 ... $r$ is small, $f \sim r^l$, $g \sim r^l'
+                                                  $, so that $f \gg g$ if $l...
+Output written on ch4.xdv (11 pages, 273580 bytes).
+Transcript written on ch4.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+\OMS/lmsy/m/n/10.95 h\OML/lmm/m/it/10.95 M[]\OMS/lmsy/m/n/10.95 j\O
+ML/lmm/m/it/10.95 ^^Z[]\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 M[]\OMS/lmsy/m/
+n/10.95 ih\OML/lmm/m/it/10.95 M[]\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 ^^Z[]
+\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 M[]\OMS/lmsy/m/n/10.95 ih\OML/lmm/m/it
+/10.95 ^^U[]\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 ^^Z[]\OMS/lmsy/m/n/10.95 j
+\OML/lmm/m/it/10.95 ^^U\OMS/lmsy/m/n/10.95 i\OML/lmm/m/it/10.95 :
+[13] [14] [15] [16]
+! Missing } inserted.
+<inserted text> 
+                }
+l.429 ... 1) \sqrt{[(2L + 1)(2J_f + 1)] \times \\ 
+                                                  &\quad \times \begin{pmatr...
+Output written on ch5.xdv (16 pages, 380604 bytes).
+Transcript written on ch5.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+d)
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+(mt-LatinModernRoman.cfg)
+Package pgfplots notification 'compat/show suggested version=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+(nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter6
+Chapter VI.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1] [2] [3] [4]
+! Double subscript.
+l.103 ...enominators may be omitted. Since $p_i^*_
+                                                  n = p_{n1}$, the tensor $\...
+Output written on ch6.xdv (4 pages, 109420 bytes).
+Transcript written on ch6.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+7 30 pages 8 sections 36 anchors
+Overfull \hbox (230.60497pt too wide) detected at line 428
+8 24 pages 8 sections 34 anchors
+Overfull \hbox (126.1472pt too wide) detected at line 102
+Overfull \hbox (37.54907pt too wide) detected at line 104
+Overfull \hbox (75.53998pt too wide) detected at line 136
+Overfull \hbox (341.74174pt too wide) detected at line 445
+Overfull \hbox (283.87285pt too wide) detected at line 449
+9 29 pages 6 sections 37 anchors
+Overfull \hbox (197.41246pt too wide) detected at line 96
+Overfull \hbox (86.62828pt too wide) detected at line 108
+Overfull \hbox (185.54309pt too wide) detected at line 114
+Overfull \hbox (88.89949pt too wide) detected at line 136
+Overfull \hbox (59.4406pt too wide) detected at line 146
+Overfull \hbox (13.05765pt too wide) detected at line 171
+Overfull \hbox (86.56548pt too wide) detected at line 659
+yend-ltx.sty) (uniquecounter.sty)))
+No file ch10.aux.
+(ts1cmr.fd)
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+(mt-LatinModernRoman.cfg)
+Package pgfplots notification 'compat/show suggested version=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+(nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter10
+Chapter X.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd)
+! Double superscript.
+l.11 \[M_{fi} = -4\pi e^2 e'_\mu^
+                                 * e_\nu (\bar{u}' Q^{\mu\nu} u),\tag{86.3}\]
+No pages of output.
+Transcript written on ch10.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+11 30 pages 11 sections 45 anchors
+atinModernRoman.cfg)
+Package pgfplots notification 'compat/show suggested version=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+(nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter12
+Chapter XII.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1]
+! ! LaTeX Error: File `figures/fig019.tex' not found..
+\@missingfileerror ...or: File `#1.#2' not found.}
+                                                  
+l.53   \centering\input{figures/fig019}
+                                       
+Output written on ch12.xdv (1 page, 22748 bytes).
+Transcript written on ch12.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+13 19 pages 6 sections 27 anchors
+Overfull \hbox (20.32906pt too wide) in paragraph at lines 222--223
+Overfull \hbox (30.45251pt too wide) detected at line 342
+document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+(nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter14
+Chapter XIV.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1] [2] [3] [4]
+Overfull \hbox (142.68217pt too wide) detected at line 108
+[]\OML/lmm/m/it/10.95 ^^[ \OT1/lmr/m/n/10.95 = [] \OMS/lmsy/m/n/10.95 ^^B [] \O
+ML/lmm/m/it/10.95 ;
+[5] [6] [7] [8]
+! Double superscript.
+l.231 \[M_{fi} = -4\pi(Ze)^2 e'_\mu^
+                                    * e_\nu(\bar{u}Q^{\mu\nu}u),\tag{141.3}\]
+Output written on ch14.xdv (8 pages, 229340 bytes).
+Transcript written on ch14.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+

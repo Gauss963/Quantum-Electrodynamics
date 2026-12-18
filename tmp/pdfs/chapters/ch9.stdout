@@ -1,0 +1,21 @@
+note: Running TeX ...
+note: Rerunning TeX because "ch9.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `tmp/pdfs/chapters/ch9.pdf` (241.90625 KiB)
+note: Writing `tmp/pdfs/chapters/ch9.log` (37.54296875 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+warning: chapter9:96: Overfull \hbox (197.41246pt too wide) detected at line 96
+warning: chapter9:108: Overfull \hbox (86.62828pt too wide) detected at line 108
+warning: chapter9:114: Overfull \hbox (185.54309pt too wide) detected at line 114
+warning: chapter9:136: Overfull \hbox (88.89949pt too wide) detected at line 136
+warning: chapter9:146: Overfull \hbox (59.4406pt too wide) detected at line 146
+warning: chapter9:171: Overfull \hbox (13.05765pt too wide) detected at line 171
+warning: chapter9:659: Overfull \hbox (86.56548pt too wide) detected at line 659
+warning: chapter9:96: Overfull \hbox (197.41246pt too wide) detected at line 96
+warning: chapter9:108: Overfull \hbox (86.62828pt too wide) detected at line 108
+warning: chapter9:114: Overfull \hbox (185.54309pt too wide) detected at line 114
+warning: chapter9:136: Overfull \hbox (88.89949pt too wide) detected at line 136
+warning: chapter9:146: Overfull \hbox (59.4406pt too wide) detected at line 146
+warning: chapter9:171: Overfull \hbox (13.05765pt too wide) detected at line 171
+warning: chapter9:659: Overfull \hbox (86.56548pt too wide) detected at line 659
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.

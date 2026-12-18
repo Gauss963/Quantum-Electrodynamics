@@ -72,11 +72,11 @@ def curve(m,Y,X=3.9,bot=-2.05):
   add(r'\draw[guide] '+path([((-3*(A+C)+v*(A+C-2*B))/sqrt(3)/(A-C),v) for v in (bot,Y)])+';')
  return h
 start(9,.78)
-for j,m in enumerate([(4,3,2,1.94),(5.7,3.2,3.0,.32)]):
+for j,m in enumerate([(4,3,2,1.94),(5.2,3.75,2.6,.48)]):
  add(r'\begin{scope}[xshift=%scm]'%(j*9.65))
  curve(m,5.25)
  add(r'''\mandelaxes{u}{s}{t}{5.25}
-\node[channel] at (-.55,4.93) {II};
+\node[channel] at (-.15,4.93) {II};
 \node[channel] at (3.65,-1.34) {I};
 \node[channel] at (-3.4,-.63) {III};''')
  add(r'\node[align=center] at (0,-1.7) {$c'+('>0' if not j else '<0')+r'$\\[2pt]('+('b' if j else 'a')+')};')

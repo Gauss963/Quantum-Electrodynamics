@@ -1,0 +1,11 @@
+note: Running TeX ...
+note: Rerunning TeX because "ch13.aux" changed ...
+note: Running xdvipdfmx ...
+note: Writing `tmp/pdfs/chapters/ch13.pdf` (175.283203125 KiB)
+note: Writing `tmp/pdfs/chapters/ch13.log` (35.6923828125 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+warning: chapter13:223: Overfull \hbox (20.32906pt too wide) in paragraph at lines 222--223
+warning: chapter13:342: Overfull \hbox (30.45251pt too wide) detected at line 342
+warning: chapter13:223: Overfull \hbox (20.32906pt too wide) in paragraph at lines 222--223
+warning: chapter13:342: Overfull \hbox (30.45251pt too wide) detected at line 342
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.

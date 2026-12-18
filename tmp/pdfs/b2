@@ -1,0 +1,42 @@
+/n/10.95 j\OML/lmm/m/it/10.95 M[]\OMS/lmsy/m/n/10.
+95 ih\OML/lmm/m/it/10.95 M[]\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 ^^Z[]\OMS/
+lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 M[]\OMS/lmsy/m/n/10.95 ih\OML/lmm/m/it/10.9
+5 ^^U[]\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 ^^Z[]\OMS/lmsy/m/n/10.95 j\OML/
+lmm/m/it/10.95 ^^U\OMS/lmsy/m/n/10.95 i\OML/lmm/m/it/10.95 :
+[13] [14] [15] [16] [17] [18]
+! Extra alignment tab has been changed to \cr.
+<template> ...w@strut \hfil $\relax $\endtemplate 
+                                                  
+l.492 ...hbar c^3} (2J'+1) \begin{cases} L' & J' &
+                                                   S \\ J & L & 1 \end{cases...
+Output written on ch5.xdv (18 pages, 427208 bytes).
+Transcript written on ch5.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+t (\pgfplotsset{compat=1.18}).
+
+(nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter10
+Chapter X.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1]
+Overfull \hbox (12.30612pt too wide) detected at line 45
+[]\OML/lmm/m/it/10.95 ^^[ \OT1/lmr/m/n/10.95 = 8\OML/lmm/m/it/10.95 ^^Yr[][] []
+ ;
+[2] [3]
+! ! LaTeX Error: File `figures/fig013.tex' not found..
+\@missingfileerror ...or: File `#1.#2' not found.}
+                                                  
+l.103   \centering\input{figures/fig013}
+                                        
+Output written on ch10.xdv (3 pages, 52908 bytes).
+Transcript written on ch10.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
