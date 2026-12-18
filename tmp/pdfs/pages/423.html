@@ -1,0 +1,48 @@
+<div data-bbox="49 27 90 45" data-label="Page-Header">§93</div>
+<div data-bbox="311 27 687 45" data-label="Page-Header">Electron–Nucleus Bremsstrahlung</div>
+<div data-bbox="904 27 947 43" data-label="Page-Header">409</div>
+<div data-bbox="49 60 950 192" data-label="Text">
+<p>For a given frequency <math>\omega</math>, the coherence length increases with the electron energy. However, the formulae obtained for bremsstrahlung at an isolated atom can be valid also for passage through a medium only if there is no secondary photon emission or electron scattering over a distance equal to the coherence length. The condition for no secondary photon emission is <math>l_{\text{coh}} \ll l_{\text{rad}}</math>, but the condition for no electron scattering is violated much sooner: there is repeated scattering of the electron by the atomic nuclei in the medium over a distance <math>\sim l_{\text{rad}}</math>.</p>
+</div>
+<div data-bbox="49 192 950 230" data-label="Text">
+<p>To arrive at a quantitative condition, we return to formula (90.22) before the integration with respect to time in the exponent and write this as</p>
+</div>
+<div data-bbox="208 242 950 301" data-label="Equation-Block">
+<math display="block">-i \frac{\omega \varepsilon}{\varepsilon'} \int_{t_1}^{t_1+\tau} (1 - \mathbf{n} \cdot \mathbf{v}) dt \approx -\frac{i\omega \varepsilon}{\varepsilon'} \left\{ (1 - v)\tau + \frac{1}{2} \int_{t_1}^{t_1+\tau} \theta^2 dt \right\}, \quad (93.28)</math>
+</div>
+<div data-bbox="49 314 950 391" data-label="Text">
+<p>where <math>\theta</math> is the small angle between <math>\mathbf{v}</math> and <math>\mathbf{n}</math> which results from scattering by nuclei. For Coulomb scattering, <math>\theta</math> changes by small jumps, and its time variation is therefore a slow “diffusion in angle”. The mean square deflection of the electron over <math>t - t_1</math> is, in order of magnitude,</p>
+</div>
+<div data-bbox="409 407 586 428" data-label="Equation-Block">
+<math display="block">\bar{\theta}^2 \sim (t - t_1)/l_{\text{Coul}},</math>
+</div>
+<div data-bbox="49 448 765 468" data-label="Text">
+<p>where <math>l_{\text{Coul}}</math> is the mean free path for Coulomb collisions, given by</p>
+</div>
+<div data-bbox="329 485 675 505" data-label="Equation-Block">
+<math display="block">1/l_{\text{Coul}} \sim (NZ^2 e^4/\varepsilon) \log(\chi_{\text{max}}/\chi_{\text{min}}),</math>
+</div>
+<div data-bbox="49 524 950 640" data-label="Text">
+<p>where <math>\chi_{\text{max}}</math> and <math>\chi_{\text{min}}</math> are the maximum and minimum angles of scattering in one collision for which the process may still be regarded as Rutherford scattering (cf. PK, §41).† The value of <math>\chi_{\text{min}}</math> is determined by the atomic dimensions <math>a</math>, over which the field of the nucleus is screened: <math>\chi_{\text{min}} \sim 1/pa</math>. Large scattering angles are limited (for an ultra-relativistic electron) by distances of the order of the nuclear radius <math>R</math>: <math>\chi_{\text{max}} \sim 1/pR</math>. If we put <math>R \approx 1.5 \times 10^{-13} Z^{1/3} \text{ cm} \sim r_e Z^{1/3}</math>, we find</p>
+</div>
+<div data-bbox="313 656 950 694" data-label="Equation-Block">
+<math display="block">l_{\text{Coul}} \sim \frac{\varepsilon^2}{NZ^2 e^4 \log(1/\alpha Z^{1/3})} \sim \frac{\alpha \varepsilon^2}{m^2} l_{\text{rad}}. \quad (93.29)</math>
+</div>
+<div data-bbox="49 710 884 730" data-label="Text">
+<p>The second term in (93.28), which covers a time <math>\tau \sim l_{\text{coh}}</math>, is now estimated as</p>
+</div>
+<div data-bbox="329 746 668 768" data-label="Equation-Block">
+<math display="block">\bar{\theta}^2 \tau \sim (\omega \varepsilon/\varepsilon') l_{\text{coh}}^2 / l_{\text{Coul}} \sim l_{\text{coh}} / \alpha l_{\text{rad}}.</math>
+</div>
+<div data-bbox="49 787 950 842" data-label="Text">
+<p>For the bremsstrahlung formulae to be valid that were derived without allowance for multiple scattering, this term must be much less than unity. Hence we find the condition</p>
+</div>
+<div data-bbox="442 857 950 876" data-label="Equation-Block">
+<math display="block">l_{\text{coh}} \ll \alpha l_{\text{rad}}, \quad (93.30)</math>
+</div>
+<div data-bbox="49 895 904 914" data-label="Text">
+<p>which is stronger than <math>l_{\text{coh}} \ll l_{\text{rad}}</math> (L. D. Landau and I. Ya. Pomeranchuk, 1953).</p>
+</div>
+<div data-bbox="49 926 950 973" data-label="Footnote">
+<p>† The mean free path is determined by the transport cross-section <math>\sigma_i = \int (1 - \cos \chi) d\sigma(\chi)</math>. For the scattering of ultra-relativistic electrons by a Coulomb centre, the cross-section <math>d\sigma(\chi)</math> is given by (80.10).</p>
+</div>

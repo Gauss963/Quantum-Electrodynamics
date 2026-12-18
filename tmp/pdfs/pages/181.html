@@ -1,0 +1,60 @@
+<div data-bbox="46 28 88 46" data-label="Page-Header">
+<p>§46</p>
+</div>
+<div data-bbox="340 27 653 46" data-label="Page-Header">
+<p>Electric Multipole Radiation</p>
+</div>
+<div data-bbox="907 27 950 43" data-label="Page-Header">
+<p>167</p>
+</div>
+<div data-bbox="46 60 950 98" data-label="Text">
+<p>For an <math>Ej</math> photon we take the wave function from (7.10), with the arbitrary constant <math>C</math> having the value</p>
+</div>
+<div data-bbox="418 116 575 153" data-label="Equation-Block">
+<math display="block">C = -\sqrt{\frac{j+1}{j}}.</math>
+</div>
+<div data-bbox="46 173 953 306" data-label="Text">
+<p>The reason for this choice is to ensure that, in the spatial components of the wave function (A), the terms containing spherical harmonics of order <math>j-1</math> cancel (as is seen from formulae (7.16)). Then A will include only spherical harmonics of order <math>j+1</math>, and therefore the corresponding contribution to <math>V_{fi}</math> is (as will be clear from the subsequent calculation) of a higher order of smallness (in <math>a/\lambda</math>) than the contribution from the component <math>A^0 \equiv \Phi</math>, which includes spherical harmonics of the lower order <math>j</math>.</p>
+</div>
+<div data-bbox="83 307 225 325" data-label="Text">
+<p>Thus we put</p>
+</div>
+<div data-bbox="228 342 767 381" data-label="Equation-Block">
+<math display="block">A^\mu = (\Phi, 0), \quad \Phi = -\sqrt{\frac{j+1}{j}} \frac{4\pi^2}{\omega^{3/2}} \delta(|\mathbf{k}| - \omega) Y_{jm}(\mathbf{n})</math>
+</div>
+<div data-bbox="46 401 953 440" data-label="Text">
+<p>(<math>\mathbf{n} = \mathbf{k}/\omega</math>). Substituting this expression in (46.1) and carrying out the integration over <math>d|\mathbf{k}|</math>, we obtain</p>
+</div>
+<div data-bbox="220 457 950 495" data-label="Equation-Block">
+<math display="block">V_{fi} = -e \sqrt{\frac{j+1}{j}} \frac{\omega}{2\pi} \int d^3x \cdot \rho_{fi}(\mathbf{r}) \int do_n e^{-i\mathbf{k} \cdot \mathbf{r}} Y_{jm}^*(\mathbf{n}). \quad (46.2)</math>
+</div>
+<div data-bbox="44 517 925 536" data-label="Text">
+<p>To calculate the inner integral, we use the expansion (24.12), written in the form</p>
+</div>
+<div data-bbox="268 554 950 593" data-label="Equation-Block">
+<math display="block">e^{i\mathbf{k} \cdot \mathbf{r}} = 4\pi \sum_{l=0}^{\infty} \sum_{m=-l}^l i^l g_l(kr) Y_{lm}^*(\mathbf{k}/k) Y_{lm}(\mathbf{r}/r), \quad (46.3)</math>
+</div>
+<div data-bbox="44 613 115 631" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="372 650 950 686" data-label="Equation-Block">
+<math display="block">g_l(kr) = \sqrt{\frac{\pi}{2kr}} J_{l+\frac{1}{2}}(kr); \quad (46.4)</math>
+</div>
+<div data-bbox="44 709 227 728" data-label="Text">
+<p>see QM, (34.3).<sup>†</sup></p>
+</div>
+<div data-bbox="81 728 568 747" data-label="Text">
+<p>Substitution of this expansion in (46.2) gives</p>
+</div>
+<div data-bbox="278 769 709 805" data-label="Equation-Block">
+<math display="block">\int e^{-i\mathbf{k} \cdot \mathbf{r}} Y_{jm}^*(\mathbf{n}) do_n = 4\pi i^{-l} g_l(kr) Y_{jm}^*(\mathbf{r}/r);</math>
+</div>
+<div data-bbox="44 830 950 888" data-label="Text">
+<p>the remaining terms are zero because of the orthogonality of the spherical harmonics. On account of the condition <math>a/\lambda \ll 1</math>, only distances such that <math>kr \ll 1</math> will be important in the integral with respect to <math>d^3x</math>. We can therefore replace the</p>
+</div>
+<div data-bbox="71 909 827 927" data-label="Footnote">
+<p><sup>†</sup> The normalization of the functions <math>g_l</math> is such that their asymptotic form as <math>kr \rightarrow \infty</math> is</p>
+</div>
+<div data-bbox="375 937 946 955" data-label="Equation-Block">
+<math display="block">g_l(kr) \approx (1/kr) \sin(kr - \frac{1}{2}l\pi). \quad (46.4a)</math>
+</div>

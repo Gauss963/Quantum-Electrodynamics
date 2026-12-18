@@ -1,0 +1,51 @@
+<div data-bbox="51 30 94 47" data-label="Page-Header">
+<p>448</p>
+</div>
+<div data-bbox="291 29 704 48" data-label="Page-Header">
+<p><i>Interaction of Electrons with Photons</i></p>
+</div>
+<div data-bbox="900 27 960 45" data-label="Page-Header">
+<p>$100$</p>
+</div>
+<div data-bbox="51 62 960 102" data-label="Text">
+<p>logarithms occurring in the integration are assumed large. We shall see that, to this accuracy, pair energies <math>\varepsilon_+</math>, <math>\varepsilon_- \gg m</math> and angles <math>\theta</math> between <math>\mathbf{p}_+</math> and <math>\mathbf{p}_-</math> such that</p>
+</div>
+<div data-bbox="434 124 960 142" data-label="Equation-Block">
+<math display="block">m/\varepsilon \ll \theta \ll 1 \tag{100.12}</math>
+</div>
+<div data-bbox="51 172 960 210" data-label="Text">
+<p>are the most important. With the appropriate approximations, the calculation of the trace in (100.11) gives</p>
+</div>
+<div data-bbox="128 233 874 320" data-label="Equation-Block">
+<math display="block">\text{tr}\{\dots\} = 4 \left[ (\varepsilon_+ \varepsilon_- - \mathbf{p}_+ \cdot \mathbf{p}_-) \left( \mathbf{q}^2 - \frac{(\mathbf{q} \cdot \mathbf{k})^2}{\omega^2} \right) + 2(\mathbf{p}_+ \cdot \mathbf{q})(\mathbf{p}_- \cdot \mathbf{q}) + \frac{2\varepsilon_+ \varepsilon_-}{\omega^2} (\mathbf{q} \cdot \mathbf{k})^2 - \frac{2\mathbf{q} \cdot \mathbf{k}}{\omega} (\varepsilon_+ \mathbf{q} \cdot \mathbf{p}_- + \varepsilon_- \mathbf{q} \cdot \mathbf{p}_+) \right],</math>
+</div>
+<div data-bbox="51 347 719 367" data-label="Text">
+<p>where we can also put <math>|\mathbf{p}_+| = \varepsilon_+</math>, <math>|\mathbf{p}_-| = \varepsilon_-</math>. In the denominator,</p>
+</div>
+<div data-bbox="327 390 667 426" data-label="Equation-Block">
+<math display="block">\omega^2 - \mathbf{k}^2 \approx \varepsilon_+ \varepsilon_- \theta^2 + m^2 \frac{(\varepsilon_+ + \varepsilon_-)^2}{\varepsilon_+ \varepsilon_-}.</math>
+</div>
+<div data-bbox="51 454 960 474" data-label="Text">
+<p>Integration over the directions of <math>\mathbf{p}_+</math> and <math>\mathbf{p}_-</math>, for a given angle between them, gives</p>
+</div>
+<div data-bbox="227 500 960 589" data-label="Equation-Block">
+<math display="block">d\sigma = \frac{8}{3\pi^2} (Z_1 Z_2 e^2)^2 \frac{e^4}{v^2} \left( \frac{Z_1}{M_1} - \frac{Z_2}{M_2} \right)^2 (\varepsilon_+^2 + \varepsilon_-^2) d\varepsilon_+ d\varepsilon_- \times \\ \times \frac{\theta^3 d\theta}{[\theta^2 + m^2(\varepsilon_+ + \varepsilon_-)^2/\varepsilon_+^2 \varepsilon_-^2]^2} \frac{dq_y dq_z}{\mathbf{q}^2}. \tag{100.13}</math>
+</div>
+<div data-bbox="51 613 960 710" data-label="Text">
+<p>The form of the dependence on <math>\theta</math> confirms the hypothesis (100.12), and integration with respect to <math>\theta</math> gives <math>\log[\varepsilon_+ \varepsilon_- / m(\varepsilon_+ + \varepsilon_-)]</math>. Integration of the last factor in (100.13) is from <math>q_y = q_z = 0</math> to <math>\sqrt{(q_y^2 + q_z^2) \sim 1/R}</math>, where <math>R</math> is a quantity of the order of the radius of the nuclei (corresponding to the smallest impact parameters; see below). This integration gives</p>
+</div>
+<div data-bbox="275 730 720 767" data-label="Equation-Block">
+<math display="block">[\pi \log(q_x^2 + q_y^2 + q_z^2)]_{q_y=q_z=0}^{q_y=q_z=1/R} \approx 2\pi \log \frac{1}{R q_x}</math>
+</div>
+<div data-bbox="51 788 912 808" data-label="Text">
+<p>The total energy of the pair, equal to the change in the energy of the nuclei, is</p>
+</div>
+<div data-bbox="248 828 750 850" data-label="Equation-Block">
+<math display="block">\varepsilon \equiv (\varepsilon_+ + \varepsilon_-) = \frac{1}{2} \mathbf{M}(\mathbf{v}'^2 - \mathbf{v}^2) \approx \mathbf{M}v(v_x' - v_x) = v q_x,</math>
+</div>
+<div data-bbox="51 872 380 892" data-label="Text">
+<p>whence <math>q_x = \varepsilon/v</math>. Thus we find</p>
+</div>
+<div data-bbox="142 913 860 951" data-label="Equation-Block">
+<math display="block">d\sigma = \frac{16}{3\pi} (Z_1 Z_2 e^2)^2 \frac{e^4 m^2}{v^2} \left( \frac{Z_2}{M_2} - \frac{Z_1}{M_1} \right)^2 \frac{\varepsilon_+^2 + \varepsilon_-^2}{\varepsilon^4} \log \frac{v}{R\varepsilon} \log \frac{\varepsilon_+ \varepsilon_-}{m\varepsilon} d\varepsilon_+ d\varepsilon_-,</math>
+</div>

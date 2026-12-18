@@ -1,0 +1,1197 @@
+% Source PDF 173
+\chapter{Radiation}
+\origpage{159}%
+\section{The electromagnetic interaction operator}
+
+\lead{The} interaction of electrons with an electromagnetic field can, as a rule, be treated by means of perturbation theory. This is because the electromagnetic interaction is comparatively weak, as is shown by the smallness of the corresponding dimensionless ``coupling constant'', viz. the fine-structure constant $\alpha = e^2/\hbar c = 1/137$. The smallness of this number is of fundamental importance in quantum electrodynamics.
+
+In classical electrodynamics (see \emph{Fields}, \S{}28), the electromagnetic interaction is described by the term
+\[-ej^\mu A_\mu\tag{43.1}\]
+in the Lagrangian density of the ``field + charge'' system (\emph{A} being the 4-potential of the field and \emph{j} the particle current density 4-vector). The current density satisfies the equation of continuity,
+\[\partial_\mu j^\mu = 0,\tag{43.2}\]
+which expresses the law of conservation of charge. According to \emph{Fields}, \S{}29, the gauge invariance of the theory is closely related to this law: when $A_\mu$ is replaced by $A_\mu + \partial_\mu \chi$ (4.1), a term $-ej^\mu \partial_\mu \chi$ is added to the Lagrangian density (43.1), and this, by (43.2), may be written as the 4-divergence $-e\partial_\mu(\chi j^\mu)$; it therefore disappears on integration over $\dd^4x$ in the action $S = \int L \dd^4x$.
+
+In quantum electrodynamics, the 4-vectors \emph{j} and \emph{A} are replaced by the corresponding second-quantized operators. The current operator is expressed in terms of the $\psi$-operators by $\hat{j} = \hat{\psi}\gamma\hat{\psi}$. The generalized ``coordinates'' \emph{q} in the Lagrangian
+\[\int \hat{L}_{\text{inter}} \dd^3x = -e \int (\hat{j}\hat{A}) \dd^3x\]
+are represented by the values of $\hat{\psi}$, $\hat{\psi}$ and $\hat{A}$ at each point in space. Since the Lagrangian density is found to depend only on the ``coordinates'' \emph{q} themselves (and not on their derivatives with respect to \emph{x}), the change to the Hamiltonian density by formula (10.11) amounts simply to a change in the sign of the Lagrangian density.\fn{Independently of these arguments, it may be noted that, when only the first-order small correction is considered, any small correction in the Lagrangian appears in the Hamiltonian with just a change of sign (see \emph{Mechanics}, \S{}40).} Thus the electromagnetic interaction operator (the space integral of
+% Source PDF 174
+\origpage{160}%
+the interaction Hamiltonian density) has the form
+\[\hat{V} = e \int (\hat{j}\hat{A}) \dd^3x.\tag{43.3}\]
+The free electromagnetic field operator is the sum
+\[\hat{A} = \sum_n [\hat{c}_n \mathbf{A}_n(x) + \hat{c}_n^\dagger \mathbf{A}_n^*(x)],\tag{43.4}\]
+which contains the operators of photon creation and annihilation in various states labelled by the suffix $n$. Each operator has matrix elements only for an increase or decrease of the corresponding occupation number $N_n$ by 1 (the other occupation numbers remaining unchanged). The operator $\hat{A}$ therefore also has matrix elements only for transitions in which the number of photons changes by 1. That is, only processes of the emission or absorption of a single photon occur in the first approximation of perturbation theory.
+
+According to (2.15), the matrix elements are
+\[\langle N_n - 1 | c_n | N_n \rangle = \langle N_n | c_n^\dagger | N_n - 1 \rangle = \sqrt{N_n}.\tag{43.5}\]
+If there are no photons (of type $n$) in the initial state of the field, then $\langle 1 | c_n^\dagger | 0 \rangle = 1$. The matrix element of the operator (43.3) for photon emission is
+\[V_{fi}(t) = e \int (j_{fi} \mathbf{A}_n^*) \dd^3x,\tag{43.6}\]
+where $\mathbf{A}_n(x)$ is the wave function of the emitted photon and $j_{fi}$ the matrix element of the operator $\hat{j}$ for a transition of the emitter from the initial state $i$ to the final state $f$. The 4-vector $j_{fi}^\mu = (\rho_{fi}, \mathbf{j}_{fi})$ is called the \emph{transition current}.
+
+Similarly, we obtain the matrix element for photon absorption:
+\[V_{fi}(t) = e \int (j_{fi} \mathbf{A}_n) \dd^3x.\tag{43.7}\]
+This differs from (43.6) only by having $\mathbf{A}_n(x)$ in place of $\mathbf{A}_n^*(x)$.
+
+The argument $t$ of $V_{fi}$ is shown in order to emphasize that the matrix element is time-dependent. By separating the time factors in the wave functions, we can change in the usual way to time-independent matrix elements:
+\[V_{fi}(t) = V_{fi} \e^{-i(E_i - E_f \mp \omega)t},\tag{43.8}\]
+where $E_i, E_f$ are the initial and final energies of the emitting system, and the sign $\mp$ is for emission and absorption respectively of a photon $\omega$.\fn{The notation in (43.6) is slightly inconsistent. The suffixes in $V_{fi}$ refer to states of the whole system ``emitter + field'', those in $j_{fi}$ to states of the emitter only.}
+
+% Source PDF 175
+\origpage{161}%
+The wave function of a photon with a definite momentum $\mathbf{k}$ and a definite polarization is
+\[A^\mu = \sqrt{(4\pi)} \frac{e^\mu}{\sqrt{(2\omega)}} \e^{\ii \mathbf{k}\cdot\mathbf{r}}\tag{43.9}\]
+(see (4.3); the time factor is omitted). Substituting in (43.6), we find the matrix element for the emission of such a photon:
+\[V_{fi} = e \sqrt{(4\pi)} \frac{1}{\sqrt{(2\omega)}} e^{*j_{fi}^\mu(\mathbf{k})},\tag{43.10}\]
+where $j_{fi}(\mathbf{k})$ is the transition current in the momentum representation, i.e.~the Fourier component
+\[j_{fi}(\mathbf{k}) = \int j_{fi}(\mathbf{r}) \e^{-\ii \mathbf{k}\cdot\mathbf{r}} \dd^3x.\tag{43.11}\]
+The corresponding formula for photon absorption is
+\[V_{fi} = e \sqrt{(4\pi)} \frac{1}{\sqrt{(2\omega)}} e_\mu j_{fi}^\mu(-\mathbf{k}).\tag{43.12}\]
+The equation of conservation of current in the momentum representation is the condition of 4-transversality of the transition currents:
+\[k_\mu j_{fi}^\mu = \omega \rho_{fi}(\mathbf{k}) - \mathbf{k} \cdot \mathbf{j}_{fi}(\mathbf{k}) = 0.\tag{43.13}\]
+The formulae given in this section do not assume any particular form of the current operator, and are generally valid for electromagnetic processes involving any charged particles. The existing theory allows the form of the current operator to be determined (and hence, in principle, its matrix elements to be calculated) only for electrons. For applications to systems of strongly interacting particles, including nuclei, a semi-phenomenological theory will be used, in which the transition currents appear as empirically determined quantities subject only to the conditions of space-time symmetry and to the equation of continuity.
+
+\section{Emission and absorption}
+
+The transition probability under the action of a perturbation $\hat{V}$ is given, in the first approximation, by the well-known formulae of perturbation theory (QM, \S{}42). Let the initial and final states of the emitting system belong to the discrete spectrum.\fn{This certainly implies that recoil is neglected, the emitter as a whole remaining at rest.} Then the probability (per unit time) of the transition $i \rightarrow f$ with emission
+% Source PDF 176
+\origpage{162}%
+of a photon is
+\[\dd w = 2\pi|V_{fi}|^2\delta(E_i - E_f - \omega) \dd \nu,\tag{44.1}\]
+where $\dd \nu$ arbitrarily denotes the ensemble of quantities describing the state of the photon and taking a continuous sequence of values; the photon wave function is assumed normalized by the delta function ``on the $\nu$ scale''.
+
+If a photon having a definite angular momentum is emitted, the only continuous variable is the frequency $\omega$. Integration of (44.1) with respect to $\dd \nu \equiv \dd \omega$ eliminates the delta function, $\omega$ being replaced by $E_i - E_f$, and the transition probability is
+\[w = 2\pi|V_{fi}|^2.\tag{44.2}\]
+If, however, we consider the emission of a photon having a given momentum $\mathbf{k}$, then $\dd \nu \equiv \dd^3k/(2\pi)^3 = \omega^2 \dd \omega \dd o/(2\pi)^3$. Here it is presupposed that the photon wave function (plane wave) is ``normalized to one photon in the volume $V = 1$'', as always in this book; $\dd \nu$ is the number of states in the phase volume $V \dd^3k$. Thus the probability of emission of a photon with a given momentum is
+\[\dd w = 2\pi|V_{fi}|^2\delta(E_i - E_f - \omega) \dd^3k/(2\pi)^3,\tag{44.3}\]
+or, after integration over $\dd \omega$,
+\[\dd w = \frac{1}{4\pi^2} |V_{fi}|^2 \omega^2 \dd o.\tag{44.4}\]
+In this we must substitute the matrix element $V_{fi}$ from (43.10).
+
+In subsequent sections we shall use these formulae to calculate the probability of emission in various specific cases. Here we shall consider certain general relations between radiative processes of various kinds.
+
+If in the initial state of the field there is already a non-zero number $N_n$ of the photons in question, the matrix element for the transition is multiplied by
+\[\langle N_n + 1 | c_n^+ | N_n \rangle = \sqrt{(N_n + 1)},\tag{44.5}\]
+i.e.~the transition probability is multiplied by $N_n + 1$. The 1 in this factor corresponds to the spontaneous emission which occurs even if $N_n = 0$. The term $N_n$ represents the \emph{stimulated} or \emph{induced} emission: we see that the presence of photons in the initial state of the field stimulates the further emission of photons of the same kind.
+
+The matrix element $V_{if}$ for the transition with the opposite change of state of the system ($f \rightarrow i$) differs from $V_{fi}$ in that (44.5) is replaced by
+\[\langle N_n - 1 | c_n | N_n \rangle = \sqrt{N_n}\]
+(and the other quantities are replaced by their complex conjugates). This opposite transition is a transition of the system from the level $E_f$ to the level $E_i$ with
+% Source PDF 177
+\origpage{163}%
+absorption of a photon. Thus the photon emission and absorption probabilities for a given pair of states $i, f$ are related by\fn{In the rest of this section, ordinary units are used.}
+\[w_e/w_a = (N_n + 1)/N_n,\tag{44.6}\]
+an expression first derived by A. Einstein (1916).
+
+The number of photons can be related to the intensity of the external radiation incident on the system. Let
+\[I_{ke} \dd \omega \dd o\tag{44.7}\]
+be the radiation energy incident on unit area per unit time and having polarization $e$, frequency in the range $\dd \omega$ and wave-vector direction in the solid-angle element $\dd o$. These ranges correspond to $k^2 \dd k \dd o/(2\pi)^3$ field oscillators, each having $N_{ke}$ photons of the specified polarization. Hence the same energy (44.7) is given by the product
+\[c \frac{k^2 \dd k \dd o}{(2\pi)^3} N_{ke} \hbar\omega = \frac{\hbar\omega^3}{8\pi^3 c^2} N_{ke} \dd \omega \dd o.\]
+From this we find the required relation:
+\[N_{ke} = \frac{8\pi^3 c^2}{\hbar\omega^3} I_{ke}.\tag{44.8}\]
+Let $\dd w_{ke}^{(sp)}$ be the probability of spontaneous emission of a photon with polarization $e$ into the solid angle $\dd o$, and let the indices $(in)$ and $(a)$ denote the corresponding probabilities for induced emission and for absorption. According to (44.6) and (44.8), these probabilities are related as follows:
+\[\dd w_{ke}^{(a)} = \dd w_{ke}^{(in)} = \dd w_{ke}^{(sp)} \cdot \frac{8\pi^3 c^2}{\hbar\omega^3} I_{ke}.\tag{44.9}\]
+If the incident radiation is isotropic and unpolarized ($I_{ke}$ independent of the directions of $k$ and $e$), then the integration of (44.9) with respect to $\dd o$ and summation with respect to $e$ gives similar relations between the total probabilities of radiative transitions (between given states $i$ and $f$ of the system):
+\[w^{(a)} = w^{(in)} = w^{(sp)} \frac{\pi^2 c^2}{\hbar\omega^3} I,\tag{44.10}\]
+where $I = 2 \times 4\pi I_{ke}$ is the total spectral intensity of the incident radiation.
+
+If the states $i$ and $f$ of the emitting (or absorbing) system are degenerate, the total probability of emission (or absorption) of the photons concerned is found by summation over all mutually degenerate final states and averaging over all possible
+% Source PDF 178
+\origpage{164}%
+initial states. Let the degrees of degeneracy (statistical weights) of states $i$ and $f$ be $g_i$ and $g_f$. For processes of spontaneous or induced emission, the states $i$ are the initial states, and for absorption the states $f$. Assuming in each case that all $g_i$ or $g_f$ initial states are equally probable, we obviously have instead of (44.10) the relations
+\[g_f w^{(a)} = g_i w^{(in)} = g_i w^{(sp)} \frac{\pi^2 c^2}{\hbar \omega^3} I.\tag{44.11}\]
+In the literature one frequently meets the \emph{Einstein coefficients}, defined as
+\[A_{if} = w^{(sp)}, \quad B_{if} = w^{(in)} c/I, \quad B_{fi} = w^{(a)} c/I,\tag{44.12}\]
+where $I/c$ is the spatial spectral density of radiation energy. They are related by the equations
+\[g_f B_{fi} = g_i B_{if} = g_i A_{if} \pi^2 c^3 / \hbar \omega^3.\tag{44.13}\]
+\section{Dipole radiation}
+
+Let us apply the formulae derived above to the emission of a photon by an electron (in general, a relativistic electron) moving in a given external field. In this case the transition current is the matrix element of the operator
+\[\hat{j} = \hat{\psi} \gamma \hat{\psi},\]
+in which the $\psi$-operators are assumed expanded in terms of the wave functions of stationary states of the electron in a given field (\S{}32). The matrix element $\langle 0_i 1_f | j | 1_i 0_f \rangle$ corresponds to a transition of the electron from state $i$ to state $f$. This change in the occupation numbers is brought about by the operator $\hat{a}_f^\dagger \hat{a}_i$, and the transition current is
+\[j_{fi}^\mu = \bar{\psi}_f \gamma^\mu \psi_i = (\psi^* \psi_i, \psi^* \alpha \psi_i),\tag{45.1}\]
+where $\psi_i$ and $\psi_f$ are the wave functions of the initial and final states of the electron.
+
+Let the wave function of the photon be chosen in the three-dimensionally transverse gauge (the polarization 4-vector $e = (0, \mathbf{e})$). Then the product $j_{fi} e^* = -j_{fi} \cdot \mathbf{e}^*$ in (43.10). Substituting $V_{fi}$ in (44.4), we obtain the following expression for the probability (per unit time) of emission of a photon with polarization $\mathbf{e}$ into the solid-angle element $\dd o$:
+\[\dd w_{en} = e^2 (\omega/2\pi) |\mathbf{e}^* \cdot j_{fi}(\mathbf{k})|^2 \dd o,\tag{45.2}\]
+where
+\[j_{fi}(\mathbf{k}) = \int \psi^* \alpha \psi_i \cdot \e^{-\ii \mathbf{k} \cdot r} \dd^3x.\tag{45.3}\]
+% Source PDF 179
+\origpage{165}%
+Summation with respect to the polarization of the photon is effected by averaging over the directions of $\mathbf{e}$ (in a plane perpendicular to the given direction $\mathbf{n} = \mathbf{k}/\omega$), and the result is then doubled because of the two independent possible transverse polarizations of the photon.\fn{In the averaging, we use the formula
+\[\overline{e,e^*} = \frac{1}{2}(\delta_{ik} - n; n_k)\tag{45.4a}\]
+or
+\[\begin{aligned} \overline{(\mathbf{a} \cdot \mathbf{e})(\mathbf{b} \cdot \mathbf{e}^*)} &= \frac{1}{2}\{\mathbf{a} \cdot \mathbf{b} - (\mathbf{a} \cdot \mathbf{n})(\mathbf{b} \cdot \mathbf{n})\} \\ &= \frac{1}{2}[\mathbf{a} \times \mathbf{n}] \cdot [\mathbf{b} \times \mathbf{n}], \end{aligned}\tag{45.4b}\]
+where $\mathbf{a}$ and $\mathbf{b}$ are constant vectors.} Thus the result is
+\[\dd w_{\mathbf{n}} = e^2(\omega/2\pi)|\mathbf{n} \times \mathbf{j}_{fi}(\mathbf{k})|^2 \dd o.\tag{45.4}\]
+A very important case is that where the photon wavelength $\lambda$ is large compared with the dimensions $a$ of the radiating system. This usually means that the velocity of the particles is small compared with that of light. In the first approximation in $a/\lambda$ (corresponding to dipole radiation: cf.~\emph{Fields}, \S{}67), the factor $e^{-k \cdot r}$ varies only slightly in the region where $\psi_i$ or $\psi_f$ is appreciably different from zero, and it can be replaced by unity in the transition current (45.3). This implies that the photon momentum is neglected in comparison with the momenta of the particles in the system.
+
+In the same approximation, the integral $\mathbf{j}_{fi}(0)$ may be replaced by its non-relativistic value, which is simply the matrix element $\mathbf{v}_{fi}$ of the electron velocity with respect to the Schrödinger wave functions. In turn, this element $\mathbf{v}_{fi} = -\ii \omega\mathbf{r}_{fi}$, and $\mathbf{er}_{fi} = \mathbf{d}_{fi}$, where $\mathbf{d}$ is the dipole moment of the electron (in its orbital motion). Thus we have the following formula for the probability of dipole radiation:
+\[\dd w_{\mathbf{en}} = (\omega^3/2\pi)|\mathbf{e}^* \cdot \mathbf{d}_{fi}|^2 \dd o.\tag{45.5}\]
+(Here the direction of $\mathbf{n}$ occurs implicitly: the vector $\mathbf{e}$ must be perpendicular to $\mathbf{n}$.) Summation with respect to the polarizations gives
+\[\dd w_{\mathbf{n}} = (\omega^3/2\pi)|\mathbf{n} \times \mathbf{d}_{fi}|^2 \dd o.\tag{45.6}\]
+Since these formulae are non-relativistic (as regards the electron), they can be immediately generalized to any electron system by taking $\mathbf{d}_{fi}$ as the matrix element of the total dipole moment of the system.
+
+Integrating (45.6) over all directions, we have the total probability of radiation:
+\[w = (4\omega^3/3)|\mathbf{d}_{fi}|^2,\tag{45.7}\]
+or, in ordinary units,
+\[w = (4\omega^3/3\hbar c^3)|\mathbf{d}_{fi}|^2.\tag{45.7a}\]
+% Source PDF 180
+\origpage{166}%
+The intensity $I$ is found by multiplying the probability by $\hbar\omega$:
+\[I = (4\omega^4/3c^3)|\mathbf{d}_{fi}|^2.\tag{45.8}\]
+This is directly analogous to the classical formula (see \emph{Fields}, (67.11)) for the intensity of dipole radiation from a system of periodically moving particles: the intensity of radiation at frequency $\omega_s = s\omega$ (where $\omega$ is the frequency of the particle motion and $s$ an integer) is
+\[I_s = (4\omega_s^4/3c^3)|\mathbf{d}_s|^2,\tag{45.9}\]
+where $\mathbf{d}_s$ are the Fourier components of the dipole moment, i.e.~the coefficients in the expansion
+\[\mathbf{d}(t) = \sum_{s=-\infty}^{\infty} \mathbf{d}_s \e^{-is\omega t}.\tag{45.10}\]
+The quantum formula (45.8) is got from (45.9) by replacing these Fourier components by the matrix elements of the corresponding transitions. This rule (which is an expression of Bohr's \emph{correspondence principle}) is a particular case of a general relation between the Fourier components of classical quantities and the quantum matrix elements in the quasi-classical case (see \emph{QM}, \S{}48). The radiation is quasi-classical for transitions between states having large quantum numbers; the transition energy $\hbar\omega = E_i - E_f$ is then small in comparison with the energies $E_i$ and $E_f$ of the radiator. This, however, would not lead to any change in the form of (45.8), which is valid for all transitions. This explains the fact (which is something of an accident) that the correspondence principle for the radiation intensity is valid not only in the quasi-classical but in the general quantum case.
+
+\section{Electric multipole radiation}
+
+Instead of considering the emission of a photon in a given direction (i.e.~with a given momentum), let us now consider the emission of a photon with definite values of the angular momentum $j$ and its component $m$ in some chosen direction $z$. We have seen in \S{}6 that such photons can be of two kinds, electric and magnetic. Let us take first the emission of electric photons, and again assume that the dimensions of the radiating system are small in comparison with the wavelength.
+
+The calculations are conveniently carried out by means of the photon wave functions in the momentum representation, i.e.~by expressing the 4-vector $A^\mu(\mathbf{r})$ as a Fourier integral. Then the matrix element is
+\[\begin{aligned} V_{fi} &= e \int j_{fi}^\mu(\mathbf{r}) A_\mu^*(\mathbf{r}) \dd^3x \\ &= e \int \dd^3x \cdot j_{fi}^\mu(\mathbf{r}) \int \frac{\dd^3k}{(2\pi)^3} A_\mu^*(\mathbf{k}) \e^{-\ii \mathbf{k}\cdot\mathbf{r}}; \end{aligned}\tag{46.1}\]
+for simplicity, we omit the suffixes $\omega jm$ to the photon wave functions.
+
+% Source PDF 181
+\origpage{167}%
+For an $Ej$ photon we take the wave function from (7.10), with the arbitrary constant $C$ having the value
+\[C = -\sqrt{\frac{j+1}{j}}.\]
+The reason for this choice is to ensure that, in the spatial components of the wave function (A), the terms containing spherical harmonics of order $j-1$ cancel (as is seen from formulae (7.16)). Then A will include only spherical harmonics of order $j+1$, and therefore the corresponding contribution to $V_{fi}$ is (as will be clear from the subsequent calculation) of a higher order of smallness (in $a/\lambda$) than the contribution from the component $A^0 \equiv \Phi$, which includes spherical harmonics of the lower order $j$.
+
+Thus we put
+\[A^\mu = (\Phi, 0), \quad \Phi = -\sqrt{\frac{j+1}{j}} \frac{4\pi^2}{\omega^{3/2}} \delta(|\mathbf{k}| - \omega) Y_{jm}(\mathbf{n})\]
+($\mathbf{n} = \mathbf{k}/\omega$). Substituting this expression in (46.1) and carrying out the integration over $\dd |\mathbf{k}|$, we obtain
+\[V_{fi} = -e \sqrt{\frac{j+1}{j}} \frac{\omega}{2\pi} \int \dd^3x \cdot \rho_{fi}(\mathbf{r}) \int \dd o_n \e^{-\ii \mathbf{k} \cdot \mathbf{r}} Y_{jm}^*(\mathbf{n}).\tag{46.2}\]
+To calculate the inner integral, we use the expansion (24.12), written in the form
+\[\e^{\ii \mathbf{k} \cdot \mathbf{r}} = 4\pi \sum_{l=0}^{\infty} \sum_{m=-l}^l i^l g_l(kr) Y_{lm}^*(\mathbf{k}/k) Y_{lm}(\mathbf{r}/r),\tag{46.3}\]
+where
+\[g_l(kr) = \sqrt{\frac{\pi}{2kr}} J_{l+\frac{1}{2}}(kr);\tag{46.4}\]
+see QM, (34.3).\fn{The normalization of the functions $g_l$ is such that their asymptotic form as $kr \rightarrow \infty$ is
+\[g_l(kr) \approx (1/kr) \sin(kr - \frac{1}{2}l\pi).\tag{46.4a}\]}
+
+Substitution of this expansion in (46.2) gives
+\[\int \e^{-\ii \mathbf{k} \cdot \mathbf{r}} Y_{jm}^*(\mathbf{n}) \dd o_n = 4\pi i^{-l} g_l(kr) Y_{jm}^*(\mathbf{r}/r);\]
+the remaining terms are zero because of the orthogonality of the spherical harmonics. On account of the condition $a/\lambda \ll 1$, only distances such that $kr \ll 1$ will be important in the integral with respect to $\dd^3x$. We can therefore replace the
+% Source PDF 182
+\origpage{168}%
+functions $g_j(kr)$ by the first terms of their expansions in powers of $kr$:\fn{The power of $kr$ is equal to the order of the function $Y_{jm}$ by which $g_j$ is multiplied. This justifies the neglect of the terms in A which contain higher-order spherical harmonics.}
+\[g_j(kr) \approx (kr)^j / (2j + 1)!!.\tag{46.5}\]
+The result is
+\[V_{fi} = (-1)^{m+1} i^j \sqrt{\frac{(2j+1)(j+1)}{\pi j}} \frac{\omega^{j+\frac{1}{2}}}{(2j+1)!!} e(Q_{j,-m}^{(e)})_{fi},\tag{46.6}\]
+with the notation
+\[(Q_{jm}^{(e)})_{fi} = \sqrt{\frac{4\pi}{2j+1}} \int \rho_{fi}(\mathbf{r}) r^j Y_{jm}(\mathbf{r}/r) \dd^3x\tag{46.7}\]
+$(Y_{j,-m} = (-1)^{j-m} Y_{jm}^*)$. The quantities (46.7) are called the 2\textsuperscript{j}-pole electric transition moments of the system, by analogy with the corresponding classical quantities (Fields, \S{}41).\fn{The multipole moments are defined without the factor $e$, since in this book the currents also are defined without the charge factor.}
+
+For an electron in an external field, $\rho_{fi} = \psi_j^* \psi_i$, and the quantities (46.7) are then calculated as the matrix elements of the classical quantity
+\[Q_{jm}^{(e)} = \sqrt{\frac{4\pi}{2j+1}} r^j Y_{jm}.\]
+In the non-relativistic case (as regards the particle velocities), the transition moment can in principle be calculated similarly for any system of $N$ interacting particles. The transition density is expressed in terms of the wave functions of the system by
+\[\rho_{fi}(\mathbf{r}) = \int \psi_j^*(\mathbf{r}_1, \dots, \mathbf{r}_N) \psi_i(\mathbf{r}_1, \dots, \mathbf{r}_N) \sum_{n=1}^N \delta(\mathbf{r} - \mathbf{r}_n) \dd^3x_1 \dots \dd^3x_N,\tag{46.8}\]
+where the integral is taken over the whole of configuration space.\fn{A situation can occur where the transition probability vanishes according to the approximate selection rules, valid only when the spin-orbit interaction of the electrons is neglected. Then, to obtain a non-zero result, we must use the wave functions with the relativistic correction which takes account of this interaction.
+|| It might appear at first sight that, owing to the isotropy of space, the total probability of photon emission ought not to depend on the value of $m$. The incorrectness of this conclusion is easily seen if we notice that different final states of the system (for a given initial state) correspond to the emission of photons with different values of $m$; cf.~the rule (46.16) below.}
+
+The photon wave function used here corresponds (in the coordinate representation) to normalization by the delta function on the $\omega$ scale, as assumed in formula (44.2). Substituting (46.6), we find the probability of $Ej$ radiation:||
+\[w_{jm}^{(e)} = \frac{2(2j+1)(j+1)}{j[(2j+1)!!]^2} \omega^{2j+1} e^2 |(Q_{j,-m}^{(e)})_{fi}|^2.\tag{46.9}\]
+% Source PDF 183
+\origpage{169}%
+In particular, for $j = 1$ we have
+\[w_{1m}^{(e)} = \frac{4\omega^3}{3} e^2 |(Q_{1,-m}^{(e)})_{fi}|^2.\tag{46.10}\]
+The quantities $Q_{1m}^{(e)}$ are related to the components of the electric dipole moment vector by
+\[eQ_{10}^{(e)} = id_z, \quad eQ_{1,\pm 1}^{(e)} = \mp \frac{i}{\sqrt{2}} (d_x \pm id_y).\tag{46.11}\]
+Summing (46.10) with respect to $m$, we naturally obtain the earlier formula (45.7) for the total probability of dipole radiation.
+
+The angular distribution of multipole radiation is given by formula (7.11). When this is normalized to the total emission probability $w_{jm}$, we have
+\[\begin{aligned} \dd w_{jm} &= |\mathbf{Y}_{jm}^{(e)}(\mathbf{n})|^2 w_{jm} \dd o \\ &= \frac{w_{jm}}{j(j+1)} |\nabla_{\mathbf{n}} Y_{jm}|^2 \dd o. \end{aligned}\tag{46.12}\]
+In particular, for $j = 1$,
+\[Y_{10} = i \sqrt{\frac{3}{4\pi}} \cos \theta, \quad Y_{1,\pm 1} = \mp i \sqrt{\frac{3}{8\pi}} \sin \theta \cdot e^{\pm \ii \phi},\]
+where $\theta$ and $\phi$ are the polar angle and azimuth of the direction $\mathbf{n}$ relative to the $z$-axis. On calculating the gradient, we find that the angular distribution of dipole radiation with a definite value of $m$ is given by
+\[\dd w_{10} = w_{10} \frac{3}{8\pi} \sin^2 \theta \dd o, \quad \dd w_{1,\pm 1} = w_{1,\pm 1} \frac{3}{8\pi} \frac{1 + \cos^2 \theta}{2} \dd o.\tag{46.13}\]
+These expressions could also, of course, be obtained from formula (45.6) by putting firstly (for $m = 0$) $d_x = d_y = 0$, $d_z = d$, secondly (for $m = \pm 1$) $d_y = \mp id_x = d/\sqrt{2}$, $d_z = 0$.
+
+If the order of magnitude of the dimensions of the system (atom or nucleus) is $a$, then that of the electric multipole moments is, in general, $Q_{jm}^{(e)} \sim a^j$. The probability of multipole radiation is
+\[w_{jm}^{(e)} \sim \alpha k(ka)^{2j}.\tag{46.14}\]
+When the multipole order increases by one, the probability decreases by a factor $\sim (ka)^2$.
+
+The laws of conservation of angular momentum and parity imply certain selection rules which restrict the possible changes in the state of the radiating system. If the initial angular momentum of the system is $J_i$, then, after emission of a photon with angular momentum $j$, the angular momentum of the system can have
+% Source PDF 184
+\origpage{170}%
+only those values $J_f$ which are in accordance with the angular momentum addition rule ($\mathbf{J}_i - \mathbf{J}_f = \mathbf{j}$):
+\[|J_i - J_f| \leq j \leq J_i + J_f.\tag{46.15}\]
+For given values of $J_i$ and $J_f$, the same rule (46.15) specifies the possible values of the photon angular momentum $j$. But, since the probability of emission decreases rapidly with increasing $j$, the emission occurs principally with the lowest possible multipole order.
+
+The components $M_i$ and $M_f$ of the angular momenta $\mathbf{J}_i$ and $\mathbf{J}_f$, and $m$ of the photon angular momentum, satisfy the relation
+\[M_i - M_f = m,\tag{46.16}\]
+which is obvious from the same law of addition of angular momenta.
+
+The parities $P_i$ and $P_f$ of the initial and final states of the radiating system must be such that $P_f P_{ph} = P_i$, where $P_{ph}$ is the parity of the emitted photon. Since the parities can have only the values $\pm 1$, this condition may also be written
+\[P_i P_f = P_{ph}.\tag{46.17}\]
+For an electric photon $P_{ph} = (-1)^j$, and the parity selection rule for electric multipole radiation is therefore
+\[P_i P_f = (-1)^j.\tag{46.18}\]
+The selection rules for total angular momentum and for parity are entirely rigorous and must be satisfied in emission by any systems. There may also be other rules which are more restrictive and which arise from certain properties of the structure of particular radiating systems. These latter rules must of necessity be approximate to some extent; they will be discussed in later sections of this chapter.
+
+The dependence of the emission probability on the quantum numbers $m$, $M_i$ and $M_f$ is entirely determined by the tensor character of the multipole moments. The quantities $Q_{jm}$ with a given $j$ form a spherical tensor of rank $j$. The dependence of its matrix elements on these quantum numbers is given by the formula
+\[|\langle n_f J_f M_f | Q_{j,-m} | n_i J_i M_i \rangle|^2 = \begin{pmatrix} J_f & j & J_i \\ M_f & m & -M_i \end{pmatrix}^2 |\langle n_f J_f | Q_i | n_i J_i \rangle|^2\tag{46.19}\]
+(see QM, (107.6)), where $n$ conventionally denotes all the quantum numbers specifying the state of the system, other than $J$ and $M$. The reduced matrix elements on the right of (46.19) do not depend on $m$, $M_i$, $M_f$. On substituting this formula in (46.9), we obtain the required dependence, which is proportional to
+\[\begin{pmatrix} J_f & j & J_i \\ M_f & m & -M_i \end{pmatrix}^2;\]
+% Source PDF 185
+\origpage{171}%
+here it is, of course, assumed that the emitter is not in an external field, and that the transition frequency $\omega$ is thus independent of $M_i$ and $M_f$.
+
+Summing the probability over all values of $M_f$ (for a given $M_i$), we have the total probability of emission of a photon of a given frequency from the initial level $n_i, J_i$ of the system. It is obvious from the isotropy of space that this quantity must also be independent of the initial value $M_i$. The summation is carried out by means of the formula
+\[\sum_{M_f} |\langle n_f J_f M_f | Q_{j,-m} | n_i J_i M_i \rangle|^2 = \frac{1}{2J_i+1} |\langle n_f J_f | Q_j | n_i J_i \rangle|^2\tag{46.20}\]
+(see QM, (107.11)).
+
+\section{Magnetic multipole radiation}
+
+The wave function of a magnetic photon is $A^\mu = (0, \mathbf{A})$, where $\mathbf{A}$ is given by (7.6). Substitution in (46.1) gives for the transition matrix element
+\[V_{fi} = -e \frac{\sqrt{\omega}}{2\pi} \int \dd^3x \cdot \mathbf{j}_{fi}(\mathbf{r}) \int \dd o_n \cdot \e^{-\ii \mathbf{k} \cdot \mathbf{r}} \mathbf{Y}_{jm}^{(m)*}(\mathbf{n}).\tag{47.1}\]
+The components of the vector $\mathbf{Y}_{jm}^{(m)}$ can be expressed in terms of the spherical harmonics of order $j$, as shown in (7.16). Again using the expansion (46.3), we obtain for the inner integral
+\[\int \e^{-\ii \mathbf{k} \cdot \mathbf{r}} \mathbf{Y}_{jm}^{(m)*}(\mathbf{n}) \dd o_n = 4\pi i^{-j} g_j(kr) \mathbf{Y}_{jm}^{(m)*}(\mathbf{r}/r),\]
+and, on substituting $g_j$ from (46.5),\fn{The current $\mathbf{j}$ must not be confused with the angular momentum $j$.}
+\[V_{fi} = -ei^{-j} \frac{2\omega^{j+\frac{1}{2}}}{(2j+1)!!} \int \mathbf{j}_{fi}(\mathbf{r}) r^j \cdot \mathbf{Y}_{jm}^{(m)*}(\mathbf{r}/r) \dd^3x.\]
+Here we must substitute, in accordance with the definition (7.4),
+\[\mathbf{Y}_{jm}^{(m)}(\mathbf{r}/r) = \frac{1}{\sqrt{[j(j+1)]}} \mathbf{r} \times \nabla Y_{jm};\]
+we then transform the integrand by means of the formula
+\[\mathbf{r}^j \mathbf{j}_{fi} \cdot \mathbf{r} \times \nabla Y_{jm}^* = -\mathbf{r} \times \mathbf{j}_{fi} \cdot \nabla(r^j Y_{jm}^*),\]
+obtaining
+\[V_{fi} = (-1)^m i^j \sqrt{\frac{(2j+1)(j+1)}{\pi j}} \frac{\omega^{j+\frac{1}{2}}}{(2j+1)!!} e(Q_{j,-m}^{(m)})_{fi},\tag{47.2}\]
+% Source PDF 186
+\origpage{172}%
+with the notation
+\[(Q_{jm}^{(m)})_{fi} = \frac{1}{j+1} \sqrt{\frac{4\pi}{2j+1}} \int \mathbf{r} \times \mathbf{j}_{fi} \cdot \nabla(r^j Y_{jm}) \dd^3x.\tag{47.3}\]
+These are called the 2\textsuperscript{i}-pole magnetic transition moments.
+
+Because of the analogy between the expressions (47.2) and (46.6) for the emission probability, we obtain a formula which differs from (46.10) only in that the electric moments are replaced by magnetic moments. Formula (46.12) for the angular distribution also remains valid (as has already been mentioned in connection with (7.11)).
+
+Let us analyse the form of (47.3) when $j = 1$. In this case, the functions are
+\[\sqrt{\frac{4\pi}{3}} r Y_{10} = iz, \quad \sqrt{\frac{4\pi}{3}} r Y_{1,\pm 1} = \mp \frac{i}{\sqrt{2}} (x \pm iy),\]
+and their gradients are simply the spherical unit vectors $\mathbf{e}^{(0)}$, $\mathbf{e}^{(\pm 1)}$ (7.14). The quantities $e(Q_{jm}^{(m)})_{fi}$ are therefore the spherical components of the vector
+\[\bm{\mu}_{fi} = \frac{1}{2} e \int \mathbf{r} \times \mathbf{j}_{fi} \dd^3x,\tag{47.4}\]
+which is similar in form to the classical magnetic moment (see \emph{Fields}, \S{}44). The total probability of $M1$ radiation is given in terms of this quantity by the formula (in ordinary units)
+\[w = (4\omega^3/3\hbar c^3) |\bm{\mu}_{fi}|^2.\tag{47.5}\]
+We shall show how formula (47.4) is related to the usual non-relativistic quantum expression for the magnetic moment operator.
+
+The expression for the transition current is (see \emph{QM}, \S{}115)
+\[\mathbf{j}_{fi} = -\frac{i}{2m} (\psi^* \nabla \psi_i - \psi_i \nabla \psi^*_f) + \frac{\mu}{es} \nabla\times (\psi^* \hat{s} \psi_i),\tag{47.6}\]
+where $\mu$ is the magnetic moment of the particle and $s$ its spin. Hence
+\[\bm{\mu}_{fi} = -\frac{ie}{4m} \int \psi^*(\mathbf{r} \times \nabla) \psi_i \dd^3x + \frac{ie}{4m} \int \psi_i(\mathbf{r} \times \nabla) \psi^*_f \dd^3x + \frac{\mu}{2s} \int \mathbf{r} \times \nabla\times (\psi^* \hat{s} \psi_i) \dd^3x.\tag{47.7}\]
+In the second term, we write
+\[\int \psi_i(\mathbf{r} \times \nabla) \psi^*_f \dd^3x = - \int \psi^*_f(\mathbf{r} \times \nabla) \psi_i \dd^3x + \int \nabla\times (\mathbf{r} \psi^*_f \psi_i) \dd^3x.\]
+The last integral can be transformed into one over an infinitely distant surface, and
+% Source PDF 187
+\origpage{173}%
+is zero. Thus the first two terms in (47.7) are equal. In the third term, we transform the integral as follows (temporarily writing $\mathbf{F} = \psi_i^* \hat{s} \psi_i$):
+\[\int \mathbf{r} \times (\nabla \times \mathbf{F}) \dd^3x = \oint \mathbf{r} \times (\dd \mathbf{f} \times \mathbf{F}) - \int (\mathbf{F} \times \nabla) \times \mathbf{r} \dd^3x.\]
+The surface integral is zero, and in the last term
+\[(\mathbf{F} \times \nabla) \times \mathbf{r} = -\mathbf{F} \nabla\cdot \mathbf{r} + \mathbf{F} = -2\mathbf{F}.\]
+Thus,
+\[\int \mathbf{r} \times \nabla\times  \mathbf{F} \dd^3x = 2 \int \mathbf{F} \dd^3x.\]
+The expression for $\mu_{fi}$ therefore becomes
+\[\mu_{fi} = \int \psi_i^* \left( \frac{e}{2m} \hat{\mathbf{L}} + \frac{\mu}{s} \hat{s} \right) \psi_i \dd^3x,\tag{47.8}\]
+where $\hat{\mathbf{L}} = -\ii \mathbf{r} \times \nabla$ is the particle orbital angular momentum operator. This is, as it should be, the matrix element of the operator
+\[\hat{\mu} = \frac{e}{2m} \hat{\mathbf{L}} + \frac{\mu}{s} \hat{s},\tag{47.9}\]
+which contains the operators of the orbital and intrinsic magnetic moments of the particle.
+
+The selection rules for magnetic multipole radiation are analogous to those for the electric case: the rules (46.15), (46.16) again apply to the total angular momentum, and the parity rule is
+\[P_i P_f = (-1)^{j+1},\tag{47.10}\]
+which is obtained by substituting in (46.17) the parity of the $Mj$ photon, $P_{ph} = (-1)^{j+1}$.
+
+\section{Angular distribution and polarization of the radiation}
+
+The formulae derived in \S{}\S{}46 and 47 relate to the emission of a photon with definite values of the angular momentum $j$ and component thereof $m$. It was accordingly assumed that the radiating system (a nucleus, say) has not only definite values of the angular momentum $J$ but also definite polarizations, i.e.~values of $M$, both before and after the emission.
+
+Let us now consider the more general case of emission by a partially polarized nucleus (whose dimensions are again assumed small in comparison with the wavelength). The emitted photon again has a definite angular momentum $j$, but may be partially polarized. Let us find the emission probability as a function of the
+% Source PDF 188
+\origpage{174}%
+direction $\mathbf{n}$ of the photon. This probability must be expressed in terms of density matrices which describe the polarization states of the nucleus and the photon.
+
+For this purpose, we shall first write down the emission probability as a function of the direction $\mathbf{n}$ and helicity $\lambda$ of the photon ($\lambda = \pm 1$), for the case where the initial and final nuclei have definite values $J_i, M_i; J_f, M_f$.
+
+The matrix element for emission of a photon with definite values $j, m$ is proportional to the matrix element of the (electric or magnetic) $2^j$-pole moment of the nucleus:
+\[\langle J_f M_f; jm | V | J_i M_i \rangle \propto (-1)^m \langle J_f M_f | Q_{j,-m} | J_i M_i \rangle.\tag{48.1}\]
+The wave function of the emitted photon (in the momentum representation) is proportional to $\mathbf{Y}_{jm}^{(e)}(\mathbf{n})$ or $\mathbf{Y}_{jm}^{(m)}(\mathbf{n})$. The wave function of a photon whose momentum is in the direction $\mathbf{n}$ and whose helicity is $\lambda$ is proportional to the polarization vector $\mathbf{e}^{(\lambda)}$. The matrix element for emission of a photon $\mathbf{n}$, $\lambda$ is found by multiplying (48.1) by the projection of the wave function of the state $|jm\rangle$ on that of the state $|\mathbf{n}\lambda\rangle$:
+\[\langle J_f M_f; \mathbf{n}\lambda | V | J_i M_i \rangle \propto (-1)^m \langle J_f M_f | Q_{j,-m} | J_i M_i \rangle \mathbf{e}^{(\lambda)*} \cdot \mathbf{Y}_{jm}.\]
+According to (16.23), for photons of either type
+\[\mathbf{e}^{(\lambda)*} \cdot \mathbf{Y}_{jm}(\mathbf{n}) \propto D_{\lambda m}^{(j)}(\mathbf{n}).\tag{48.2}\]
+The matrix element of the multipole moment can be expressed in the usual way in terms of the reduced element. Thus we find the transition probability amplitude in the form
+\[\langle J_f M_f; \mathbf{n}\lambda | V | J_i M_i \rangle \propto (-1)^{J_f - M_f + m} \begin{pmatrix} J_f & j & J_i \\ -M_f & -m & M_i \end{pmatrix} Q D_{\lambda m}^{(j)}(\mathbf{n}),\tag{48.3}\]
+where $Q$ denotes $\langle J_f | Q | J_i \rangle$.
+
+We can now proceed to the general case of mixed polarization states. According to the general rules of quantum mechanics, the transition probability is proportional to the expression\fn{If the initial and final states of the system are described by the superpositions
+\[\psi^{(i)} = \sum_n a_n \psi_n^{(i)}, \quad \psi^{(f)} = \sum_m b_m \psi_m^{(f)},\]
+then the matrix element is
+\[\langle f | V | i \rangle = \sum_{m,n} b_m^* a_n V_{mn},\]}
+\[\sum_{(m)} \langle J_f M_f; \mathbf{n}\lambda | V | J_i M_i \rangle \langle J_f M_f'; \mathbf{n}\lambda' | V | J_i M_i' \rangle^* \times \langle M_i | \rho^{(i)} | M_i' \rangle \langle M_f' | \rho^{(f)} | M_f \rangle \langle \lambda' | \rho^{(\gamma)} | \lambda \rangle,\tag{48.4}\]
+% Source PDF 189
+\origpage{175}%
+where $\rho^{(i)}, \rho^{(f)}, \rho^{(\gamma)}$ are the density matrices of the initial nucleus, the final nucleus and the emitted photon; the symbol $(m)$ beneath the summation sign indicates that the sum is taken over all the $m$-type quantities which occur twice ($M_i, M'_i, M_f, M'_f, \lambda, \lambda'$). Then (48.3) is to be substituted in (48.4).
+
+Let $w(\mathbf{n})$ do denote the probability of emission of a photon into the solid angle $\dd o$. The total probability of emission, in any direction and with any polarizations of the photon and the final nucleus, is evidently independent of the initial polarization state of the nucleus, is given by formulae already known, and is of no interest here. We shall therefore arbitrarily normalize the probability $w(\mathbf{n})$ to unity. The result is\fn{In transforming the sign factor note that the numbers $2J_i, 2J_f, 2M_i, 2M_f$ have the same parity; $j$ and $m$ are integers, and $\lambda = \pm 1$.}
+\[w(\mathbf{n}) = \frac{(2j+1)(2J_i+1)}{8\pi} \sum_{(m)} (-1)^{2J_i-M_i-M'_i} D_{\lambda m}^{(j)} D_{\lambda' m'}^{(j)*} \times \\ \times \begin{pmatrix} J_f & j & J_i \\ -M_f & -m & M_i \end{pmatrix} \begin{pmatrix} J_f & j & J_i \\ -M_f' & -m' & M_i' \end{pmatrix} \times \\ \times \langle M_i | \rho^{(i)} | M_i' \rangle \langle M_f' | \rho^{(f)} | M_f \rangle \langle \lambda' | \rho^{(\gamma)} | \lambda \rangle;\]
+it will be seen below that the normalization is correct. This formula can be transformed by using the series expansion QM (110.2) for the product of the two $D$ functions:
+\[D_{\lambda m}^{(j)} D_{\lambda' m'}^{(j)*} = (-1)^{\lambda'+m'} D_{\lambda m}^{(j)} D_{-\lambda', -m'}^{(j)} \\ = (-1)^{\lambda+m} \sum_L (2L+1) \begin{pmatrix} j & j & L \\ \lambda & -\lambda' & -\Lambda \end{pmatrix} \begin{pmatrix} j & j & L \\ m & -m' & -\mu \end{pmatrix} D_{\Lambda \mu}^{(L)},\]
+where $\Lambda = \lambda - \lambda', \mu = m - m'$ and $L$ takes integral values $\geq 2j$. Thus we have finally
+\[w(\mathbf{n}) = \frac{(2j+1)(2J_i+1)}{8\pi} \sum_L \sum_{(m)} (-1)^{2J_i-M_i-M'_i+m+1} (2L+1) \times \\ \times \begin{pmatrix} j & j & L \\ \lambda & -\lambda' & -\Lambda \end{pmatrix} \begin{pmatrix} j & j & L \\ m & -m' & -\mu \end{pmatrix} \begin{pmatrix} J_f & j & J_i \\ -M_f & -m & M_i \end{pmatrix} \begin{pmatrix} J_f & j & J_i \\ -M_f' & -m' & M_i' \end{pmatrix} \times \\ \times D_{\Lambda \mu}^{(L)}(\mathbf{n}) \langle M_i | \rho^{(i)} | M_i' \rangle \langle M_f' | \rho^{(f)} | M_f \rangle \langle \lambda' | \rho^{(\gamma)} | \lambda \rangle.\tag{48.5}\]
+and its square is
+\[|\langle f | V | i \rangle|^2 = \sum_{n, n', m, m'} V_{mn} V_{n'n'}^* a_n a^* b_m b_{m'}^*.\]
+The case of mixed states is obtained by making the changes
+\[a_n a^* \rightarrow \rho^{(i)}_{nn'}, \quad b_m b^* \rightarrow \rho^{(f)}_{mm'},\]
+so that
+\[|\langle f | V | i \rangle|^2 \rightarrow \sum_{n, n', m, m'} V_{mn} V_{n'n'}^* \rho^{(i)}_{nn'} \rho^{(f)}_{mm'}.\]
+
+% Source PDF 190
+\origpage{176}%
+As previously, $\Sigma_{(m)}$ denotes summation over all $m$-type quantities which occur twice. Here it must be noted that $\lambda$ and $\lambda'$ differ from the other quantities, since they have only two values, $\lambda, \lambda' = \pm 1$, corresponding to the two polarizations of the photon, and not $2j + 1$ values for any given $j$.
+
+Formula (48.5) embodies all the necessary information about the angular distribution and polarization of the emitted photons, and also about the polarization of the secondary nuclei (i.e.~those which have emitted a photon). It is assumed that the initial density matrix is given.
+
+ANGULAR DISTRIBUTION
+
+The angular distribution of the photons is obtained by summation over all polarizations of the photon and the secondary nucleus. The averaging with respect to polarizations is done by substituting the density matrices of the unpolarized states:
+\[\langle \lambda | \rho^{(\gamma)} | \lambda' \rangle = \frac{1}{2} \delta_{\lambda\lambda'}, \quad \langle M_f | \rho^{(f)} | M_f' \rangle = \frac{1}{2J_f + 1} \delta_{M_f M_f'},\tag{48.6}\]
+after which the summation amounts to a multiplication by 2 for the photon or by $2J_f + 1$ for the nucleus. Thus the summation is effected by simply making the changes
+\[\langle \lambda | \rho^{(\gamma)} | \lambda' \rangle \rightarrow \delta_{\lambda\lambda'}, \quad \langle M_f | \rho^{(f)} | M_f' \rangle \rightarrow \delta_{M_f M_f'},\tag{48.7}\]
+and the angular distribution is
+\[\begin{aligned} \bar{w}(\mathbf{n}) = & \frac{(2j + 1)(2J_i + 1)}{8\pi} \sum_L \sum_{(m)} (-1)^{m'+1} (2L + 1) D_{0\mu}^{(L)}(\mathbf{n}) \times \\ & \times \begin{pmatrix} j & j & L \\ \lambda & -\lambda & 0 \end{pmatrix} \begin{pmatrix} j & j & L \\ m & -m' & -\mu \end{pmatrix} \begin{pmatrix} J_f & j & J_i \\ -M_f & -m & M_i \end{pmatrix} \begin{pmatrix} J_f & j & J_i \\ -M_f & -m' & M_i' \end{pmatrix} \times \\ & \times \langle M_i | \rho^{(i)} | M_i' \rangle. \end{aligned}\]
+This formula can be considerably simplified by carrying out the summation over $m$-type quantities. First of all, we note that
+\[\begin{pmatrix} j & j & L \\ \lambda & -\lambda & 0 \end{pmatrix} = (-1)^L \begin{pmatrix} j & j & L \\ -\lambda & \lambda & 0 \end{pmatrix},\tag{48.8}\]
+and therefore
+\[\begin{aligned} \sum_{\lambda=\pm 1} \begin{pmatrix} j & j & L \\ \lambda & -\lambda & 0 \end{pmatrix} = 2 \begin{pmatrix} j & j & L \\ 1 & -1 & 0 \end{pmatrix} \text{ for even } L, \\ & = 0 \quad \text{for odd } L. \end{aligned}\]
+In the sum over $L$, therefore, only the terms with even $L$ remain, and it involves
+% Source PDF 191
+\origpage{177}%
+only even-order spherical harmonics $D_{0\mu}^{(L)}$. This result is obvious a priori, since, by the conservation of parity, the probability must be unchanged by inversion, i.e.~by putting $\mathbf{n} \rightarrow -\mathbf{n}$.
+
+Thus we have
+\[\begin{aligned} \bar{w}(\mathbf{n}) = & \frac{(2j+1)(2J_i+1)}{4\pi} \sum_L (2L+1) \binom{j}{1} \binom{j}{-1} \binom{L}{0} D_{0\mu}^{(L)}(\mathbf{n}) \times \\ & \times \sum_{(m)} (-1)^{m+1} \binom{j}{m} \binom{j}{-m'} \binom{L}{-\mu} \binom{J_f}{-M_f} \binom{j}{-m} \binom{J_i}{M_i} \binom{J_f}{-M_f} \binom{j}{-m'} \binom{J_i}{M_i'} \times \\ & \times \langle M_i | \rho^{(i)} | M_i' \rangle. \end{aligned}\]
+The normalization here is easily verified: with the formula
+\[\int D_{0\mu}^{(L)}(\mathbf{n}) \dd o/4\pi = \delta_{L0} \delta_{\mu 0},\]
+integration over all directions leaves only the term with $L=0$, $\mu=0$, and the formulae
+\[\begin{aligned} \binom{j}{m} \binom{j}{-m} \binom{0}{0} &= (-1)^{j-m} \frac{1}{\sqrt{(2j+1)}}, \\ \sum_{M_f, m} \binom{J_f}{-M_f} \binom{j}{-m} \binom{J_i}{M_i}^2 &= \frac{1}{2J_i+1}, \quad \text{tr } \rho^{(i)} = 1 \end{aligned}\]
+then show that the integral is equal to unity.
+
+The further summation with respect to $m$, $m'$, $M_f$ in the inner sum in $\bar{w}(\mathbf{n})$ is effected by means of QM, (108.4). The final expression for the photon angular distribution is
+\[\begin{aligned} \bar{w}(\mathbf{n}) = & (-1)^{1+J_i+J_f} \frac{(2j+1)\sqrt{(2J_i+1)}}{4\pi} \times \\ & \times \sum_{L \text{ even}} (-i)^L \sqrt{(2L+1)} \binom{j}{1} \binom{j}{-1} \binom{L}{0} \left\{ \begin{matrix} J_i & J_i & L \\ & j & J_f \end{matrix} \right\} \sum_{\mu} \mathcal{P}_{L\mu}^{(i)*} D_{0\mu}^{(L)}(\mathbf{n}), \end{aligned} \tag{48.9}\]
+where
+\[\mathcal{P}_{L\mu}^{(i)} = i^L \sqrt{[(2L+1)(2J_i+1)]} \sum_{M_f, M_i} (-1)^{J_i-M_i} \binom{J_i}{-M_i'} \binom{L}{\mu} \binom{J_i}{M_i} \langle M_i | \rho^{(i)} | M_i' \rangle, \tag{48.10}\]
+\[\mathcal{P}_{L\mu}^{(i)*} = (-1)^{L-\mu} \mathcal{P}_{L,-\mu}^{(i)}.\]
+The inner sum in (48.9) is taken over all $|\mu| \leq L$, and the outer sum over all even $L$ such that
+\[L \leq 2j, \quad L \leq 2J_i. \tag{48.11}\]
+% Source PDF 192
+\origpage{178}%
+(These conditions result from the triangle rule which has to be satisfied by the quantities in the 3j-symbols that appear in (48.9), (48.10).) The number of terms in the sum is therefore usually small. For instance, when $J_i = 0$ or $\frac{1}{2}$, only the term with $L = 0$ remains, and the radiation is isotropic; this term is easily seen to equal $\frac{1}{4}$, as it should by the normalization condition. When $J_i = 1$ or $3/2$, or $j = 1$, the two terms with $L = 0$ or 2 remain in the sum over $L$. If the density matrix $\rho^{(i)}$ is diagonal ($M_i = M_i'$), then $\mu = 0$, and the distribution function (48.9) becomes an expansion in Legendre polynomials; according to (16.5) and QM, (58.23), the functions $D_{00}^{(L)}$ are the functions $P_L$ ($\cos \theta$). Finally, if
+\[\langle M_i | \rho^{(i)} | M_i' \rangle = \frac{1}{2J_i + 1} \delta_{M_i M_i'},\]
+i.e.~if the initial nucleus is unpolarized, then all the $\mathcal{P}_{L\mu}^{(i)}$ are zero except $\mathcal{P}_{00}^{(i)} = 1$.\fn{Using the result that
+\[\begin{pmatrix} J & 0 & J \\ -M' & 0 & M \end{pmatrix} = (-1)^{J-M} \frac{1}{\sqrt{(2J+1)}} \delta_{MM'},\]
+we have
+\[\begin{aligned} \sum_{M,M'} (-1)^{J-M'} \begin{pmatrix} J & L & J \\ -M' & \mu & M \end{pmatrix} \delta_{MM'} = \sqrt{(2J+1)} \sum_{M,M'} \begin{pmatrix} J & L & J \\ -M' & \mu & M \end{pmatrix} \begin{pmatrix} J & 0 & J \\ -M' & 0 & M \end{pmatrix} \\ = \sqrt{(2J+1)} \delta_{L0} \delta_{\mu 0}, \end{aligned}\]
+and the conclusion stated then follows from the definition (48.10).}
+
+The quantities $\mathcal{P}_{L\mu}$ are convenient characteristics of the polarization state of the nucleus, and will be called \emph{polarization moments}. Formula (48.10) defines them in terms of the density matrix $\rho_{MM'}$. The inverse formula expressing the density matrix in terms of the polarization moments is easily verified:
+\[\rho_{MM'} = \sum_{L,\mu} \sqrt{\frac{2L+1}{2J+1}} i^{-L} (-1)^{J-M'} \begin{pmatrix} J & L & J \\ -M' & \mu & M \end{pmatrix} \mathcal{P}_{L\mu}.\tag{48.12}\]
+Let $f_{L\mu}$ be a spherical tensor depending on the polarization state of the nucleus. According to the general rules (see QM, (14.8)), its mean value in a state having the density matrix $\rho_{MM'}$ is
+\[\bar{f}_{L\mu} = \sum_{M,M'} \rho_{MM'} \langle JM' | f_{L\mu} | JM \rangle.\tag{48.13}\]
+Expressing the matrix elements of the $f_{L\mu}$ in terms of the reduced element $\langle J | f_L | J \rangle$ by means of the formula
+\[\langle JM' | f_{L\mu} | JM \rangle = i^L (-1)^{J-M'} \begin{pmatrix} J & L & J \\ -M' & \mu & M \end{pmatrix} \langle J | f_L | J \rangle,\]
+% Source PDF 193
+\origpage{179}%
+and using the polarization moments as defined by (48.10), we obtain
+\[\bar{f}_{L\mu} = \frac{\langle J || f_L || J \rangle}{\sqrt{[(2L+1)(2J+1)]}} \mathcal{P}_{L\mu}.\tag{48.14}\]
+PHOTON POLARIZATION
+
+When the matrices $\rho^{(\gamma)}$ and $\rho^{(f)}$, as well as $\rho^{(i)}$, are specified, formula (48.5) determines the probability of a transition in which a photon is emitted, and the nucleus left, in definite polarization states. Such states are essentially characteristic not of the emission process as such, but of the detectors which record the photon and the recoil nucleus and distinguish definite polarizations of these. There is another and more natural formulation of the problem, in which the final state of the ``nucleus + photon'' system is not specified from the start, and the polarization density matrix of this state is to be determined, with only the direction of the photon emission fixed.
+
+The answer to this problem is given by the same formula (48.5). If this is written as
+\[w = \bar{w}(\mathbf{n}) \sum_{(m)} \langle M_f; \mathbf{n}\lambda | \rho | M_f'; \mathbf{n}\lambda' \rangle \langle \lambda' | \rho^{(\gamma)} | \lambda \rangle \langle M_f'' | \rho^{(f)} | M_f \rangle,\tag{48.15}\]
+then the expression $\langle M_f; \mathbf{n}\lambda | \rho | M_f'; \mathbf{n}\lambda' \rangle$ is the required density matrix, since according to the general rules of quantum mechanics the probability $w$ of a transition to a specified state is given by its ``projection'' on the given $\rho^{(\gamma)}$, $\rho^{(f)}$. The factor $\bar{w}(\mathbf{n})$ is written in (48.15) so that this matrix shall be normalized by the usual condition,
+\[\sum_{\lambda, M_f} \langle M_f; \mathbf{n}\lambda | \rho | M_f; \mathbf{n}\lambda' \rangle = 1.\]
+If we want the polarization of the photon alone, a summation over $M_f = M_f'$ is necessary:
+\[\langle \mathbf{n}\lambda | \rho | \mathbf{n}\lambda' \rangle = \sum_{M_f} \langle M_f; \mathbf{n}\lambda | \rho | M_f; \mathbf{n}\lambda' \rangle.\]
+Using a derivation exactly similar to that of (48.9), we obtain
+\[\begin{aligned} \langle \mathbf{n}\lambda | \rho | \mathbf{n}\lambda' \rangle = & (-1)^{1+J_i+J_f} \frac{(2j+1)\sqrt{(2J_i+1)}}{8\pi\bar{w}(\mathbf{n})} \times \\ & \times \sum_f (-i)^L \sqrt{(2L+1)} \binom{j}{\lambda} \binom{j}{-\lambda'} \binom{L}{\Lambda} \binom{J_i}{j} \binom{J_i}{j} \binom{L}{J_f} \sum_\mu \mathcal{P}_{L\mu}^{(i)*} D_{\Lambda\mu}^L(\mathbf{n}), \end{aligned}\tag{48.16}\]
+where $\Lambda = \lambda - \lambda'$, and the summation is over all integral values of $L$ which satisfy the conditions (48.11).
+
+In particular, circular polarization is determined by the Stokes parameter
+\[\xi_2 = \langle \mathbf{n}1 | \rho | \mathbf{n}1 \rangle - \langle \mathbf{n}, -1 | \rho | \mathbf{n}, -1 \rangle;\]
+% Source PDF 194
+\origpage{180}%
+see \S{}8, Problem. Because of the relation (48.8), all terms with even $L$ in this difference are zero, and the resulting formula for $\xi_2$ differs from (48.9) only in that the summation is over odd instead of even values of $L$.
+
+SECONDARY NUCLEUS POLARIZATION
+
+Finally, if we are interested only in the final polarization of the nuclei, we must put $\rho^{(\gamma)} \rightarrow \delta$. If the integration with respect to directions of the photon is also carried out, the density matrix of the secondary nucleus is
+\[\begin{aligned} \langle M_f | \rho | M_f \rangle &= \int \bar{w}(\mathbf{n}) \langle M_f \mathbf{n} | \rho | M_f \mathbf{n} \rangle \dd o \\ &= (2J_i + 1) \sum_{m, M_f, M_i} (-1)^{2J_i - M_i - M_f} \times \\ &\quad \times \begin{pmatrix} J_f & j & J_i \\ -M_f & -m & M_i \end{pmatrix} \begin{pmatrix} J_f & j & J_i \\ -M_f' & -m & M_i' \end{pmatrix} \langle M_i | \rho^{(i)} | M_i \rangle. \end{aligned}\]
+The polarization moments calculated by means of this matrix are
+\[\mathcal{P}_{L\mu}^{(f)} = (-1)^{J_i + J_f + L + j} \sqrt{[(2J_i + 1)(2J_f + 1)] \left\{ \begin{matrix} J_i & J_i & L \\ J_f & J_f & j \end{matrix} \right\} \mathcal{P}_{L\mu}^{(i)}}.\tag{48.17}\]
+If the initial nucleus is unpolarized, so is the final nucleus, but there exists a correlation polarization, i.e.~a polarization of the nucleus after emission in a specified direction. Putting $\rho^{(i)} \rightarrow \delta/(2J_i + 1)$ (and correspondingly $\bar{w}(\mathbf{n}) = 1/4\pi$) and calculating as in the derivation of (48.9), we obtain for the density matrix describing this polarization
+\[\begin{aligned} \langle M_f; \mathbf{n} | \rho | M_f; \mathbf{n} \rangle &= (2j + 1)(-1)^{J_i + M_f + 1} \sum_{L \text{ even}} (2L + 1) \begin{pmatrix} j & j & L \\ 1 & -1 & 0 \end{pmatrix} \begin{pmatrix} J_f & L & J_f \\ -M_f' & \mu & M_f \end{pmatrix} \times \\ &\quad \times \left\{ \begin{matrix} J_f & J_f & L \\ j & j & J_i \end{matrix} \right\} D_{0\mu}^{(L)}(\mathbf{n}). \end{aligned}\tag{48.18}\]
+The corresponding polarization moments are
+\[\begin{aligned} \mathcal{P}_{L\mu}^{(f)} &= i^L (-1)^{1+J_i+J_f} (2j + 1) \sqrt{[(2L + 1)(2J_f + 1)] \times \\ &\quad \times \begin{pmatrix} j & j & L \\ 1 & -1 & 0 \end{pmatrix} \left\{ \begin{matrix} J_f & J_f & L \\ j & j & J_i \end{matrix} \right\} D_{0\mu}^{(L)}(\mathbf{n})}. \end{aligned}\tag{48.19}\]
+Only even-order moments occur (which is also a consequence of the conservation of parity already mentioned).
+
+If the secondary nucleus in turn emits a photon, it will generate an anisotropic distribution, being polarized. Since the polarization moments (48.19) depend on the direction $\mathbf{n}$ of the photon emitted in the first decay, there is a certain correlation between the directions of successively emitted photons (with an unpolarized
+% Source PDF 195
+\origpage{181}%
+primary nucleus). Other correlation effects (of polarization, etc). in cascade emission can be treated similarly.\fn{A detailed account of these problems is given in the paper by A. Z. Dolginov, in: L. A. Sliv, ed., \emph{Gamma-luchi} (Gamma Rays), USSR Academy of Sciences, Moscow 1961, pp. 523--681.}
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the relation between the polarization moments $\mathcal{P}_{1\mu}$, $\mathcal{P}_{2\mu}$ and the mean values of the angular momentum vector $\mathbf{J}$ and the quadrupole moment tensor $Q_{ik}$.
+
+\solution The reduced elements of the vector $\mathbf{J}$ and the tensor $Q_{ik}$ are determined from
+\[\begin{aligned} \bar{\mathbf{J}}^2 &= \langle J \| J \| J \rangle^2 / (2J + 1), \\ \bar{Q}_{ik}^2 &= \langle J \| Q \| J \rangle^2 / (2J + 1); \end{aligned}\]
+cf.~QM, (107.10), (107.11). The operator $\hat{Q}_{ik}$ is expressed in terms of the angular momentum operators as in QM (75.2):
+\[\hat{Q}_{ik} = \frac{3Q}{2J(2J-1)} (\hat{J}_i \hat{J}_k + \hat{J}_k \hat{J}_i - \frac{2}{3} \hat{J}^2 \delta_{ik}).\]
+Hence we find the mean value
+\[\bar{Q}_{ik}^2 = \frac{3Q^2}{2J^2(2J-1)^2} J^2 (4J^2 - 3) = Q^2 \left[ \frac{3(J+1)(2J+3)}{2J(2J-1)} \right].\]
+The reduced matrix elements are
+\[\begin{aligned} \langle J \| J \| J \rangle &= \sqrt{\langle J(J+1)(2J+1) \rangle}, \\ \langle J \| Q \| J \rangle &= Q \left[ \frac{3(2J+1)(J+1)(2J+3)}{2J(2J-1)} \right]^{\frac{1}{2}}. \end{aligned}\]
+From (48.14) we now see that the polarization moments $\mathcal{P}_{1\mu}$ are equal to the spherical components of the vector
+\[\sqrt{\frac{3}{J(J+1)}} \bar{\mathbf{J}},\]
+and the moments $\mathcal{P}_{2\mu}$ are equal to the spherical components of the tensor
+\[\left[ \frac{10J(2J-1)}{3(J+1)(2J+3)} \right]^{\frac{1}{2}} \frac{\bar{Q}_{ik}}{Q}.\]
+\section{Radiation from atoms: the electric type}\fn{In \S{}\S{}49--51 and 53--55, ordinary units are used.}
+
+The energies of the outer electrons of an atom (which take part in optical radiative transitions) have, as a rough estimate, the order of magnitude $E \sim me^4/\hbar^2$, so that the radiated wavelengths $\lambda \sim \hbar c/E \sim \hbar^2/\alpha me^2$. The dimension of the atom is $a \sim \hbar^2/me^2$. Thus, in the optical spectra of atoms, we generally have the inequality $a/\lambda \sim \alpha \ll 1$. The ratio $v/c \sim \alpha$, where $v$ is the velocity of the optical electrons, has a similar order of magnitude.
+
+Thus, in the optical spectra of atoms, a condition is satisfied which means that
+% Source PDF 196
+\origpage{182}%
+the probability of electric dipole radiation (if this is allowed by the selection rules) considerably exceeds the probabilities of multipole transitions.\fn{Typical values of the dipole transition probability in the optical region of the spectra of atoms are of the order of $10^8 \text{ sec}^{-1}$.} For this reason it is electric dipole transitions which are the most important in atomic spectroscopy.
+
+As has already been mentioned, such transitions are subject to strict selection rules as regards the total angular momentum $J$ of the atom and the parity $P$:\fn{We shall now denote the quantum numbers of the initial and final states by unprimed and primed letters respectively. The letters $n, n'$ will denote all the quantum numbers which define the state of the system, other than those shown explicitly.}
+\[|J' - J| \leq 1 \leq J + J',\tag{49.1}\]
+\[PP' = -1.\tag{49.2}\]
+The inequality $|J' - J| \leq 1$ signifies that the angular momentum $J$ can change only by 0 or $\pm 1$; also, the transition $0 \rightarrow 0$ is forbidden by the inequality $J + J' \geq 1$. The parities of the initial and final states must be opposite.\fn{The parity selection rule was first established by O. Laporte (1924).}
+
+The probability of emission by the transition $nJM \rightarrow n'J'M'$ is determined by the corresponding matrix element of the dipole moment of the atom:
+\[w(nJM \rightarrow n'J'M') = \frac{4\omega^3}{3\hbar c^3} |\langle n'J'M' | d_{-m} | nJM \rangle|^2,\tag{49.3}\]
+\[\omega = \omega(nJ \rightarrow n'J').\]
+On summing (49.3) over all values of $M' = M - m$ (with $M$ given), we obtain the total probability of emission with a given frequency from the atomic level $n, J$. The summation is carried out by means of (46.20), and the result is
+\[w(nJ \rightarrow n'J') = \frac{4\omega^3}{3\hbar c^3} \frac{1}{2J+1} |\langle n'J' | \dd  | nJ \rangle|^2.\tag{49.4}\]
+The squared modulus of the reduced matrix element is sometimes called the \emph{transition line strength}; it is symmetrical as between the initial and final states.
+
+The observed radiation intensity is found by multiplying $w$ by $\hbar\omega$ and by the number $N_{nJ}$ of atoms in the source which are at the excitation level concerned. For example, in a gas at temperature $T$ this number is $N_{nJ} \propto (2J+1) \exp(-E_{nJ}/T)$; the factor $2J+1$ is the statistical weight of the level with angular momentum $J$.
+
+Further deductions regarding transition probabilities in atomic spectra can be obtained only for specific kinds of atomic states. We shall not here discuss methods of calculating matrix elements where the degree of approximation has no clear theoretical significance, but simply derive some relations valid for a fairly large class of states (especially in light atoms) of the LS coupling type (see QM, \S{}72). Such states are described not only by the total angular momentum but also by definite values of the orbital angular momentum $L$ and the spin $S$, which in this case are conserved.
+
+% Source PDF 197
+\origpage{183}%
+Since the dipole moment is a purely orbital quantity, its operator commutes with the spin operator, i.e.~its matrix is diagonal with respect to the number $S$. For the number $L$, the dipole moment is subject to the same selection rules as any orbital vector (see QM, \S{}29). Thus transitions between $LS$-type states are subject to the following selection rules (in addition to (49.1), (49.2)):
+\[S' - S = 0,\tag{49.5}\]
+\[|L' - L| \leq 1 \leq L + L'.\tag{49.6}\]
+It should again be stressed that these rules are approximate, and no longer apply when the spin-orbit interaction is taken into account.
+
+The rule (49.5), which forbids transitions between terms of different multiplicity, is valid not only for electric dipole transitions but for all electric transitions: the electric multipole moments of all orders are orbital tensors, and therefore their matrices are diagonal with respect to spin. For instance, for electric quadrupole transitions, in addition to the general rules
+\[|J' - J| \leq 2 \leq J + J', \quad PP' = 1,\tag{49.7}\]
+in the case of $LS$ coupling we have the further rules
+\[S' - S = 0, \quad |L' - L| \leq 2 \leq L + L'.\tag{49.8}\]
+The emission probability can be written in explicit form as a function of the numbers $S, J, J'$. This is done immediately by means of the matrix elements of spherical tensors in the addition of angular momenta. According to QM, (109.3), we have\fn{The ``angular momenta of sub-systems 1 and 2'' in the formulae in QM, \S{}109, are here to be taken as the orbital angular momentum and spin of the atom, whose interaction is neglected; the quantities $f_{1q}^{(1)}$ are represented by the orbital vector $d_q$.}
+\[|\langle n'L'SJ' ||\dd  ||nLSJ\rangle|^2 = (2J+1)(2J'+1) \begin{cases} L' & J' & S \\ J & L & 1 \end{cases} \{ \langle n'L' ||\dd  ||nL\rangle \}^2.\tag{49.9}\]
+Substitution of this in (49.4) gives
+\[w(nLSJ \rightarrow n'L'SJ') = \frac{4\omega^3}{3\hbar c^3} (2J'+1) \begin{cases} L' & J' & S \\ J & L & 1 \end{cases} \{ \langle n'L' ||\dd  ||nL\rangle \}^2,\tag{49.10}\]
+with $\omega = \omega(nLS \rightarrow n'L'S)$.\fn{In neglecting the spin-orbit interaction in the calculation of the matrix elements, we also neglect the dependence of the frequencies on $J$ and $J'$, i.e.~the fine structure of the initial and final levels of the atom.}
+
+A sum rule can be derived for these probabilities. The squares of the 6j-symbols satisfy the summation formula (see QM, (108.7))
+\[\sum_J (2J'+1) \begin{cases} L' & J' & S \\ J & L & 1 \end{cases} = \frac{1}{2L+1}.\tag{49.11}\]
+% Source PDF 198
+\origpage{184}%
+Using this, we obtain from (49.10)
+\[\sum_J w(nLSJ \rightarrow n'L'SJ') = \frac{4\omega^3}{3\hbar c^3} \frac{1}{2L+1} |\langle n'L' ||\dd || nL \rangle|^2.\tag{49.12}\]
+This quantity is thus found to be independent of the initial value of $J$.
+
+For radiation from a gas whose temperature is much greater than the fine-structure intervals in the atomic term $nSL$, the states with different $J$ are uniformly occupied, i.e.~all values of $J$ are equally probable. The probability that the atom is at a level with some definite value of $J$ is then
+\[\frac{2J+1}{(2L+1)(2S+1)},\tag{49.13}\]
+i.e.~is equal to the ratio of the statistical weight of the level to the total statistical weight of the term $nSL$. Averaging the expressions (49.10) or their sums (49.12) with respect to these probabilities is equivalent to multiplying by the factor (49.13). This averaging will be denoted by a bar over the letter $w$. The total probability of emission of all the lines in a spectral multiplet (formed by all possible transitions between the fine-structure components of the two terms $nSL$ and $n'SL'$) is the sum
+\[\bar{w}(nLS \rightarrow n'L'S) = \sum_J \sum_J \bar{w}(nLSJ \rightarrow n'L'SJ').\tag{49.14}\]
+Since, of course,
+\[\sum_J (2J+1) = (2S+1)(2L+1),\]
+the result obtained for the total probability agrees with (49.12). Thus the relative probability (which is the same thing as the relative intensity) of a single line is
+\[\frac{\bar{w}(nLSJ \rightarrow n'L'SJ')}{\bar{w}(nLS \rightarrow n'L'S)} = \frac{(2J+1)(2J'+1)}{2S+1} \begin{cases} L' & J' & S \\ J & L & 1 \end{cases}.\tag{49.15}\]
+The analysis of the numerical values given by this formula shows that the strongest lines in the multiplet are those for which $\Delta J = \Delta L$ (called \emph{main lines}, while the remaining components of the multiplet are called \emph{satellites}). The intensity of the main lines increases with the initial value of $J$.
+
+Summation of the quantities (49.15) with respect to $J'$ and $J$ gives respectively
+\[\left. \begin{aligned} \sum_J \bar{w}(nLSJ \rightarrow n'L'SJ') \\ \bar{w}(nLS \rightarrow n'L'S) \end{aligned} \right\} = \frac{2J+1}{(2L+1)(2S+1)} \\ \sum_J \bar{w}(nLSJ \rightarrow n'L'SJ') \\ \bar{w}(nLS \rightarrow n'L'S) = \frac{2J'+1}{(2L+1)(2S+1)}. \end{aligned}\tag{49.16}\]
+% Source PDF 199
+\origpage{185}%
+Thus the total intensity of all the lines in a spectral multiplet having a common initial or final level is proportional to the statistical weight of that common level.
+
+We may also consider the hyperfine structure of atomic spectral lines. The hyperfine splitting of atomic levels is due to the interaction of the electrons with the spin of the nucleus if the latter is non-zero (see QM, \S{}122). The total angular momentum $\mathbf{F}$ of the atom (including the nucleus) consists of the total electron angular momentum $\mathbf{J}$ and the angular momentum $\mathbf{I}$ of the nucleus. Each component of the hyperfine structure of the level $n, J$ has a different value of the quantum number $F$.
+
+The rigorous law of conservation of angular momentum now leads to a rigorous selection rule for the total angular momentum $F$: for electric dipole radiation,
+\[|F' - F| \leq 1 \leq F + F'.\tag{49.17}\]
+But, in view of the extreme weakness of the interaction of the electrons with the spin of the nucleus, this interaction may be neglected in calculating the matrix elements of the electric (and magnetic) moments of the electron shell of the atom. Thus the previous selection rules regarding the electron angular momentum $J$ and the electron parity remain valid also. In particular, the latter selection rule prohibits electric dipole transitions between hyperfine structure components of the same term: all these levels have the same parity, whereas such transitions can occur only between states of different parity.
+
+Since the dipole moment operator commutes with the nuclear spin, the dependence of the matrix elements on the numbers $I$ and $F$ can be found explicitly, the calculations differing only by an obvious change of notation from those given above for $LS$ coupling. The probability of emission, summed over the final values of the component of the total angular momentum $\mathbf{F}$, is
+\[\left. \begin{aligned} w(nJIF \rightarrow n'J'IF') &= \frac{4\omega^3}{3\hbar c^3} \frac{1}{2F+1} |\langle n'J'IF' | \dd  | nJIF \rangle|^2, \\ \omega &= \omega(nJ \rightarrow n'J'), \end{aligned} \right\}\tag{49.18}\]
+and the square of the reduced matrix element is
+\[|\langle n'J'IF' | \dd  | nJIF \rangle|^2 = (2F+1)(2F'+1) \left\{ \begin{matrix} J' & F' & I \\ F & J & 1 \end{matrix} \right\}^2 |\langle n'J' | \dd  | nJ \rangle|^2.\tag{49.19}\]
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+The majority of the lines in the spectra of the alkali metals can be described as resulting from transitions of a single outer (optical) electron in the self-consistent field of the rest of the atom, which forms a configuration of closed shells; the state of the atom is governed by $LS$ coupling. Under these conditions, determine the relative intensities of the fine structure components of the spectral lines.
+
+\solution The total angular momenta $L$ and $S = \frac{1}{2}$ of the atom are equal to the orbital angular momentum and spin of the optical electron. The parity of the state is therefore $(-1)^L$ (the parity of the closed configuration of the rest of the atom being positive). The parity selection rules therefore forbid the dipole transition with $L' = L$, and so only transitions with $L' - L = \pm 1$ are possible. The transitions
+% Source PDF 200
+\origpage{186}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig001}
+  \caption{}\label{fig:1}
+\end{figure}
+between components of the doublet levels $n, L$ and $n', L-1$ give only three lines, because of the selection rule for $J$ (Fig.~1). Their relative intensities (denoted by $a, b, c$) are most simply determined from the rules (49.16), instead of using (49.15) directly. The ratios of total intensities of lines having each initial (or final) level give two equations
+\[\frac{b+c}{a} = \frac{2L}{2L+2}, \quad \frac{a+b}{c} = \frac{2L}{2L-2},\]
+whence
+\[a : b : c = (L+1)(2L-1) : 1 : (L-1)(2L+1).\]
+If $L = 1$, the lower level is unsplit, line $c$ does not appear and $a/b = 2$.
+
+\section{Radiation from atoms: the magnetic type}
+
+The magnetic moment of an atom is equal, in order of magnitude, to the Bohr magneton: $\mu \sim e\hbar/mc$. This differs by a factor $\alpha$ from the order of magnitude of the electric dipole moment, $d \sim ea \sim \hbar^2/me$ (since $v/c \sim \alpha$, we have $\mu \sim \dd v/c$, as is to be expected). Hence it follows that the probability of magnetic dipole ($M1$) radiation from the atom is about $\alpha^2$ times less than that of electric dipole radiation at the same frequency. The magnetic radiation is therefore important in practice only for transitions forbidden by the selection rules for the electric case.
+
+The ratio of the probability of electric quadrupole ($E2$) radiation to that of $M1$ radiation is, in order of magnitude,
+\[\frac{E2}{M1} \sim \frac{(ea^2)^2 \omega^2 / c^2}{\mu^2} \sim \frac{a^4 m^2 \omega^2}{\hbar^2} \sim \left(\frac{\Delta E}{E}\right)^2;\tag{50.1}\]
+the quadrupole moment $\sim ea^2$, $E \sim \hbar^2/ma^2$ is the energy of the atom, and $\Delta E$ the change in energy in the transition. We see that, for medium atomic frequencies (i.e.~when $\Delta E \sim E$), the probabilities of $E2$ and $M1$ radiation are of the same order of magnitude (assuming, of course, that both are allowed by the selection rules). If, however, $\Delta E \ll E$ (as for transitions between fine structure components of the same term), then $M1$ radiation is more probable than $E2$.
+
+The magnetic dipole transitions are subject to the rigorous selection rules
+\[|J' - J| \leq 1 \leq J + J',\tag{50.2}\]
+\[PP' = 1.\tag{50.3}\]
+% Source PDF 201
+\origpage{187}%
+For LS coupling, there are additional selection rules, which are even more restrictive than in the electric case. This is because of a particular property of the magnetic moment of the atom, which arises from the fact that all the particles (electrons) in the system are identical: the magnetic moment operator of the atom can be expressed in terms of the total orbital and spin angular momentum operators:
+\[\hat{\mu} = \mu_0(\hat{\mathbf{L}} + 2\hat{\mathbf{S}}) = -\mu_0(\hat{\mathbf{J}} + \hat{\mathbf{S}}),\tag{50.4}\]
+where $\mu_0 = |e|\hbar/2mc$ is the Bohr magneton (see QM, \S{}113). Owing to the conservation of total angular momentum, the operator $\hat{\mathbf{J}}$ has only matrix elements which are diagonal with respect to the energy, and in considering radiative transitions it is therefore sufficient to put $\hat{\mu} = -\mu_0\hat{\mathbf{S}}$.\fn{An exception occurs in cases where the electronic angular momentum $\mathbf{J}$ of the atom is not conserved: when the hyperfine structure is taken into account, when an external field is present, and so on (see the Problems).}
+
+The angular momenta $\mathbf{L}$ and $\mathbf{S}$ are separately conserved when the spin-orbit interaction is neglected. The spin operator is therefore diagonal in all the quantum numbers $n$, $S$, $L$ which belong to the unsplit term. In order for a transition to occur at all, the number $J$ must change. The selection rules are consequently
+\[n' = n, \quad S' = S, \quad L' = L, \quad J' - J = \pm 1,\tag{50.5}\]
+i.e.~transitions are possible only between fine structure components of a single term.
+
+The emission probability can be calculated exactly in this case. By an appropriate change of notation in formula (49.10), we obtain
+\[w(nLSJ \rightarrow nLSJ') = \frac{4\omega^3\mu_0^2}{3\hbar c^3} (2J' + 1) \begin{cases} S & J' & L \\ J & S & 1 \end{cases} |\langle S | S | S \rangle|^2.\]
+The reduced spin matrix element with respect to the spin eigenfunctions is
+\[\langle S | S | S \rangle = \sqrt{[S(S+1)(2S+1)]};\tag{50.6}\]
+see QM, (29.13). The 6j-symbol is
+\[\begin{cases} S & J-1 & L \\ J & S & 1 \end{cases} = \frac{(L+S+J+1)(L+S-J+1)(L-S+J)(S-L+J)}{S(2S+1)(2S+2)(2J-1)2J(2J+1)},\tag{50.7}\]
+see QM, \S{}108, Table 10. The result is then
+\[\begin{aligned} w(nLSJ \rightarrow nLS, J-1) &= \frac{2J+1}{2J-1} w(nLS, J-1 \rightarrow nLSJ) \\ &= \frac{\omega^3\mu_0^2}{3\hbar c^3(2J+1)J} (L+S+J+1)(L+S-J+1) \times \\ &\quad \times (J+S-L)(J+L-S). \end{aligned}\tag{50.8}\]
+% Source PDF 202
+\origpage{188}%
+Transitions between hyperfine structure components of one level (whose frequencies are in the radio wave range) cannot occur as electric dipole transitions, since all the components have the same parity. \emph{E2} and \emph{M1} transitions involve no change of parity. But, owing to the relatively very small intervals in the hyperfine structure, \emph{E2} radiation has a low probability compared with \emph{M1} (cf.~(50.1)), so that these transitions occur as magnetic dipole transitions.
+
+\problems
+
+\problem Find the probability of an \emph{M1} transition between hyperfine structure components of a single level.
+
+\solution The transition probability is given by formulae (49.18), (49.19), in which the diagonal reduced matrix element $\langle nJ \| \mu \| nJ \rangle$ of the magnetic moment will now appear. Its value can be written down immediately by noting that the total (not reduced) matrix element $\langle nJM | \mu_z | nJM \rangle$ determines the splitting of the relevant level by the Zeeman effect (see QM, \S{}113), and is $-\mu_0 g M$, where $g$ is the Landé factor. The reduced matrix element is (see QM, (29.7))
+\[\begin{aligned} \langle nJ \| \mu \| nJ \rangle &= \frac{1}{M} \sqrt{[J(J+1)(2J+1)] \langle nJM \| \mu_z | nJM \rangle} \\ &= -\mu_0 g \sqrt{[J(J+1)(2J+1)]}. \end{aligned}\]
+The required probability is thus found to be\fn{An interesting example is the transition between the hyperfine structure components of the ground level (1s\textsubscript{1}) of the hydrogen atom, where both \emph{E1} and \emph{E2} transitions are strictly forbidden, the latter by the rule which prohibits a quadrupole transition with $J+J'=1$. This transition has a frequency $\omega = 2\pi \times 1.42 \times 10^9 \text{ sec}^{-1}$ (wavelength $\lambda = 21 \text{ cm}$). Putting $g=2$, $I=\frac{1}{2}$, $J=\frac{1}{2}$, $F=1$, $F'=0$, we obtain
+\[w = 4\omega^3 \mu_0^2 / 3\hbar c^3 = 2.85 \times 10^{-15} \text{ sec}^{-1}.\]}
+\[\begin{aligned} w(nJIF \rightarrow nJI, F-1) &= \frac{2F+1}{2F-1} w(nJI, F-1 \rightarrow nJIF) \\ &= \frac{\omega^3 \mu_0^2 g^2}{3\hbar c^3 (2F+1)F} (J+I+F+1)(J+I-F+1)(F+J-I)(F-J+I). \end{aligned}\]
+This expression differs from (50.8) only by an obvious change of notation and the extra factor $g^2$.
+
+\problem Find the probability of an \emph{M1} transition between Zeeman components of a single atomic level.
+
+\solution This is a transition $M \rightarrow M-1$ with the values of $n$ and $J$ unchanged; the transition frequency is (see (51.3) below) $\hbar\omega = \mu_0 g H$, where $g$ is the Landé factor. The matrix element of the spherical component $\mu_{-1}$ of the vector $\mu$ is
+\[\begin{aligned} |\langle nJ, M-1 | \mu_{-1} | nJM \rangle| &= \sqrt{\frac{(J-M+1)(J+M)}{2J(J+1)(2J+1)}} |\langle nJ \| \mu \| nJ \rangle| \\ &= -\mu_0 g \sqrt{[2(J-M+1)(J+M)]} \end{aligned}\]
+(see QM, (27.12), and Problem 1). The transition probability is
+\[\begin{aligned} w &= \frac{4\omega^3}{3\hbar c^3} |\langle nJ, M-1 | \mu_{-1} | nJM \rangle|^2 \\ &= \frac{2\mu_0^2 H^3}{3\hbar^4 c^3} (J-M+1)(J+M). \end{aligned}\]
+% Source PDF 203
+\origpage{189}%
+\section{Radiation from atoms: the Zeeman and Stark effects}
+
+In an external magnetic field $H$ (assumed weak), each atomic level with total angular momentum $J$ is split into $2J + 1$ levels,
+\[E_M = E^{(0)} + \mu_0 g M H,\tag{51.1}\]
+where $E^{(0)}$ is the unperturbed level, $\mu_0$ the Bohr magneton, $g$ the Landé factor, and $M$ the component of $J$ in the direction of the field (see QM, \S{}113). Thus the degeneracy with respect to directions of the angular momentum is entirely removed.
+
+Spectral lines resulting from transitions between two split levels are correspondingly split. The number of components of the line is determined by the selection rule for the number $M$, according to which, for dipole radiation, we must have
+\[m = M - M' = 0, \pm 1.\tag{51.2}\]
+In addition to this rule, the transitions with $M = M' = 0$ are forbidden if also $J' = J$. This is seen immediately from the general expressions (QM, (29.7)) for the matrix elements of an arbitrary vector.
+
+The components resulting from transitions with $m = 0$ and $m = \pm 1$ are called $\pi$ and $\sigma$ components respectively. Their frequencies are
+\[\left. \begin{aligned} \hbar\omega_\pi &= \hbar\omega^{(0)} + \mu_0 H(g - g')M, \\ \hbar\omega_\sigma &= \hbar\omega^{(0)} + \mu_0 H[gM - g'(M \pm 1)]. \end{aligned} \right\}\tag{51.3}\]
+In the particular case where $g = g'$, we have
+\[\hbar\omega_\pi = \hbar\omega^{(0)}, \quad \hbar\omega_\sigma = \hbar\omega^{(0)} \mp \mu_0 g H,\tag{51.4}\]
+whatever the value of $M$; thus, in this case, the line is split into a triplet with an undisplaced $\pi$ component and two $\sigma$ components lying symmetrically on either side of it (called the ``normal'' Zeeman effect).
+
+The total probability (for all directions) of emission of radiation is proportional to the squared modulus $|\langle n'J'M' | d_{-m} | nJM \rangle|^2$. Hence, using formula (46.19) with $j = 1$, we see that the relative probability of emission of each of the Zeeman components of the spectral line is
+\[\begin{pmatrix} J' & 1 & J \\ M' & m & -M \end{pmatrix}^2.\tag{51.5}\]
+In the particular case of the ``normal'' Zeeman effect there are only three components, each arising from transitions with all initial values of $M$ for given $m$. Since
+\[\sum_{M, M'} \begin{pmatrix} J' & 1 & J \\ M' & m & -M \end{pmatrix}^2 = \frac{1}{3}\tag{51.6}\]
+% Source PDF 204
+\origpage{190}%
+(see QM, (106.12)), the emission of all three components is equally probable in this case.
+
+The relative intensity of the Zeeman components when observed in a particular direction (relative to the direction of the magnetic field applied to the source) is of greater interest, however. According to (45.5), the probability of emission (and therefore the line strength) in a given direction $\mathbf{n}$ is proportional to $\Sigma |\mathbf{e}^* \cdot \mathbf{d}_{fi}|^2$, where the summation is over the two independent polarizations $\mathbf{e}$ which are possible for a given $\mathbf{n}$.
+
+For observation along the field (along the z-axis), this sum is
+\[|(d_x)_{fi}|^2 + |(d_y)_{fi}|^2,\]
+or, in spherical components,
+\[|(d_1)_{fi}|^2 + |(d_{-1})_{fi}|^2.\]
+This means that only the two $\sigma$ components ($m = \pm 1$) are observed in the longitudinal direction (along the field). Their intensities are proportional to
+\[\begin{pmatrix} J' & 1 & J \\ M \mp 1 & \pm 1 & -M \end{pmatrix}^2.\tag{51.7}\]
+These lines have definite values of the component $m$ of the angular momentum in the direction of propagation, and either right-hand ($m = 1$) or left-hand ($m = -1$) circular polarization (see \S{}8).
+
+For observation in a direction perpendicular to the field (along the x-axis, say), the intensity is proportional to the sum
+\[|(d_z)_{fi}|^2 + |(d_y)_{fi}|^2 = |(d_0)_{fi}|^2 + \frac{1}{2} |(d_1)_{fi}|^2 + |(d_{-1})_{fi}|^2.\]
+Thus two $\sigma$ components and a $\pi$ component are observed in the transverse direction, with respective intensities proportional to
+\[\frac{1}{2} \begin{pmatrix} J' & 1 & J \\ M \mp 1 & \pm 1 & -M \end{pmatrix}^2 \text{ and } \begin{pmatrix} J' & 1 & J \\ M & 0 & -M \end{pmatrix}^2;\tag{51.8}\]
+the intensities of the $\sigma$ components are half as great as in the case of longitudinal observation. The $\pi$ component is linearly polarized along the z-axis; the $\sigma$ components, as observed in this direction, are linearly polarized along the y-axis.
+
+The relative intensities of the Zeeman components are seen to be entirely determined by the initial and final values of $J$ and $M$, and not by any other properties of the levels.
+
+The selection rules forbid electric dipole transitions between Zeeman components of the same level, since all these have the same parity. Such transitions occur as magnetic dipole transitions, for the same reason as was mentioned at the end of \S{}50 in respect of transitions between hyperfine structure components of a
+% Source PDF 205
+\origpage{191}%
+level. Because of the selection rule for the number $M$, the transitions occur only between adjacent components ($M' - M = \pm 1$).\fn{The frequencies of these transitions are usually in the range corresponding to centimetre wavelengths, and are observed in absorption and induced emission (electron paramagnetic resonance): the absorbing atoms are in a strong constant magnetic field (which causes the Zeeman splitting) and a weak radio-frequency field of the resonance frequency.}
+
+The splitting of atomic levels in a weak electric field (the \emph{Stark effect}), unlike that in a magnetic field, does not cause complete removal of the degeneracy with respect to directions of the angular momentum. All the levels except those with $M = 0$ remain doubly degenerate, each corresponding to two states with angular momentum components $M$ and $-M$.
+
+The calculating of the relative intensities of the Stark components of a spectral line is exactly similar to that given above for the Zeeman effect.\fn{This refers to the quadratic Stark effect, which occurs in all atoms except hydrogen (see QM, \S{}76). The field is assumed so weak that the level splitting which it causes is small even in comparison with the fine structure intervals.} It must be remembered that the intensity of the $\pi$ components includes contributions from the transitions $M \rightarrow M$ and $-M \rightarrow -M$ (when $M \neq 0$), and that of the $\sigma$ components includes contributions from the transitions $M \rightarrow M \pm 1$ and $-M \rightarrow -(M \pm 1)$. Hence, for example, in transverse observation the intensities of the $\pi$ components are proportional to
+\[2 \begin{pmatrix} J' & 1 & J \\ M & 0 & -M \end{pmatrix}^2,\]
+and those of the $\sigma$ components are proportional to the sums
+\[\frac{1}{2} \begin{pmatrix} J' & 1 & J \\ M \pm 1 & \mp 1 & -M \end{pmatrix}^2 + \frac{1}{2} \begin{pmatrix} J' & 1 & J \\ -M \mp 1 & \pm 1 & M \end{pmatrix}^2 = \begin{pmatrix} J' & 1 & J \\ M \pm 1 & \mp 1 & -M \end{pmatrix}^2\]
+(when all the numbers in the second row change sign, the 3j-symbols can at most change sign, so that their squares are unaltered).
+
+In an external field, even if it is weak, the total angular momentum $\mathbf{J}$ is no longer strictly conserved; in a uniform field, only the angular momentum component $M$ is exactly conserved. Thus, in radiative transitions in a weak field, the conservation of angular momentum need not be rigorously maintained, and the atomic spectra may contain lines which are forbidden by the usual selection rules.
+
+The calculation of the intensities of these lines is equivalent to the calculation of the corrections in the dipole moment matrix, which in turn requires the determination of corrections to the wave functions of stationary states. In the first approximation of perturbation theory (with respect to the weak external field), the wave function includes ``admixtures'' of states which are connected to the initial state by non-zero matrix elements of the perturbation ($-\mathbf{E} \cdot \mathbf{d}$ in the electric field): the admixture of a state $\psi_2$ in a state $\psi_1$ is
+\[\frac{-\mathbf{E} \cdot \mathbf{d}_{21}}{E_1 - E_2} \psi_2.\]
+
+% Source PDF 206
+\origpage{192}%
+Thus the matrix element of the ``forbidden'' transition contains a term
+\[\frac{-(\mathbf{E} \cdot \mathbf{d}_{21})\mathbf{d}_{32}}{E_1 - E_2}\]
+which is not zero if transitions from the ``intermediate'' state 2 to the initial state 1 and final state 3 are allowed.
+
+\section{Radiation from atoms: the hydrogen atom}
+
+The hydrogen atom is the only one for which the transition matrix elements can be completely calculated in an analytical form (W. Gordon, 1929).
+
+The parity of a state of the hydrogen atom is $(-1)^l$, i.e.~is uniquely determined by the orbital angular momentum of the electron (the number $l$, which defines the parity of the state, retains its significance for the exact relativistic wave functions, i.e.~when the spin-orbit interaction is taken into account). The parity selection rule therefore strictly forbids electric dipole transitions without change of $l$; only transitions with $l \rightarrow l \pm 1$ are possible. There is, however, no restriction on the change in the principal quantum number $n$.
+
+The dipole moment of the hydrogen atom is equivalent to the position vector of the electron: $\mathbf{d} = e\mathbf{r}$. Since the electron wave function in the hydrogen atom is the product of an angular part and the radial function $R_{nl}$, the reduced matrix elements of the position vector can also be written as the product
+\[\langle n', l - 1 | r | nl \rangle = \langle l - 1 | v | l \rangle \int_0^\infty R_{n', l-1} r R_{nl} r^2 \dd r,\]
+where $\langle l - 1 | v | l \rangle$ are the reduced matrix elements of the unit vector $\mathbf{v}$ in the direction of $\mathbf{r}$. These are
+\[\langle l - 1 | v | l \rangle = \langle l | v | l - 1 \rangle^* = i\sqrt{l};\]
+see QM, (29.14). Thus
+\[\langle n', l - 1 | r | nl \rangle = -\langle nl | r | n', l - 1 \rangle = i\sqrt{l} \int_0^\infty R_{n', l-1} R_{nl} r^3 \dd r.\tag{52.1}\]
+The non-relativistic radial functions of the discrete spectrum of the hydrogen atom are given in QM, (36.13):\fn{In the present section, atomic units are used. In ordinary units, the expressions given below for the matrix elements of the coordinate are multiplied by $\hbar^2/me^2$ (or by $\hbar^2/mZe^2$ for a hydrogen-like ion with atomic number $Z$).}
+\[R_{nl} = \frac{2}{n^{l+2}(2l+1)!} \sqrt{\frac{(n+l)!}{(n-l-1)!}} (2r)^l e^{-r/n} F(-n+l+1, 2l+2, 2r/n).\tag{52.2}\]
+% Source PDF 207
+\origpage{193}%
+The integral in (52.1), containing the product of two confluent hypergeometric functions, is calculated by means of the formulae in QM,\fn{In the notation used there, we have to calculate the integral $J_{2l+2}^{12}(-n+l+1, -n'+l)$. This is done by means of formulae (f.12)--(f.16).}f.\fn{Numerical tabulations of the matrix elements and transition probabilities for hydrogen are given by H. A. Bethe and E. E. Salpeter, \emph{Handbuch der Physik} 35, 88--436, Springer, Berlin, 1957.} The result is
+\[\begin{gathered} \langle n', l-1 | r | nl \rangle = i \sqrt{l} \frac{(-1)^{n'-1}}{4(2l-1)!} \sqrt{\frac{(n+l)!(n'+l-1)!}{(n-l-1)!(n'-l)!}} \frac{(4nn')^{l+1}(n-n')^{n+n'-2l-2}}{(n+n')^{n+n'}} \times \\ \times \left\{ F(-n+l+1, -n'+l, 2l, -4nn'/(n-n')^2) - \right. \\ \left. - \left( \frac{n-n'}{n+n'} \right)^2 F(-n+l-1, -n'+l, 2l, -4nn'/(n-n')^2) \right\}, \end{gathered}\tag{52.3}\]
+where the $F(\alpha, \beta, \gamma, z)$ are hypergeometric functions. Since the parameters $\alpha$ and $\beta$ in this case are negative integers or zero, these functions reduce to polynomials.
+
+For reference, the following are the expressions obtained from (52.3) in some particular cases (the values of $l$ being indicated by the spectroscopic symbols $s, p, d, \dots$):
+\[\left. \begin{aligned} |\langle 1s | r | np \rangle|^2 &= \frac{2^8 n^7 (n-1)^{2n-5}}{(n+1)^{2n+5}}, \\ |\langle 2s | r | np \rangle|^2 &= \frac{2^{17} n^7 (n^2-1)(n-2)^{2n-6}}{(n+2)^{2n+6}}, \\ |\langle 2p | r | nd \rangle|^2 &= \frac{2^{19} n^9 (n^2-1)(n-2)^{2n-7}}{3(n+2)^{2n+7}}, \\ |\langle 2p | r | ns \rangle|^2 &= \frac{2^{15} n^9 (n-2)^{2n-6}}{3(n+2)^{2n+6}}. \end{aligned} \right\}\tag{52.4}\]
+Formula (52.3) is not applicable to transitions with no change in the principal quantum number $n$ (transitions between the fine structure components of a level). In this case ($n = n'$), the integration is carried out by expressing the radial functions in terms of generalized Laguerre polynomials:
+\[R_{nl} = -\frac{2}{n^2} \sqrt{\frac{(n-l-1)!}{[(n+l)!]^3}} e^{-r/n} \left(\frac{2r}{n}\right)^l L_{n+l}^{2l+1} \left(\frac{2r}{n}\right).\tag{52.5}\]
+In the integral
+\[\int_0^\infty R_{n,l-1} R_{nl} r^3 \dd r \propto \int_0^\infty e^{-\rho} \rho^{2l+2} L_{n+l}^{2l+1}(\rho) L_{n+l-1}^{2l-1}(\rho) \dd \rho,\]
+we replace one of the polynomials by its expression in terms of a generating function (see QM, d):
+\[L_{n+l}^{2l+1}(\rho) = -\frac{(n+l)!}{(n-l-1)!} e^{\rho} \rho^{-2l-1} \left(\frac{\dd }{\dd \rho}\right)^{n-l-1} (e^{-\rho} \rho^{n+l}).\]
+
+% Source PDF 208
+\origpage{194}%
+After $n - l - 1$ integrations by parts, we obtain an integral of the form
+\[\int_0^\infty e^{-\rho} \rho^{n+l} \left( \frac{\dd }{\dd \rho} \right)^{n-l-1} (\rho L_{n+l-1}^{2l-1}(\rho)) \dd \rho,\]
+in which we replace the Laguerre polynomial by its explicit form:
+\[L_n^m(\rho) = (-1)^m n! \sum_{k=0}^{n-m} \binom{n}{m+k} \frac{(-\rho)^k}{k!}.\]
+After the differentiation in the sum, only three terms remain, and the integration is then elementary. The result is simply
+\[\langle n, l - 1 \| r \| nl \rangle = i \sqrt{l} \cdot \frac{3}{2} n \sqrt{(n^2 - l^2)}.\tag{52.6}\]
+The integral
+\[\int_0^\infty R_{n', l-1} R_{nl} r^3 \dd r = \int_0^\infty \chi_{n', l-1}(r \chi_{nl}) \dd r,\]
+where $\chi_{nl} = r R_{nl}$, is the coefficient in the expansion of the function $r \chi_{nl}$ in terms of the orthogonal functions $\chi_{n', l-1}$ ($n' = 1, 2, \dots$). The sum of the squared moduli of these coefficients is equal to the integral of the square of the expanded function.\fn{The summation is over states of both the discrete spectrum and the continuous spectrum.} Hence
+\[\sum_{n'} |\langle n', l - 1 \| r \| nl \rangle|^2 = l \int_0^\infty r^2 \chi_{nl}^2 \dd r.\tag{52.7}\]
+Using the known expression for the mean square of $r$ in the state $nl$ (see QM, (36.16)), we obtain the sum rule
+\[\sum_{n'} |\langle n', l - 1 \| r \| nl \rangle|^2 = \frac{1}{2} l n^2 [5n^2 + 1 - 3l(l+1)].\tag{52.8}\]
+For given $n, l$ and large $n'$, the matrix element of the transition $nl \rightarrow n'l'$ decreases according to
+\[|\langle n'l' \| r \| nl \rangle|^2 \propto 3/n'^3,\tag{52.9}\]
+as can be seen both from the particular expressions (52.4) and from the general formula (52.3). This result is to be expected: the Coulomb levels of energy $E' = -1/2n'^2$ have an almost continuous distribution when $n'$ is large, and the
+% Source PDF 209
+\origpage{195}%
+probability of a transition to a level in the interval $\dd E'$ is proportional to the density of these levels, which in turn is proportional to $n'^{-3}$.
+
+The Stark effect in hydrogen has the peculiarity that the splitting is proportional to the first power of the electric field (QM, \S{}77). Here the field is assumed to be both weak enough for perturbation theory to be applicable and such that the level splitting is large compared with the fine structure of the levels. Under these conditions, the magnitude of the angular momentum is not conserved, and the levels have to be classified by the parabolic quantum numbers $n_1, n_2, m$. The last of these, the magnetic quantum number $m$, again determines the component of the orbital angular momentum along the $z$-axis (the direction of the field), which is conserved under the conditions stated (neglecting the spin-orbit interaction). It is therefore governed by the ordinary selection rule
+\[m' - m = 0, \pm 1.\tag{52.10}\]
+There is no restriction on the changes in $n_1$ and $n_2$.
+
+The matrix elements of the dipole moment in parabolic coordinates can also be calculated analytically. The resulting formulae, however, are very lengthy, and will not be given here.\fn{These formulae and the corresponding numerical tabulations are to be found in the work by Bethe and Salpeter cited above.}
+
+\problems
+
+\problem Find the Stark splitting of hydrogen levels when it is small compared with the fine structure intervals (but large compared with the Lamb shift).
+
+\solution Under the conditions stated, there remains a twofold degeneracy of the unperturbed levels with $l = j \pm \frac{1}{2}$, and the Stark splitting is therefore again linear in the field. The splitting $\Delta$ is determined from the secular equation
+\[\begin{vmatrix} -\Delta & -E(d_z)_{12} \\ -E(d_z)_{21} & -\Delta \end{vmatrix} = 0, \quad \Delta = \pm E|(d_z)_{12}|;\]
+the suffixes 1 and 2 correspond to states with $l = j \pm \frac{1}{2}$ and a given magnetic quantum number $m$; the perturbation $V = -Ed_z$ is diagonal in $m$ and has no elements diagonal in $l$. The matrix element of the orbital quantity $d_z$ is calculated by means of formulae (29.7) and (109.3) in QM:
+\[\begin{aligned} \langle j, l-1, m|d_z|jlm \rangle &= \frac{m}{\sqrt{[j(j+1)(2j+1)]}} \langle j, l-1 \|d\|jl \rangle, \\ \langle j, l-1 \|d\|jl \rangle &= -(2j+1) \left\{ \begin{matrix} l-1 & j & \frac{1}{2} \\ j & l & 1 \end{matrix} \right\} \langle l-1 \|d\|l \rangle, \end{aligned}\]
+where we must put $l = j + \frac{1}{2}$; the quantity $\langle l-1 \|d\|l \rangle$ is taken from (52.6), and the result is
+\[\Delta = \pm \frac{3}{4} \sqrt{[n^2 - (j+\frac{1}{2})^2]} \frac{nm}{j(j+1)} E.\]
+\problem Determine the probability of photon emission in the transition $2s_{\frac{1}{2}} \rightarrow 1s_{\frac{1}{2}}$ of the hydrogen atom (G. Breit and E. Teller, 1940).
+
+\solution The process is strictly forbidden by parity for an $E1$ transition, and by the rule (46.15) for an $E2$ transition. We have therefore to calculate the probability of an $M1$ transition, given by (47.5).
+
+% Source PDF 210
+\origpage{196}%
+In the present case ($l = 0$), however, the magnetic moment is a purely spin quantity, and its matrix element is zero if the spin-orbit interaction is neglected, because of the mutual orthogonality of the orbital wave functions with different principal quantum numbers. This means that, to obtain a result other than zero, the Pauli's equation approximation is insufficient, and we must start from the complete Dirac's equation.
+
+In the standard representation of the wave functions, the transition current is\fn{In this Problem, relativistic units are used.}
+\[j_{fi} = \psi^* \alpha \psi_i = \phi^* \sigma \chi_i + \chi^* \sigma \phi_i.\]
+According to (35.1), (24.2) and (24.8), the wave functions of the states with $l = 0$, $j = \frac{1}{2}$ are
+\[\psi = \begin{pmatrix} \phi \\ \chi \end{pmatrix} = \frac{1}{4\pi} \begin{pmatrix} f(r)w(m) \\ -ig(r)(\sigma \cdot \mathbf{n})w(m) \end{pmatrix},\]
+where $\mathbf{n} = \mathbf{r}/r$, and $w(m)$ is a real three-dimensional unit spinor corresponding to the spin projection value $m$. Thus
+\[j_{fi} = \frac{1}{4\pi i} \{f_f g_i w_f \sigma (\sigma \cdot \mathbf{n}) w_i - g_f f_i w_f (\sigma \cdot \mathbf{n}) \sigma w_i\}.\]
+Substituting this in (47.4) and carrying out the integration over the directions of $n$, we find
+\[\mu_{fi} = -(e/6i) w_f \sigma \times \sigma w_i I = -\frac{1}{3} e w_f \sigma w_i I\]
+(from the Pauli matrix commutation rules, $\sigma \times \sigma = 2i\sigma$); here
+\[I = \int_0^\infty (f_f g_i + f_i g_f) r^3 \dd r.\tag{1}\]
+The photon emission probability (47.5), summed over the values of $m_f$, is
+\[w = (4e^2 \omega^3 / 27) w_i \sigma^2 w_i I^2 = 4e^2 \omega^3 I^2 / 9.\tag{2}\]
+From (35.4) we have, with $\kappa = -1$.
+\[g = \frac{f'}{\varepsilon + m + \alpha/r} \approx \frac{f'}{2m} - \left( \varepsilon - m + \frac{\alpha}{r} \right) \frac{R'}{4m^2};\]
+in the second term, the exact function $f$ is replaced by the non-relativistic radial function $R$. With the approximation $g = R'/2m$, the integral
+\[I = \frac{1}{2m} \int_0^\infty (R_f R_i)' r^3 \dd r = -\frac{3}{2m} \int_0^\infty R_f R_i r^2 \dd r = 0,\tag{3}\]
+since $R_f$ and $R_i$ are orthogonal. In the next approximation, using (3), we find
+\[I = \frac{1}{2m} \int_0^\infty (f_f f_i)' r^3 \dd r + \frac{1}{4m^2} \int \{R_f R_i (\varepsilon_i - \varepsilon_f) - \frac{\alpha}{r} (R_f R_i)'\} r^3 \dd r.\tag{4}\]
+Since, from the orthogonality of the exact functions $\psi_i$ and $\psi_f$, when $\kappa_i = \kappa_f$,
+\[\int_0^\infty (f_f f_i + g_i g_f) r^2 \dd r = 0,\]
+% Source PDF 211
+\origpage{197}%
+the first term in (4) may be written, after integration by parts, as
+\[-\frac{3}{2m} \int_0^\infty f_f f r^2 \dd r = \frac{3}{2m} \int_0^\infty g_f g r^2 \dd r \approx \frac{3}{8m^3} \int_0^\infty R f f r^2 \dd r.\]
+A calculation of the integral, with the functions
+\[R_f = 2(m\alpha)^3 e^{-m\alpha r}, \quad R_i = (1/\sqrt{2})(m\alpha)^3 (1 - \frac{1}{2}m\alpha r) e^{-\frac{1}{2}m\alpha r}\]
+(see QM, \S{}36) and the energy difference
+\[\omega = \varepsilon_i - \varepsilon_f = \frac{1}{2}m\alpha^2(1 - 1/2^2) = \frac{3}{8}m\alpha^2,\]
+gives $I = 2^{3/2}\alpha^2/9m$. Hence the transition probability is (in ordinary units)
+\[w = \frac{2^5\alpha^5\hbar^2\omega^3}{3^6m^2c^4} = \frac{mc^2\alpha^{11}}{2^4 \times 3^3\hbar} = 5.6 \times 10^{-6} \text{ sec}^{-1}.\]
+The corresponding lifetime of the $2s\frac{1}{2}$ state is very long, and in practice it is much more likely that de-excitation will occur by the simultaneous emission of two photons; see the next-to-last footnote to \S{}59.
+
+\section{Radiation from diatomic molecules: electronic spectra}
+
+The specific features of molecular spectra are mainly due to the partition of the energy of the molecule into electronic, vibrational and rotational parts, each of the latter two being small compared with the previous one. The level structure of diatomic molecules has been described in detail in QM, Chapter XI. Here we shall consider the resulting pattern of the spectrum and the calculation of line strengths.\fn{The discussion below is based on QM, \S{}\S{}78 and 82--88. For brevity, we shall not make constant reference to those sections.}
+
+Let us take first the general case, in which the electronic state of the molecule (and therefore also, in general, the vibrational and rotational states) changes in the transition. The frequencies of such transitions lie in the visible and ultra-violet regions of the spectrum. They are spoken of collectively as the \emph{electronic spectrum} of the molecule. We shall always be considering electric dipole transitions; those of other types are of little importance in molecular spectroscopy.
+
+As with dipole transitions in any system, the following selection rule applies to the total angular momentum $J$ of the molecule:
+\[|J' - J| \leq 1 \leq J + J'.\tag{53.1}\]
+In the present case, the strict selection rule regarding the parity of the system corresponds to a selection rule regarding the \emph{sign} of the level. (In the customary terminology of molecular spectroscopy, states having wave functions which do or do not change sign on inversion, i.e.~when the coordinates of the electrons and the nuclei change sign, are called \emph{negative} and \emph{positive} states respectively.) Thus we have the rigorous rule
+\[+ \rightarrow -, \quad - \rightarrow +.\tag{53.2}\]
+% Source PDF 212
+\origpage{198}%
+If the molecule consists of identical atoms (with nuclei of the same isotope), the levels can be classified with respect to interchange of the coordinates of the nuclei: \emph{symmetric} (\emph{s}) levels, with wave functions which do not change sign under this transformation, and \emph{antisymmetric} (\emph{a}) levels, with functions which do change sign. Since the electron dipole moment operator is unaffected by this transformation, its matrix elements are non-zero only for transitions without change of this symmetry:\fn{This rule is clearly valid for transitions of any multipole order.}
+\[s \rightarrow s, \quad a \rightarrow a.\tag{53.3}\]
+This rule is not absolutely rigorous, however, since the existence of a given symmetry property of a level depends on a certain definite value of the total spin $I$ of the nuclei in the molecule. Owing to the extreme weakness of the interaction between the nuclear spins and the electrons, the spin $I$ is very nearly conserved, but not exactly. When this interaction is taken into account, $I$ does not have a definite value, the symmetry property (\emph{s} or \emph{a}) is not conserved, and the selection rule (53.3) no longer applies.
+
+The electron terms of a molecule consisting of identical atoms are also described by their \emph{parity} (\emph{g} or \emph{u}), i.e.~the behaviour of the wave functions when the electron coordinates (measured from the centre of the molecule) change sign while the coordinates of the nuclei remain unchanged. This property is closely related to the nuclear symmetry and the sign of the rotational levels belonging to this term. The levels which belong to an even (\emph{g}) electron term can be \emph{s} + or \emph{a} -, and those belonging to an odd (\emph{u}) term can be \emph{s} - or \emph{a} +. The rules (53.2) and (53.3) therefore give the further rule
+\[g \rightarrow u, \quad u \rightarrow g.\tag{53.4}\]
+The rule (53.4) remains approximately valid for molecules consisting of different isotopes of the same element. Since the nuclear charges are equal, we can consider the electron term with fixed nuclei, and thus have a system of electrons in an electric field which possesses a centre of symmetry at the midpoint of the line joining the nuclei. The symmetry of the electron wave function with respect to inversion in this point determines the parity of the term, and since the electric dipole moment vector changes sign under this transformation, we arrive at (53.4). The rule as derived in this way is only approximate, because the nuclei have been regarded as fixed, and it therefore ceases to be valid when the interaction between the electron state and the rotation of the molecule is taken into account.
+
+Further selection rules depend on specific assumptions concerning the relative magnitude of the different interactions in the molecule (i.e.~the type of coupling), and therefore can only be approximate.
+
+The majority of the electron terms in diatomic molecules belong to coupling type \emph{a} or \emph{b}. Both these have the property that the coupling of the orbital angular momentum with the axis (the electric interaction between the two atoms in the molecule) is large compared with all other interactions. The quantum numbers $\Lambda$
+% Source PDF 213
+\origpage{199}%
+and $S$ therefore exist, these being respectively the component of the orbital angular momentum of the electrons along the axis of the molecule and the total spin of the electrons. The operator of an orbital quantity, the electron orbital angular momentum, commutes with the spin operator, so that
+\[S' - S = 0 \quad (\text{cases } a \text{ and } b).\tag{53.5}\]
+The change in $\Lambda$ must satisfy the selection rule
+\[\Lambda' - \Lambda = 0, \pm 1 \quad (\text{cases } a \text{ and } b),\tag{53.6}\]
+and for transitions between states with $\Lambda = 0$ ($\Sigma$ terms) there is a further rule
+\[\Sigma^+ \rightarrow \Sigma^+, \quad \Sigma^- \rightarrow \Sigma^- \quad (\text{cases } a \text{ and } b).\tag{53.7}\]
+(The states $\Sigma^+$ and $\Sigma^-$ differ as regards behaviour under reflection in a plane through the axis of the molecule.) The rules (53.6), (53.7) are obtained by considering the molecule in a system of coordinates fixed to the nuclei (see QM, \S{}87); the rule (53.6) is analogous to the selection rule for the magnetic quantum number in atoms.
+
+The coupling types $a$ and $b$ differ as regards the relation between the spin-axis interaction energy and the rotation energy (the intervals between rotational levels). In case $a$ the former is greater, in case $b$ it is much smaller. We shall now examine these cases separately.
+
+\emph{Case a.} Here the quantum number $\Sigma$ exists, which is the component of the total spin along the axis of the molecule (and therefore so does the number $\Omega = \Sigma + \Lambda$, the component of the total angular momentum). If both the initial state and the final state belong to case $a$, then we have the rule
+\[\Sigma' - \Sigma = 0 \quad (\text{case } a),\tag{53.8}\]
+which follows from the fact, already mentioned, that the dipole moment commutes with the spin. From (53.6) and (53.8) it follows that\fn{This rule remains valid in case $c$ also (where the coupling of the orbital angular momentum with the axis is small compared with the spin-orbit coupling) although the numbers $\Lambda$ and $\Sigma$ do not separately exist.}
+\[\Omega' - \Omega = 0, \pm 1.\tag{53.9}\]
+If $\Omega = \Omega' = 0$, then in addition to the general rule (53.1) the transitions with $J' = J$ are forbidden:\fn{This rule is analogous to the prohibition of atomic transitions with $J = J'$ when $M = M' = 0$ (see \S{}51), but that rule was of possible interest only in the presence of an external field. Here the rule follows immediately from formula (53.12) below; the 3j-symbol $\begin{pmatrix} J' & 1 & J \\ 0 & 0 & 0 \end{pmatrix}$ is zero if $J' = J$, since the sum $J' + J + 1$ is odd.}
+\[J' - J = \pm 1 \quad \text{when } \Omega = \Omega' = 0 \quad (\text{case } a).\tag{53.10}\]
+% Source PDF 214
+\origpage{200}%
+Let us consider transitions between any two specified vibrational levels belonging to two different electron terms (of type $a$). When the fine structure of the electron term is taken into account, each of these levels splits into several components, the number of which, $2S + 1$, must be the same for both, according to the rule (53.5). According to the rule (53.8), each component of one level combines with only one component of the other level, having the same value of $\Sigma$.
+
+Let us next take a pair of levels with the same $\Sigma$; the values of $\Omega$ and $\Omega'$ can differ (like $\Lambda$ and $\Lambda'$) by 0 or $\pm 1$. When rotation is taken into account, each level splits into a series of levels with different values of $J$ and $J'$ in the ranges $J \geq |\Omega|$, $J' \geq |\Omega'|$. The dependence of the transition probabilities on these numbers can be derived in a general form (H. Hönl and F. London, 1925).
+
+The matrix element of the transition $n\Lambda\Omega JM_J \rightarrow n'\Lambda'\Omega'J'M'_J$ (where $n$ denotes the characteristics of the electron term other than $\Omega$ and $\Lambda$) is
+\[\begin{aligned} |\langle n'\Lambda'\Omega'J'M'_J | d_q | n\Lambda\Omega JM_J \rangle| &= \\ &= \sqrt{[(2J+1)(2J'+1)]} \begin{pmatrix} J' & 1 & J \\ -\Omega' & q' & \Omega \end{pmatrix} \begin{pmatrix} J' & 1 & J \\ -M'_J & q & M_J \end{pmatrix} |\langle n'\Lambda' | \bar{d}_q | n\Lambda \rangle|, \end{aligned}\tag{53.11}\]
+where $d_q$ and $\bar{d}_{q'}$ are respectively the spherical components of the dipole moment vector in the fixed coordinate system $xyz$ and in the ``moving'' system $\xi\eta\zeta$ with the $\zeta$-axis along the axis of the molecule. This formula is derived by means of QM, (110.6). The matrix elements $\langle n'\Lambda' | \bar{d}_q | n\Lambda \rangle$ are independent of the rotational quantum numbers $J, J'$, and depend only on the characteristics of the electron terms (and in this case are also independent\fn{This can be shown in the same way as was done for the scalar $f$ in QM, beginning of \S{}29. In the present case the operator of the vector quantity $\mathbf{d}$ commutes with that of the vector $\mathbf{S}$, which is conserved (in the zero-order approximation), and $\Sigma$ is the component of $\mathbf{S}$ along the $\zeta$-axis in the rotating coordinate system in which the condition of commutability of $\mathbf{d}$ and $\mathbf{S}$ has to be considered.} of the number $\Sigma$; the numbers $\Omega' = \Lambda' + \Sigma$ and $\Omega = \Lambda + \Sigma$ are therefore omitted in the notation for the matrix element.
+
+The probability of the transition $n\Lambda\Omega J \rightarrow n'\Lambda'\Omega'J'$ is proportional to the square of the matrix element (53.11) after summation over $M'_J$. Using the formula QM (106.12):
+\[\sum_{M'_J} \begin{pmatrix} J' & 1 & J \\ -M'_J & q & M_J \end{pmatrix}^2 = \frac{1}{2J+1},\]
+we obtain
+\[w(n\Lambda\Omega J \rightarrow n'\Lambda'\Omega'J') = (2J'+1) \begin{pmatrix} J' & 1 & J \\ -\Omega' & \Omega' - \Omega & \Omega \end{pmatrix}^2 B(n', n; \Lambda', \Lambda),\tag{53.12}\]
+where the coefficients $B$ are independent of $J$ and $J'$ (we are, of course, neglecting the relatively very small difference in the frequencies of transitions with different $J$ and $J'$).\fn{Each of the rotational levels $J$ considered splits into two when $\Lambda$-doubling is taken into account; one of the two is positive and the other negative. Thus, instead of one transition $J \rightarrow J'$, we have, using the selection rule (53.2), two transitions: from the positive and negative components of the level $J$ to the negative and positive components, respectively, of the level $J'$. The probabilities of these transitions are equal.}
+
+% Source PDF 215
+\origpage{201}%
+If we sum (53.12) with respect to $J'$, then (because of the orthogonality of the 3j-symbols, QM (106.13)) the result is simply $B(n', n; \Lambda', \Lambda)$. Thus the total probability of transitions from a rotational level $J$ of the state $\Omega$ to all levels $J'$ of the state $\Omega'$ is independent of $J$.
+
+\emph{Case b.} Here the quantum number $K$ exists, which is the angular momentum of the molecule without regard to its spin, as well as the total angular momentum $J$. The selection rules for $K$ are the same as the general selection rules for any orbital vector quantity (such as the electric dipole moment):
+\[|K' - K| \leq 1 \leq K + K' \quad (\text{case } b),\tag{53.13}\]
+together with the prohibition of a transition with $K = K'$ when $\Lambda = \Lambda' = 0$ (corresponding to (53.10)):
+\[K' - K = \pm 1 \quad \text{when } \Lambda = \Lambda' = 0.\tag{53.14}\]
+Let us consider transitions between rotational components of specified vibrational levels of two electron states belonging to type $b$. The probabilities of such transitions are given by the same formula (53.12), with $K$ and $\Lambda$ instead of $J$ and $\Omega$. When the fine structure is taken into account (for $S \neq 0$), each rotational level $K$ splits into $2S + 1$ components with $J = |K - S|, \dots, K + S$, and so a multiplet appears in place of the single line $J \rightarrow J'$. Since in this case we have addition of the angular momenta $\mathbf{K}$ and $\mathbf{S}$, which are free (i.e.~not coupled to the axis of the molecule), the formulae for the relative transition probabilities for the various lines in the multiplet are the same as the corresponding formulae (49.15) for the fine structure components of atomic spectra, where the corresponding angular momenta (in the case of $LS$ coupling) are $\mathbf{L}$ and $\mathbf{S}$.
+
+Thus we have examined the selection rules governing the possible spectral lines in all the fundamental cases that can occur in diatomic molecules.
+
+The group of lines arising from transitions between rotational components of two given electronic-vibrational levels forms what is called in spectroscopy a \emph{band}; the lines in a band are very close together, because the rotational intervals are small. The frequencies of these lines are given by the differences
+\[\hbar\omega_{JJ'} = \text{constant} + BJ(J + 1) - B'J'(J' + 1),\tag{53.15}\]
+where $B$ and $B'$ are the rotational constants in the two electronic states; in order to avoid unnecessary complications, the electron terms are assumed to be singlets. For $J' = J, J \pm 1$, formula (53.15) is represented graphically (Fig.~2) by three parabolic branches, whose points for integral $J$ give the values of the frequencies. (The arrangement of the branches in Fig.~2 corresponds to the case $B' < B$. If $B' > B$, their open ends are towards small values of $\omega$, and the branch with $J' = J - 1$ is the highest.)\fn{The series of lines corresponding to transitions with $J' = J + 1, J, J - 1$ are called the $P$, $Q$ and $R$ branches respectively.} The existence of a branch which passes through an apex is seen from the diagram to cause the lines to become increasingly dense towards a certain limiting position (the \emph{head} of the band).
+
+% Source PDF 216
+\origpage{202}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig002}
+  \caption{}\label{fig:2}
+\end{figure}
+\begin{figure}[htbp]
+  \centering\input{figures/fig003}
+  \caption{}\label{fig:3}
+\end{figure}
+In connection with line strengths, mention should be made of the curious effect of \emph{alternating intensities} in certain bands of the electronic spectra of molecules consisting of atoms of the same isotope (W. Heisenberg and F. Hund, 1927). The symmetry conditions pertaining to the nuclear spins have the result that, in the electron $\Sigma$ terms, the rotational components with even and odd $K$ have opposite symmetry with respect to the nuclei, and therefore different nuclear statistical weights $g_s$ and $g_a$ (see QM, \S{}86). According to the rule (53.14), only $J' = J \pm 1$ is allowed in transitions between the two different $\Sigma$ terms, and according to the rule (53.4), one of the $\Sigma$ terms must be even and the other odd. The result is that, for a given value of $J' - J$, transitions with successive values of $J$ take place alternately between pairs of symmetric levels and pairs of antisymmetric levels, as shown in Fig.~3 for the example of the states $\Sigma_g^+$ and $\Sigma_u^+$. The observed line strength is proportional to the number of molecules in the initial state concerned, and therefore to its statistical weight. Thus the intensities of successive lines ($J = 0, 1, 2, \dots$) will be alternately greater and less, being alternately proportional to $g_s$ and $g_a$ (this behaviour being superimposed on the monotonic variation given by formula (53.12)).\fn{Here we assume that all the states having different values of the total nuclear spin are uniformly occupied.}
+
+There are no exact selection rules concerning the change in the vibrational quantum number in transitions between two different electron terms. There is, however, a rule (\emph{Franck and Condon's principle}) whereby the most probable change in the vibrational state may be predicted. It is based on the fact that the
+% Source PDF 217
+\origpage{203}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig004}
+  \caption{}\label{fig:4}
+\end{figure}
+motion of the nuclei is quasi-classical, because of their large mass (cf.~the discussion of pre-dissociation in QM, \S{}90).\fn{Strictly speaking, it is also necessary that the vibrational quantum number should be sufficiently large.}
+
+In the integral which determines the matrix element of the transition between vibrational states $E$ and $E'$ of electron terms $U(r)$ and $U'(r)$, the most important range is the neighbourhood of the point $r = r_0$ where
+\[U(r_0) - U'(r_0) = E - E',\tag{53.16}\]
+i.e.~the momenta of the relative motion of the nuclei in the two states are the same, $p = p'$. For a given value of $E$, the transition probability as a function of the final energy $E'$ increases as each of the differences $E - U$ and $E' - U'$ decreases, and is a maximum when
+\[E - U(r_0) = E' - U'(r_0) = 0,\tag{53.17}\]
+i.e.~when the ``transition point'' $r_0$ (the root of equation (53.16)) coincides with the classical turning point of the nuclei. (Fig.~4 illustrates graphically this relationship between $E$ and the most probable $E'$.) This can be intuitively expressed by saying that the transition is most probable near the turning point of the nuclei, where they spend a relatively large amount of time.
+
+\section{Radiation from diatomic molecules: vibrational and rotational spectra}
+
+The selection rules and formulae for transition probabilities given in \S{}53 remain valid for transitions in which the electronic state of the molecule is unchanged,\fn{Transitions in which the vibrational (and therefore the rotational) state changes form what is called the \emph{vibrational spectrum} of the molecule; this lies in the near infra-red (wavelengths $<20 \mu\text{m}$). Transitions in which only the rotational state changes form the \emph{rotational spectrum} in the far infra-red (wavelengths $>20 \mu\text{m}$).} Here we shall discuss only some particular features of these transitions.
+
+First of all, the selection rule (53.4) prohibits all (dipole) transitions without change of electronic state in molecules consisting of like atoms, since in such a transition the parity of the electron term would remain unaltered. It follows from the discussion in \S{}53 that such transitions can be allowed only when the interaction between the nuclear spins and the electrons is considered or, for molecules of
+% Source PDF 218
+\origpage{204}%
+different isotopes of the same element, because of the effect of the rotation on the electronic state.
+
+The calculation of the dipole moment matrix elements is reduced (by the formulae in QM, \S{}87) to a calculation in a coordinate system rotating with the molecule. The wave function of the molecule in these coordinates is the product of the wave function of the electrons for a given distance $r$ between the nuclei and the wave function of the vibrational motion of the nuclei in the effective field $U(r)$ of the electrons and the nuclei. When the influence of the motion of the nuclei on the electronic state is entirely neglected, the initial and final electron wave functions for the transitions in question are the same. The integration over the electron coordinates therefore gives, in the matrix element, simply the mean dipole moment $\bar{d}$ of the molecule (which is obviously along its axis) as a function of the distance $r$. Owing to the smallness of the vibrations, the function $\bar{d}(r)$ can be expanded in powers of the vibrational coordinate $q = r - r_0$. For transitions which involve a change in the vibrational state, the zero-order term in the expansion does not occur in the matrix element, because the wave functions are orthogonal for vibrational motion in the same field $U(q)$, and this leaves the term which is proportional to $q$. If the vibrations are regarded as harmonic, it follows from the known properties of the linear oscillator (QM, \S{}23) that the matrix elements are zero except for transitions between adjacent vibrational states; thus, for the vibrational quantum number $v$ we have the selection rule
+\[v' - v = \pm 1.\tag{54.1}\]
+This rule is not valid, however, when the vibrations are not harmonic and the subsequent terms in the expansion of the function $\bar{d}(q)$ are taken into account.
+
+For a purely rotational transition (with no change in the vibrational state also), the matrix element of the dipole moment component along the moving $\zeta$-axis can simply be equated to the mean dipole moment of the molecule, $\bar{d} = \bar{d}(0)$. The probability of the transition $J \rightarrow J - 1$ is then
+\[w(nJ \rightarrow n, J - 1) = \frac{4\omega^3}{3\hbar c^3} \bar{d}^2 \frac{J^2 - \Omega^2}{J(2J + 1)},\tag{54.2}\]
+and from this formula we can calculate not only the relative probabilities (as in (53.12)) but also the absolute probabilities. Formula (54.2) is for case $a$; in case $b$, $J$ and $\Omega$ are to be replaced by $K$ and $\Lambda$.
+
+The frequencies of the purely rotational transitions are given by the differences of the rotational energies $BJ(J + 1)$:
+\[\hbar\omega_{J, J-1} = 2BJ.\tag{54.3}\]
+Successive lines are at equal distances $2B$.\fn{It is obvious from symmetry that $\bar{d} = 0$ in a molecule consisting of like atoms.}
+
+% Source PDF 219
+\origpage{205}%
+\section{Radiation from nuclei}
+
+For $\gamma$ radiation from nuclei it is usually true that the dimensions of the system (the radius $R$ of the nucleus) are small compared with the wavelength of the photon. But the intervals between the nuclear levels, and therefore the energy of the $\gamma$ quantum, are generally small compared with the energy per nucleon in the nucleus. The quantity $R/\lambda$ is thus not directly related to the velocity $v/c$ of the nucleons in the nucleus, and is in general considerably less than $v/c$. Accordingly, the probability of $Ml$ radiation is usually greater than that of $E$, $l + 1$ radiation (cf.~the beginning of \S{}50).
+
+The general selection rules for the total angular momentum (the ``spin'') of the nucleus and for the parity are the same as for radiation from any system. The characteristic feature of nuclear radiation is that transitions of high multipole order commonly occur. Unlike atoms, whose radiation is usually of the electric dipole type, nuclei undergo such transitions comparatively rarely at low energies, on account of the selection rules.
+
+If a radiative transition of a nucleus can be regarded as a single-particle transition (a change of state of one nucleon while the state of the rest of the nucleus remains unchanged), then there are additional selection rules regarding the angular momentum of that nucleon, but in practice such ``single-particle'' selection rules are found to be only approximately obeyed.
+
+The selection rules for the isotopic spin are peculiar to nuclei. The component $T_3$ of the isotopic spin is determined by the atomic weight and atomic number of the nucleus:
+\[T_3 = \frac{1}{2}(Z - N) = Z - \frac{1}{2}A.\]
+When the value of $T_3$ is specified, the absolute magnitude of the isotopic spin can take any value $T \geq |T_3|$. The selection rule for the number $T$ in radiative transitions arises because the electric and magnetic moment operators of the nucleus, expressed in terms of the isotopic spin operators of the nucleons, are the sums of a scalar and the $x_3$-component of a vector in isotopic space; see QM, \S{}116. Their matrix elements are therefore zero unless
+\[T' - T = 0, \pm 1.\tag{55.1}\]
+This rule itself, however, imposes no special restrictions on transitions in light nuclei (the only ones for which the isotopic spin can be said with reasonable accuracy to be conserved); the low levels of these nuclei in fact include none with $T > 1$.
+
+For $E1$ transitions, however, there is a further rule which arises because there is no isotopic-scalar part for the electric dipole moment, and the operator of this moment is simply the $x_3$-component of the isotopic vector (see QM, \S{}116). Hence, if $T_3 = 0$, transitions with $\Delta T = 0$ are also forbidden, and so, in nuclei having equal numbers of neutrons and protons ($N = Z$, $A = 2Z$), $E1$ transitions are possible only if
+\[T' - T = \pm 1 \quad (T_3 = 0).\tag{55.2}\]
+% Source PDF 220
+\origpage{206}%
+The accuracy with which this rule is obeyed depends, of course, on the exactness of conservation of the isotopic spin of the nucleus.
+
+The probability of $E1$ transitions in the nucleus is influenced also by the recoil of the rest of the nucleus when a particular nucleon moves. The result is that the protons contribute to the dipole moment with an effective charge $e(1 - Z/A)$ instead of $e$, and the neutrons with a charge $-eZ/A$ instead of zero (see QM, \S{}118). The decreased effective charge of the proton causes some reduction in the probability of $E1$ transitions.
+
+The energy levels of non-spherical nuclei have a rotational structure, and therefore such nuclei show a characteristic rotational structure of the $\gamma$-ray spectrum.
+
+The symmetry of the field in which the nucleons move in a ``fixed'' non-spherical (axial) nucleus is the same as the symmetry of the field in which electrons move in a ``fixed'' diatomic molecule consisting of like atoms (the point group $C_{\infty h}$). The symmetry properties of the levels of a non-spherical nucleus (and hence the selection rules for the matrix elements) are therefore analogous to those of the diatomic molecule (see QM, \S{}119). In particular, electric dipole transitions within a single rotation band (i.e.~without change in the internal state of the nucleus) are forbidden, as in a diatomic molecule of like atoms; cf.~\S{}54. Such transitions therefore occur as $E2$ or $M1$ transitions. In the former the total angular momentum $J$ of the nucleus can change by 2 or 1, in the latter by 1.
+
+According to (46.9), the probability of a quadrupole transition, summed over values of the component $M'$ of the total angular momentum of the nucleus in the final state, is
+\[w_{E2} = \frac{\omega^5}{15\hbar c^3} \sum_M |\langle J' \Omega M' | Q_{2,-m}^{(e)} | J \Omega M \rangle|^2,\]
+where $J$ is the total angular momentum of the nucleus, $\Omega$ its component along the axis of the nucleus, and $m = M - M'$. By means of QM, (110.8) this sum can be expressed in terms of the squares of given quantities, the diagonal (with respect to the internal state of the nucleus) quadrupole transition moments $\bar{Q}_{2\lambda}$, defined relative to coordinates $\xi\eta\zeta$ moving with the nucleus. Here $\lambda = \Omega - \Omega'$, so that in the case considered ($\Omega' = \Omega$) only the component $\bar{Q}_{20}$ appears. The quantity
+\[eQ_0 = e \int \rho_{ii} (2\zeta^2 - \xi^2 - \eta^2) \dd \xi \dd \eta \dd \zeta = -2e(\bar{Q}_{20})_{ii}\]
+is called simply the quadrupole moment of the nucleus. Hence
+\[w_{E2}(\Omega J \rightarrow \Omega J') = \frac{\omega^5}{60\hbar c^3} Q_0^2 (2J' + 1) \begin{pmatrix} J' & 2 & J \\ -\Omega & 0 & \Omega \end{pmatrix}^2.\tag{55.3}\]
+Explicitly, we have
+\[w_{E2}(\Omega J \rightarrow \Omega, J - 1) = \frac{\omega^5}{20\hbar c^3} Q_0^2 \frac{\Omega^2(J^2 - \Omega^2)}{(J - 1)J(J + 1)(2J + 1)},\]
+\[w_{E2}(\Omega J \rightarrow \Omega, J - 2) = \frac{\omega^5}{40\hbar c^3} Q_0^2 \frac{(J^2 - \Omega^2)[(J - 1)^2 - \Omega^2]}{(J - 1)J(2J - 1)(2J + 1)}.\]
+
+% Source PDF 221
+\origpage{207}%
+The following remark is necessary concerning these formulae. They include matrix elements calculated with wave functions of the form
+\[\psi_{J\Omega M} = \text{constant} \times \chi_{\Omega} D_{\Omega M}^{(J)}(\mathbf{n}),\]
+where $\chi_{\Omega}$ is the wave function of the internal state of the nucleus. These functions correspond to values of the $\zeta$-component of the angular momentum which are definite in both magnitude and sign. In nuclei, however, states have only a definite parity and a definite magnitude of the angular-momentum component (usually taken as $\Omega$). Hence, if $\Omega \neq 0$, the initial and final wave functions would have to be taken as combinations of the form
+\[\frac{1}{\sqrt{2}} (\psi_{J\Omega M} \pm \psi_{J, -\Omega, M}),\]
+\[\frac{1}{\sqrt{2}} (\psi_{J'\Omega M'} \pm \psi_{J', -\Omega, M'}).\]
+The products of the first terms and of the second terms will give the same value as above for the quadrupole moment matrix elements, but the cross-products will lead to non-vanishing integrals if $2\Omega \leq 2.\dagger$ Hence formula (55.3) is not strictly valid if $\Omega = \frac{1}{2}$ or 1. In these cases the transition probability contains an additional term which cannot be expressed in terms of the mean value of the quadrupole moment.\fn{For the matrix elements of 2\textsuperscript{1}-pole moments, the integrands will include products of the form
+\[D_{-\Omega, M}^{(J)} D_{q, q}^{(J)} D_{\Omega M}^{(J)}.\]
+The angle integral will not be zero if $q' = -2\Omega$, and the range of values of $q'$ is only from $-l$ to $+l$; thus we must have $2\Omega \leq l$.}
+
+In a similar manner to the derivation of (55.3), we obtain for the $M1$ transition probability
+\[w_{M1}(\Omega J \rightarrow \Omega, J-1) = \frac{4\omega^3}{3\hbar c^3} \mu^2 (2J-1) \begin{pmatrix} J-1 & 1 & J \\ -\Omega & 0 & \Omega \end{pmatrix}^2\]
+\[= \frac{4\omega^3}{3\hbar c^3} \mu^2 \frac{J^2 - \Omega^2}{J(2J+1)},\tag{55.4}\]
+where $\mu$ is the magnetic moment of the nucleus. This formula is not valid if $\Omega = \frac{1}{2}$.
+
+\section{The photoelectric effect: non-relativistic case}
+
+In \S{}49--52 we have discussed radiative transitions (with emission or absorption of a photon) between atomic levels of the discrete spectrum. The photoelectric effect differs from such a photon absorption process only in that the final state belongs to the continuous spectrum.
+
+The cross-section for the photoelectric effect can be calculated in an exact\fn{This term in fact gives a significant correction only in the case $\Omega = \frac{1}{2}$, when the coupling between the rotation and the internal state of the nucleus is especially large (see QM, \S{}119).}
+
+% Source PDF 222
+\origpage{208}%
+analytical form for the hydrogen atom and for a hydrogen-like ion (with atomic number $Z \ll 137$).
+
+In the initial state, the electron is at a discrete level $\varepsilon_i \equiv -I$ (where $I$ is the ionization potential of the atom) and the photon has a definite momentum $\mathbf{k}$. In the final state, the electron has momentum $\mathbf{p}$ (and energy $\varepsilon_f \equiv \varepsilon$). Since $\mathbf{p}$ takes a continuous series of values, cross-section for the photoelectric effect is
+\[\dd \sigma = 2\pi |V_{fi}|^2 \delta(-I + \omega - \varepsilon) \dd^3p / (2\pi)^3\tag{56.1}\]
+(cf.~(44.3)); the wave function of the final state of the electron is normalized to ``one particle per unit volume''. The wave function of the photon is, as before, normalized in the same way; in order to obtain the cross-section $\dd \sigma$, the probability $\dd w$ then has to be divided by the photon flux density (which is $c/V = c$ when $V = 1$), but when relativistic units are used this does not affect the form of (56.1).
+
+As in (45.2), we choose the three-dimensionally transverse gauge for the photon. Then
+\[V_{fi} = -e \mathbf{A} \cdot \mathbf{j}_{fi} = -e \sqrt{4\pi} \frac{1}{\sqrt{(2\omega)}} M_{fi},\]
+where
+\[M_{fi} = \int \psi'^*(\alpha \cdot \mathbf{e}) \e^{\ii \mathbf{k} \cdot \mathbf{r}} \psi \dd^3x,\tag{56.2}\]
+with $\psi \equiv \psi_i$ and $\psi' \equiv \psi_f$ the initial and final wave functions of the electron. Putting in (56.1) $\dd^3p \rightarrow \mathbf{p}^2 \dd |\mathbf{p}| \dd o = \varepsilon|\mathbf{p}| \dd \varepsilon \dd o$ and integrating to remove the delta function of $\varepsilon$, we can write this formula as
+\[\dd \sigma = e^2 \frac{\varepsilon |\mathbf{p}|}{2\pi\omega} |M_{fi}|^2 \dd o.\tag{56.3}\]
+The calculations will be given in two cases, which differ as regards the magnitude of the photon energy: $\omega \gg I$ and $\omega \ll m$. Since $I \sim me^4 Z^2 \ll m$, these two ranges partly overlap (when $I \ll \omega \ll m$), and so an examination of the two cases gives an essentially complete description of the photoelectric effect.
+
+We shall take first the case
+\[\omega \ll m.\tag{56.4}\]
+The electron velocity is then small in both the initial and the final state, and the problem is therefore entirely non-relativistic as regards the electron. Accordingly, we replace $\alpha$ in (56.2) by the non-relativistic velocity operator $\hat{\mathbf{v}} = -i\nabla/m$ (cf.~\S{}45). We can also use the dipole approximation, putting $\e^{\ii \mathbf{k} \cdot \mathbf{r}} \approx 1$, i.e.~neglecting the
+% Source PDF 223
+\origpage{209}%
+momentum of the photon in comparison with that of the electron. Then
+\[\left. \begin{aligned} \dd \sigma &= e^2 \frac{m|\mathbf{p}|}{2\pi\omega} |\mathbf{e} \cdot \mathbf{v}_{fi}|^2 \dd o, \\ \mathbf{v}_{fi} &= -\frac{i}{m} \int \psi' * \nabla \psi \cdot \dd^3x. \end{aligned} \right\}\tag{56.5}\]
+We shall consider the photoelectric effect from the ground level of the hydrogen atom (or of a hydrogen-like ion). Then
+\[\psi = \frac{(Ze^2m)^{3/2}}{\sqrt{\pi}} e^{-Ze^2mr};\tag{56.6}\]
+in ordinary units, $me^2$ becomes $1/a_0$, where $a_0 = \hbar^2/me^2$ is the Bohr radius.
+
+The wave function $\psi'$ must be taken such that its asymptotic form comprises a plane wave ($\e^{\ii \mathbf{p} \cdot \mathbf{r}}$) together with an ingoing spherical wave; cf.~QM, \S{}136, where this function was denoted by $\psi_{\mathbf{p}}^{(-)}$. On account of the selection rule for $l$, a transition from an $s$ state can only be to a $p$ state (in the dipole case). Thus, in the expansion\fn{In the rest of this section, $p$ denotes $|\mathbf{p}|$.}
+\[\psi_{\mathbf{p}}^{(-)} = \frac{1}{2p} \sum_{l=0}^{\infty} i^l (2l+1) \e^{-i\delta_l} R_{pl}(r) P_l(\mathbf{n} \cdot \mathbf{n}_l),\tag{56.7}\]
+where $\mathbf{n} = \mathbf{p}/p$, $\mathbf{n}_l = \mathbf{r}/r$, it is sufficient to retain the term with $l=1$. Omitting unimportant phase factors, we therefore have
+\[\psi' = \frac{3}{2p} (\mathbf{n} \cdot \mathbf{n}_l) R_{pl}(r).\tag{56.8}\]
+With the functions $\psi$ and $\psi'$ given by (56.6) and (56.8), we have
+\[\begin{aligned} \mathbf{e} \cdot \mathbf{v}_{fi} &= \frac{3(Ze^2m)^{5/2}}{2\sqrt{\pi mp}} \int \int (\mathbf{n} \cdot \mathbf{n}_l) (\mathbf{n}_l \cdot \mathbf{e}) e^{-Ze^2mr} R_{pl}(r) \dd o_1 \cdot r^2 \dd r \\ &= \frac{\sqrt{(2\pi)(Ze^2m)^{5/2}}}{pm} (\mathbf{n} \cdot \mathbf{e}) \int_0^{\infty} r^2 e^{-Ze^2mr} R_{pl}(r) \dd r. \end{aligned}\]
+According to QM (36.18), (36.24), the radial function is (in the units employed here)
+\[R_{p1} = \frac{\sqrt{(8\pi)Ze^2m}}{3} \sqrt{\frac{1+\nu^2}{\nu(1-e^{-2\pi\nu})}} pre^{-ipr} F(2+i\nu, 4, 2ipr),\]
+with
+\[\nu = Ze^2m/p \quad (= Ze^2/\hbar v).\tag{56.9}\]
+% Source PDF 224
+\origpage{210}%
+The integral can be calculated by means of the formula
+\[\int_0^\infty e^{-\lambda z} z^{\gamma-1} F(\alpha, \gamma, kz) \dd z = \Gamma(\gamma) \lambda^{\alpha-\gamma} (\lambda - k)^{-\alpha};\]
+cf.~QM, (f.3). Noticing also that
+\[\left( \frac{\nu + i}{\nu - i} \right)^{i\nu} = e^{-2\nu \cot^{-1} \nu},\]
+we obtain
+\[\mathbf{e} \cdot \mathbf{v}_{fi} = \frac{2^{7/2} \pi \nu^3 (\mathbf{n} \cdot \mathbf{e})}{\sqrt{p \cdot m} (1 + \nu^2)^{3/2}} \frac{e^{-2\nu \cot^{-1} \nu}}{\sqrt{(1 - e^{-2\pi\nu})}}.\]
+The energy of ionization from the ground level of the hydrogen atom (or a hydrogen-like ion) is $I = Z^2 e^4 m/2$. Hence
+\[\omega = \frac{p^2}{2m} + I = \frac{p^2}{2m} (1 + \nu^2).\tag{56.10}\]
+Using this relation, we obtain as the final expression for the cross-section for the photoelectric effect with emission of an electron into the solid-angle element $\dd o$
+\[\dd \sigma = 2^7 \pi \alpha a^2 \left( \frac{I}{\hbar\omega} \right)^4 \frac{e^{-4\nu \cot^{-1} \nu}}{1 - e^{-2\pi\nu}} (\mathbf{n} \cdot \mathbf{e})^2 \dd o,\tag{56.11}\]
+where $a = \hbar^2/mZe^2 = a_0/Z$ (ordinary units are used here and below). The angular distribution of the emitted electrons is governed by the factor $(\mathbf{n} \cdot \mathbf{e})^2$. This has maxima in the directions parallel to the direction of polarization of the incident photons, and is zero in directions perpendicular to $\mathbf{e}$, including the direction of incidence. For unpolarized photons, formula (56.11) must be averaged over the directions of $\mathbf{e}$, which is equivalent to substituting
+\[(\mathbf{n} \cdot \mathbf{e})^2 \rightarrow \frac{1}{2} (\mathbf{n}_0 \times \mathbf{n})^2\]
+with $\mathbf{n}_0 = \mathbf{k}/k$; see (45.4b).
+
+Integration of formula (56.11) over all angles gives the total cross-section for the photoelectric effect:
+\[\sigma = \frac{2^9 \pi^2}{3} \alpha a^2 \left( \frac{I}{\hbar\omega} \right)^4 \frac{e^{-4\nu \cot^{-1} \nu}}{1 - e^{-2\pi\nu}}\tag{56.12}\]
+(M. Stobbe, 1930).
+
+The limiting value of $\sigma$ as $\hbar\omega \rightarrow I$ (i.e.~as $\nu \rightarrow \infty$) is
+\[\sigma = \frac{2^9 \pi^2}{3e^4} \alpha a^2 = \frac{2^9 \pi^2}{3e^4} \frac{\alpha a_0^2}{Z^2} = 0.23 a_0^2/Z^2,\tag{56.13}\]
+% Source PDF 225
+\origpage{211}%
+where $e$ in the denominator is the base of natural logarithms. The cross-section for the photoelectric effect tends to a constant limit near the threshold, as it must for a reaction forming charged particles (see QM, \S{}147).
+
+The case in which $\hbar\omega \gg I$ (still with $\hbar\omega \ll mc^2$) corresponds to the Born approximation ($\nu = Ze^2/\hbar\nu \ll 1$). Formula (56.12) becomes
+\[\sigma = \frac{2^8\pi}{3} \alpha a_0^2 Z^5 \left( \frac{I_0}{\hbar\omega} \right)^{7/2},\tag{56.14}\]
+where $I_0 = e^4 m/2\hbar^2$ is the ionization energy of the hydrogen atom.
+
+The process inverse to the photoelectric effect is the radiative recombination of an electron with an ion at rest. The cross-section $\sigma_{\text{rec}}$ for this process can be found from that for the photoelectric effect ($\sigma_{\text{ph}}$) by means of the principle of detailed balancing (QM, \S{}144). This principle states that the cross-sections for the processes $i \rightarrow f$ and $f \rightarrow i$ (with two particles in each of the states $i$ and $f$) are related by
+\[g_i p_i^2 \sigma_{i \rightarrow f} = g_f p_f^2 \sigma_{f \rightarrow i},\]
+where $p_i, p_f$ are the momenta of the relative motion of the particles, and $g_i, g_f$ the spin statistical weights of the states $i$ and $f$. Since $g = 2$ for the photon (which has two possible directions of polarization), we find for the hydrogen atom ground state
+\[\sigma_{\text{rec}} = \sigma_{\text{ph}} \cdot 2\mathbf{k}^2/\mathbf{p}^2,\tag{56.15}\]
+where $\mathbf{p} = m\mathbf{v}$ is the momentum of the incident electron and $\mathbf{k}$ that of the emitted photon.
+
+\problems
+
+\problem Derive formula (56.14) by direct use of the Born approximation in the non-relativistic case.
+
+\solution In the Born approximation, $\psi'$ in (56.5) is simply the plane wave $\psi' = \e^{\ii \mathbf{p} \cdot r}$, and $\psi$ is again the function (56.6). Then
+\[\begin{aligned} \mathbf{v}_{fi} &= \mathbf{v}_{if} = \frac{1}{m} \int \psi \hat{\mathbf{p}} \psi' \dd^3x \\ &= \frac{\mathbf{p}}{m} \frac{(Ze^2m)^{3/2}}{\sqrt{\pi}} (e^{-Ze^2mr})_{\mathbf{p}}. \end{aligned}\]
+The Fourier component is given by (57.6b), and so
+\[\mathbf{v}_{fi} = 8\sqrt{\pi p^{-3}} m^{3/2} (Ze^2)^{5/2} \mathbf{n}.\]
+Substitution in (56.5) and integration over $\dd \omega$ leads to (56.14) (here, with sufficient accuracy, $p^2/2m \approx \omega$).
+
+\problem Determine the total cross-section for radiative recombination of a fast but non-relativistic electron ($I \ll mv^2 \ll mc^2$) with a nucleus having charge $Z \ll 137$.
+
+\solution The cross-section for capture to the K shell (principal quantum number $n = 1$) is obtained by substituting (56.14) in (56.15):
+\[\sigma_1^{\text{rec}} = \frac{2^7\pi}{3} Z^5 \alpha^3 a_0^2 \left( \frac{I_0}{\varepsilon} \right)^{5/2},\]
+% Source PDF 226
+\origpage{212}%
+where $\varepsilon = \frac{1}{2}mv^2$ is the energy of the incident electron, and $\hbar\omega \approx \varepsilon$. Among the other states of the resulting atom, only $s$ states are important: in the calculation of the matrix element in the Born approximation, the important values are those of the wave function of the bound state when $r$ is small (as will be seen in \S{}57), and when $l > 0$ these values are small compared with those for $l = 0$. It is sufficient to take the first two terms in the expansion of $\psi$ in powers of $r$. For states with $l = 0$ and any $n$, these terms are
+\[\psi = \frac{1}{\sqrt{(\pi a^3 n^3)}} \left(1 - \frac{r}{a}\right),\]
+i.e.~they contain $n$ only as a common factor $n^{-3/2}$; this expression is obtained by expansion of QM, (36.13). The total recombination cross-section is therefore
+\[\sigma^{\text{rec}} = \sum_{n=1}^{\infty} \sigma_n^{\text{rec}} = \sigma_1^{\text{rec}} \sum_{n=1}^{\infty} \frac{1}{n^3} = \zeta(3) \sigma_1^{\text{rec}}.\]
+The value of the zeta function is $\zeta(3) = 1.202$.
+
+\section{The photoelectric effect: relativistic case}
+
+Let us now consider the case
+\[\omega \gg I. \tag{57.1}\]
+Here we have also $\varepsilon = \omega - I \gg I$, and the influence of the Coulomb field of the nucleus on the wave function $\psi'$ of the emitted electron can be taken into account by means of perturbation theory. We shall write
+\[\psi' = \frac{1}{\sqrt{(2\varepsilon)}} (u' \e^{\ii \mathbf{p} \cdot \mathbf{r}} + \psi^{(1)}). \tag{57.2}\]
+The electron may be relativistic, and therefore the unperturbed function in (57.2) is written as a relativistic plane wave (23.1).
+
+Although the electron is non-relativistic in the initial state, its wave function $\psi$ must nevertheless, for reasons to be explained below, include the relativistic correction ($\sim Ze^2$). This function is (cf.~\S{}39, Problem)
+\[\psi = \left(1 - \frac{i}{2m} \gamma^0 \gamma \cdot \nabla\right) \frac{u}{\sqrt{(2m)}} \psi_{\text{non-r}}, \tag{57.3}\]
+where $\psi_{\text{non-r}}$ is the non-relativistic bound-state function (56.6), and $u$ is the bispinor amplitude of the electron at rest, normalized by the usual condition $\bar{u}u = 2m$.
+
+We substitute the functions (57.2), (57.3) in the matrix element (56.2):\fn{The function (57.3) has been derived for distances $r \sim 1/mZe^2$, at which the relative order of magnitude of the correction term is $Ze^2$. But for the ground state (and for all $s$ states) formula (57.3) is valid for any $r$, since the derivative of the purely exponential function (56.6), and therefore the correction term in (57.3), are always proportional to $Ze^2$. This enables us to use formula (57.3) in the present problem, where (as we shall see below) it is the small values of $r$ that are important.}
+\[M_{fi} = \frac{1}{2\sqrt{(m\varepsilon)}} \int \left\{ \bar{u}'(\gamma \cdot \mathbf{e}) \left[ \left(1 - \frac{i}{2m} \gamma^0 \gamma \cdot \nabla\right) u \psi_{\text{non-r}} \right] \e^{-i(\mathbf{p}-\mathbf{k}) \cdot \mathbf{r}} + \bar{\psi}^{(1)}(\gamma \cdot \mathbf{e}) \e^{\ii \mathbf{k} \cdot \mathbf{r}} u \psi_{\text{non-r}} \right\} \dd^3x. \tag{57.4}\]
+% Source PDF 227
+\origpage{213}%
+In order to derive the first term of the expansion of this quantity in powers of $Ze^2$, we can replace $\psi_{\text{non-r}}$ in the second term in the braces by the constant $(Ze^2 m)^{3/2}/\sqrt{\pi}$ simply. The first term would vanish if treated in this way when $\mathbf{p} - \mathbf{k} \neq 0$, and it is for this reason that the first relativistic correction, proportional to $Ze^2$, has to be included in $\psi$. When $v \sim 1$, this correction gives a contribution to the cross-section that is of the same order as the contribution of the next term in the expansion of $\psi_{\text{non-r}}$ in powers of $Ze^2$.
+
+In the first term in (57.4) we integrate by parts, transferring the action of the operator $\nabla$ from $\psi_{\text{non-r}}$ to the exponential factor. The result is
+\[M_{fi} = \frac{(Ze^2 m)^{3/2}}{2(\pi m \varepsilon)^{1/2}} \left\{ \bar{u}'(\gamma \cdot \mathbf{e}) \left[ 1 + \frac{1}{2m} \gamma^0 \gamma \cdot (\mathbf{p} - \mathbf{k}) \right] u(e^{-Ze^2 m r})_{\mathbf{p}-\mathbf{k}} + \bar{\psi}_{-\mathbf{k}}^{(1)}(\gamma \cdot \mathbf{e}) u \right\},\tag{57.5}\]
+where the vector suffix denotes the spatial Fourier component. As far as the $Ze^2$ term we have\fn{Taking the Fourier component of each side of the equation
+\[(\Delta - \lambda^2) \frac{e^{-\lambda r}}{r} = -4\pi \delta(\mathbf{r}),\]
+we obtain
+\[\left( \frac{e^{-\lambda r}}{r} \right)_q = \frac{4\pi}{\mathbf{q}^2 + \lambda^2},\tag{57.6a}\]
+and differentiation with respect to $\lambda$ gives
+\[(e^{-\lambda r})_q = \frac{8\pi\lambda}{(\mathbf{q}^2 + \lambda^2)^2}.\tag{57.6b}\]}
+\[(e^{-Ze^2 m r})_{\mathbf{p}-\mathbf{k}} = \frac{8\pi Ze^2 m}{(\mathbf{p} - \mathbf{k})^4}.\tag{57.6}\]
+To calculate the Fourier components $\psi_{\mathbf{k}}^{(1)}$, we write down the equation satisfied by the function $\psi^{(1)}$:
+\[\begin{aligned} (\gamma^0 \varepsilon + i\gamma \cdot \nabla - m)\psi^{(1)} &= e(\gamma^\mu A_\mu)u' \e^{\ii \mathbf{p} \cdot \mathbf{r}} \\ &= -\frac{Ze^2}{r} \gamma^0 u' \e^{\ii \mathbf{p} \cdot \mathbf{r}}, \end{aligned}\]
+obtained by substituting (57.2) in (32.1). Applying the operator $\gamma^0 \varepsilon + i\gamma \cdot \nabla + m$ to both sides, we find
+\[(\Delta + \mathbf{p}^2)\psi^{(1)} = -Ze^2(\gamma^0 \varepsilon + i\gamma \cdot \nabla + m)(\gamma^0 u') \frac{1}{r} \e^{\ii \mathbf{p} \cdot \mathbf{r}}.\]
+Multiplying this equation by $\e^{-\ii \mathbf{k} \cdot \mathbf{r}}$ and integrating with respect to $\dd^3x$, with the
+% Source PDF 228
+\origpage{214}%
+usual integration by parts in the terms containing $\Delta$ and $\nabla$, gives
+\[\begin{aligned} (\mathbf{p}^2 - \mathbf{k}^2)\psi_{\mathbf{k}}^{(1)} &= -Ze^2(\gamma^0\varepsilon - \gamma \cdot \mathbf{k} + m)(\gamma^0u')\left(\frac{1}{r}\right)_{\mathbf{k}-\mathbf{p}} \\ &= -Ze^2(2\varepsilon\gamma^0 - \gamma \cdot (\mathbf{k} - \mathbf{p}))(\gamma^0u')\frac{4\pi}{(\mathbf{k} - \mathbf{p})^2}. \end{aligned}\]
+In the last line we have used the fact that the amplitude $u'$ satisfies the equation
+\[(\varepsilon\gamma^0 - \mathbf{p} \cdot \gamma - m)u' = 0, \quad \text{or} \quad (\varepsilon\gamma^0 + \mathbf{p} \cdot \gamma - m)\gamma^0u' = 0.\]
+Hence
+\[\bar{\psi}_{-\mathbf{k}}^{(1)} = \psi_{\mathbf{k}}^{(1)*}\gamma^0 = 4\pi Ze^2\bar{u}' \frac{2\varepsilon\gamma^0 + \gamma \cdot (\mathbf{k} - \mathbf{p})}{(\mathbf{k}^2 - \mathbf{p}^2)(\mathbf{k} - \mathbf{p})^2} \gamma^0.\tag{57.7}\]
+Substituting (57.6) and (57.7) in the matrix element (57.5), we can write it as
+\[M_{fi} = \frac{4\pi^{1/2}(Ze^2m)^{5/2}}{(\varepsilon m)^{1/2}(\mathbf{k} - \mathbf{p})^2} \bar{u}' Au,\]
+where
+\[\begin{aligned} A &= a(\gamma \cdot \mathbf{e}) + (\gamma \cdot \mathbf{e})\gamma^0(\gamma \cdot \mathbf{b}) + (\gamma \cdot \mathbf{c})\gamma^0(\gamma \cdot \mathbf{e}), \\ a &= \frac{1}{(\mathbf{k} - \mathbf{p})^2} + \frac{\varepsilon}{m} \frac{1}{\mathbf{k}^2 - \mathbf{p}^2}, \quad \mathbf{b} = -\frac{\mathbf{k} - \mathbf{p}}{2m(\mathbf{k} - \mathbf{p})^2}, \quad \mathbf{c} = \frac{\mathbf{k} - \mathbf{p}}{2m(\mathbf{k}^2 - \mathbf{p}^2)}. \end{aligned}\]
+The cross-section is
+\[\dd \sigma = \frac{8e^2(Ze^2m)^5|\mathbf{p}|}{\omega(\mathbf{k} - \mathbf{p})^4m} (\bar{u}' Au)(\bar{u}\bar{A}u') \dd o,\]
+where $\bar{A} = \gamma^0 A^+ \gamma^0$; see \S{}65. This expression has to be summed over final directions and averaged over initial directions of the electron spin, using the rules given in \S{}65 below and the polarization density matrices of the initial and final states:
+\[\rho = \frac{1}{2}m(\gamma^0 + 1), \quad \rho' = \frac{1}{2}(\gamma^0\varepsilon - \gamma \cdot \mathbf{p} + m);\]
+in the initial state, $\mathbf{p} = 0$ and $\varepsilon = m$. The resulting expression is
+\[\dd \sigma = \frac{16e^2(Ze^2m)^5|\mathbf{p}|}{m\omega(\mathbf{k} - \mathbf{p})^4} \text{tr}(\rho' A\rho \bar{A}) \dd o.\]
+The calculation of the trace by means of the formulae (22.22) is purely algebraic,
+% Source PDF 229
+\origpage{215}%
+and the result is
+\[\text{tr}(\rho' A \rho \bar{A}) = \frac{m}{\varepsilon + m} [a \mathbf{p} - (\mathbf{b} - \mathbf{c})(\varepsilon + m)]^2 + 4m(\mathbf{b} \cdot \mathbf{e})[(\varepsilon + m)(\mathbf{c} \cdot \mathbf{e}) + a(\mathbf{p} \cdot \mathbf{e})].\]
+the vector $\mathbf{e}$ is assumed real, i.e.~the photon is assumed to be linearly polarized.
+
+The formula for the photoelectric effect cross-section will be put in its final form by using the polar angle $\theta$ and the azimuth $\phi$ of the direction of $\mathbf{p}$ when the direction of $\mathbf{k}$ is the $z$-axis and the plane of $\mathbf{k}$ and $\mathbf{e}$ is the $xz$ plane (so that $\mathbf{p} \cdot \mathbf{e} = |\mathbf{p}| \cos \phi \sin \theta$). When $\omega \gg I$, the conservation of energy may be written in the form $\varepsilon - m = \omega$ instead of $\varepsilon - m = \omega - I$. We then easily see that
+\[\mathbf{k}^2 - \mathbf{p}^2 = -2m(\varepsilon - m), \quad (\mathbf{k} - \mathbf{p})^2 = 2\varepsilon(\varepsilon - m)(1 - v \cos \theta),\]
+where $\mathbf{v} = \mathbf{p}/\varepsilon$ is the velocity of the photoelectron. A simple calculation gives finally
+\[\begin{aligned} \dd \sigma &= Z^5 \alpha^4 r_e^2 \frac{v^3 (1 - v^2)^3 \sin^2 \theta}{[1 - \sqrt{(1 - v^2)}]^5 (1 - v \cos \theta)^4} \times \\ &\times \left\{ \frac{[1 - \sqrt{(1 - v^2)}]^2}{2(1 - v^2)^{3/2}} (1 - v \cos \theta) + \left[ 2 - \frac{[1 - \sqrt{(1 - v^2)}](1 - v \cos \theta)}{1 - v^2} \right] \cos^2 \phi \right\} \dd o, \end{aligned}\tag{57.8}\]
+where $r_e = e^2/m$.
+
+In the ultra-relativistic case ($\varepsilon \gg m$), the photoelectric effect cross-section has a sharp peak at small angles $\theta \sim \sqrt{(1 - v^2)}$, i.e.~the electrons are emitted predominantly in the direction of incidence of the photon. Near the maximum
+\[1 - v \cos \theta \approx \frac{1}{2}[(1 - v^2) + \theta^2],\]
+and the leading terms in (57.8) give
+\[\dd \sigma \approx 4Z^5 \alpha^4 r_e^2 \frac{(1 - v^2)^{3/2} \theta^3}{(1 - v^2 + \theta^2)^3} \dd \theta \dd \phi.\tag{57.9}\]
+The integration of (57.8) over angles is elementary but lengthy, and leads to the following expression for the total cross-section (F. Sauter, 1931):
+\[\sigma = 2\pi Z^5 \alpha^4 r_e^2 \frac{(\gamma^2 - 1)^{3/2}}{(\gamma - 1)^5} \left\{ \frac{4}{3} + \frac{\gamma(\gamma - 2)}{\gamma + 1} \left( 1 - \frac{1}{2\gamma\sqrt{(\gamma^2 - 1)}} \log \frac{\gamma + \sqrt{(\gamma^2 - 1)}}{\gamma - \sqrt{(\gamma^2 - 1)}} \right) \right\},\tag{57.10}\]
+where the ``Lorentz factor'' $\gamma$ is used for brevity:
+\[\gamma = \frac{1}{\sqrt{(1 - v^2)}} = \frac{\varepsilon}{m} \approx \frac{m + \omega}{m}.\tag{57.11}\]
+% Source PDF 230
+\origpage{216}%
+In the ultra-relativistic case, this formula reduces to the simple expression
+\[\sigma = 2\pi Z^5 \alpha^4 r_e^2 / \gamma;\tag{57.12}\]
+in the case $I \ll \omega \ll m$, the limit of small $\gamma - 1$ in (57.10) yields the already known result (56.14).
+
+\section{Photodisintegration of the deuteron}
+
+A distinctive property of the deuteron is that its binding energy is small in comparison with the depth of the potential well. This enables reactions involving the deuteron to be described without a detailed knowledge of the behaviour of nuclear forces, using only the binding energy (see QM, \S{}133). Here it is assumed that the wavelengths of the colliding particles are large compared with the range $a$ of the action of nuclear forces.
+
+This applies to the disintegration of the deuteron by $\gamma$ quanta having $ka \ll 1$. It will also be assumed that $pa \ll 1$, where $\mathbf{p}$ is the momentum of relative motion of the neutron and proton released; this is a stronger condition than $ka \ll 1$.\fn{The photon energy for which $pa \approx 1$ (with $a = 1.5 \times 10^{-13}$ cm) is 15 MeV.}
+
+We start from the non-relativistic formula (56.5) for the photoelectric effect cross-section, integrating over all directions:
+\[\sigma = \frac{e^2 p}{2\pi\omega} \frac{M}{2} \frac{4\pi}{3} |(\mathbf{v}_p)_{fi}|^2,\]
+where $\mathbf{p}$ is the momentum of relative motion of the proton and neutron,\fn{In this section, $p$ denotes $|\mathbf{p}|$.} and $m$ in (56.5) has been replaced by their reduced mass $M/2$ (where $M$ is the nucleon mass). The matrix element is that of the proton velocity $\mathbf{v}_p$, since only the proton interacts with the photon. Expressing $\mathbf{v}_p$ in terms of the momentum $\mathbf{p}$ ($\mathbf{v}_p = \frac{1}{2}\mathbf{v} = \mathbf{p}/M$), we have
+\[\sigma^{(e)} = \frac{e^2 p}{3M\omega} |\mathbf{p}_{fi}|^2.\tag{58.1}\]
+The superscript ($e$) denotes that this formula corresponds to electric dipole transitions: $e\mathbf{p}/M = e\mathbf{v}_p = \dot{\mathbf{d}}$, so that $e\mathbf{p}_{fi}/M = \ii \omega\mathbf{d}_{fi}$.
+
+The normalized wave function of the initial (ground) state of the deuteron is
+\[\psi = \sqrt{\frac{\kappa}{2\pi}} \frac{e^{-\kappa r}}{r}, \quad \kappa = \sqrt{(MI)},\tag{58.2}\]
+% Source PDF 231
+\origpage{217}%
+where $I = 2.23 \text{ MeV}$ is the binding energy (see QM, \S{}133).\fn{This function can be made more accurate by including a correction due to the finiteness of $a$, the normalization coefficient in (58.2) being replaced by
+\[\sqrt{\frac{\kappa}{2\pi(1-a\kappa)}};\]
+see QM, (133.13). A factor $1/(1-a\kappa)$ accordingly appears in the cross-section formulae. This correction is in fact quite large: for the ground state of the deuteron, $a\kappa \approx 0.4$.
+The deuteron ground state is ${}^3S_1$, with a small ``admixture'' of ${}^3D_1$ due to the action of the tensor nuclear forces (see QM, \S{}117). This admixture will be neglected, and therefore so will the tensor forces.} The wave function of the final state can be taken to be that of free motion, i.e.~the plane wave
+\[\psi' = \e^{\ii \mathbf{p} \cdot \mathbf{r}}.\tag{58.3}\]
+The reason is that, in the theory under consideration, the ``size of the deuteron'' $1/\kappa$ is assumed large in comparison with the effective interaction radius $a$. The interaction between the proton and the neutron therefore has to be taken into account only in $S$ states, and can be neglected in states with $l \neq 0$, whose wave functions are small at small distances. According to the selection rules, electric dipole transitions between two $S$ states (the ground state and an $S$ state of the continuous spectrum) are forbidden, and it is therefore possible in this case to neglect the nucleon interaction in the final state.
+
+Integration by parts gives the matrix element
+\[\begin{aligned} \mathbf{p}_{fi} &= -i \sqrt{\frac{\kappa}{2\pi}} \int \e^{-\ii \mathbf{p} \cdot \mathbf{r}} \nabla \frac{e^{-\kappa \mathbf{r}}}{r} \dd^3x \\ &= \sqrt{\frac{\kappa}{2\pi}} \mathbf{p} \left( \frac{e^{-\kappa \mathbf{r}}}{r} \right)_{\mathbf{p}} \\ &= \sqrt{\frac{\kappa}{2\pi}} \frac{4\pi \mathbf{p}}{p^2 + \kappa^2}, \end{aligned}\]
+see the second footnote to \S{}57.
+
+Using also the equation
+\[\frac{1}{M} (\kappa^2 + \mathbf{p}^2) = I + \frac{\mathbf{p}^2}{M} = \omega,\]
+which expresses the conservation of energy, we finally obtain the photodisintegration cross-section (in ordinary units) as
+\[\sigma^{(e)} = \frac{8\pi}{3} \alpha \frac{\hbar^2}{M} \frac{\sqrt{I(\hbar\omega - I)^{3/2}}}{(\hbar\omega)^3}\tag{58.4}\]
+(H. A. Bethe and R. Peierls, 1935). It has a maximum at $\hbar\omega = 2I$, and tends to zero as $\hbar\omega \rightarrow I$ or $\hbar\omega \rightarrow \infty$.
+
+The electric dipole absorption of the photon, described by formula (58.4), does not, however, give the main contribution to the cross-section near the photoelectric
+% Source PDF 232
+\origpage{218}%
+effect threshold ($\hbar\omega$ close to $I$). This is because, in this range, the principal effect must come from transitions to an $S$ state, and these do not occur in electric dipole absorption. Nor do they occur in electric quadrupole absorption, since, although they do not then violate the parity selection rule, they are forbidden by the selection rule for orbital angular momentum (the tensor forces are here neglected, and $\mathbf{L}$ and $\mathbf{S}$ are therefore separately conserved). To calculate the photodisintegration cross-section near the threshold, we have therefore to consider magnetic dipole absorption, for which the selection rules allow transitions between $S$ states (E. Fermi, 1935).
+
+Replacing the electric moment in (58.1) by the magnetic moment, we have
+\[\sigma^{(m)} = \frac{1}{3}\omega Mp |\bm{\mu}_{fi}|^2.\tag{58.5}\]
+The magnetic moment of the orbital motion makes no contribution to $\bm{\mu}_{fi}$, since the orbital angular momentum $\mathbf{L}$ has no matrix elements for transitions between $S$ states. The spin magnetic moment
+\[\begin{aligned} \bm{\mu} &= 2\mu_p \mathbf{s}_p + 2\mu_n \mathbf{s}_n \\ &= 2(\mu_p - \mu_n) \mathbf{s}_p + 2\mu_n \mathbf{S}, \end{aligned}\]
+where $\mathbf{S} = \mathbf{s}_p + \mathbf{s}_n$, and $\mu_p, \mu_n$ are the magnetic moments of the proton and the neutron. When the tensor nuclear forces are neglected, the total spin is conserved, and its operator therefore yields no transitions. Hence
+\[\bm{\mu}_{fi} = 2(\mathbf{s}_p)_{fi}(\mu_p - \mu_n).\]
+In the same approximation (neglecting the tensor forces), the spin and coordinate variables are separable. The matrix element, like the wave functions, becomes a product of a spin part and a coordinate part:
+\[\bm{\mu}_{fi} = 2(\mu_p - \mu_n) \langle \mathbf{s}_p \mathbf{S}' \mathbf{M}' | \mathbf{s}_p | \mathbf{s}_p \mathbf{S} \mathbf{M} \rangle \int \psi'^*(\mathbf{r}) \psi(\mathbf{r}) \dd^3x.\]
+But the presence of spin-spin nuclear forces has the result that the wave equation for the coordinate functions $\psi(\mathbf{r})$ includes the spin value $\mathbf{S}$ as a parameter. If $\mathbf{S}' = \mathbf{S}$, then $\psi'(\mathbf{r})$ and $\psi(\mathbf{r})$ are eigenfunctions of the same operator, and are therefore orthogonal. Thus a photodisintegration from an initial $^3S$ state can occur only to a $^1S$ state of the continuous spectrum.
+
+The square $|\bm{\mu}_{fi}|^2$ in (58.5) must, of course, be averaged over components $\mathbf{M}$ of the spin $\mathbf{S}$ in the initial state. Thus the problem is to calculate the quantity
+\[\frac{1}{2S+1} \sum_{\mathbf{M}} |\langle \mathbf{s}_p \mathbf{S}' \mathbf{M}' | \mathbf{s}_p | \mathbf{s}_p \mathbf{S} \mathbf{M} \rangle|^2,\]
+where $\mathbf{s}_p = \mathbf{s}_n = \frac{1}{2}$, $\mathbf{S} = 1$, $\mathbf{S}' = 0$. The general rules for matrix elements in the
+% Source PDF 233
+\origpage{219}%
+addition of angular momenta give
+\[\frac{1}{(2S+1)(2S'+1)} |\langle s_p S' || s_p || s_p S \rangle|^2 = \begin{cases} s_p & S' & s_n \\ S & s_p & 1 \end{cases} |\langle s_p || s_p || s_p \rangle|^2 \\ = \frac{1}{6} |\langle s_p || s_p || s_p \rangle|^2\]
+(see QM, (107.11), (109.3)). The reduced matrix element is
+\[\langle s_p || s_p || s_p \rangle = \sqrt{[s_p (s_p + 1)(2s_p + 1)]} = \sqrt{(3/2)}.\]
+Formula (58.5) then becomes
+\[\sigma^{(m)} = \frac{1}{3} \omega M p (\mu_p - \mu_n)^2 \left| \int \psi'^* \psi \dd^3x \right|^2.\tag{58.6}\]
+The initial function $\psi$ is given by (58.2); the final function is
+\[\psi' = \frac{1}{2p} R_{p0}(r).\]
+This is the first term ($l = 0$) in the expansion (56.7) of a function whose asymptotic form comprises a plane wave and an ingoing spherical wave; an unimportant phase factor has been omitted. Since the integration is taken over the region outside the range of action of the nuclear forces, the radial function is
+\[R_{p0}(r) = \frac{2 \sin(pr + \delta)}{r}.\]
+The phase $\delta$ is related to the value of the virtual level ($I_1 = 0.067$ MeV) of the proton + neutron system when $S = 0$:
+\[\cot \delta = \kappa_1/p, \quad \kappa_1 = \sqrt{(MI_1)};\]
+see QM, \S{}133. Then
+\[\begin{aligned} \int \psi'^* \psi \dd^3x &= (2\pi)^{3/2} \frac{\sqrt{\kappa}}{p\pi} \operatorname{im} \int e^{-\kappa r + ipr} \e^{i\delta} \dd r \\ &= (2\pi)^{3/2} \frac{\sqrt{\kappa}}{p\pi} \operatorname{im} \frac{\e^{i\delta}}{\kappa - ip}. \end{aligned}\]
+After a simple algebraic reduction, we obtain the following expression for the photodisintegration cross-section (in ordinary units):
+\[\sigma^{(m)} = \frac{8\pi}{3\hbar c} (\mu_p - \mu_n)^2 \frac{\sqrt{[I(\hbar\omega - I)](\sqrt{I + \sqrt{I_1})^2}}{\hbar\omega(\hbar\omega - I + I_1)}.\tag{58.7}\]
+% Source PDF 234
+\origpage{220}%
+When $\hbar\omega \rightarrow I$, the cross-section tends to zero as $\sqrt{(\hbar\omega - I)}$, in accordance with the general properties of cross-sections near the reaction threshold (QM, \S{}147).
+
+The inverse process to photodisintegration is radiative capture of a proton by a neutron. The capture cross-section ($\sigma_c$) is obtained from the photoelectric effect cross-section ($\sigma_{\text{ph}}$) by means of the principle of detailed balancing; cf.~the derivation of (56.15). The spin statistical weights of the neutron and the proton are $2 \times 2 = 4$; those of the deuteron (in a state with $S = 1$) and the photon are $3 \times 2 = 6$. Hence
+\[\sigma_c = \frac{3}{2} \frac{(\hbar\omega)^2}{c^2 p^2} \sigma_{\text{ph}} = \frac{3(\hbar\omega)^2}{2Mc^2(\hbar\omega - I)} \sigma_{\text{ph}}.\tag{58.8}\]

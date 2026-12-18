@@ -1,0 +1,50 @@
+<div data-bbox="47 25 102 44" data-label="Page-Header">§126</div>
+<div data-bbox="319 24 670 44" data-label="Page-Header">The Double Dispersion Relation</div>
+<div data-bbox="909 23 953 41" data-label="Page-Header">565</div>
+<div data-bbox="45 58 951 115" data-label="Text">
+<p>To include this condition automatically, we must write the dispersion relation “with subtraction” (as in deriving (111.13) from (111.8)). The required relation is obtained in a natural manner by first using an identical transformation:</p>
+</div>
+<div data-bbox="152 134 836 172" data-label="Equation-Block">
+<math display="block">\frac{1}{(s' - s)(t' - t)} \equiv \frac{st}{(s' - s)(t' - t)s't'} + \frac{s}{(s' - s)s't'} + \frac{t}{(t' - t)s't'} + \frac{1}{s't'}.</math>
+</div>
+<div data-bbox="45 190 577 209" data-label="Text">
+<p>Substitution of this in the integrand (126.8) gives</p>
+</div>
+<div data-bbox="132 227 863 265" data-label="Equation-Block">
+<math display="block">M(s, t) = \frac{st}{\pi^2} \int \int \frac{A_2(s', t') ds' dt'}{(s' - s)(t' - t)s't'} + \frac{s}{\pi} \int \frac{f(s') ds'}{(s' - s)s'} + \frac{t}{\pi} \int \frac{g(t') dt'}{(t' - t)t'} + C,</math>
+</div>
+<div data-bbox="45 275 116 292" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="227 302 748 387" data-label="Equation-Block">
+<math display="block">f(s) = \frac{1}{\pi} \int \frac{A_2(s, t')}{t'} dt', \quad g(t) = \frac{1}{\pi} \int \frac{A_2(s', t')}{s'} ds',</math>
+<math display="block">C = \frac{1}{\pi^2} \int \int \frac{A_2(s', t')}{s't'} ds' dt'.</math>
+</div>
+<div data-bbox="45 408 953 466" data-label="Text">
+<p>These equations would, however, be meaningful only if all the integrals converged. If not, the functions <math>f(s)</math>, <math>g(t)</math> and the constant <math>C</math> must be assigned specified values in accordance with the renormalization condition, putting</p>
+</div>
+<div data-bbox="272 484 718 504" data-label="Equation-Block">
+<math display="block">C = 0, \quad f(s) = A_{1s}(s, 0), \quad g(t) = A_{1t}(0, t),</math>
+</div>
+<div data-bbox="45 522 953 600" data-label="Text">
+<p>where <math>A_{1t}</math> is the imaginary part of <math>M(s, t)</math> which appears as <math>t</math> increases for a given small <math>s</math> (just as <math>A_{1s}</math> is the imaginary part which appears as <math>s</math> increases for a given small <math>t</math>). The first of these equations is obvious: <math>C = M(0, 0) = 0</math>. The second (and similarly the third) follows on comparing the equation</p>
+</div>
+<div data-bbox="369 618 622 655" data-label="Equation-Block">
+<math display="block">M(s, 0) = \frac{s}{\pi} \int \frac{f(s')}{(s' - s)s'} ds'</math>
+</div>
+<div data-bbox="45 675 953 714" data-label="Text">
+<p>with the single dispersion relation (126.5) written “with subtraction” according to (126.20):</p>
+</div>
+<div data-bbox="348 733 953 769" data-label="Equation-Block">
+<math display="block">M(s, t) = \frac{s}{\pi} \int \frac{A_{1s}(s', t)}{(s' - s)s'} ds'. \quad (126.21)</math>
+</div>
+<div data-bbox="45 789 742 809" data-label="Text">
+<p>Thus the double dispersion relation “with subtraction” is finally</p>
+</div>
+<div data-bbox="223 827 953 912" data-label="Equation-Block">
+<math display="block">M(s, t) = \frac{st}{\pi^2} \int \int \frac{A_2(s', t')}{(s' - s)(t' - t)s't'} ds' dt' +</math>
+<math display="block">+ \frac{s}{\pi} \int \frac{A_{1s}(s', 0)}{(s' - s)s'} ds' + \frac{t}{\pi} \int \frac{A_{1t}(0, t')}{(t' - t)t'} dt'. \quad (126.22)</math>
+</div>
+<div data-bbox="45 931 953 951" data-label="Text">
+<p>If <math>s</math> and <math>t</math> are themselves within the region of integration, the integrals (126.21),</p>
+</div>

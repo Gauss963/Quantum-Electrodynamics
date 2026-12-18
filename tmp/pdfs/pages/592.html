@@ -1,0 +1,39 @@
+<div data-bbox="51 27 94 45" data-label="Page-Header">578</div>
+<div data-bbox="379 27 619 45" data-label="Page-Header">Radiative Corrections</div>
+<div data-bbox="898 27 959 45" data-label="Page-Header">§129</div>
+<div data-bbox="51 63 90 79" data-label="Text">
+<p>are</p>
+</div>
+<div data-bbox="281 98 959 119" data-label="Equation-Block">
+<math display="block">-\varepsilon_p^{(-)} = -\sqrt{[m^2 + |e|H(2n-1+\sigma) + p_z^2]}, \quad (129.9)</math>
+</div>
+<div data-bbox="320 139 570 156" data-label="Equation-Block">
+<math display="block">n = 0, 1, 2, \dots; \sigma = \pm 1</math>
+</div>
+<div data-bbox="51 176 959 214" data-label="Text">
+<p>(see §32, Problem). To find the sum, we note that the number of states in the interval <math>dp_z</math> is</p>
+</div>
+<div data-bbox="449 232 547 269" data-label="Equation-Block">
+<math display="block">\frac{|e|H}{2\pi} \frac{dp_z}{2\pi}</math>
+</div>
+<div data-bbox="51 288 959 346" data-label="Text">
+<p>(see QM, §112); the first factor is the number of states with various values of <math>p_x</math>, which do not affect the energy. Moreover, all the levels except <math>n = 0</math>, <math>\sigma = -1</math> are doubly degenerate, the levels <math>n</math>, <math>\sigma = +1</math> and <math>n + 1</math>, <math>\sigma = -1</math> coinciding. Hence</p>
+</div>
+<div data-bbox="168 365 959 419" data-label="Equation-Block">
+<math display="block">-\mathcal{E}_0 = \frac{|e|H}{(2\pi)^2} \int_{-\infty}^{\infty} \left\{ \sqrt{(m^2 + p_z^2)} + 2 \sum_{n=1}^{\infty} \sqrt{(m^2 + 2|e|Hn + p_z^2)} \right\} dp_z. \quad (129.10)</math>
+</div>
+<div data-bbox="51 440 959 500" data-label="Text">
+<p>The divergence of the integrals in (129.10) is eliminated in the calculation of <math>L'</math> (129.8) by subtracting the value of the sum when <math>H = 0</math>. To carry out this “renormalization”, it is convenient to calculate first the convergent expression</p>
+</div>
+<div data-bbox="194 517 857 660" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Phi &amp;= -\frac{\partial^2 \mathcal{E}_0}{(\partial m^2)^2} \\ &amp;= -\frac{|e|H}{2(2\pi)^2} \int_0^{\infty} \left\{ (m^2 + p_z^2)^{-3/2} + 2 \sum_{n=1}^{\infty} (m^2 + 2|e|Hn + p_z^2)^{-3/2} \right\} dp_z \\ &amp;= -\frac{|e|H}{8\pi^2} \left\{ \frac{1}{m^2} + 2 \sum_{n=1}^{\infty} \frac{1}{m^2 + 2|e|Hn} \right\}. \end{aligned}</math>
+</div>
+<div data-bbox="51 679 959 716" data-label="Text">
+<p>The sum in the braces can be reduced to that of a geometrical progression, as follows:</p>
+</div>
+<div data-bbox="281 736 959 913" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Phi &amp;= -\frac{|e|H}{8\pi^2} \int_0^{\infty} e^{-m^2\eta} \left[ 2 \sum_{n=0}^{\infty} e^{-2|e|Hn\eta} - 1 \right] d\eta \\ &amp;= -\frac{|e|H}{8\pi^2} \int_0^{\infty} e^{-m^2\eta} \left[ \frac{2}{1 - e^{-2|e|H\eta}} - 1 \right] d\eta \\ &amp;= -\frac{|e|H}{8\pi^2} \int_0^{\infty} e^{-m^2\eta} \coth(|e|H\eta) d\eta. \end{aligned} \quad (129.11)</math>
+</div>
+<div data-bbox="51 933 959 954" data-label="Text">
+<p>To find <math>L'</math>, we must now integrate <math>\Phi</math> twice with respect to <math>m^2</math> and then subtract the</p>
+</div>

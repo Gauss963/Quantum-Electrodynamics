@@ -1,0 +1,508 @@
+% Source PDF 235
+\chapter{Scattering of Radiation}
+\origpage{221}%
+\section{The scattering tensor}
+
+\lead{The} scattering of a photon by a system of electrons (which will be referred to below as an atom) consists of the absorption of the initial photon $\mathbf{k}$ and the simultaneous emission of another photon $\mathbf{k}'$. The atom may be left either at its initial energy level or at some other discrete energy level. In the former case the photon frequency is unchanged (\emph{Rayleigh scattering}); in the latter case the frequency changes by
+\[\omega' - \omega = E_1 - E_2,\tag{59.1}\]
+where $E_1$ and $E_2$ are the initial and final energies of the atom (\emph{Raman scattering}).\fn{In this chapter, the suffixes 1 and 2 will denote quantities pertaining respectively to the initial and final states of a scattering system.} If the initial state of the atom is the ground state, then $E_2 > E_1$ in Raman scattering, and so $\omega' < \omega$: the frequency is decreased by the scattering (the \emph{Stokes case}). In scattering by an excited atom, either the Stokes case or the \emph{anti-Stokes case} ($\omega' > \omega$) may occur.
+
+Since the electromagnetic perturbation operator has no matrix elements for transitions in which two photon occupation numbers simultaneously change, the scattering effect appears only in the second approximation of perturbation theory. It must be regarded as taking place via certain intermediate states, which may be of one of two types:
+
+(I) The photon $\mathbf{k}$ is absorbed and the atom enters one of its possible states $E_n$; in the subsequent transition to the final state, the photon $\mathbf{k}'$ is emitted;
+(II) The photon $\mathbf{k}'$ is emitted and the atom enters the state $E_n$; in the transition to the final state, the photon $\mathbf{k}$ is absorbed.
+
+In this process, the matrix element is represented by the sum
+\[V_{21} = \sum_n' \left( \frac{V_{2n}' V_{n1}}{\mathcal{E}_1 - \mathcal{E}_n'} + \frac{V_{2n} V_{n1}'}{\mathcal{E}_1 - \mathcal{E}_n'} \right)\tag{59.2}\]
+(see QM (43.7)), where the initial energy of the atom + photons system is $\mathcal{E}_1 = E_1 + \omega$, and the energies of the intermediate states are
+\[\mathcal{E}_n^I = E_n, \quad \mathcal{E}_n^{II} = E_n + \omega + \omega'.\]
+
+% Source PDF 236
+\origpage{222}%
+The $V_{\parallel}$ are the matrix elements for the absorption of the photon $\mathbf{k}$, and the $V'_{\parallel}$ are those for the emission of the photon $\mathbf{k}'$; the initial state is excluded from the summation over $n$, this being indicated by the prime to the summation sign. The scattering cross-section is
+\[\dd \sigma = 2\pi |V_{21}| \frac{\omega'^2 \dd o'}{(2\pi)^3},\tag{59.3}\]
+where $\dd o'$ is a solid-angle element for the directions $\mathbf{k}'$. The radiation energy $\dd I'$ scattered into the solid angle $\dd o'$ per unit time is expressed in terms of the intensity (energy flux density) $I$ of the incident radiation by
+\[\dd I' = I(\omega'/\omega) \dd \sigma.\]
+We shall assume that the wavelengths of the initial and final photons are large compared with the dimensions $a$ of the scattering system. All transitions will therefore be considered in the dipole approximation. If the photon states are described by plane waves, this approximation is equivalent to replacing the factors $\e^{\ii \mathbf{k}\cdot\mathbf{r}}$ by unity. Then the wave functions of the photons are (in the three-dimensionally transverse gauge)
+\[\mathbf{A}_{e\omega} = \sqrt{4\pi} \frac{\mathbf{e}}{\sqrt{(2\omega)}} \e^{-\ii \omega t}, \quad \mathbf{A}_{e'\omega'} = \sqrt{4\pi} \frac{\mathbf{e}'}{\sqrt{(2\omega')}} \e^{-\ii \omega' t}.\]
+Under the conditions considered, the electromagnetic interaction operator may be written as
+\[\hat{V} = -\hat{\mathbf{d}} \cdot \hat{\mathbf{E}},\tag{59.4}\]
+where $\hat{\mathbf{E}} = -\hat{\mathbf{A}}$ is the field strength operator and $\hat{\mathbf{d}}$ the dipole moment operator of the atom (similarly to the classical expression for the energy of a small system in an electric field; \emph{Fields}, \S{}42). The matrix elements are
+\[V_{n1} = -i\sqrt{2\pi\omega}(\mathbf{e} \cdot \mathbf{d}_{n1}), \quad V'_{2n} = i\sqrt{2\pi\omega'}(\mathbf{e}'* \cdot \mathbf{d}_{2n}).\]
+Substituting these expressions in (59.2), (59.3), we find as the scattering cross-section (written in ordinary units)\fn{This formula was first derived by H. A. Kramers and W. Heisenberg (1925), before the development of quantum mechanics.}
+\[\dd \sigma = \left| \sum_n \left\{ \frac{(\mathbf{d}_{2n} \cdot \mathbf{e}'*)(\mathbf{d}_{n1} \cdot \mathbf{e})}{\omega_{n1} - \omega - i0} + \frac{(\mathbf{d}_{2n} \cdot \mathbf{e})(\mathbf{d}_{n1} \cdot \mathbf{e}'*)}{\omega_{n2} + \omega' - i0} \right\} \right|^2 \frac{\omega\omega'^3}{\hbar^2 c^4} \dd o',\tag{59.5}\]
+\[\hbar\omega_{n1} = E_n - E_1, \quad \omega' - \omega = \omega_{12}.\]
+The summation is over all possible states of the atom, including those of the continuous spectrum (states 1 and 2 cannot appear in the sum, since the diagonal
+% Source PDF 237
+\origpage{223}%
+matrix elements $\mathbf{d}_{11}$ and $\mathbf{d}_{22}$ are zero). The infinitesimal imaginary increments in the denominators correspond to the usual rule for pole avoidance in perturbation theory (see QM, \S{}43): an infinitesimal negative imaginary part is added to the energies $E_n$ of the intermediate states over which the summation is carried out. The avoidance rule is important when the poles of (59.5) with respect to the variable $E_n$ are in the region of the continuous spectrum; for example, if state 1 is the ground state of the atom, this would occur for $\hbar\omega$ exceeding the ionization threshold of the atom.\fn{In a molecule, the threshold for dissociation into atoms here takes the place of the ionization threshold.}
+
+We shall use the notation\fn{Most of the results derived in \S{}\S{}59--61 below are due to G. Placzek (1931--1933).} (in ordinary units)
+\[(c_{ik})_{21} = \frac{1}{\hbar} \sum_n \left[ \frac{(d_i)_{2n}(d_k)_{n1}}{\omega_{n1} - \omega - i0} + \frac{(d_k)_{2n}(d_i)_{n1}}{\omega_{n2} + \omega' - i0} \right],\tag{59.6}\]
+where $i, k = x, y, z$ are three-dimensional vector indices. Then formula (59.5) can be written as
+\[\dd \sigma = \omega(\omega + \omega_{12})^3 |(c_{ik})_{21} e_i^* e_k|^2 \dd o'/c^4.\tag{59.7}\]
+The notation (59.6) is justifiable in that this sum can in fact be represented as the matrix element of a certain tensor. This is most easily seen by defining a vector quantity $\mathbf{b}$ whose operator satisfies the equation
+\[i\hat{\mathbf{b}} + \omega\hat{\mathbf{b}} = \mathbf{d}.\]
+Its matrix elements are
+\[\mathbf{b}_{n1} = \frac{\mathbf{d}_{n1}}{\omega - \omega_{n1}}, \quad \mathbf{b}_{2n} = \frac{\mathbf{d}_{2n}}{\omega + \omega_{n2}},\]
+so that
+\[(c_{ik})_{21} = (b_k d_i - d_i b_k)_{21}.\tag{59.8}\]
+The matrix elements $(c_{ik})_{21}$ will be called the radiation \emph{scattering tensor}.
+
+It follows from the above that the selection rules for scattering are the same as the selection rules for the matrix elements of an arbitrary tensor of rank two. We can see immediately that, if the system has a centre of symmetry (so that its states can be classified by parity), transitions are possible only between states of the same parity (including transitions without change of state). This rule is the opposite of the parity selection rule for (electric dipole) emission, and so there is an alternate prohibition: transitions allowed in emission are forbidden in scattering, and vice versa.
+
+We can resolve the tensor $c_{ik}$ into irreducible parts:
+\[c_{ik} = c^0 \delta_{ik} + c_{ik}^s + c_{ik}^a,\tag{59.9}\]
+% Source PDF 238
+\origpage{224}%
+where
+\[\left. \begin{aligned} c^0 &= \frac{1}{3} c_{ii}, \\ c_{ik}^s &= \frac{1}{2}(c_{ik} + c_{ki}) - c^0 \delta_{ik}, \\ c_{ik}^a &= \frac{1}{2}(c_{ik} - c_{ki}) \end{aligned} \right\}\tag{59.10}\]
+are respectively a scalar, a symmetric tensor (with zero trace) and an antisymmetric tensor. Their matrix elements are
+\[(c^0)_{21} = \frac{1}{3} \sum_n \frac{\omega_{n1} + \omega_{n2}}{(\omega_{n1} - \omega)(\omega_{n2} + \omega)} (d_i)_{2n} (d_i)_{n1},\tag{59.11}\]
+\[(c_{ik}^s)_{21} = \frac{1}{2} \sum_n \frac{\omega_{n1} + \omega_{n2}}{(\omega_{n1} - \omega)(\omega_{n2} + \omega)} [(d_i)_{2n} (d_k)_{n1} + (d_k)_{2n} (d_i)_{n1}] - (c^0)_{21} \delta_{ik},\tag{59.12}\]
+\[(c_{ik}^a)_{21} = \frac{2\omega + \omega_{12}}{2} \sum_n \frac{(d_i)_{2n} (d_k)_{n1} - (d_k)_{2n} (d_i)_{n1}}{(\omega_{n1} - \omega)(\omega_{n2} + \omega)},\tag{59.13}\]
+the symbols indicating pole avoidance are omitted, for brevity.
+
+Let us consider some properties of the scattering tensor in the limiting cases of low and high photon frequencies.\fn{The case of resonance (when $\omega$ is close to one of the frequencies $\omega_{n1}$ and $\omega_{n2}$) will be discussed in \S{}63.}
+
+For Rayleigh scattering ($\omega_{12} = 0$), the antisymmetric part of the tensor vanishes as $\omega \rightarrow 0$, because of the factor $\omega$ in front of the sum in (59.13). The scalar and symmetric parts of the scattering tensor, however, tend to finite limits as $\omega \rightarrow 0$. The cross-section is therefore proportional to $\omega^4$ when $\omega$ is small.
+
+In the opposite case, when the frequency $\omega$ is large compared with all the frequencies $\omega_{n1}$, $\omega_{n2}$ which are important in (59.6) (but of course the wavelength is still much greater than $a$), we must arrive at the formulae of the classical theory. The first term in the expansion of the scattering tensor in powers of $1/\omega$ is
+\[\frac{1}{\omega} \sum_n [(d_k)_{2n} (d_i)_{n1} - (d_i)_{2n} (d_k)_{n1}] = \frac{1}{\omega} (d_k d_i - d_i d_k)_{21},\]
+and is zero, since the operators $\hat{d}_i$ and $\hat{d}_k$ commute. The next term in the expansion is
+\[\begin{aligned} (c_{ik})_{21} &= \frac{1}{\omega^2} \sum_n [\omega_{2n} (d_k)_{2n} (d_i)_{n1} - (d_i)_{2n} \omega_{n1} (d_k)_{n1}] \\ &= \frac{1}{\ii \omega^2} (\hat{d}_k d_i - d_i \hat{d}_k)_{21}. \end{aligned}\]
+Using the definition $\mathbf{d} = \Sigma e \mathbf{r}$ (with the summation over all the electrons in the atom) and the commutation rules for momenta and coordinates, we obtain
+\[(c_{ik})_{11} = -\frac{Ze^2}{m\omega^2} \delta_{ik}, \quad (c_{ik})_{21} = 0,\tag{59.14}\]
+% Source PDF 239
+\origpage{225}%
+where $Z$ is the total number of electrons in the system, and $m$ the electron mass. Thus, in the limit of high frequencies, there remains in the scattering tensor only the scalar part, and scattering takes place without change in the state of the system, i.e.~the scattering is entirely coherent (see below). The scattering cross-section in this case is
+\[\dd \sigma = r_e^2 Z^2 |\mathbf{e}'^* \cdot \mathbf{e}|^2 \dd o',\tag{59.15}\]
+where $r_e = e^2/m$. After summing over polarizations of the final photon, we have
+\[\begin{aligned} \dd \sigma &= r_e^2 Z^2 \{1 - (\mathbf{e} \cdot \mathbf{n}')^2\} \dd o' \\ &= r_e^2 Z^2 \sin^2 \theta \cdot \dd o', \end{aligned}\tag{59.16}\]
+which is in fact the same as the classical Thomson's formula (\emph{Fields}, (80.7)); $\theta$ is the angle between the direction of scattering and the polarization vector of the incident photon.
+
+Let us consider the scattering of radiation by an assembly of $N$ identical atoms situated in a region small compared with the wavelength. The corresponding scattering tensor is equal to the sum of the tensors for scattering by each atom. It must, however, be remembered that the wave functions (which are used to calculate the dipole moment matrix elements) for several identical atoms taken together are not simply equal functions. The wave functions are essentially defined only to within an arbitrary phase factor, which is different for each atom. The scattering cross-section has to be averaged over the phase factor of each atom separately.
+
+The scattering tensor $(c_{ik})_{21}$ of each atom includes a factor $\e^{i(\phi_1 - \phi_2)}$, where $\phi_1$ and $\phi_2$ are the phases of the wave functions of the initial and final states. For Raman scattering, the states 1 and 2 are different, and this factor is not equal to unity. In the squared modulus
+\[|e'^* e_k \sum (c_{ik})_{21}|^2,\]
+where the sum is over all $N$ atoms, the products of terms pertaining to different atoms will include phase factors which vanish on independent averaging over the phases of the atoms, and only the squared modulus of each term remains. This means that the total cross-section for scattering by $N$ atoms is found by taking $N$ times the cross-section for scattering by one atom; the scattering is incoherent.
+
+If, however, the initial and final states of the atom are the same, then the factors $\e^{i(\phi_1 - \phi_2)} = 1$. The amplitude for scattering by the assembly of atoms is $N$ times that for scattering by one atom, and the scattering cross-section consequently differs by a factor $N^2$; the scattering is coherent.\fn{The factor $Z^2$ in formulae (59.15) and (59.16) has the same origin: the cross-section for scattering by $Z$ electrons in one atom is $Z^2$ times that for scattering by one electron.} If the atomic energy level is not degenerate, Rayleigh scattering is therefore entirely coherent. But if the energy level is degenerate, there will also be incoherent Rayleigh scattering arising from
+% Source PDF 240
+\origpage{226}%
+the transitions of the atom between various mutually degenerate states. This is a purely quantum effect; in the classical theory, any scattering without change of frequency is coherent.
+
+The coherent scattering tensor is given by the diagonal matrix element $(c_{ik})_{11}$, and will be denoted by $\alpha_{ik}$, omitting for brevity the index which shows the state of the atom. According to (59.6),
+\[\alpha_{ik}(\omega) \equiv (c_{ik})_{11} = \sum_n \left[ \frac{(d_i)_{1n}(d_k)_{n1}}{\omega_{n1} - \omega - i0} + \frac{(d_k)_{1n}(d_i)_{n1}}{\omega_{n1} + \omega - i0} \right].\tag{59.17}\]
+This expression may also be written as
+\[\alpha_{ik}(\omega) = \frac{e^2}{m\omega^2} \left\{ -Z\delta_{ik} + \frac{1}{m} \sum_n \left[ \frac{(p_i)_{1n}(p_k)_{n1}}{\omega_{n1} - \omega - i0} + \frac{(p_k)_{1n}(p_i)_{n1}}{\omega_{n1} + \omega - i0} \right] \right\},\tag{59.18}\]
+using the limiting form (59.14). Here $\mathbf{p}$ is the total momentum of the electrons in the atom. The equivalence of the two forms is easily seen by noting that the matrix elements of the momentum and the dipole moment are connected by
+\[e\mathbf{p}_{1n}/m = \ii \omega_{1n}\mathbf{d}_{1n}\]
+and using the same relationships as in the derivation of (59.14).
+
+If the sum and difference $E_1 \pm \omega$ are not equal to any of the energy levels $E_n$ of the atom (including the continuous spectrum), the terms $i0$ in the denominators may be omitted. Since $p_i^*_n = p_{n1}$, the tensor $\alpha_{ik}$ is then seen to be Hermitian\fn{This result depends on the neglect of the natural line width, and therefore of the possible absorption of the incident radiation; see \S{}62.}:
+\[\alpha_{ik} = \alpha_{ki}^*.\tag{59.19}\]
+This means that its scalar and symmetric parts are real, and its antisymmetric part is imaginary. The latter is certainly zero if the atom is in a non-degenerate state; the wave function of such a state is real, and therefore the diagonal matrix elements are also real.
+
+The tensor $\alpha_{ik}$ is related to the polarizability of the atom in an external electric field. To show this relation, let us calculate the correction to the mean value of the dipole moment of the system when the latter is placed in an external electric field
+\[\frac{1}{2}(\mathbf{E} \e^{-\ii \omega t} + \mathbf{E}^* \e^{\ii \omega t}).\tag{59.20}\]
+This can be done by using a well-known formula of perturbation theory (QM, \S{}40). If the system is subjected to a perturbation
+\[\hat{V} = \hat{F} \e^{-\ii \omega t} + \hat{F}^+ \e^{\ii \omega t},\]
+% Source PDF 241
+\origpage{227}%
+then the first-order correction to the diagonal matrix elements of a quantity $f$ is
+\[f_{11}^{(1)}(t) = - \sum_n \left\{ \left[ \frac{f_{1n}^{(0)} F_{n1}}{\omega_{n1} - \omega - i0} + \frac{f_{n1}^{(0)} F_{1n}}{\omega_{n1} + \omega + i0} \right] \e^{-\ii \omega t} + \left[ \frac{f_{1n}^{(0)} F_{1n}^*}{\omega_{n1} + \omega - i0} + \frac{f_{n1}^{(0)} F_{n1}^*}{\omega_{n1} - \omega + i0} \right] \e^{\ii \omega t} \right\}.\]
+The perturbation $\hat{V}$ must be regarded as being applied with infinite slowness from $t = -\infty$, so that in the first term $\omega$ is to be interpreted as $\omega + i0$, and in the second term as $\omega - i0$; the imaginary increments in the denominators have been written accordingly.
+
+In the present case
+\[\hat{F} = -\frac{1}{2} \mathbf{d} \cdot \mathbf{E},\]
+and the correction to the diagonal matrix element of the dipole moment is found to be
+\[\mathbf{d}_{11}^{(1)} = \frac{1}{2} (\bar{\mathbf{d}} \e^{-\ii \omega t} + \bar{\mathbf{d}}^* \e^{\ii \omega t}),\tag{59.21}\]
+where $\bar{\mathbf{d}}$ is a vector whose components are
+\[\bar{d}_i = \alpha_{ik}^{(p)} E_k.\tag{59.22}\]
+The expression for the tensor $\alpha_{ik}^{(p)}(\omega)$ differs from (59.17) for $\alpha_{ik}$ by a change in the sign of the imaginary part in the denominator of the second term. By definition, $\alpha_{ik}^{(p)}(\omega)$ is the \emph{polarizability tensor} of the atom in a field of frequency $\omega$. For frequencies such that the imaginary parts in the denominators can be omitted and the tensor $\alpha_{ik}$ is Hermitian, $\alpha_{ik}$ and $\alpha_{ik}^{(p)}$ are identical. In particular, when $\omega = 0$ the formula (59.22) becomes QM, (76.4), and the expression QM, (76.5) for the static polarizability tensor is the same as $\alpha_{ik}(0)$ from (59.17). Note also that, if state 1 is the ground state,\fn{Only this case (which will be assumed henceforward) allows a completely rigorous treatment, because of the finite lifetime of the excited states; see \S{}62 below.} all $\omega_{n1} > 0$ and the avoidance rule in the first and second terms in (59.17) is important only when $\omega > 0$ and $\omega < 0$ respectively. In that case,
+\[\alpha_{ik}(\omega) = \alpha_{ik}^{(p)}(|\omega|).\tag{59.23}\]
+The formulae of scattering theory implicitly have $\omega > 0$; the tensor $\alpha_{ik}$ is then the same as the polarizability tensor.
+
+We shall need not only the cross-section but also the photon scattering amplitude $f$. As usual in perturbation theory, this is equal, apart from a normalization factor, to minus the matrix element (59.2). Choosing this factor so as to express the cross-section (59.7) in the form $\dd \sigma = |f|^2 \dd o'$, we have as the elastic scattering amplitude
+\[f = \omega^2 \alpha_{ik} e_i^* * e_k.\tag{59.24}\]
+According to the optical theorem (see (71.10) below), the imaginary part of the
+% Source PDF 242
+\origpage{228}%
+forward scattering amplitude (without change in momentum and polarization) determines the total cross-section $\sigma_t$ for all possible elastic and inelastic processes for a given initial state of the photon:
+\[\sigma_t = (4\pi/\omega) \operatorname{im}(\omega^2 \alpha_{ik} e_i e_k^*) = 4\pi\omega(\alpha_{ik} - \alpha_{ki}^*) e_i^* e_k / 2i.\tag{59.25}\]
+Thus the total cross-section is determined by the anti-Hermitian part of the scattering tensor.
+
+The formula (59.25) has a simple classical significance. The electric field $\mathbf{E}$ does work $\Sigma e \mathbf{v} \cdot \mathbf{E} = \mathbf{E} \cdot \dot{\mathbf{d}}$ on the system of charges per unit time. Expressing the field in the form (59.20), and the dipole moment in the form (59.21), (59.22), and averaging this work with respect to time, we find
+\[\frac{1}{2}\omega |E|^2 e_i^* e_k (\alpha_{ik} - \alpha_{ki}^*) / 2i,\]
+with $\mathbf{E} = e\mathbf{E}$. On the other hand, if $\mathbf{E}$ is the incident radiation field, the mean energy flux density in it is $|E|^2/8\pi$, and the energy absorbed by the atom is $|E|^2\sigma_t/8\pi$. Equating the two expressions, we find (59.25).
+
+If the angular momentum $J$ of the ground state of the atom is zero, then by spherical symmetry $\alpha_{ik} = \alpha\delta_{ik}$, and
+\[\sigma_t = 4\pi\omega \operatorname{im} \alpha.\tag{59.26}\]
+For a system having angular momentum, a similar relation holds for quantities averaged over the spatial directions of the angular momentum (see \S{}60).
+
+For photon energies above the ionization threshold of the atom, the principal contribution to the total cross-section $\sigma_t$ comes from the ionization process (the absorption of a photon in the photoelectric effect). The scattering cross-section is a quantity of higher order in $e^2$; compare, for instance, (56.13) and (59.16).
+
+If, however, the photon energy is below the ionization threshold (but not too close to resonance, i.e.~to any of the discrete excitation frequencies of the atom), then the cross-section (which in this case reduces to the scattering cross-section), and therefore the imaginary part of the amplitude, are of a higher order of smallness than the real part of the amplitude. Neglecting the former, we again obtain (59.19). The situation is different in the neighbourhood of resonance, where the cross-section increases; this case will be discussed in \S{}62.
+
+As well as scattering, the two-photon processes which occur in second-order perturbation theory also include \emph{double emission}, i.e.~the simultaneous emission of two quanta by an atom.
+
+The expression for the probability of this process differs from (59.5) only by the changes $\omega \rightarrow -\omega$, $\mathbf{e} \rightarrow \mathbf{e}^*$ (emission of a photon $\omega$, instead of absorption) and by the extra factor
+\[\dd^3k/(2\pi)^3 = \omega^2 \dd \omega \dd o/(2\pi)^3,\]
+the number of quantum states of the emitted photon in given ranges of the frequency $\omega$ and the directions of $\mathbf{k}$; the frequency of the second photon is
+% Source PDF 243
+\origpage{229}%
+determined from $\omega$ by the equation $\omega + \omega' = \omega_{12}$. The emission probability per unit time is therefore\fn{In the rest of this section, ordinary units are used.}
+\[\dd w = |(b_{ik})_{21} e'^* e_k^*|^2 \frac{\omega^3 \omega'^3}{(2\pi)^3 c^6 \hbar^2} \dd o \dd o' \dd \omega,\tag{59.27}\]
+where
+\[(b_{ik})_{21} = \sum_n \left[ \frac{(d_i)_{2n}(d_k)_{n1}}{\omega_{n1} + \omega - i0} + \frac{(d_k)_{2n}(d_i)_{n1}}{\omega_{n1} + \omega' - i0} \right]\]
+differs from $(c_{ik})_{21}$ in (59.6) only by a change in the sign of $\omega$. Summing this expression over the polarizations of the photons and integrating over their directions of emission,\fn{This operation amounts to complete averaging over the directions of $\mathbf{e}$ by $\overline{e_i e_k^*} = \frac{1}{3} \delta_{ik}$, followed by multiplication by $2 \times 2 \times 4\pi \times 4\pi$.} we obtain
+\[\dd w = \frac{8\omega^3 \omega'^3}{9\pi\hbar^2 c^6} |(b_{ik})_{21}|^2 \dd \omega.\tag{59.28}\]
+The probability of the emission of two photons $\omega$ and $\omega'$ is usually very small in comparison with that of the emission of a single photon with frequency $\omega + \omega'$. An exception occurs in cases where the selection rules forbid the latter process but allow the former, such as transitions between two states with $J = 0$, where all processes of single-photon emission are strictly forbidden. Another example is the transition from the first excited state $(2s_{\frac{1}{2}})$ of the hydrogen atom to the ground state $(1s_{\frac{1}{2}})$, which is forbidden for both $E1$ and $M1$ radiation; see \S{}52, Problem 2.\fn{The lifetime of the $2s_{\frac{1}{2}}$ level for double emission is 0.15 sec.}
+
+If the atom is in the field of an incident flux of photons $\omega$, $\mathbf{k}$, there is not only spontaneous double emission, with the probability (59.27), but also induced double emission, in which the field causes emission of a similar photon and a photon $\omega'$, $\mathbf{k}'$. The probability of this process differs from that of spontaneous emission by a factor $N_{\mathbf{k}\mathbf{e}}$, the number density of incident photons with given $\mathbf{k}$ and $\mathbf{e}$. The incident photon flux density is
+\[\dd I = cN_{\mathbf{k}\mathbf{e}} \dd^3k/(2\pi)^3 = N_{\mathbf{k}\mathbf{e}}(\omega^2/8\pi^3 c^2) \dd \omega \dd o.\]
+Expressing $N_{\mathbf{k}\mathbf{e}}$ in terms of $\dd I$ and dividing the probability of the process by $\dd I$, we obtain the cross-section
+\[\dd \sigma = \frac{\omega\omega'^3}{\hbar^2 c^4} |(b_{ik})_{12} e'^* e_k^*|^2 \dd o'.\tag{59.29}\]
+Similarly, if the atom is in a field of photons $\omega'$, $\mathbf{k}'$, the incidence of a photon $\omega$, $\mathbf{k}$ causes \emph{induced Raman scattering}, whose cross-section is proportional to the density of photons $\omega'$, $\mathbf{k}'$.
+
+% Source PDF 244
+\origpage{230}%
+The calculation of the tensors $(c_{ik})_{12}$ or $(b_{ik})_{12}$ for specific atoms requires that of sums of the form
+\[(M_{ik}^{(2)})_{21} = \sum_n \frac{(d_i)_{2n}(d_k)_{n1}}{E_n - E - i0'}\tag{59.30}\]
+with $E$ taking the values $E_1 \pm \hbar\omega$ or $E_1 \pm \hbar\omega'$. To simplify the notation, let us discuss a hydrogen atom. We write the sum (59.30) as the integral
+\[(M_{ik}^{(2)})_{21} = \int \psi_2^*(\mathbf{r}) d_i G(\mathbf{r}, \mathbf{r}') d_k' \psi_1(\mathbf{r}') \dd^3x \dd^3x',\tag{59.31}\]
+where
+\[G(\mathbf{r}, \mathbf{r}'; E) = \sum_n \frac{\psi_n(\mathbf{r}) \psi_n^*(\mathbf{r}')}{E_n - E - i0'}\tag{59.32}\]
+Let the operator $\hat{H} - E$, where $\hat{H}$ is the Hamiltonian of the atom, act on the function $G$. Since $\hat{H}\psi_n = E_n\psi_n$, we obtain
+\[(\hat{H} - E)G = \sum_n \psi_n(\mathbf{r}) \psi_n^*(\mathbf{r}').\]
+The sum is the delta function $\delta(\mathbf{r} - \mathbf{r}')$, since the set of functions $\psi_n$ is complete. Thus the function $G$ satisfies the equation
+\[(\hat{H} - E)G(\mathbf{r}, \mathbf{r}'; E) = \delta(\mathbf{r} - \mathbf{r}'),\tag{59.33}\]
+i.e.~it is the Green's function of Schrödinger's equation; the avoidance rule in (59.32) decides which solution of this equation is to be taken. Thus the problem of calculating the sum (59.30) reduces to finding the Green's function of the atom. An exact solution of equation (59.33) is, however, possible only if we know the exact solutions of the homogeneous Schrödinger's equation, i.e.~in practice only for the hydrogen atom.\fn{See L. Hostler, \emph{Journal of Mathematical Physics} 5, 591, 1964. The application of this Green's function to calculate the scattering amplitude for the hydrogen atom is given by Ya. I. Granovskii, \emph{Soviet Physics JETP} 29, 333, 1969.}
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Calculate the probability of elastic scattering of a (non-relativistic) electron by an almost monochromatic standing light wave (P. L. Kapitza and P. A. M. Dirac, 1933).
+
+\solution The standing wave may be regarded as a combination of photons with momenta $\mathbf{k}$ and $-\mathbf{k}$ (and equal polarizations). The scattering of the electron may be regarded as the absorption of a photon $\mathbf{k}$ and induced emission of a photon $-\mathbf{k}$, so that the electron momentum $\mathbf{p}$ is changed by $2\hbar\mathbf{k}$ and rotated (without change of magnitude) through an angle $\theta$ such that $|\mathbf{p}| \sin \frac{1}{2}\theta = \hbar\omega/c$. The probability of this process can be obtained from the Thomson scattering cross-section (59.15),
+\[\begin{aligned} \dd \sigma &= r_e^2 |\mathbf{e}' \cdot \mathbf{e}|^2 \dd o' \\ &= r_e^2 \dd o', \end{aligned}\]
+% Source PDF 245
+\origpage{231}%
+by multiplying by the flux density of photons with momentum $\mathbf{k}$ and the number of photons with momentum $-\mathbf{k}$.
+
+The flux density of photons having frequencies in the range $\dd \omega$ is $cU_\omega \dd \omega/2\hbar\omega$, where $U_\omega \dd \omega$ is the energy density in the standing wave in the spectrum interval $\dd \omega$; the factor $\frac{1}{2}$ appears because the energy of the wave is equally divided between the photons moving in opposite directions. The momenta $\mathbf{k}$ of all the photons forming the standing wave are parallel to a certain direction $\mathbf{n}$ (the ``direction'' of the standing wave). In other words, the energy density as a function of the frequency and direction of the photons $\mathbf{n}'$ is $U_{\omega n'} = U_\omega \delta^{(2)}(\mathbf{n}' - \mathbf{n})$. Accordingly, the number of $-\mathbf{k}$ photons is
+\[\int N_{-\mathbf{k}} \dd o' = \frac{8\pi^3 c^3}{\hbar\omega^3} \cdot \frac{U_\omega}{2};\]
+cf.~(44.8). The electron scattering probability per unit time is then found to be
+\[w = \frac{2\pi^3 e^4}{m^2 \hbar^2 \omega^4} \int U_\omega^2 \dd \omega.\]
+The factor $\omega^{-4}$ is taken outside the integral, since the non-monochromaticity $\Delta\omega$ is assumed small. The value of the integral is inversely proportional to $\Delta\omega$ (for a given total intensity).
+
+\section{Scattering by freely oriented systems}
+
+If an atomic energy level is not degenerate, the polarizability and intensity of coherent scattering are determined by the same tensor $\alpha_{ik} \equiv (c_{ik})_{11}$. If the level is degenerate, however, the observed values of these quantities are averaged over all states belonging to the level in question. The polarizability must be defined as the mean value
+\[\alpha_{ik} = \overline{(c_{ik})_{11}}.\]
+The observed scattering intensity is determined by the mean values
+\[\overline{(c_{ik})_{11}(c_{lm})_{11}}.\]
+The relation between the polarizability and the scattering is therefore more indirect.
+
+Although each of the quantities $(c_{ik})_{11}$ may be complex, their mean values (in the absence of absorption, with $\alpha_{ik}$ an Hermitian tensor) are real, since on averaging we can choose arbitrarily the set of independent wave functions (corresponding to a given degenerate level), and we can always ensure that all the functions are real.
+
+For free atoms or molecules (not in an external field), the degeneracy of levels is usually due to an angular momentum which is freely oriented in space. Let the initial state in scattering have angular momentum $J_1$, and the final state $J_2$. As usual, the scattering cross-section must be averaged over all values of the component $M_1$, and summed over the values of $M_2$. After the averaging, the cross-section is independent of $M_2$, and the summation is therefore equivalent to multiplying by $2J_2 + 1$. Thus the averaged scattering cross-section is
+\[\dd \bar{\sigma} = \omega \omega^{'3} c_{iklm}^{(2l)} e_i^{'*} e_k e_l^* e_m^* \dd o', \tag{60.1}\]
+% Source PDF 246
+\origpage{232}%
+where
+\[\begin{aligned} c_{iklm}^{(21)} &= \frac{1}{2J_1 + 1} \sum_{M_1, M_2} (c_{ik})_{21} (c_{lm})_{21}^* \\ &= (2J_2 + 1) \overline{(c_{ik})_{21} (c_{lm})_{21}^*}^1; \end{aligned}\tag{60.2}\]
+the bar with index 1 signifies averaging over $M_1$.
+
+For Rayleigh scattering, states 1 and 2 belong to the same energy level ($\omega_{12} = 0$). If only coherent scattering is considered, then states 1 and 2 must coincide completely, so that $M_1 = M_2$. In that case the summation over $M_2$, and hence the factor $2J_2 + 1$ in (60.2), no longer appear:
+\[c_{iklm}^{\text{coh}} = \overline{(c_{ik})_{11} (c_{lm})_{21}^*}^1.\tag{60.3}\]
+The result of the averaging can be written down without further calculation by using the fact that averaging over $M_1$ is equivalent to averaging over all orientations of the system, after which the mean value can only be expressed in terms of the unit tensor $\delta_{ik}$, and the only non-zero mean values are those of products of components of either the scalar, the symmetric or the antisymmetric part of the scattering tensor; it is clear that the unit tensor cannot yield expressions with the symmetry properties of cross-products. Thus
+\[c_{iklm}^{(21)} = G_{21}^0 \delta_{ik} \delta_{lm} + c_{iklm}^{(21)s} + c_{iklm}^{(21)a},\tag{60.4}\]
+where
+\[\left. \begin{aligned} G_{21}^0 &= (2J_2 + 1) \overline{(c_{ik}^0)_{21}^*}^1, \\ c_{iklm}^{(21)s} &= (2J_2 + 1) \overline{(c_{ik}^s)_{21} (c_{lm}^s)_{21}^*}^1, \\ c_{iklm}^{(21)a} &= (2J_2 + 1) \overline{(c_{ik}^a)_{21} (c_{lm}^a)_{21}^*}^1. \end{aligned} \right\}\tag{60.5}\]
+The scattering cross-section (and therefore the scattering intensity) for a freely oriented system is therefore a sum of three independent parts, which will be referred to as \emph{scalar}, \emph{symmetric} and \emph{antisymmetric scattering}.
+
+Each of the three terms in (60.4) can be expressed in terms of one independent quantity: the scalar scattering is expressed in terms of $G_{21}^0$, and for the symmetric and antisymmetric scattering we have
+\[\left. \begin{aligned} c_{iklm}^{(21)s} &= \frac{1}{10} G_{21}^s (\delta_{il} \delta_{km} + \delta_{im} \delta_{kl} - \frac{2}{3} \delta_{ik} \delta_{lm}), \\ G_{21}^s &= (2J_2 + 1) \overline{(c_{ik}^s)_{21} (c_{ik}^s)_{21}^*}^1; \\ c_{iklm}^{(21)a} &= \frac{1}{6} G_{21}^a (\delta_{il} \delta_{km} - \delta_{im} \delta_{kl}), \\ G_{21}^a &= (2J_2 + 1) \overline{(c_{ik}^a)_{21} (c_{ik}^a)_{21}^*}^1; \end{aligned} \right\}\tag{60.6}\]
+the combinations of unit tensors are derived from the symmetry properties, and the common factor is then found by contracting with respect to the pairs of indices $i, l$ and $k, m$.
+
+% Source PDF 247
+\origpage{233}%
+On substituting (60.4)--(60.6) in (60.1), we obtain for the scattering cross-section
+\[\dd \bar{\sigma} = \omega \omega'^3 \{ G_{21}^0 | \mathbf{e}'^* \cdot \mathbf{e} |^2 + \frac{1}{10} G_{21}^s (1 + |\mathbf{e}' \cdot \mathbf{e}|^2 - \frac{2}{3} |\mathbf{e}'^* \cdot \mathbf{e}|^2) + \frac{1}{6} G_{21}^a (1 - |\mathbf{e}' \cdot \mathbf{e}|^2) \} \dd o'.\tag{60.7}\]
+This formula shows explicitly the angular dependences and polarization properties of the scattering.
+
+The total cross-section for scattering in any direction, summed over the polarization of the final photon and averaged over the polarization and direction of incidence of the initial photon, is easily obtained directly from (60.1) by noting that
+\[\overline{e_i^* e_k} = \frac{1}{3} \delta_{ik}\]
+if the averaging is over both the polarization and the direction of propagation of the photon; summation over these would give a corresponding result larger by a factor $2 \times 4\pi$. The result is
+\[\begin{aligned} \bar{\sigma} &= \frac{8\pi}{9} \omega \omega'^3 c_{ikik}^{(21)} \\ &= \frac{8\pi}{9} \omega \omega'^3 (3G_{21}^0 + G_{21}^s + G_{21}^a). \end{aligned}\tag{60.8}\]
+It has already been mentioned that the selection rules for scattering are the same as those for the matrix elements of an arbitrary tensor of rank two. Because of the separation of the scattering intensity into three independent parts, it is convenient to state the rules for each part separately.
+
+The selection rules for symmetric scattering are the same as those for electric quadrupole radiation, since the latter is likewise determined by an irreducible symmetric tensor (the quadrupole moment tensor). For antisymmetric scattering, the selection rules are the same as those for magnetic dipole radiation, since both are determined by an axial vector (an antisymmetric tensor is equivalent, or dual, to an axial vector).\fn{This refers, of course, to the selection rules based on symmetry, and not due to the specific form of the axial vector in the case of emission; the magnetic moment vector includes a spin part, whereas in scattering we have the matrix elements of orbital (coordinate) quantities.} There is a difference here, however, in that the diagonal matrix elements, which in the case of emission give the mean values of the electric or magnetic moments (and do not correspond to radiative transitions), are important in the case of scattering, since they relate to coherent scattering.
+
+For scalar scattering the selection rules are the same as those for the matrix elements of a scalar. This means that only transitions between states of the same symmetry are possible. In particular, the values of the total angular momentum $J$ and its component $M$ must be the same, and the matrix elements diagonal in $M$ are independent of $M$; see QM, (29.3). For Rayleigh scattering, therefore, states 1 and 2 must coincide completely (as regards $M$ as well as energy), and so scalar Rayleigh scattering is entirely coherent. Conversely, since in scalar scattering all states always combine with themselves, it follows that in coherent scattering there is always a scalar part.
+
+% Source PDF 248
+\origpage{234}%
+For a system freely oriented in space, the polarizability tensor also must be averaged over the directions of the angular momentum $J_1$, in the same way as the scattering cross-section has been averaged above. The averaging is very simply carried out: we evidently have
+\[\alpha_{ik} \equiv \overline{(c_{ik})_{11}}^1 = \overline{(c^0)_{11}}^1 \delta_{ik}.\]
+The symmetric and antisymmetric parts of the scattering tensor vanish on averaging, since $\delta_{ik}$ is the only isotropic tensor of rank two.
+
+It has been mentioned that the diagonal matrix elements of a scalar are independent of $M_1$. The mark of averaging of $(c^0)_{11}$ may therefore be omitted, and this quantity calculated for any $M_1$, so that the polarizability is
+\[\alpha_{ik} = (c^0)_{11} \delta_{ik}.\tag{60.9}\]
+For the same reason, the averaging sign may be omitted in the quantity $G_{11}^0$, which determines the scalar part of the coherent scattering:
+\[G_{11}^0 = |\overline{(c^0)_{11}}|^2 = (c^0)_{11}^2;\tag{60.10}\]
+the factor $2J_2 + 1$ is omitted in accordance with (60.3). Thus there is a simple relation between the mean polarizability and the scalar part of the coherent scattering: both are determined by the quantity
+\[(c^0)_{11} = \frac{2}{3} \sum_n \frac{\omega_{n1}}{\omega_{n1}^2 - \omega^2} |\mathbf{d}_{n1}|^2.\tag{60.11}\]
+\problems
+
+\problem Find the angular distribution and the degree of depolarization in the scattering of linearly polarized radiation.
+
+\solution Let $\theta$ be the angle between the direction of scattering $\mathbf{n}'$ and the direction of polarization $\mathbf{e}$ of the incident radiation. The scattered radiation has two independent components, polarized one in the plane of $\mathbf{n}'$ and $\mathbf{e}$ (intensity $I_1$) and one perpendicular to this plane (intensity $I_2$); the degree of depolarization is $I_2/I_1$. The intensities $I_1$ and $I_2$ are given by (60.7) with the appropriate directions of $\mathbf{e}'$.
+
+In scalar scattering, the radiation remains completely polarized in the same plane ($I_2 = 0$), and the angular distribution of intensity is
+\[I = \frac{3}{2} \sin^2 \theta.\]
+Here and below, the expressions for $I = I_1 + I_2$ are normalized so as to give unity on averaging over directions.
+
+In symmetric scattering
+\[I = \frac{3}{20}(6 + \sin^2 \theta), \quad I_2/I_1 = 3/(3 + \sin^2 \theta).\]
+In antisymmetric scattering
+\[I = \frac{3}{4}(1 + \cos^2 \theta), \quad I_2/I_1 = 1/\cos^2 \theta.\]
+\problem The same as Problem 1, but for the scattering of natural light.
+
+% Source PDF 249
+\origpage{235}%
+\solution Formula (60.7) can be applied to natural (unpolarized) incident light by the substitution
+\[e_i e_k^* \rightarrow \frac{1}{2}(\delta_{ik} - n_i n_k),\]
+which corresponds to averaging over the direction of polarization $e$ with a given direction of incidence $n$. The scattered light will be partly polarized, and from considerations of symmetry it is evident that its two independent components will be linearly polarized in the scattering plane of $n$ and $n'$ (intensity $I_{\parallel}$ and perpendicularly to this plane (intensity $I_{\perp}$). The scattering angle between $n$ and $n'$ will be denoted by $\vartheta$.
+
+For scalar scattering
+\[I = I_{\perp} + I_{\parallel} = \frac{3}{4}(1 + \cos^2 \vartheta), \quad I_{\parallel}/I_{\perp} = \cos^2 \vartheta.\]
+For symmetric scattering
+\[I = \frac{3}{40}(13 + \cos^2 \vartheta), \quad I_{\parallel}/I_{\perp} = (6 + \cos^2 \vartheta)/7.\]
+For antisymmetric scattering
+\[I = \frac{3}{8}(2 + \sin^2 \vartheta), \quad I_{\parallel}/I_{\perp} = 1 + \sin^2 \vartheta.\]
+\problem For scattering of circularly polarized radiation, determine the reversal factor (the ratio of the intensity of the component circularly polarized in the ``reverse'' direction to that of the component polarized in the original direction).
+
+\solution For circularly polarized incident radiation, the angular distribution and the degree of depolarization ($I_{\parallel}/I_{\perp}$) are the same as in the scattering of natural light.
+
+Let the vector $e$ of the incident radiation have components $(1/\sqrt{2})(1, i, 0)$ in coordinates such that the $xz$-plane is the scattering plane and the $z$-axis is along $n$. Then the polarization vectors for the reverse and original circularly polarized components of the scattered radiation are
+\[e' = \frac{1}{\sqrt{2}}(\cos \vartheta, -i, -\sin \vartheta) \quad \text{and} \quad e' = \frac{1}{\sqrt{2}}(\cos \vartheta, i, -\sin \vartheta).\]
+Calculation of the intensity by means of (60.7) gives the reversal factors $P$ for the three types of scattering:
+\[P^0 = \tan^4 \frac{1}{2} \vartheta, \quad P^s = \frac{13 + \cos^2 \vartheta + 10 \cos \vartheta}{13 + \cos^2 \vartheta - 10 \cos \vartheta}, \quad P^a = \frac{1 - \cos^4 \frac{1}{2} \vartheta}{1 - \sin^4 \frac{1}{2} \vartheta},\]
+where $\vartheta$ is the scattering angle.
+
+\problem Calculate the cross-section for scattering of a low-frequency photon by a hydrogen atom in the ground state.
+
+\solution A low-frequency photon can undergo only elastic scattering. Since the orbital angular momentum $l$ of the hydrogen atom in the ground state is zero, the selection rules (neglecting the spin-orbit interaction) allow only scalar scattering. The static polarizability of the atom is (in ordinary units) $\alpha = (9/2)(\hbar^2/me^2)^3$; see QM, \S{}76, Problem 4. Substitution in (60.8) gives the required cross-section:
+\[\sigma_t = 54\pi(\omega/c)^4(\hbar^2/me^2)^6.\]
+\problem Calculate the cross-section for elastic scattering of $\gamma$ rays by a deuteron (H. A. Bethe and R. E. Peierls, 1935).
+
+\solution The wave functions of the deuteron ground state and of its continuous-spectrum states (the dissociated deuteron) are
+\[\psi_0 = \sqrt{\frac{\kappa}{2\pi}} \frac{e^{-\kappa r}}{r}, \quad \psi_p = \e^{ip \cdot r}, \quad \kappa = \sqrt{(MI)};\]
+see (58.2), (58.3). The matrix element of the dipole moment is $d_{p0} = -iep_{p0}/M\omega_{p0}$ and has been calculated
+% Source PDF 250
+\origpage{236}%
+in $58$:
+\[d_{p0} = -\frac{4\pi ie}{M\omega_{p0}} \sqrt{\frac{\kappa}{2\pi}} \frac{p}{\kappa^2 + p^2},\]
+with the frequencies $\omega_{p0} = (p^2 + \kappa^2)/M$.
+
+The polarizability tensor is
+\[\alpha_{ik} = \left\{ \frac{2}{3} \int \frac{\omega_{p0}}{\omega_{p0}^2 - \omega^2} |d_{p0}|^2 \frac{\dd^3 p}{(2\pi)^3} - \frac{e^2}{2M\omega^2} \right\} \delta_{ik}.\]
+The first term is due to the virtual excitation of the internal degrees of freedom of the deuteron, and is written in the form (60.11). The second term is due to the action of the wave field on the translational motion of the deuteron as a whole. Since this motion is quasi-classical, the corresponding part of the scattering tensor is given by (59.14), with $m$ replaced by the deuteron mass $2M$.
+
+The calculation of $\alpha_{ik}$ depends on that of the integral
+\[J = \int_{-\infty}^{\infty} \frac{z^4 \dd z}{(z^2 + 1)^3 [(z^2 + 1)^2 - \gamma^2]}, \quad z = p/\kappa, \quad \gamma = M\omega/\kappa^2 = \omega/I.\]
+We have
+\[J = \frac{1}{8} \left[ \frac{\dd }{\dd \lambda} \left( \frac{1}{\lambda} \frac{\dd J_0}{\dd \lambda} \right) \right]_{\lambda=1},\]
+where
+\[J_0 = \frac{1}{2} \int_{-\infty}^{\infty} \frac{z^4 \dd z}{(z^2 + \lambda^2) [(z^2 + 1)^2 - \gamma^2]}.\]
+When $\gamma < 1$, the integrand has poles at the points $i\lambda$, $i\sqrt{1+\gamma}$, $i\sqrt{1-\gamma}$ in the upper half-plane of the complex variable $z$; the integral $J_0$ can be calculated from the residues at these poles. The result is
+\[J = \frac{1}{2} \pi \left\{ \frac{(1+\gamma)^{3/2}}{2\gamma^4} + \frac{(1-\gamma)^{3/2}}{2\gamma^4} - \left( \frac{3}{8\gamma^2} + \frac{1}{\gamma^4} \right) \right\}.\]
+The total scattering cross-section is expressed in terms of $\alpha_{ik}$ by (60.8), and is (in ordinary units)
+\[\sigma = \frac{8\pi}{3} \left( \frac{e^2}{Mc^2} \right)^2 \left| -1 - \frac{4}{3\gamma^2} + \frac{2}{3\gamma^2} [(1+\gamma)^{3/2} + (1-\gamma)^{3/2}] \right|^2 \quad \text{for } \gamma = \hbar\omega/I < 1.\]
+For $\gamma > 1$ the scattering amplitude (above the deuteron dissociation threshold) is found from that for $\gamma < 1$ by analytical continuation; it has an imaginary part, which must be positive (in accordance with the avoidance rule in (59.17)):
+\[\sigma = \frac{8\pi}{3} \left( \frac{e^2}{Mc^2} \right)^2 \left| -1 - \frac{4}{3\gamma^2} + \frac{2}{3\gamma^2} (\gamma + 1)^{3/2} + i \frac{2}{3\gamma^2} (\gamma - 1)^{3/2} \right|^2 \quad \text{for } \gamma > 1.\]
+When $\gamma \gg 1$ we have $\sigma = (8\pi/3)(e^2/Mc^2)^2$, which agrees, as it should, with (non-relativistic) scattering by a free proton.
+
+The angular distribution of radiation is
+\[\dd \sigma = \sigma \cdot i^3 (1 + \cos^2 \theta) \dd \omega/4\pi,\]
+where $\theta$ is the scattering angle. If the scattering amplitude is defined by (59.24), we have
+\[\text{im } f(0) = \frac{2e^2}{3Mc^2} \frac{(\gamma - 1)^{3/2}}{\gamma^2} \quad \text{for } \gamma > 1.\]
+According to the optical theorem (59.26), this quantity must equal $\omega\sigma_i/4\pi$, where $\sigma_i$ is the total
+% Source PDF 251
+\origpage{237}%
+cross-section for photodissociation (58.4). The elastic scattering cross-section is of a higher order ($\sim e^4$) than the dissociation cross-section ($\sim e^2$; see (58.4)), and therefore $\sigma_r$ is equal to the dissociation cross-section. For the same reason, in the approximation considered, the scattering amplitude was found to be real for $\gamma < 1$ (i.e.~below the dissociation threshold).
+
+\section{Scattering by molecules}
+
+The specific properties of molecular scattering are due to the same properties of molecules as form the basis of the theory of molecular spectra, namely the possibility of treating separately the state of the electrons with the nuclei fixed and the motion of the nuclei in a given effective field of the electrons.
+
+Let the frequency $\omega$ of the incident radiation be less than the energy $\omega_e$ of the first electron excitation. Then the electron terms will not be excited in the scattering process. The scattering will be either Rayleigh scattering, or Raman scattering due to the excitation of rotational or vibrational levels.
+
+Let us further assume that the electron ground term of the molecule is not degenerate (and has no fine structure). That is, we assume that the total spin of the electrons and the component of their total orbital angular momentum along the axis of the molecule (for molecules of the symmetrical-top type) are both zero. For diatomic molecules this means that the electron ground term must be $^1\Sigma$. These conditions are known to be satisfied for the ground states of most molecules.\fn{The results given below are, however, valid (to a certain approximation) also for cases where degeneracy of the electron ground term is due to a non-zero spin, the spin-orbit interaction being small (so that the resulting fine structure may be neglected). In this approximation, states with different spin directions do not combine, and in this sense they behave as if they were not degenerate. The molecule $O_2$, with ground term $^3\Sigma$, is of this type.}
+
+Finally, we shall assume the frequency $\omega$ large compared with the intervals in the nuclear (rotational and vibrational) structure of the ground term, and the difference $\omega_e - \omega$ to be in a similar relation to the nuclear structure of the excited term. Thus the frequency of the incident radiation must be sufficiently far from resonances. These conditions make it possible, in calculating the scattering tensor, to ignore at first the motion of the nuclei and to discuss the problem with a given configuration of the nuclei.
+
+In such a problem, the scattering tensor is the same as the polarizability tensor, $\alpha_{ik} \equiv (c_{ik})_{11}$, and can in principle be calculated from the general formula (59.17), in which the summation is over all excited electron terms. The quantities $\alpha_{ik}$ thus obtained will be functions of the coordinates $q$ of the nuclear configuration (the energies and wave functions of the electron terms depend on these coordinates as parameters). Since the state is not degenerate, the tensor $\alpha_{ik}(q)$ is real, and therefore symmetrical.
+
+The tensor $\alpha_{ik}(q)$ is the electronic polarizability of a given nuclear configuration in the molecule. To solve an actual problem of scattering, we have also to take into account the motion of the nuclei in the initial and final states. Let $\psi_{s_1}(q)$ and $\psi_{s_2}(q)$ be the nuclear wave functions of these states, $s_1$ and $s_2$ being the sets of vibrational and rotational quantum numbers. The required scattering tensor is the matrix
+% Source PDF 252
+\origpage{238}%
+element of the tensor $\alpha_{ik}(q)$ with respect to these functions:
+\[\langle s_2 | \alpha_{ik} | s_1 \rangle = \int \psi_{s_2}^*(q) \alpha_{ik}(q) \psi_{s_1}(q) \dd q.\tag{61.1}\]
+Because the tensor $\alpha_{ik}(q)$ is symmetrical, so is the tensor (61.1) (whether $s_1$ and $s_2$ are the same or not). Thus we conclude that, under the conditions stated, there will be no antisymmetric part in either Rayleigh or Raman scattering. The scattering will include only scalar and symmetric parts.
+
+The scalar part $\alpha^0(q)$ of the polarizability is independent of the orientation of the molecule, and depends only on the internal configuration of the atoms within it. Let $v$ denote the set of vibrational quantum numbers of the molecule, and $r$ the set of rotational numbers other than the magnetic number $m$. Then the matrix elements are
+\[\langle v_2 r_2 m_2 | \alpha^0 | v_1 r_1 m_1 \rangle = \langle v_2 | \alpha^0 | v_1 \rangle \delta_{r_1 r_2} \delta_{m_1 m_2}.\tag{61.2}\]
+The diagonality with respect to the numbers $r$ and $m$ is true of any scalar. The particular property of (61.2) is that here the elements do not depend on these numbers at all. Thus the scalar scattering occurs only for purely vibrational transitions and does not depend on the rotational state.
+
+The symmetric scattering is determined by the matrix elements of the tensor $\alpha_{ik}^s$. Its components in a fixed coordinate system $xyz$ are expressed in terms of the components $\bar{\alpha}_{i'k'}^s$ in a system $\xi\eta\zeta$ moving with the molecule by
+\[\alpha_{ik}^s = \sum_{i',k'} \bar{\alpha}_{i'k'}^s D_{i'i} D_{k'k},\tag{61.3}\]
+where the $D_{i'i}$ are the direction cosines of the new axes relative to the old. The quantities $\bar{\alpha}_{i'k'}^s$ do not depend on the orientation of the molecule, and the $D_{i'i}$ do not depend on the internal coordinates. Hence
+\[\langle v_2 r_2 m_2 | \alpha_{ik}^s | v_1 r_1 m_1 \rangle = \sum_{i',k'} \langle v_2 | \bar{\alpha}_{i'k'}^s | v_1 \rangle \langle r_2 m_2 | D_{i'i} D_{k'k} | r_1 m_1 \rangle.\]
+The sum of the squared moduli of these quantities over $r_2, m_2, i, k$ is easily seen to be\fn{In transforming the sum we use the equation
+\[\begin{aligned} & \sum_{i,k} \sum_{r_2, m_2} \langle r_1 m_1 | D_{ii} D_{kg} | r_2 m_2 \rangle \langle r_2 m_2 | D_{ii} D_{kg} | r_1 m_1 \rangle \\ & = \left\langle r_1 m_1 \middle| \sum_{i,k} D_{ii} D_{kg} D_{ii} D_{kg} \middle| r_1 m_1 \right\rangle = \langle r_1 m_1 | \delta_{ii} \delta_{gg} | r_1 m_1 \rangle = \delta_{ii} \delta_{gg}, \end{aligned}\]
+which expresses the unitarity of the matrix $D_{ik}$.}
+\[\sum_{r_2, m_2} \sum_{i,k} |\langle v_2 r_2 m_2 | \alpha_{ik}^s | v_1 r_1 m_1 \rangle|^2 = \sum_{i',k'} |\langle v_2 | \bar{\alpha}_{i'k'}^s | v_1 \rangle|^2.\tag{61.4}\]
+% Source PDF 253
+\origpage{239}%
+This means that the total intensity of scattering with transitions from a given vibrational-rotational level $v_1$, $r_1$ to all rotational levels of the vibrational state $v_2$ is independent of $r_1$.
+
+For molecules of the symmetrical-top type, we can go further and derive a relation between the scattering intensity and the rotational quantum numbers for every transition $v_1 r_1 \rightarrow v_2 r_2$. In this case the numbers $r$ are the angular momentum $J$ and its component $k$ along the axis of the molecule. We replace the Cartesian components of $\alpha_{ik}^s$ by the corresponding spherical tensor of rank two, denoting its components by $\alpha_\lambda$ ($\lambda = 0, \pm 1, \pm 2$). According to QM, (110.7), the squared moduli of its matrix elements are
+\[\begin{aligned} & |\langle v_2 J_2 k_2 m_2 | \alpha_\lambda | v_1 J_1 k_1 m_1 \rangle|^2 \\ &= (2J_1 + 1)(2J_2 + 1) \begin{pmatrix} J_2 & 2 & J_1 \\ -k_2 & \lambda' & k_1 \end{pmatrix}^2 \begin{pmatrix} J_2 & 2 & J_1 \\ -m_2 & \lambda & m_1 \end{pmatrix}^2 |\langle v_2 | \bar{\alpha}_\lambda | v_1 \rangle|^2, \end{aligned}\]
+where $\bar{\alpha}_\lambda(q)$ is the spherical polarization tensor relative to axes fixed in the molecule, and $\lambda' = k_2 - k_1$. Summing over $m_2$ and $\lambda = m_2 - m_1$ (with $m$ fixed), we obtain (cf.~QM, (110.8))
+\[\sum_{m_2, \lambda} |\langle v_2 J_2 k_2 m_2 | \alpha_\lambda | v_1 J_1 k_1 m_1 \rangle|^2 = (2J_2 + 1) \begin{pmatrix} J_2 & 2 & J_1 \\ -k_2 & \lambda' & k_1 \end{pmatrix} |\langle v_2 | \bar{\alpha}_\lambda | v_1 \rangle|^2.\tag{61.5}\]
+This quantity determines the intensity of scattering with the vibrational-rotational transition $v_1 J_1 k_1 \rightarrow v_2 J_2 k_2$. Since the matrix elements $\langle v_2 | \bar{\alpha}_\lambda | v_1 \rangle$ do not depend on the rotation of the molecule, this also defines the dependence of the intensity on $J_1$, $J_2$ and on $k_1$, $k_2$. The right-hand side of (61.5), it may be noted, involves only one spherical component of the polarizability tensor.
+
+Summation of (61.5) over $J_2$ and $k_2$ gives\fn{In the summation over $J_2$ with given $k_1$, $\lambda'$ (and $k_2 = k_1 + \lambda'$), we have
+\[\sum_{J_2} (2J_2 + 1) \begin{pmatrix} J_2 & 2 & J_1 \\ -k_2 & \lambda' & k_1 \end{pmatrix}^2 = 1\]
+according to QM, (106.13). The summation over $k_2$ (or, equivalently, over $\lambda' = k_2 - k_1$) is then effected for given $k_1$.}
+\[\sum_\lambda \sum_{J_2, k_2, m_2} |\langle v_2 J_2 k_2 m_2 | \alpha_\lambda | v_1 J_1 k_1 m_1 \rangle|^2 = \sum_{\lambda'} |\langle v_2 | \bar{\alpha}_{\lambda'} | v_1 \rangle|^2,\]
+and we return to the sum rule (61.4).
+
+A special case of the symmetrical top is the rotator, a linear molecule (or, as a particular instance, a diatomic molecule). The angular momentum component along the axis of such a molecule is zero (in a non-degenerate electronic state with zero electronic orbital angular momentum).\fn{Here we do not include effects due to the interaction between the vibrations and the rotation of the molecule (see QM, \S{}104).} In this case, therefore, we must put $k_1 = k_2 = 0$ in (61.5).
+
+Finally, let us consider the question of the selection rules in vibrational Raman
+% Source PDF 254
+\origpage{240}%
+scattering, together with the cognate question of vibrational emission (or absorption) spectra of molecules.\fn{These spectra lie in the infra-red, and are usually observed as absorption spectra.}
+
+For scattering, the problem is simply to find the conditions under which there are non-zero matrix elements of the tensor $\alpha_{ik}(q)$ with respect to the vibrational wave functions $\psi_v(q)$; the scalar $\alpha^0$ (for scalar scattering) and the irreducible symmetrical tensor $\alpha_{ik}^\dagger$ (for symmetric scattering) have to be considered separately. A corresponding role in emission (or absorption) is played by the matrix elements of the vector $\mathbf{d}(q)$, the dipole moment of the molecule averaged over the electronic state with a given position of the nuclei. This has already been stated in \S{}54 for diatomic molecules.
+
+The vibrations of a polyatomic molecule are classified according to types of symmetry, the irreducible representations $D_a$ of the corresponding point group, where $a$ numbers the representation (see QM, \S{}100). These representations also define the symmetry of wave functions of vibrational states of the molecule (see QM, \S{}101). The symmetry of the wave functions of the first vibrational state (quantum number $v_a = 1$) is the same as the symmetry $D_a$ of the vibration type; the symmetry of the higher states ($v_a > 1$) is given by the representations $[D_a^{v_a}]$, which are symmetric products of $v_a$ representations $D_a$. Finally, the symmetry of states in which different vibrations $a$ and $b$ are simultaneously excited is given by the direct product $[D_a^{v_a}] \times [D_b^{v_b}]$.\fn{The symmetry properties of the vibrational wave functions are, of course, independent of the specific form of the vibrational potential energy, and in particular are independent of the assumption made in QM, \S{}101, that the vibrations are harmonic.} The selection rules for the various quantities (scalar, vector, tensor) with respect to types of symmetry are found as described in QM, \S{}97.
+
+The selection rules resulting from the symmetry properties of the molecule are rigorous. There are also approximate rules based on the assumption that the vibrations are harmonic and that the functions $\alpha_{ik}(q)$ or $\mathbf{d}(q)$ can be expanded in powers of the vibrational coordinates $q$. These are a consequence of the known selection rule for a harmonic oscillator, according to which the matrix elements of the oscillator coordinate $q$ are zero except for transitions in which the change in the vibrational quantum number $\Delta v = \pm 1$.
+
+\section{Natural width of spectral lines}
+
+So far, in the study of emission and scattering of radiation, we have regarded all the levels of the system (an atom, say), as being strictly discrete. But in fact excited levels have a certain probability of decay by emission, and therefore a finite lifetime. According to the general principles of quantum mechanics, this has the result that the levels become quasi-discrete, with a certain small but finite width (see QM, \S{}134); they can be written in the form $E = \frac{1}{2}i\Gamma$, where $\Gamma(=\Gamma/\hbar)$ is the total probability (per unit time) of all possible processes of ``decay'' of the state concerned.
+
+Let us consider how this situation affects the process of emission (V. Weisskopf and E. Wigner, 1930). It is evident that, because of the finite width of the levels, the emitted radiation will not be strictly monochromatic: its frequencies will be spread
+% Source PDF 255
+\origpage{241}%
+over a range $\Delta\omega \sim \Gamma$ ($=\Gamma/\hbar$). But, in order to measure the frequency distribution of the photons with this accuracy, the time needed is $T \gg 1/\Delta\omega \sim 1/\Gamma$. During this time the level will almost certainly decay by emission. We therefore have to deal with the determination of the total probability of emission of a photon of a given frequency, not with the probability per unit time. We shall calculate this total probability, first of all, for a transition of an atom from some excited level $E_1 - \frac{1}{2}i\Gamma_1$ to the ground level $E_2$, which has an infinite lifetime and is therefore strictly discrete.
+
+Let $\Psi$ be the wave function of the atom and the photon field, and $\hat{H} = \hat{H}^{(0)} + \hat{V}$ the Hamiltonian of the system, where $\hat{V}$ is the atom-field interaction operator. We shall seek a solution of Schrödinger's equation
+\[i \frac{\partial \Psi}{\partial t} = (\hat{H}^{(0)} + \hat{V})\Psi\tag{62.1}\]
+in the form of an expansion in terms of the wave functions of the unperturbed states of the system:
+\[\Psi = \sum_v a_v(t)\Psi_v^{(0)} = \sum_v a_v(t) \e^{-i\mathcal{E}_v t} \psi_v^{(0)}.\tag{62.2}\]
+For the coefficients $a_v(t)$ we obtain the equations
+\[i \frac{\partial a_v}{\partial t} = \sum_v \langle v | V | v' \rangle a_v \exp\{i(\mathcal{E}_v - \mathcal{E}_{v'})t\}.\tag{62.3}\]
+Let $|v\rangle$ be a state with energy $\mathcal{E}_v = E_2 + \omega$, in which the atom is at the ground level $E_2$ and there is one quantum with a definite frequency $\omega$; this state will be symbolized by $|\omega 2\rangle$. At the initial instant, the system is in the state $|1\rangle$, the atom being excited to the level $E_1$, with no photons present. Thus, for $t = 0$ we must have
+\[a_1 = 1, \quad a_{v'} = 0 \quad \text{for } |v'\rangle \neq |1\rangle.\tag{62.4}\]
+The solution of equation (62.3) with this initial condition will give (with the appropriate normalization of the wave functions) the probability that at time $t$ there has been a transition $1 \rightarrow 2$ of the atom with emission of a photon in the frequency range $\dd \omega$: it is $|a_{\omega 2}(t)|^2 \dd \omega$. We are interested in the ultimate probability as $t \rightarrow \infty$:
+\[\dd \omega = |a_{\omega 2}(\infty)|^2 \dd \omega.\tag{62.5}\]
+In order to clarify the problem, it may be recalled that, in finding the ordinary emission probability (per unit time) with a transition $1 \rightarrow 2$ (neglecting the level width), equation (62.3) has to be solved with all the $a_v(t)$ on the right-hand side replaced, to a first approximation, by the values (62.4). The solution thus obtained is then examined for large $t$; cf.~QM, \S{}42. We can now describe this procedure more precisely; it relates to times short in comparison with the lifetime of the excited level, and the large values of $t$ concerned are large compared with $1/(E_1 - E_2)$ but small compared with $1/\Gamma_1$.
+
+% Source PDF 256
+\origpage{242}%
+In our present case, where times comparable with $1/\Gamma_1$ are considered, the function $a_1(t)$ decreases in time according to
+\[a_1(t) = e^{-\frac{1}{2}\Gamma_1 t}.\tag{62.6}\]
+The functions $a_\nu(t)$ for states $|\nu'\rangle$ which can result from emission by the atom increase with time, however. If the transition from a given level $E_1$ can occur to various atomic levels (as well as to $E_2$), there will be many increasing functions $a_\nu(t)$, each corresponding to a state in which the atom is at a certain level and there is one photon with the appropriate energy. Nevertheless, there still remains on the right of (62.3) only the term with $|\nu'\rangle = |1\rangle$: since the matrix elements are zero except for transitions in which the number of photons with some one energy changes by 1, they are certainly zero for transitions between states containing one photon each, with different energies.
+
+Thus we have for $a_{\omega 2}(t)$ the equation
+\[\begin{aligned} i \frac{\dd a_{\omega 2}}{\dd t} &= \langle \omega 2 | V | 1 \rangle \e^{i(E_2 + \omega - E_1)t} a_1 \\ &= \langle \omega 2 | V | 1 \rangle \exp\{\ii (\omega - \omega_{12})t - \frac{1}{2}\Gamma_1 t\}, \end{aligned}\tag{62.7}\]
+where $\omega_{12} = E_1 - E_2$. Integration, with the condition $a_{\omega 2}(0) = 0$, gives
+\[a_{\omega 2} = \langle \omega 2 | V | 1 \rangle \frac{1 - \exp\{\ii (\omega - \omega_{12})t - \frac{1}{2}\Gamma_1 t\}}{\omega - \omega_{12} + \frac{1}{2}i\Gamma_1}.\tag{62.8}\]
+Hence the probability $\dd w$ (62.5) is
+\[\dd w = |\langle \omega 2 | V | 1 \rangle|^2 \frac{\dd \omega}{(\omega - \omega_{12})^2 + \frac{1}{4}\Gamma_1^2}.\]
+Since the width $\Gamma_1 \ll \omega_{12}$, we can put $\omega = \omega_{12}$ in the factor $|\langle \omega 2 | V | 1 \rangle|^2$. Then the quantity $2\pi|\langle \omega 2 | V | 1 \rangle|^2$ is the ordinary probability (per unit time) for the emission of a photon with frequency $\omega_{12}$ and other properties besides the frequency, such as the direction of motion and the polarization, whose existence has so far been ignored in order to simplify the notation. The dependence of the probability on these characteristics is entirely determined by the factor $|\langle \omega 2 | V | 1 \rangle|^2$. Thus the allowance for the level width does not affect the polarization properties or the angular distribution of the radiation.
+
+The sum
+\[\Gamma_{1 \rightarrow 2} = 2\pi \sum |\langle \omega 2 | V | 1 \rangle|^2,\tag{62.9}\]
+taken over the polarizations and directions of motion of the photon, is the usual total probability of emission. It is also the part of the width of the level $E_1$ (the partial width) which is due to the transition $1 \rightarrow 2$, as distinct from the total width
+% Source PDF 257
+\origpage{243}%
+$\Gamma_1$, which is made up of contributions from all possible modes of ``decay'' of the quasi-stationary state considered.\fn{Formulae (62.6) and (62.9) can, of course, also be obtained by solving the equation for $a_1(t)$ analogous to (62.7).
+We may note that transitions to states of the continuous spectrum, causing a finite level width, do not necessarily involve the emission of photons. Highly excited (X-ray) levels can decay with emission of an electron and formation of a positive ion in the ground state (the Auger effect).}
+
+By a similar summation of the probability $\dd w$, we obtain the following final formula for the frequency distribution of the emitted radiation:
+\[\dd w = w_t \frac{\Gamma_1}{2\pi} \frac{\dd \omega}{(\omega_{12} - \omega)^2 + \frac{1}{4}\Gamma_1^2},\tag{62.10}\]
+where $w_t = \Gamma_{1 \rightarrow 2}/\Gamma_1$ is the total relative probability of the transition $1 \rightarrow 2$. This is a dispersion-type distribution. The shape of the spectral line that is given by formula (62.10) is that which occurs for an isolated atom at rest, and is called the \emph{natural} shape.\fn{As distinct from the broadening caused by the interaction of the atom with other atoms (collision broadening) or by the presence of atoms in the source which move with various velocities (Doppler broadening).}
+
+Now let the level $E_2$ of the atom be also an excited level with a finite width $\Gamma_2$. We shall assume for simplicity that this width is due to transitions of the atom to the ground state $E_0$ with the emission of one photon; the final result (62.12) will not depend on this assumption. The decay of state 1 can then be regarded as an emission of two photons, discussed in \S{}59. The matrix element for this process (not yet taking account of the finite lifetime of state 2) is
+\[\langle \omega\omega' | V^{(2)} | 1 \rangle = \frac{\langle \omega\omega' | 0 | V | \omega 2 \rangle \langle \omega 2 | V | 1 \rangle}{E_0 - E_2 + \omega' + i0};\tag{62.11}\]
+the state 2 in (59.2) becomes state 0, and in the sum over $n$ the only remaining term corresponding to the atom in state 2 is the one which is large by resonance when $\omega'$ is close to $E_2 - E_0$. If we now take account of the finite lifetime of state 2, this simply changes $E_2$ into $E_2 - \frac{1}{2}i\Gamma_2$ in (62.11), giving
+\[\langle \omega\omega' | 0 | V^{(2)} | 1 \rangle = \frac{\langle \omega\omega' | 0 | V | \omega 2 \rangle \langle \omega 2 | V | 1 \rangle}{E_0 - E_2 + \omega' + \frac{1}{2}i\Gamma_2}.\]
+Substituting this value of the matrix element in the equation for $a_{\omega\omega'2}(t)$ (which differs from (62.7) only as regards notation), we obtain by a derivation exactly similar to that of (62.8)
+\[a_{\omega\omega'0}(\infty) = \frac{\langle \omega\omega' | 0 | V | \omega 2 \rangle \langle \omega 2 | V | 1 \rangle}{(\omega' - \omega_{20} + \frac{1}{2}i\Gamma_2)(\omega + \omega' - \omega_{10} + \frac{1}{2}i\Gamma_1)}.\]
+The probability of emission of the photons $\omega$ and $\omega'$ is
+\[\begin{aligned} \dd w &= |a_{\omega\omega'0}(\infty)|^2 \dd \omega \dd \omega' \\ &= \frac{\Gamma_{1 \rightarrow 2} \Gamma_{2 \rightarrow 0}}{2\pi} \frac{\dd \omega \dd \omega'}{[(\omega' - \omega_{20})^2 + \frac{1}{4}\Gamma_2^2][(\omega + \omega' - \omega_{10})^2 + \frac{1}{4}\Gamma_1^2]}. \end{aligned}\tag{62.12}\]
+% Source PDF 258
+\origpage{244}%
+This expression has sharp peaks at $\omega' \approx \omega_{20}$ and at $\omega \approx \omega_{12}$, as it should.
+
+The shape of the spectral line corresponding to the transition $1 \rightarrow 2$ is obtained by integrating (62.12) with respect to $\omega'$; the range of integration can extend from $-\infty$ to $+\infty$. The integral is most simply calculated by closing the contour of integration with an infinite semicircle in the upper half of the complex $\omega'$-plane, and is given by the sum of the residues of the integrand at the poles
+\[\omega' = \omega_{20} + \frac{1}{2}i\Gamma_2, \quad \omega' = \omega_{10} - \omega + \frac{1}{2}i\Gamma_1.\]
+The result is
+\[\dd w = w_t \frac{\Gamma_1 + \Gamma_2}{2\pi} \frac{\dd \omega}{(\omega - \omega_{12})^2 + \frac{1}{4}(\Gamma_1 + \Gamma_2)^2},\tag{62.13}\]
+where $w_t = \Gamma_{1 \rightarrow 2} \Gamma_{2 \rightarrow 0} / \Gamma_1 \Gamma_2$ is the total probability of the double transition $1 \rightarrow 2 \rightarrow 0$.\fn{In more complex cases, $w_t$ is the total probability of all cascades which begin with the transition $1 \rightarrow 2$ and finish at the level 0.}
+
+The line shape (62.13) differs from (62.10) only in that $\Gamma_1$ is replaced by $\Gamma_1 + \Gamma_2$; the line width is equal to the sum of the widths of the initial and final states.
+
+The line width is not, in general, equal to the probability $\Gamma_{1 \rightarrow 2}$ of the transition $1 \rightarrow 2$ itself, i.e.~is not proportional to the line intensity as in the classical theory. Since $\Gamma_1 + \Gamma_2 > \Gamma_{1 \rightarrow 2}$, the line can have a large width with a relatively small intensity.
+
+\section{Resonance fluorescence}
+
+The allowance for the finite width of the levels in problems of radiation scattering is important when the frequency $\omega$ of the incident radiation is close to one of the ``intermediate'' frequencies $\omega_{n1}$ or $\omega_{2n}$; this is called \emph{resonance fluorescence} (V. Weisskopf, 1931).
+
+Let us consider Rayleigh scattering by a system (an atom, say) in the ground state, so that the initial and final levels are the same and are strictly discrete. Let the frequency of the radiation be close to a certain frequency $\omega_{n1}$, where the level $n$ is an excited level and is therefore quasi-discrete.
+
+This problem could be solved by the method shown in \S{}62, but there is no need to do so, since it is exactly analogous to the problem of non-relativistic resonance scattering at a quasi-discrete level (QM, \S{}134). According to the results derived there, the scattering amplitude must contain a pole factor
+\[\frac{1}{\omega - (E_n - \frac{1}{2}i\Gamma_n - E_1)}.\]
+When $|\omega - \omega_{n1}| \gg \Gamma_n$, on the other hand, the result must tend to the non-resonance formula (59.5). It is therefore clear that the required scattering cross-section is obtained by simply replacing $E_n$ by $E_n - \frac{1}{2}i\Gamma_n$ in (59.5); the sum over $n$ can be
+% Source PDF 259
+\origpage{245}%
+restricted to the resonance terms:
+\[\dd \sigma = \frac{\left| \sum_{M_n} (\mathbf{d}_{2n} \cdot \mathbf{e}'^*)(\mathbf{d}_{n1} \cdot \mathbf{e}) \right|^2}{(\omega_{n1} - \omega)^2 + \frac{1}{4}\Gamma_n^2} \omega^4 \dd o'.\tag{63.1}\]
+The summation is over all states (having different angular-momentum components $M_n$) corresponding to the resonance level $E_n$; the states 1 and 2 belong to the same level (the ground level), but may differ in the values $M_1$ and $M_2$.
+
+The cross-section (63.1) has its maximum value when $\omega = \omega_{n1}$, and this value is, in order of magnitude, $\sigma_{\max} \approx \omega^4 \dd^4 / \Gamma_n^2$. Since the probability of the spontaneous transition $n \rightarrow 1$, and hence the width $\Gamma_n$, $\sim \omega^3 \dd^3$, this value is
+\[\sigma_{\max} \sim 1/\omega^2 \sim \lambda^2,\tag{63.2}\]
+of the order of the square of the wavelength and independent of the fine structure constant, as compared with typical values $\sim r_e^2$ outside the resonance region.
+
+It must be emphasized that, since the atom is at a strictly discrete level (the ground level) before and after the scattering, the frequencies of the primary and secondary photons are exactly the same. If the incident radiation is monochromatic, the scattered line will therefore be monochromatic also. If the incident radiation has a spectral intensity distribution $I(\omega)$ which varies only slightly over the width $\Gamma_n$, the intensity of scattered radiation will be proportional to
+\[\frac{I(\omega_{n1}) \dd \omega}{(\omega - \omega_{n1})^2 + \frac{1}{4}\Gamma_n^2}.\tag{63.3}\]
+Thus the shape of the scattered line will be the same as the natural shape for spontaneous emission from the level $E_n$.
+
+The cross-section (63.1) corresponds to the scattering tensor
+\[(c_{ik})_{21} = \frac{\sum_{M_n} (d_i)_{2n} (d_k)_{n1}}{\omega_{n1} - \omega - \frac{1}{2}i\Gamma_n}.\tag{63.4}\]
+In particular, the polarizability tensor is
+\[\alpha_{ik} = (c_{ik})_{11} = \frac{\sum_{M_n} (d_i)_{1n} (d_k)_{n1}}{\omega_{n1} - \omega - \frac{1}{2}i\Gamma_n}.\tag{63.5}\]
+It can be seen immediately that the addition of an imaginary part to the energy levels of the intermediate excited states makes the polarizability tensor no longer Hermitian, even at frequencies below the ionization threshold. It contains an imaginary part which is directly related to the absorption of radiation.
+
+After absorbing a photon, the atom will sooner or later return to the ground state, emitting one or more photons. The absorption cross-section, viewed in this way,
+% Source PDF 260
+\origpage{246}%
+is just the total cross-section $\sigma_r$ for all possible scattering processes.\fn{This discussion, it must be emphasized, refers to absorption by a system in its stable ground state. The problem would have to be stated differently for an excited state, because of the finite duration of the experiment.} On the other hand, according to the optical theorem (59.25), the cross-section can be expressed in terms of the anti-Hermitian part of the polarizability tensor.
+
+Substituting in (59.25) the tensor $\alpha_{ik}$ from (63.5), we find the following formula for the cross-section for absorption of a photon with frequency $\omega$ close to $\omega_{n1}$:
+\[\sigma_a = 4\pi^2 \sum_{M_n} |\mathbf{d}_{n1} \cdot \mathbf{e}|^2 \omega \frac{\frac{1}{2}\Gamma_n}{\pi[(\omega - \omega_{n1})^2 + \frac{1}{4}\Gamma_n^2]}.\tag{63.6}\]
+In the limit as $\Gamma_n \rightarrow 0$, the last factor tends to the delta function $\delta(\omega - \omega_{n1})$, in accordance with the fact that in this case only a photon having one particular frequency can be absorbed. Let radiation with a spectral and angular energy flux density $I_{ke}$ (cf.~(44.7)) be incident on the atom. Then the flux density of number of photons is $(I_{ke}/\omega) \dd \omega \dd o$, and the probability of absorption is
+\[\dd w_a = \sigma_a(I_{ke}/\omega) \dd \omega \dd o.\tag{63.7}\]
+If the function $I_{ke}(\omega)$ varies only slightly over the width $\Gamma_n$, then we have after the integration over frequencies
+\[\dd w_a = 4\pi^2 \sum_{M_n} |\mathbf{d}_{n1} \cdot \mathbf{e}|^2 I_{ke}(\omega_{n1}) \dd o.\]
+According to (45.5),
+\[\begin{aligned} \dd w_{sp} &= \frac{\omega^3}{2\pi} \sum_{M_n} |\mathbf{d}_{n1} \cdot \mathbf{e}^*|^2 \dd o \\ &= \frac{\omega^3}{2\pi} \sum_{M_n} |\mathbf{d}_{n1} \cdot \mathbf{e}|^2 \dd o \end{aligned}\]
+is the probability of spontaneous emission of a photon having the frequency $\omega_{n1}$; thus we return to formula (44.9).

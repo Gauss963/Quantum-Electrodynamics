@@ -1,0 +1,51 @@
+<div data-bbox="48 28 90 45" data-label="Page-Header">230</div>
+<div data-bbox="368 27 626 46" data-label="Page-Header">Scattering of Radiation</div>
+<div data-bbox="905 26 949 43" data-label="Page-Header">§59</div>
+<div data-bbox="46 60 949 97" data-label="Text">
+<p>The calculation of the tensors <math>(c_{ik})_{12}</math> or <math>(b_{ik})_{12}</math> for specific atoms requires that of sums of the form</p>
+</div>
+<div data-bbox="361 110 949 146" data-label="Equation-Block">
+<math display="block">(M_{ik}^{(2)})_{21} = \sum_n \frac{(d_i)_{2n}(d_k)_{n1}}{E_n - E - i0'} \quad (59.30)</math>
+</div>
+<div data-bbox="46 166 949 205" data-label="Text">
+<p>with <math>E</math> taking the values <math>E_1 \pm \hbar\omega</math> or <math>E_1 \pm \hbar\omega'</math>. To simplify the notation, let us discuss a hydrogen atom. We write the sum (59.30) as the integral</p>
+</div>
+<div data-bbox="263 225 949 259" data-label="Equation-Block">
+<math display="block">(M_{ik}^{(2)})_{21} = \int \psi_2^*(\mathbf{r}) d_i G(\mathbf{r}, \mathbf{r}') d_k' \psi_1(\mathbf{r}') d^3x d^3x', \quad (59.31)</math>
+</div>
+<div data-bbox="46 269 118 286" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="345 298 949 334" data-label="Equation-Block">
+<math display="block">G(\mathbf{r}, \mathbf{r}'; E) = \sum_n \frac{\psi_n(\mathbf{r}) \psi_n^*(\mathbf{r}')}{E_n - E - i0'} \quad (59.32)</math>
+</div>
+<div data-bbox="46 352 949 393" data-label="Text">
+<p>Let the operator <math>\hat{H} - E</math>, where <math>\hat{H}</math> is the Hamiltonian of the atom, act on the function <math>G</math>. Since <math>\hat{H}\psi_n = E_n\psi_n</math>, we obtain</p>
+</div>
+<div data-bbox="350 419 642 448" data-label="Equation-Block">
+<math display="block">(\hat{H} - E)G = \sum_n \psi_n(\mathbf{r}) \psi_n^*(\mathbf{r}').</math>
+</div>
+<div data-bbox="46 469 949 507" data-label="Text">
+<p>The sum is the delta function <math>\delta(\mathbf{r} - \mathbf{r}')</math>, since the set of functions <math>\psi_n</math> is complete. Thus the function <math>G</math> satisfies the equation</p>
+</div>
+<div data-bbox="338 524 949 545" data-label="Equation-Block">
+<math display="block">(\hat{H} - E)G(\mathbf{r}, \mathbf{r}'; E) = \delta(\mathbf{r} - \mathbf{r}'), \quad (59.33)</math>
+</div>
+<div data-bbox="46 564 949 678" data-label="Text">
+<p>i.e. it is the Green's function of Schrödinger's equation; the avoidance rule in (59.32) decides which solution of this equation is to be taken. Thus the problem of calculating the sum (59.30) reduces to finding the Green's function of the atom. An exact solution of equation (59.33) is, however, possible only if we know the exact solutions of the homogeneous Schrödinger's equation, i.e. in practice only for the hydrogen atom.†</p>
+</div>
+<div data-bbox="434 710 566 727" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="46 739 949 770" data-label="Text">
+<p>Calculate the probability of elastic scattering of a (non-relativistic) electron by an almost monochromatic standing light wave (P. L. Kapitza and P. A. M. Dirac, 1933).</p>
+</div>
+<div data-bbox="46 772 949 846" data-label="Text">
+<p><b>SOLUTION.</b> The standing wave may be regarded as a combination of photons with momenta <math>\mathbf{k}</math> and <math>-\mathbf{k}</math> (and equal polarizations). The scattering of the electron may be regarded as the absorption of a photon <math>\mathbf{k}</math> and induced emission of a photon <math>-\mathbf{k}</math>, so that the electron momentum <math>\mathbf{p}</math> is changed by <math>2\hbar\mathbf{k}</math> and rotated (without change of magnitude) through an angle <math>\theta</math> such that <math>|\mathbf{p}| \sin \frac{1}{2}\theta = \hbar\omega/c</math>. The probability of this process can be obtained from the Thomson scattering cross-section (59.15),</p>
+</div>
+<div data-bbox="415 855 575 894" data-label="Equation-Block">
+<math display="block">\begin{aligned} d\sigma &amp;= r_e^2 |\mathbf{e}' \cdot \mathbf{e}|^2 do' \\ &amp;= r_e^2 do', \end{aligned}</math>
+</div>
+<div data-bbox="46 910 949 955" data-label="Footnote">
+<p>† See L. Hostler, <i>Journal of Mathematical Physics</i> <b>5</b>, 591, 1964. The application of this Green's function to calculate the scattering amplitude for the hydrogen atom is given by Ya. I. Granovskii, <i>Soviet Physics JETP</i> <b>29</b>, 333, 1969.</p>
+</div>

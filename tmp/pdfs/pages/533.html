@@ -1,0 +1,42 @@
+<div data-bbox="49 27 103 45" data-label="Page-Header">§117</div>
+<div data-bbox="292 26 710 45" data-label="Page-Header">Calculation of Electron Form Factors</div>
+<div data-bbox="907 26 950 43" data-label="Page-Header">519</div>
+<div data-bbox="49 60 250 77" data-label="Text">
+<p>with the 4-vectors</p>
+</div>
+<div data-bbox="270 98 950 117" data-label="Equation-Block">
+<math display="block">f = p - p_- = (0, \mathbf{f}), \quad P = p_- - p_+ = (0, 2\mathbf{p}_-). \quad (117.8)</math>
+</div>
+<div data-bbox="49 136 950 172" data-label="Text">
+<p>The integration now amounts to the calculation of the three integrals with different numerators</p>
+</div>
+<div data-bbox="352 192 950 228" data-label="Equation-Block">
+<math display="block">I, I^\mu, I^{\mu\nu} = \int \frac{1, f^\mu, f^\mu f^\nu}{1 - \cos \theta} \frac{do_t}{2\pi}. \quad (117.9)</math>
+</div>
+<div data-bbox="49 249 830 268" data-label="Text">
+<p>The integral <math>I</math> is logarithmically divergent when <math>\theta \rightarrow 0</math>. If it is written as</p>
+</div>
+<div data-bbox="313 283 683 342" data-label="Equation-Block">
+<math display="block">I = \int_0^{t-4m^2} d(\mathbf{f}^2)/\mathbf{f}^2 = \int_0^{-(t-4m^2)} d(f^2)/f^2,</math>
+</div>
+<div data-bbox="47 362 950 477" data-label="Text">
+<p>we see that the divergence corresponds to small “masses” of the virtual photon, i.e. it is an “infra-red” divergence, which will be further discussed in §122; here we shall merely note that the divergence is fictitious, in the sense that, when all physical effects are correctly taken into account, the divergences of this kind cancel out. We can therefore cut the integral off at any lower limit, and then, in the subsequent calculation of real physical phenomena, make this limit tend to zero.</p>
+</div>
+<div data-bbox="47 477 950 534" data-label="Text">
+<p>Here it will be simplest to apply the cut-off in a relativistically invariant manner. To do so, we assign to the virtual photon <math>f</math> a small but finite mass <math>\lambda</math> (<math>\ll m</math>), i.e. make the change</p>
+</div>
+<div data-bbox="437 552 950 572" data-label="Equation-Block">
+<math display="block">f^2 \rightarrow f^2 - \lambda^2 \quad (117.10)</math>
+</div>
+<div data-bbox="47 591 564 611" data-label="Text">
+<p>in the photon propagator <math>D(f^2)</math> in (117.2). Then</p>
+</div>
+<div data-bbox="324 631 950 689" data-label="Equation-Block">
+<math display="block">I = \int_0^{-(t-4m^2)} \frac{d(f^2)}{f^2 - \lambda^2} = \log \frac{t - 4m^2}{\lambda^2}. \quad (117.11)</math>
+</div>
+<div data-bbox="47 710 950 806" data-label="Text">
+<p>The integral <math>I^\mu</math>, in which <math>f^\mu</math> is a space-like 4-vector, must be expressed in terms of the 4-vector <math>P^\mu</math>, which (unlike <math>k^\mu</math>, the only other available 4-vector) is space-like for all <math>p_+</math> and <math>p_-</math>. Hence <math>I^\mu = AP^\mu</math>. If this equation is multiplied by <math>P_\mu</math> and the integral <math>P_\mu I^\mu</math> is calculated in the centre-of-mass system of the pair (with the components of the 4-vectors <math>f</math> and <math>P</math> given by (117.8)), the result is</p>
+</div>
+<div data-bbox="370 822 636 949" data-label="Equation-Block">
+<math display="block">\begin{aligned} A &amp;= \frac{1}{2\mathbf{p}^2} \int_{-1}^1 \frac{\mathbf{f} \cdot \mathbf{p} d \cos \theta}{1 - \cos \theta} \\ &amp;= -\frac{1}{2} \int_{-1}^1 d \cos \theta = -1. \end{aligned}</math>
+</div>

@@ -1,0 +1,54 @@
+<div data-bbox="48 30 91 48" data-label="Page-Header">
+<p>350</p>
+</div>
+<div data-bbox="364 28 628 48" data-label="Page-Header">
+<p><i>Interaction of Electrons</i></p>
+</div>
+<div data-bbox="908 26 953 44" data-label="Page-Header">
+<p>§85</p>
+</div>
+<div data-bbox="50 61 956 101" data-label="Text">
+<p>We shall find it more convenient to use the propagator <math>D_{ik}(\omega, \mathbf{r})</math> in the mixed <math>\omega</math>-<math>\mathbf{r}</math> representation, related to <math>D_{ik}(t, \mathbf{r})</math> by</p>
+</div>
+<div data-bbox="328 120 680 155" data-label="Equation-Block">
+<math display="block">D_{ik}(t, \mathbf{r}) = \int D_{ik}(\omega, \mathbf{r}) e^{-i\omega t} d\omega/2\pi,</math>
+</div>
+<div data-bbox="50 178 103 195" data-label="Text">
+<p>with</p>
+</div>
+<div data-bbox="294 215 956 250" data-label="Equation-Block">
+<math display="block">D_{ik}^E(t, \mathbf{r}) = -i \int \omega^2 D_{ik}(\omega, \mathbf{r}) e^{-i\omega t} d\omega/2\pi. \quad (85.9)</math>
+</div>
+<div data-bbox="86 271 244 290" data-label="Text">
+<p>The quantities</p>
+</div>
+<div data-bbox="347 309 956 327" data-label="Equation-Block">
+<math display="block">\alpha_{ik}(t_1 - t_2) = i \langle T(d_i(t_1)d_k(t_2)) \rangle \quad (85.10)</math>
+</div>
+<div data-bbox="50 347 468 366" data-label="Text">
+<p>can be expressed as a Fourier integral</p>
+</div>
+<div data-bbox="342 384 652 439" data-label="Equation-Block">
+<math display="block">\alpha_{ik}(t) = \int_{-\infty}^{\infty} e^{-\omega t} \alpha_{ik}(\omega) d\omega/2\pi.</math>
+</div>
+<div data-bbox="50 461 956 500" data-label="Text">
+<p>Putting for convenience <math>t_2 = 0</math>, <math>t_1 = t</math>, and using the definition of the <math>T</math> product, we can write</p>
+</div>
+<div data-bbox="205 519 956 642" data-label="Equation-Block">
+<math display="block">\begin{aligned} \alpha_{ik}(\omega) &amp;= \int_{-\infty}^{\infty} e^{i\omega t} \alpha_{ik}(t) dt \\ &amp;= i \int_{-\infty}^0 e^{i\omega t} \langle d_k(0)d_i(t) \rangle dt + i \int_0^{\infty} e^{i\omega t} \langle d_i(t)d_k(0) \rangle dt. \end{aligned} \quad (85.11)</math>
+</div>
+<div data-bbox="50 661 956 700" data-label="Text">
+<p>The mean values (with respect to the ground state of the atom) which appear here can be expressed in terms of the matrix elements of the dipole moment:</p>
+</div>
+<div data-bbox="321 725 676 755" data-label="Equation-Block">
+<math display="block">\langle d_k(0)d_i(t) \rangle = \sum_n (d_k)_{0n} (d_i)_{n0} e^{i\omega_{n0}t},</math>
+</div>
+<div data-bbox="317 772 677 802" data-label="Equation-Block">
+<math display="block">\langle d_i(t)d_k(0) \rangle = \sum_n (d_i)_{0n} (d_k)_{n0} e^{-i\omega_{n0}t}.</math>
+</div>
+<div data-bbox="50 821 956 878" data-label="Text">
+<p>For convergence of the integrals in (85.11) it is necessary to take <math>\omega</math> in the first integral as <math>\omega - i0</math>, and in the second as <math>\omega + i0</math>. Carrying out the integrations, we obtain</p>
+</div>
+<div data-bbox="294 897 956 935" data-label="Equation-Block">
+<math display="block">\alpha_{ik}(\omega) = \sum_n \left( \frac{(d_i)_{0n}(d_k)_{n0}}{\omega_{n0} - \omega - i0} + \frac{(d_k)_{0n}(d_i)_{n0}}{\omega_{n0} + \omega - i0} \right). \quad (85.12)</math>
+</div>

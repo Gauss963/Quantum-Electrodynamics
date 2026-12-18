@@ -1,0 +1,1189 @@
+% Source PDF 76
+\chapter{Fermions}
+\origpage{62}%
+\section{Four-dimensional spinors}
+
+\lead{In} THE non-relativistic theory, a particle with arbitrary spin $s$ is described by a quantity with $2s + 1$ components, a symmetrical spinor of rank $2s$. These quantities are, mathematically, realizations of the irreducible representations of the spatial rotation group.
+
+In the relativistic theory, this group is only a subgroup of the wider group of four-dimensional rotations, the Lorentz group. It is therefore necessary to develop the theory of four-dimensional spinors (4-spinors), as quantities which are realizations of the irreducible representations of the Lorentz group. This theory will be given in \S{}\S{}17--19. In \S{}\S{}17 and 18 we shall consider only the proper Lorentz group, which excludes spatial inversion; the latter will be dealt with in \S{}19.
+
+The theory of 4-spinors is analogous in structure of that of three-dimensional spinors (B. L. van der Waerden, 1929; G. E. Uhlenbeck and O. Laporte, 1931).
+
+A spinor $\xi^\alpha$ is a quantity having two components ($\alpha = 1, 2$); as components of the wave function of a particle with spin $\frac{1}{2}$, $\xi^1$ and $\xi^2$ correspond to the respective eigenvalues $+\frac{1}{2}$ and $-\frac{1}{2}$ of the $z$-component of the spin. Under any transformation belonging to the (proper) Lorentz group, the two quantities $\xi^1$ and $\xi^2$ are transformed into linear combinations of themselves:
+\[\begin{cases} \xi^{1'} = \alpha \xi^1 + \beta \xi^2, \\ \xi^{2'} = \gamma \xi^1 + \delta \xi^2. \end{cases}\tag{17.1}\]
+The coefficients $\alpha$, $\beta$, $\gamma$, $\delta$ are definite functions of the angles of rotation of the 4-coordinate system, and must satisfy the condition
+\[\alpha \delta - \beta \gamma = 1;\tag{17.2}\]
+that is, the determinant of the binary transformation (17.1) is equal to unity, as are the determinants of the coordinate transformations in the Lorentz group.
+
+Because of the condition (17.2), the bilinear form $\xi^1 \Xi^2 - \xi^2 \Xi^1$ (where $\xi^\alpha$ and $\Xi^\alpha$ are two spinors) is invariant under the transformation (17.1), and corresponds to a particle with spin zero which ``consists'' of two particles with spin $\frac{1}{2}$. In order to write such invariant expressions in a natural way, the ``covariant'' components $\xi_\alpha$ are used as well as the ``contravariant'' components $\xi^\alpha$ of the spinor. Their relationship is governed by the ``metric spinor'' $g_{\alpha\beta}$:\fn{The spinor indices will be denoted by the letters at the beginning of the Greek alphabet: $\alpha$, $\beta$, $\gamma$, ...}
+\[\xi_\alpha = g_{\alpha\beta} \xi^\beta,\tag{17.3}\]
+% Source PDF 77
+\origpage{63}%
+where
+\[g_{\alpha\beta} = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix},\tag{17.4}\]
+so that
+\[\xi_1 = \xi^2, \quad \xi_2 = -\xi^1.\tag{17.5}\]
+Then the invariant $\xi^1 \Xi^2 - \xi^2 \Xi^1$ becomes the scalar product $\xi^\alpha \Xi_\alpha$, and $\xi^\alpha \Xi_\alpha = -\xi_\alpha \Xi^\alpha$.
+
+The properties so far stated are formally the same as those of three-dimensional spinors. A difference arises, however, when complex-conjugate spinors are considered.
+
+In the non-relativistic theory, the sum
+\[\psi^1 \psi^{1*} + \psi^2 \psi^{2*},\tag{17.6}\]
+which determines the probability density for the localization of the particles in space, must be a scalar, and the components $\psi^{\alpha*}$ must therefore be transformed as the covariant components of a spinor; the transformation (17.1) must therefore be unitary ($\alpha = \delta^*$, $\beta = -\gamma^*$). In the relativistic theory, however, the particle density is not a scalar, but is the time component of a 4-vector. The above-mentioned condition therefore no longer applies, and the transformation coefficients need satisfy no condition other than (17.2). The four complex quantities $\alpha, \beta, \gamma, \delta$ under the condition (17.2) alone are equivalent to $8 - 2 = 6$ real parameters, in accordance with the number of angles which define a rotation of the 4-coordinate system (rotations in six coordinate planes).
+
+Thus complex-conjugate binary transformations are quite different, and in the relativistic theory there exist two types of spinors. A special notation is customary, in order to distinguish these two types: the indices of spinors which are transformed by the complex conjugate formulae to (17.1) are written with dots over them and are called \emph{dotted indices}. Thus, by definition,
+\[\eta^\alpha \sim \xi^{\alpha*},\tag{17.7}\]
+where the sign $\sim$ denotes ``is transformed as''. The transformation formulae for a ``dotted'' spinor are therefore
+\[\eta^{i'} = \alpha^* \eta^i + \beta^* \eta^i, \quad \eta^{2'} = \gamma^* \eta^i + \delta^* \eta^i.\tag{17.8}\]
+The operations of raising and lowering the dotted indices are carried out in the same way as for the undotted indices:
+\[\eta_i = \eta^i, \quad \eta_{i'} = -\eta^{i'}.\tag{17.9}\]
+The behaviour of 4-spinors as regards spatial rotation is the same as that of
+% Source PDF 78
+\origpage{64}%
+3-spinors, for which, as we know, $\psi_\alpha^* \sim \psi^\alpha$. According to the definition (17.7), the 4-spinor $\eta_\alpha$ therefore behaves under rotations in the same way as the contravariant 3-spinor $\psi^\alpha$. The covariant components $\eta_i$ and $\eta_{\frac{1}{2}}$ therefore correspond, as the components of the wave function of a particle with spin $\frac{1}{2}$, to the eigenvalues $\frac{1}{2}$ and $-\frac{1}{2}$ of the spin component.
+
+Spinors of higher rank are defined as sets of quantities which are transformed as products of the components of a number of spinors of rank one. The indices of these spinors of higher rank may be partly dotted and partly undotted. For example, there exist three types of spinors of rank two:
+\[\xi^{\alpha\beta} \sim \xi^\alpha \Xi^\beta, \quad \zeta^{\alpha\beta} \sim \xi^\alpha \eta^\beta, \quad \eta^{\alpha\beta} \sim \eta^\alpha H^\beta.\]
+In this respect, the statement of just the total rank of a spinor does not uniquely define it; we shall therefore, where necessary, indicate the rank as a pair of numbers $(k, l)$, the numbers of undotted and dotted indices respectively.
+
+Since the transformations (17.1) and (17.8) are algebraically independent, it is not necessary to specify the sequence of dotted and undotted indices; in this sense the spinors $\zeta^{\alpha\beta}$ and $\zeta^{\beta\alpha}$, for example, are the same.
+
+In order to be invariant, every spinor equation must have on each side the same numbers of undotted and dotted indices, since otherwise the equation could not remain valid when the frame of reference was changed. Here we must remember that taking the complex conjugate implies interchanging dotted and undotted indices. The relationship $\eta^{\alpha\beta} = (\xi^{\alpha\beta})^*$ between two spinors is therefore invariant.
+
+Spinors or their products can be contracted only with respect to pairs of indices of the same kind (dotted or undotted); summation with respect to two indices of different kinds is not an invariant operation. Hence, from the spinor
+\[\zeta^{\alpha_1 \alpha_2 \dots \alpha_k \beta_1 \beta_2 \dots \beta_l},\tag{17.10}\]
+which is symmetrical in all $k$ undotted indices and in all $l$ dotted indices, we can obtain no spinor of lower rank (since contraction with respect to a pair of indices in which the spinor is symmetrical gives zero). Thus we cannot construct from the quantities (17.10) a smaller number of linear combinations of them which in turn are transformed into linear combinations of themselves by every transformation in the group. That is, the symmetrical 4-spinors are realizations of the irreducible representations of the proper Lorentz group. Each irreducible representation is specified by the pair of numbers $(k, l)$.
+
+Each spinor index takes two values, and there are therefore $k + 1$ essentially different sets of numbers $\alpha_1, \alpha_2, \dots, \alpha_k$ in (17.10) (containing 0, 1, 2, $\dots$, $k$ ones and $k, k-1, \dots, 0$ twos) and $l + 1$ sets of numbers $\beta_1, \beta_2, \dots, \beta_l$. The symmetrical spinor of rank $(k, l)$ thus has a total of $(k + 1)(l + 1)$ independent components, and this is also the dimension of the corresponding irreducible representation.
+
+\section{The relation between spinors and 4-vectors}
+
+The spinor $\zeta^{\alpha\beta}$, with one dotted and undotted index, has $2 \times 2 = 4$ independent components, the same as the number of a 4-vector. It is therefore clear that both
+% Source PDF 79
+\origpage{65}%
+are realizations of the same irreducible representation of the proper Lorentz group. and that there must consequently be a certain relation between their components.
+
+In order to ascertain this relation, let us first consider the corresponding relation in the three-dimensional case, using the fact that 3-spinors and 4-spinors must behave in the same manner with respect to purely spatial rotations.
+
+For the three-dimensional spinor $\psi^{\alpha\beta}$, the correspondence formulae are as shown in QM, \S{}57; they will here be written as
+\[\begin{aligned} a_x &= \frac{1}{2}(\psi^{22} - \psi^{11}) = \frac{1}{2}(\psi^2_1 + \psi^1_2), \\ a_y &= -\frac{1}{2}i(\psi^{22} + \psi^{11}) = \frac{1}{2}i(\psi^1_2 - \psi^2_1), \\ a_z &= \frac{1}{2}(\psi^{12} + \psi^{21}) = \frac{1}{2}(\psi^1_1 - \psi^2_2), \end{aligned}\]
+where $a_x, a_y, a_z$ are the components of a three-dimensional vector $\mathbf{a}$. For the four-dimensional case, the components $\psi^{\alpha\beta}$ must be replaced by $\xi^{\alpha\beta}$, and $a_x, a_y, a_z$ must be taken to be the contravariant components $a^1, a^2, a^3$ of a 4-vector. The form of the expression for the fourth component $a^0$ is evident from the fact, noted in \S{}17, that the quantity (17.6) must transform as $a^0$. Hence $a^0 \sim \xi^{11} + \xi^{22}$, the coefficient of proportionality being determined so that the scalar $\xi_{\alpha\beta}\xi^{\alpha\beta}$ is the same as the scalar $2a_\mu a^\mu \equiv 2a^2$.
+
+Thus we obtain the correspondence formulae
+\[\left. \begin{aligned} a^1 &= \frac{1}{2}(\xi^{12} + \xi^{21}), & a^2 &= \frac{1}{2}i(\xi^{12} - \xi^{21}), \\ a^3 &= \frac{1}{2}(\xi^{11} - \xi^{22}), & a^0 &= \frac{1}{2}(\xi^{11} + \xi^{22}). \end{aligned} \right\}\tag{18.1}\]
+The inverse formulae are
+\[\left. \begin{aligned} \xi^{11} &= \xi_{22} = a^3 + a^0, & \xi^{22} &= \xi_{11} = a^0 - a^3, \\ \xi^{12} &= -\xi_{21} = a^1 - ia^2, & \xi^{21} &= -\xi_{12} = a^1 + ia^2, \end{aligned} \right\}\tag{18.2}\]
+with
+\[\xi_{\alpha\beta}\xi^{\alpha\beta} = 2a^2.\tag{18.3}\]
+Moreover
+\[\xi_{\alpha\beta}\xi^{\gamma\beta} = \delta_{\alpha}^{\gamma}a^2,\tag{18.4}\]
+as is seen from the fact that the spinor $\xi_{\alpha\beta}\xi^{\gamma\beta}$, of rank two, is antisymmetric in the indices $\alpha, \gamma$, and is therefore proportional to the metric spinor.
+
+The correspondence between the spinor $\xi^{\alpha\beta}$ and the 4-vector is a particular case of a general rule: any symmetrical spinor of rank $(k, k)$ is equivalent to a symmetrical 4-tensor of rank $k$ which is irreducible (i.e.~which gives zero on contraction with respect to any pair of indices).
+
+The relation between the spinor and the 4-vector may be written in a compact
+% Source PDF 80
+\origpage{66}%
+form by means of the two-rowed Pauli matrices\fn{To simplify the notation, matrix operators acting on spin variables are written without circumflexes.}
+\[\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \quad \sigma_y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}, \quad \sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}.\tag{18.5}\]
+If the matrix of the quantities $\xi^{\alpha\beta}$ (with the indices raised and the first undotted) is symbolized by $\xi$, then formulae (18.2) become
+\[\xi = \mathbf{a} \cdot \bm{\sigma} + a^0,\tag{18.6}\]
+the second term denoting of course the product of $a^0$ and a unit matrix. The inverse formulae are
+\[\mathbf{a} = \frac{1}{2} \text{tr}(\xi \bm{\sigma}), \quad a^0 = \frac{1}{2} \text{tr} \xi.\tag{18.7}\]
+Using formulae (18.6), (18.7), we can determine the relation between the laws of transformation of the 4-vector and the spinor, and thus express the law of transformation of the spinor in terms of the parameters of rotations of the 4-coordinates.
+
+We write the transformation of the spinor $\xi^\alpha$ in the form
+\[\xi^{\alpha'} = (B\xi)^\alpha, \quad B = \begin{pmatrix} \alpha & \beta \\ \gamma & \delta \end{pmatrix},\tag{18.8}\]
+where $B$ is a two-rowed matrix formed from the coefficients of the binary transformation. Then the transformation of the dotted spinor is
+\[\eta^{\beta'} = (B^* \eta)^\beta = (\eta B^+)^\beta,\tag{18.9}\]
+and the transformation of the spinor $\xi^{\alpha\beta} \sim \xi^\alpha \eta^\beta$, of rank two, may be symbolized as\fn{For the covariant components we have
+\[\begin{aligned} \xi'_\alpha &= (\tilde{B}^{-1} \xi)_\alpha = (\xi B^{-1})_\alpha, \\ \eta^{\bullet}_\alpha &= (\eta B^{*-1})_\alpha, \end{aligned}\tag{18.8a}\]
+so that the product $\xi_\alpha \Xi^\alpha$ of two spinors remains invariant.} $\xi' = B\xi B^+$. For the infinitesimal transformation $B = 1 + \lambda$, where $\lambda$ is a small matrix, we have as far as first-order quantities
+\[\xi' = \xi + (\lambda\xi + \xi\lambda^+).\tag{18.10}\]
+Let us first consider the Lorentz transformation to a frame of reference moving with an infinitesimal velocity $\delta\mathbf{V}$ (without change in direction of the space coordinate axes). Then the 4-vector $a^\mu = (a^0, \mathbf{a})$ is transformed as follows:
+\[\mathbf{a}' = \mathbf{a} - a^0 \delta\mathbf{V}, \quad a^{0'} = a^0 - \mathbf{a} \cdot \delta\mathbf{V}.\tag{18.11}\]
+% Source PDF 81
+\origpage{67}%
+We now make use of formulae (18.7). The transformation of $a^0$ may be represented, firstly, as
+\[a^{0'} = a^0 - \mathbf{a} \cdot \delta \mathbf{V} = a^0 - \frac{1}{2} \text{tr}(\zeta \bm{\sigma} \cdot \delta \mathbf{V});\]
+secondly, as
+\[\begin{aligned} a^{0'} &= \frac{1}{2} \text{tr} \zeta' = a^0 + \frac{1}{2} \text{tr} (\lambda \zeta + \zeta \lambda^+) \\ &= a^0 + \frac{1}{2} \text{tr} \zeta (\lambda + \lambda^+). \end{aligned}\]
+These two expressions must be identically equal (i.e.~equal for all values of $\zeta$). Hence
+\[\lambda + \lambda^+ = -\bm{\sigma} \cdot \delta \mathbf{V}.\]
+Treating the transformation of $\mathbf{a}$ in the same way, we find
+\[\bm{\sigma} \lambda + \lambda^+ \bm{\sigma} = -\delta \mathbf{V}.\]
+These equations, as equations for $\lambda$, have the solution
+\[\lambda = \lambda^+ = -\frac{1}{2} \bm{\sigma} \cdot \delta \mathbf{V}.\]
+Thus an infinitesimal Lorentz transformation of the spinor $\xi^\alpha$ has the matrix
+\[B = 1 - \frac{1}{2} \bm{\sigma} \cdot \mathbf{n} \delta V,\tag{18.12}\]
+where $\mathbf{n}$ is a unit vector in the direction of the velocity $\delta \mathbf{V}$. From this we can easily find the transformation for a finite velocity $\mathbf{V}$. To do so, we recall that a Lorentz transformation signifies (geometrically) a rotation of the 4-coordinates in the plane of $t$ and $\mathbf{n}$ through an angle $\phi$ which is related to the velocity $V$ by $\tan \phi = V$. An angle $\delta\phi = \delta V$ corresponds to an infinitesimal transformation, and a rotation through a finite angle $\phi$ is carried out by a $\phi/\delta\phi$-fold repetition of a rotation through $\delta\phi$. Raising the operator (18.12) to the power $\phi/\delta\phi$ and taking the limit $\delta\phi \rightarrow 0$, we obtain
+\[B = e^{-\frac{1}{2}\phi \mathbf{n} \cdot \bm{\sigma}}.\tag{18.13}\]
+The mathematical significance of this operator is seen by noticing that, from the properties of the Pauli matrices, all even powers of $\mathbf{n} \cdot \bm{\sigma}$ are equal to 1, and all odd powers are equal to $\mathbf{n} \cdot \bm{\sigma}$. Since the expansions of the hyperbolic sine and cosine contain respectively odd and even powers of the argument, we have finally
+\[\left. \begin{aligned} B &= \cosh \frac{1}{2}\phi - \mathbf{n} \cdot \bm{\sigma} \sinh \frac{1}{2}\phi, \\ \tanh \phi &= V. \end{aligned} \right\}\tag{18.14}\]\fn{The metric is pseudo-Euclidean in planes containing the time axis.}
+
+% Source PDF 82
+\origpage{68}%
+The matrices $B$ of the Lorentz transformations are Hermitian: $B = B^+$
+
+Let us now consider an infinitesimal rotation of the space coordinates. The three-dimensional vector $\mathbf{a}$ is transformed as follows:
+\[\mathbf{a}' = \mathbf{a} - \delta \bm{\theta} \times \mathbf{a},\tag{18.15}\]
+where $\delta \bm{\theta}$ is the vector of the infinitesimal angle of rotation. The corresponding transformation of a spinor may be found similarly. There is no need to do so, however, since the behaviour of 4-spinors under spatial rotations is the same as that of 3-spinors, and the transformation of the latter is known from the general relationship between the spin operator and the operator of an infinitesimal rotation:
+\[B = 1 + \frac{1}{2}i\bm{\sigma} \cdot \delta \bm{\theta}.\tag{18.16}\]
+The change to a rotation through a finite angle $\theta$ is made in the same way as that from (18.12) to (18.14):
+\[B = \exp\left(\frac{1}{2}\ii \theta\mathbf{n} \cdot \bm{\sigma}\right) = \cos \frac{1}{2}\theta + \ii \mathbf{n} \cdot \bm{\sigma} \sin \frac{1}{2}\theta,\tag{18.17}\]
+where $\mathbf{n}$ is a unit vector along the axis of rotation. This matrix is unitary ($B^+ = B^{-1}$), as it should be for a spatial rotation.
+
+\section{Inversion of spinors}
+
+The discussion (in QM) of the three-dimensional theory of spinors did not consider their behaviour under the operation of spatial inversion, since in the non-relativistic theory this would not have led to any new physical results. Here we shall examine the point, however, in order to make clearer the subsequent analysis of the inversion properties of 4-spinors.
+
+The operation of inversion does not alter the sign of the spin vector, or of any axial vector, and the spin component $s_z$ is therefore also unchanged in value. Hence it follows that inversion can change each component of the spinor $\psi^\alpha$ only into a multiple of itself:
+\[\psi^\alpha \rightarrow P\psi^\alpha,\tag{19.1}\]
+where $P$ is a constant factor. On repeating the inversion, we return to the original coordinates. For a spinor, however, a return to the original position can be regarded in two different ways, as a rotation through $0^\circ$ or $360^\circ$. These two definitions are not equivalent with respect to spinors, since $\psi^\alpha$ changes sign on rotation through $360^\circ$. Thus two alternative views of inversion are possible: one where
+\[P^2 = 1, \quad P = \pm 1,\tag{19.2}\]
+% Source PDF 83
+\origpage{69}%
+and one where
+\[P^2 = -1, \quad P = \pm i.\tag{19.3}\]
+Here it is important to note that the concept of inversion must be defined in the same way for all spinors. It is not permissible for different spinors to behave differently under inversion (i.e.~in accordance with both (19.2) and (19.3)), since in that case it would not be possible to construct a scalar (or a pseudoscalar) from every pair of spinors: if the spinor $\psi^\alpha$ were transformed according to (19.2), and $\phi^\alpha$ according to (19.3), then the quantity $\psi^\alpha \phi_\alpha$ would be multiplied by $\pm i$ under inversion, instead of remaining constant (or simply changing sign).
+
+It should be emphasized that (whatever the definition of inversion) the assignment of a particular parity $P$ to a spinor has no absolute significance, since spinors change sign on rotation through $2\pi$, and this can always be carried out simultaneously with inversion. The ``relative parity'' of two spinors, defined as the parity of the scalar $\psi^\alpha \phi_\alpha$ formed from them, has absolute significance, however; on rotation through $2\pi$, both spinors change sign, and the indeterminacy therefore does not influence the parity of this scalar.
+
+Let us now go on to discuss four-dimensional spinors, first noting that inversion changes the sign of only three coordinates $x, y, z$ out of four $x, y, z, t$; it therefore commutes with spatial rotations but not with transformations which rotate the $t$-axis. If $\hat{L}$ is the Lorentz transformation to a frame of reference moving with velocity $\mathbf{V}$, then $\hat{P}\hat{L} = \hat{L}'\hat{P}$, where $\hat{L}'$ is the transformation to a frame moving with velocity $-\mathbf{V}$.
+
+Hence it follows that the components of the 4-spinor $\xi^\alpha$ cannot be transformed into multiples of themselves under inversion. If the inversion of the spinor $\xi^\alpha$ were given by the transformation (19.1) as before (i.e.~if it were represented by a matrix proportional to the unit matrix), it would commute with every Lorentz transformation, and this certainly cannot be true, since the operations $\hat{L}$ and $\hat{L}'$ are not the same when applied to $\xi^\alpha$.
+
+Thus inversion must transform the components of the spinor $\xi^\alpha$ into expressions involving other quantities. The latter can only be the components of some other spinor $\eta^\alpha$ whose transformation properties are not the same as those of $\xi^\alpha$. Since inversion does not affect the $z$-component of the spin (as mentioned above), the components $\xi^1$ and $\xi^2$ can only become $\eta_1$ and $\eta_2$ on inversion, these corresponding to the same values $s_z = \frac{1}{2}$ and $s_z = -\frac{1}{2}$. If inversion is taken to be an operation which gives identity when carried out twice, its effect may be expressed by the formulae
+\[\xi^\alpha \rightarrow \eta_\alpha, \quad \eta_\alpha \rightarrow \xi^\alpha.\tag{19.4}\]
+For the covariant components $\xi_\alpha$ and contravariant components $\eta^\alpha$, these transformations change sign:
+\[\xi_\alpha \rightarrow -\eta^\alpha, \quad \eta^\alpha \rightarrow -\xi_\alpha,\tag{19.4a}\]
+since the lowering and raising of the same index lead to opposite signs (cf.~(17.5))
+% Source PDF 84
+\origpage{70}%
+and (17.9)).\fn{The definition (19.4) is, of course, to some extent arbitrary, since the quantities $\xi^\alpha$ and $\eta_{\dot{\alpha}}$ are independent. For instance, if $\eta_{\dot{\alpha}}$ is replaced by a new spinor $\eta'_{\dot{\alpha}} = \e^{i\delta} \eta_{\dot{\alpha}}$, (19.4) is replaced by the equivalent definition
+\[\xi^\alpha \rightarrow \e^{-i\delta} \eta'_{\dot{\alpha}}, \quad \eta'_{\dot{\alpha}} \rightarrow \e^{i\delta} \xi^\alpha.\]} If, however, inversion is taken in the sense such that $P^2 = -1$, its effect is given by
+\[\xi^\alpha \rightarrow i\eta_{\dot{\alpha}}, \quad \eta_{\dot{\alpha}} \rightarrow i\xi^\alpha\tag{19.5}\]
+or, equivalently,
+\[\xi_\alpha \rightarrow -i\eta^{\dot{\alpha}}, \quad \eta^{\dot{\alpha}} \rightarrow -i\xi_\alpha.\tag{19.5a}\]
+There is a certain difference between the two definitions of inversion in that with the second definition complex-conjugate spinors are transformed in the same manner: if $\Xi_\alpha = \eta^*$, $H^{\dot{\alpha}} = \xi^{\dot{\alpha}*}$, then by (19.5) $\Xi_\alpha \rightarrow -iH^{\dot{\alpha}}$, $H^{\dot{\alpha}} \rightarrow -i\Xi_\alpha$, i.e.~the rule is the same as for $\xi_\alpha$, $\eta^{\dot{\alpha}}$. According to the definition (19.4), however, we should obtain $\Xi_\alpha \rightarrow H^{\dot{\alpha}}$, $H^{\dot{\alpha}} \rightarrow \Xi_\alpha$, which is opposite in sign to the transformation of the spinors $\xi_\alpha$, $\eta^{\dot{\alpha}}$. We shall return in \S{}27 to some possible physical consequences of this difference.
+
+In the following, the definition (19.5) will be used.
+
+The spinors $\xi^\alpha$ and $\eta_{\dot{\alpha}}$ are, as we know, transformed in the same way by the rotation subgroup. On taking the combinations
+\[\xi^\alpha \pm \eta_{\dot{\alpha}}\tag{19.6}\]
+we obtain quantities which are transformed under inversion according to (19.1) with $P = \pm i$. These combinations, however, do not behave as spinors under all the transformations of the Lorentz group.
+
+Thus the inclusion of inversion in the symmetry group makes necessary the simultaneous treatment of a pair of spinors $(\xi^\alpha, \eta_{\dot{\alpha}})$; this is called a \emph{bispinor} (of rank one). The four components of a bispinor form a realization of one of the irreducible representations of the extended Lorentz group.
+
+The scalar product of two bispinors $(\xi^\alpha, \eta_{\dot{\alpha}})$ and $(\Xi^\alpha, H_{\dot{\alpha}})$ can be formed in two ways. The quantity
+\[\xi^\alpha \Xi_\alpha + \eta_{\dot{\alpha}} H^{\dot{\alpha}}\tag{19.7}\]
+is unchanged by inversion, i.e.~it is a true scalar. The quantity
+\[\xi^\alpha \Xi_\alpha - \eta_{\dot{\alpha}} H^{\dot{\alpha}}\tag{19.8}\]
+is also invariant under rotations of the 4-coordinates, but changes sign under inversion, i.e.~it is a pseudoscalar.
+
+A spinor of rank two, $\xi^{\alpha\dot{\beta}}$, may also be defined in two ways. If it is defined by the transformation rule
+\[\xi^{\alpha\dot{\beta}} \sim \xi^\alpha H^{\dot{\beta}} + \Xi^\alpha \eta^{\dot{\beta}},\tag{19.9}\]
+% Source PDF 85
+\origpage{71}%
+we obtain quantities which are transformed under inversion as follows:
+\[\zeta^{\alpha\beta} \rightarrow \zeta_{\alpha\beta}.\tag{19.10}\]
+The 4-vector $a^\mu$ to which such a spinor is equivalent is transformed, according to (18.1), by $(a^0, \mathbf{a}) \rightarrow (a^0, -\mathbf{a})$, i.e.~it is a true 4-vector, and the three-dimensional vector $\mathbf{a}$ is a polar vector.
+
+It is also possible, however, to define $\zeta^{\alpha\beta}$ thus:
+\[\zeta^{\alpha\beta} \sim \xi^\alpha \mathbf{H}^\beta - \Xi^\alpha \eta^\beta.\tag{19.11}\]
+Then\fn{It must be emphasized that the transformation rules (19.10) and (19.12), which differ in the sign on the right, are not equivalent, since components of the same spinor appear on both sides (cf.~the last footnote).}
+\[\zeta^{\alpha\beta} \rightarrow -\zeta_{\alpha\beta}.\tag{19.12}\]
+Such a spinor corresponds to a 4-vector such that under inversion $(a^0, \mathbf{a}) \rightarrow (-a^0, \mathbf{a})$, i.e.~a 4-pseudovector (the three-dimensional vector $\mathbf{a}$ being an axial vector).
+
+Symmetrical spinors of rank two, with indices of the same type, are defined by
+\[\xi^{\alpha\beta} \sim \xi^\alpha \Xi^\beta + \xi^\beta \Xi^\alpha, \quad \eta_{\alpha\beta} \sim \eta_\alpha \mathbf{H}_\beta + \eta_\beta \mathbf{H}_\alpha.\tag{19.13}\]
+On inversion they are transformed into each other:
+\[\xi^{\alpha\beta} \rightarrow -\eta_{\alpha\beta}.\tag{19.14}\]
+The pair $(\xi^{\alpha\beta}, \eta_{\alpha\beta})$ forms a bispinor of rank two. It has $3 + 3 = 6$ independent components. The antisymmetric 4-tensor of rank two $a^{\mu\nu}$ also has this number of independent components. There must therefore be a certain correspondence between the bispinor and the tensor; both are realizations of equivalent irreducible representations of the extended Lorentz group.
+
+Since the spinors $\xi^{\alpha\beta}$ and $\eta_{\alpha\beta}$ are transformed independently by the proper Lorentz group, we can construct from the components of the 4-tensor $a^{\mu\nu}$ two groups of quantities which are transformed only into combinations of one another under any rotation of the 4-coordinates. This division is achieved as follows.
+
+We define a three-dimensional polar vector $\mathbf{p}$ and a three-dimensional axial vector $\mathbf{a}$ related to the components of the 4-tensor $a^{\mu\nu}$ by
+\[a^{\mu\nu} = \begin{pmatrix} 0 & p_x & p_y & p_z \\ -p_x & 0 & -a_z & a_y \\ -p_y & a_z & 0 & -a_x \\ -p_z & -a_y & a_x & 0 \end{pmatrix} \equiv (\mathbf{p}, \mathbf{a}),\tag{19.15}\]
+where $(\mathbf{p}, \mathbf{a})$ is a concise notation which we shall use in order to specify the
+% Source PDF 86
+\origpage{72}%
+components of such a tensor. Then $a_{\mu\nu} = (-\mathbf{p}, \mathbf{a})$, and, of the two quantities
+\[\mathbf{a}^2 - \mathbf{p}^2 = \frac{1}{2}a_{\mu\nu}a^{\mu\nu}, \quad \mathbf{a} \cdot \mathbf{p} = \frac{1}{8}e_{\mu\nu\rho\sigma}a^{\mu\nu}a^{\rho\sigma},\]
+the first is a scalar and the second a pseudoscalar; both are invariant under the proper Lorentz group. The squares of the three-dimensional vectors $\mathbf{f}^\pm = \mathbf{p} \pm \ii \mathbf{a}$ are therefore also invariant. Thus any rotation in 4-space is equivalent, as regards the vectors $\mathbf{f}^\pm$, to a ``rotation'' in 3-space, through angles which are in general complex; the six angles of rotation in 4-space correspond to three complex ``angles of rotation'' of the three-dimensional coordinates. The operation of spatial inversion changes the sign of $\mathbf{p}$ but not that of $\mathbf{a}$, and converts the vectors $\mathbf{f}^+$ and $-\mathbf{f}^-$ into each other. The components of these vectors are the required two groups of quantities formed from the components of the tensor $a^{\mu\nu}$.
+
+This also makes evident the correspondence between the components of the 4-tensor $a^{\mu\nu}$ and the spinors $\xi^{\alpha\beta}$, $\eta_{\alpha\beta}$. Since the Lorentz group contains as a subgroup the spatial rotations, the relations between the components of the spinor and those of the three-dimensional vector must be the same as for three-dimensional spinors:
+\[\left. \begin{aligned} f_x^+ &= \frac{1}{2}(\xi^{22} - \xi^{11}), & f_y^+ &= \frac{1}{2}i(\xi^{22} + \xi^{11}), & f_z^+ &= \xi^{12}; \\ f_x^- &= \frac{1}{2}(\eta_{22} - \eta_{11}), & f_y^- &= \frac{1}{2}i(\eta_{22} + \eta_{11}), & f_z^- &= \eta_{12}. \end{aligned} \right\}\tag{19.16}\]
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Derive the general correspondence between spinors of even rank and 4-tensors.
+
+\solution All spinors for which $k+l$ is even are realizations of single-valued irreducible representations of the extended Lorentz group, and are therefore equivalent to the 4-tensors which are realizations of similar representations.\fn{Spinors of odd rank are realizations of two-valued representations of the group: a spatial rotation through $360^\circ$ changes the sign of spinors, so that two matrices of opposite sign correspond to each element of the group.}
+
+A spinor of rank $(k, k)$ can be defined so that it is transformed under inversion by
+\[\zeta^{\alpha\beta\dots\gamma\delta\dots} \rightarrow \pm \zeta_{\alpha\beta\dots\gamma\delta\dots}\tag{1}\]
+Such a spinor is equivalent to a symmetrical irreducible 4-tensor of rank $k$, which is a true tensor or a pseudotensor according to the sign in (1).
+
+Spinors of ranks $(k, l)$ and $(l, k)$, forming a bispinor, are transformed under inversion by
+\[\underbrace{\zeta^{\alpha\beta\dots\gamma\delta\dots}}_{k} \underbrace{\zeta^{l\dots}}_{\gamma\delta\dots} \rightarrow (-1)^{\frac{1}{2}(k-l)} \underbrace{\chi^{\alpha\beta\dots\gamma\delta\dots}}_{k}\tag{2}\]
+When $l = k+2$, the bispinor is equivalent to an irreducible 4-tensor $a_{[\mu\nu]\rho\sigma\dots}$ of rank $k+2$, antisymmetric in the indices $[\mu\nu]$ and symmetric in all the other indices. The irreducibility of this tensor signifies that it gives zero on contraction with respect to any pair of indices and on dualization with respect to any three indices (i.e.~$e^{\lambda\mu\nu\rho} a_{[\mu\nu]\rho\sigma\dots} = 0$); the latter condition implies that the result is zero on taking the cyclic sum over three indices, $\mu\nu$ and any one other.
+
+When $l = k+4$, the bispinor is equivalent to an irreducible 4-tensor $\alpha_{[\lambda\mu][\nu\rho]\sigma\dots}$ of rank $k+4$, having the following properties: it is antisymmetric in the pairs of indices $[\lambda\mu]$ and $[\nu\rho]$, symmetric in all others, symmetric for interchange of $[\lambda\mu]$ with $[\nu\rho]$, and gives zero on contraction with respect to any pair of indices and on dualization with respect to any three indices.
+
+Generally, when $l = k+2n$, the bispinor is equivalent to an irreducible 4-tensor of rank $k+2n$, antisymmetric in $n$ pairs of indices and symmetric in the other $k$ indices. 4-tensors antisymmetric in
+% Source PDF 87
+\origpage{73}%
+larger numbers (threes, fours, etc.) of indices do not appear in this classification, for the obvious reason that an antisymmetric tensor of rank 3 is equivalent (dual) to a pseudovector, and an antisymmetric tensor of rank 4 reduces to a scalar (is proportional to the unit pseudotensor $e^{\lambda\mu\nu\rho}$); antisymmetry in a still greater number of indices is not possible in 4-space.
+
+\section{Dirac's equation in the spinor representation}
+
+A particle with spin $\frac{1}{2}$ is described, in its rest frame, by a two-component wave function, i.e.~a three-dimensional spinor. The ``four-dimensional origin'' of this may be either an undotted or a dotted 4-spinor. Both these 4-spinors appear in the description of the particle in an arbitrary frame of reference; we shall denote them by $\xi^\alpha$ and $\eta_\alpha$.\fn{A three-dimensional spinor of rank one may also ``originate'' from 4-spinors of higher odd rank which, in the rest frame, become antisymmetric in one or more pairs of indices. These would, however, lead to higher-order equations (cf.~the third footnote to \S{}10).}
+
+For a free particle, the only operator which can appear in the wave equation is (as shown in \S{}10) the 4-momentum operator $\hat{p}_\mu = i\partial_\mu$. In the spinor notation, this 4-vector corresponds to the operator spinor $\hat{p}_{\alpha\beta}$, with
+\[\left. \begin{aligned} \hat{p}^{11} &= \hat{p}_{22} = \hat{p}_z + \hat{p}_0, & \hat{p}^{22} &= \hat{p}_{11} = \hat{p}_0 - \hat{p}_z, \\ \hat{p}^{12} &= -\hat{p}_{21} = \hat{p}_x - i\hat{p}_y, & \hat{p}^{21} &= -\hat{p}_{12} = \hat{p}_x + i\hat{p}_y. \end{aligned} \right\}\tag{20.1}\]
+The wave equation is a linear differential relation between the components of spinors, expressed by the operator $\hat{p}_{\alpha\beta}$. The requirement of relativistic invariance leads to the equations
+\[\left. \begin{aligned} \hat{p}^{\alpha\beta} \eta_\beta &= m\xi^\alpha, \\ \hat{p}_{\beta\alpha} \xi^\alpha &= m\eta_\beta, \end{aligned} \right\}\tag{20.2}\]
+where $m$ is a dimensional constant. There would be no meaning in using different constants $m_1$ and $m_2$ here, or in changing the sign of $m$, since the equations could still be reduced to the above form by an appropriate transformation of $\xi^\alpha$ or $\eta_\alpha$.
+
+By substituting $\eta_\beta$ from the second equation (20.2) in the first, we can eliminate one of the two spinors:
+\[\hat{p}^{\alpha\beta} \eta_\beta = \frac{1}{m} \hat{p}^{\alpha\beta} \hat{p}_{\gamma\beta} \xi^\gamma = m\xi^\alpha.\]
+From (18.4), $\hat{p}^{\alpha\beta} \hat{p}_{\gamma\beta} = \hat{p}^2 \delta_\gamma$, and thus we obtain
+\[(\hat{p}^2 - m^2)\xi^\gamma = 0,\tag{20.3}\]
+whence it is evident that $m$ is the mass of the particle.
+
+It should be noticed that the need to use the mass in the wave equation implies the simultaneous consideration of two spinors ($\xi^\alpha$ and $\eta_\alpha$): with only one of these, it would not be possible to construct a relativistically invariant equation containing
+% Source PDF 88
+\origpage{74}%
+a dimensional parameter. The wave equation is necessarily invariant under spatial inversion if the transformation of the wave function is defined by
+\[P: \xi^\alpha \rightarrow i\eta_\alpha, \quad \eta_\alpha \rightarrow i\xi^\alpha.\tag{20.4}\]
+It is easily seen that the two equations (20.2) are interchanged by this substitution (together with $\hat{p}^{\alpha\beta} \rightarrow \hat{p}_{\alpha\beta}$, which is evident from (20.1)). Two spinors which are interchanged by inversion form a four-component quantity, a bispinor.
+
+The relativistic wave equation given by (20.2) is called \emph{Dirac's equation}, having been first derived by Dirac in 1928. In order to analyse and apply this equation further, let us consider various ways in which it may be written.
+
+Using (18.6), we can rewrite equations (20.2) as
+\[\left. \begin{aligned} (\hat{p}_0 + \hat{\mathbf{p}} \cdot \bm{\sigma})\eta &= m\xi, \\ (\hat{p}_0 - \hat{\mathbf{p}} \cdot \bm{\sigma})\xi &= m\eta. \end{aligned} \right\}\tag{20.5}\]
+Here the symbols $\xi$ and $\eta$ denote two-component quantities, the spinors
+\[\xi = \begin{pmatrix} \xi^1 \\ \xi^2 \end{pmatrix}, \quad \eta = \begin{pmatrix} \eta_1 \\ \eta_2 \end{pmatrix}\tag{20.6}\]
+(the first with upper and the second with lower indices). Here and below, multiplication of the matrices $\sigma$ by any two-component quantity $f$ means multiplication by the usual matrix rule:
+\[(\sigma f)_\alpha = \sigma_{\alpha\beta} f_\beta.\tag{20.7}\]
+The vertical column notation for $f$ is in accordance with the multiplication of each row of $\sigma$ by the column $f$.
+
+For subsequent reference, the Pauli matrices may be written once more;
+\[\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \quad \sigma_y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}, \quad \sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}.\tag{20.8}\]
+Their fundamental properties are
+\[\left. \begin{aligned} \sigma_i \sigma_k + \sigma_k \sigma_i &= 2\delta_{ik}, \\ \sigma_i \sigma_k &= i e_{ikl} \sigma_l + \delta_{ik}; \end{aligned} \right\}\tag{20.9}\]
+see QM, \S{}55.
+
+We shall also give the wave equation satisfied by the complex-conjugate wave function formed from the spinors
+\[\xi^* = (\xi^{1*}, \xi^{2*}), \quad \eta^* = (\eta_1^*, \eta_2^*).\tag{20.10}\]
+Since all the operators $\hat{p}_\mu$ contain the factor $i$, $\hat{p}_\mu^* = -\hat{p}_\mu$. In taking the complex
+% Source PDF 89
+\origpage{75}%
+conjugate of both sides of equation (20.5), we must also use the fact that, since the matrices $\sigma$ are Hermitian ($\sigma^* = \tilde{\sigma}$),
+\[(\sigma f)_\alpha^* = \sigma_{\alpha\beta}^* f_\beta^* = f_\beta^* \sigma_{\beta\alpha} = (f^* \sigma)_\alpha;\]
+the resulting equations are
+\[\left. \begin{aligned} \eta^*(\hat{p}_0 + \hat{\mathbf{p}} \cdot \bm{\sigma}) &= -m\xi^*, \\ \xi^*(\hat{p}_0 - \hat{\mathbf{p}} \cdot \bm{\sigma}) &= -m\eta^*. \end{aligned} \right\}\tag{20.11}\]
+Here it is conventionally implied that the operators $\hat{p}^\mu$ act on the function to the left of them. The writing of $\xi^*$ and $\eta^*$ as horizontal rows is in accordance with the matrix multiplication in these equations: the row $f$ is multiplied by the columns of the matrix $\sigma$,
+\[(f^* \sigma)_\alpha = f_\beta^* \sigma_{\beta\alpha}.\tag{20.12}\]
+The inversion transformation for $\xi^*$, $\eta^*$ is defined as the complex conjugate of the transformation (20.4):
+\[P: \quad \xi^{\alpha*} \rightarrow -i\eta_{\alpha}^*, \quad \eta_{\alpha}^* \rightarrow -i\xi^{\alpha*}.\tag{20.13}\]
+\section{The symmetrical form of Dirac's equation}
+
+The spinor form of Dirac's equation is the most natural one, in the sense that its relativistic invariance is immediately apparent. In applications of the equation, however, other forms of the wave equation may be more convenient, which are obtained by a different choice of the four independent components of the wave function.
+
+We shall denote the four-component wave function by the symbol $\psi$, with components $\psi_i$ ($i = 1, 2, 3, 4$). In the spinor representation, it is a bispinor:
+\[\psi = \begin{pmatrix} \xi \\ \eta \end{pmatrix}.\tag{21.1}\]
+But the independent components of $\psi$ can equally well be taken as any linearly independent combinations of components of the spinors $\xi$ and $\eta$.\fn{For brevity, the four-component quantity $\psi$ will be referred to as a bispinor even in non-spinor representations.} We shall arbitrarily limit the acceptable linear transformations by the one condition of unitarity; such transformations leave unchanged the bilinear forms constructed from $\psi$ and $\psi^*$ (\S{}28).
+
+In the general case of an arbitrary choice of the components of $\psi$, Dirac's equation can be put in the form
+\[\hat{p}_\mu \gamma_{ik}^\mu \psi_k = m\psi_i,\]
+% Source PDF 90
+\origpage{76}%
+where $\gamma^\mu$ ($\mu = 0, 1, 2, 3$) are certain four-rowed matrices (\emph{Dirac matrices}). We shall usually write this equation in a symbolic form, omitting the matrix indices:
+\[(\gamma\hat{p} - m)\psi = 0,\tag{21.2}\]
+where
+\[\begin{aligned} \gamma\hat{p} &\equiv \gamma^\mu \hat{p}_\mu = \hat{p}_0 \gamma^0 - \hat{\mathbf{p}} \cdot \bm{\gamma} \\ &= i\gamma^0 \frac{\partial}{\partial t} + i\bm{\gamma} \cdot \nabla, \\ \bm{\gamma} &= (\gamma^1, \gamma^2, \gamma^3). \end{aligned}\]
+For example, the spinor form of the equation with the components of $\psi$ as in (21.1) corresponds to the matrices\fn{Here and below, we use a compact two-rowed notation for four-rowed matrices. Each symbol in (21.3) represents a two-rowed matrix.}
+\[\gamma^0 = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \quad \bm{\gamma} = \begin{pmatrix} 0 & -\bm{\sigma} \\ \bm{\sigma} & 0 \end{pmatrix},\tag{21.3}\]
+as is easily seen by writing the equations (20.5) as
+\[\begin{pmatrix} 0 & \hat{p}_0 + \hat{\mathbf{p}} \cdot \bm{\sigma} \\ \hat{p}_0 - \hat{\mathbf{p}} \cdot \bm{\sigma} & 0 \end{pmatrix} \begin{pmatrix} \xi \\ \eta \end{pmatrix} = m \begin{pmatrix} \xi \\ \eta \end{pmatrix}\]
+and comparing with (21.2).
+
+In the general case, the matrices $\gamma$ need satisfy only conditions ensuring that $\hat{p}^2 = m^2$. To find these conditions, we multiply equation (21.2) on the left by $\gamma\hat{p}$:
+\[(\gamma^\mu \hat{p}_\mu)(\gamma^\nu \hat{p}_\nu)\psi = m(\hat{p}_\mu \gamma^\mu)\psi = m^2 \psi.\]
+Since $\hat{p}_\mu \hat{p}_\nu$ is a symmetrical tensor (all the operators $\hat{p}_\mu$ commute), this equation may be rewritten
+\[\frac{1}{2} \hat{p}_\mu \hat{p}_\nu (\gamma^\mu \gamma^\nu + \gamma^\nu \gamma^\mu) \psi = m^2 \psi,\]
+and we must therefore have
+\[\gamma^\mu \gamma^\nu + \gamma^\nu \gamma^\mu = 2g^{\mu\nu}.\tag{21.4}\]
+Thus all the pairs of different matrices $\gamma^\mu$ anticommute, and their squares are
+\[(\gamma^1)^2 = (\gamma^2)^2 = (\gamma^3)^2 = -1, \quad (\gamma^0)^2 = 1.\tag{21.5}\]
+Under an arbitrary unitary transformation of the components $\psi$: $\psi' = U\psi$, where
+% Source PDF 91
+\origpage{77}%
+$U$ is a unitary four-rowed matrix, the matrices $\gamma$ are transformed as follows:
+\[\gamma' = U\gamma U^{-1} = U\gamma U^+,\tag{21.6}\]
+so that the equation $(\gamma\hat{p} - m)\psi = 0$ becomes $(\gamma'\hat{p} - m)\psi' = 0$. The commutation relations (21.4) remain unchanged, of course.
+
+The matrix $\gamma^0$ (21.3) is Hermitian, and the matrices $\gamma$ are anti-Hermitian. These properties are preserved under any unitary transformation (21.6), and we therefore always have\fn{These equations may be written jointly in the form
+\[\gamma^{\lambda+} = \gamma^0\gamma^\lambda\gamma^0.\]}
+\[\gamma^+ = -\gamma, \quad \gamma^{0+} = \gamma^0.\tag{21.7}\]
+The equation for the complex-conjugate function $\psi^*$ may also be given. Taking the complex conjugate of equation (21.2) and using the properties (21.7), we obtain
+\[(-\hat{p}_0\tilde{\gamma}_0 - \hat{p} \cdot \tilde{\gamma} - m)\psi^* = 0.\]
+We commute $\psi^*$ by $\tilde{\gamma}^\mu\psi^* = \psi^*\gamma^\mu$ and then multiply the whole equation on the right by $\gamma^0$; since $\gamma\gamma^0 = -\gamma^0\gamma$, we have in terms of a new bispinor
+\[\bar{\psi} = \psi^*\gamma^0, \quad \psi^* = \bar{\psi}\gamma^0\tag{21.8}\]
+the result
+\[\bar{\psi}(\gamma\hat{p} + m) = 0.\tag{21.9}\]
+As in (20.11), the operator $\hat{p}$ is here taken to act on the function to its left. The function $\bar{\psi}$ is called the \emph{Dirac conjugate} (or relativistically conjugate) function to $\psi$. The factor $\gamma^0$ in its definition signifies that (in the spinor representation) it interchanges the spinors $\xi^*$ and $\eta^*$; thus, in $\bar{\psi} = (\eta^*, \xi^*)$ the first spinor is undotted (as in $\psi$) and the second is dotted. For this reason $\bar{\psi}$ is a more natural ``partner'' of $\psi$ than $\psi^*$ is; they appear together, for instance, in various bilinear combinations (see \S{}28).
+
+The inversion transformation for the wave function may be written as
+\[P: \quad \psi \rightarrow i\gamma^0\psi, \quad \bar{\psi} = -i\bar{\psi}\gamma^0.\tag{21.10}\]
+In the spinor representation of $\psi$, the matrix $\gamma^0$ interchanges the components $\xi$ and $\eta$, as should happen on inversion. The invariance of Dirac's equation under the transformation (21.10) in the general case is immediately obvious: changing $\hat{p}$ into $-\hat{p}$ and $\psi$ into $i\gamma^0\psi$ in equation (21.2), we have
+\[(\hat{p}_0\gamma^0 + \hat{p} \cdot \gamma - m)\gamma^0\psi = 0.\]
+Multiplying this equation on the left by $\gamma^0$ and taking into account the fact that $\gamma^0$ and $\gamma$ anticommute, we return to the original equation.
+
+% Source PDF 92
+\origpage{78}%
+Multiplying the equation $(\gamma\hat{p} - m)\psi = 0$ on the left by $\bar{\psi}$, and the equation $\bar{\psi}(\gamma\hat{p} + m) = 0$ on the right by $\psi$, and adding, we obtain
+\[\bar{\psi}\gamma^\mu(\hat{p}_\mu\bar{\psi}) + (\hat{p}_\mu\bar{\psi})\gamma^\mu\psi = (\hat{p}_\mu\bar{\psi}\gamma^\mu\psi) = 0,\]
+where the parentheses indicate the function on which the operator $\hat{p}$ acts. This equation is in the form of an equation of continuity, $\partial_\mu j^\mu = 0$, so that
+\[\begin{aligned} j^\mu &= \bar{\psi}\gamma^\mu\psi \\ &= (\psi^*\psi, \psi^*\gamma^0\gamma\psi) \end{aligned}\tag{21.11}\]
+is the particle current density 4-vector. Its time component $j^0 = \psi^*\psi$ is positive-definite.
+
+Dirac's equation may be put in the form of an expression for the time derivative:
+\[i\partial\psi/\partial t = \hat{H}\psi,\tag{21.12}\]
+where $\hat{H}$ is the Hamiltonian of the particle.\fn{For a particle with spin zero, the wave equation was not capable of being written in this form: the equation (10.5) for the scalar $\psi$ is of the second order in the time, while the first-order equations (10.4) for the five-component quantity $(\psi, \psi_\mu)$ contain the time derivatives of only some of the components.} To obtain this form, we need only multiply equation (21.2) on the left by $\gamma^0$. The resulting expression for the Hamiltonian is
+\[\hat{H} = \alpha \cdot \hat{\mathbf{p}} + \beta m,\tag{21.13}\]
+where
+\[\alpha = \gamma^0\gamma, \quad \beta = \gamma^0\tag{21.14}\]
+is the customary notation for the matrices concerned.
+
+It may be noted that
+\[\alpha_i\alpha_k + \alpha_k\alpha_i = 2\delta_{ik}, \quad \beta\alpha + \alpha\beta = 0, \quad \beta^2 = 1,\tag{21.15}\]
+i.e.~all the matrices $\alpha$, $\beta$ anticommute and their squares are unity; they are all Hermitian. In the spinor representation,
+\[\alpha = \begin{pmatrix} \bm{\sigma} & 0 \\ 0 & -\bm{\sigma} \end{pmatrix}, \quad \beta = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}.\tag{21.16}\]
+In the limit of small velocities the particle must be described, as in the non-relativistic theory, by a single two-component spinor: on taking the limit $\mathbf{p} \rightarrow 0$, $\varepsilon \rightarrow m$ in equations (20.5), we find $\xi = \eta$, so that the two spinors which form the bispinor are equal. This, however, reveals a defect of the spinor form of Dirac's
+% Source PDF 93
+\origpage{79}%
+equation: in the limit, all four components of $\psi$ are non-zero, although only two of them are really independent. A more convenient representation of the wave function $\psi$ would be one in which two of its components were zero in the limit.
+
+Accordingly, we replace $\xi$ and $\eta$ by linear combinations $\phi$ and $\chi$:
+\[\left. \begin{aligned} \psi &= \begin{pmatrix} \phi \\ \chi \end{pmatrix}, \\ \phi &= \frac{1}{\sqrt{2}}(\xi + \eta), \quad \chi = \frac{1}{\sqrt{2}}(\xi - \eta). \end{aligned} \right\}\tag{21.17}\]
+Then $\chi = 0$ for a particle at rest. This will be called the \emph{standard representation} of $\psi$. On inversion, $\phi$ and $\chi$ are transformed as follows:
+\[P: \quad \phi \rightarrow \ii \phi, \quad \chi \rightarrow -i\chi.\tag{21.18}\]
+The equations for $\phi$ and $\chi$ are obtained by adding and subtracting equations (20.5):
+\[\left. \begin{aligned} \hat{p}_0\phi - \hat{p} \cdot \sigma \chi &= m\phi, \\ -\hat{p}_0\chi + \hat{p} \cdot \sigma \phi &= m\chi. \end{aligned} \right\}\tag{21.19}\]
+Hence we see that the standard representation corresponds to the matrices
+\[\gamma^0 \equiv \beta = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}, \quad \gamma = \begin{pmatrix} 0 & \sigma \\ -\sigma & 0 \end{pmatrix}, \quad \alpha = \begin{pmatrix} 0 & \sigma \\ \sigma & 0 \end{pmatrix}.\tag{21.20}\]
+Since the first and second components of $\xi$ and $\eta$ are added separately in (21.17), the components $\psi_1$ and $\psi_3$ correspond to the spin component eigenvalue $+\frac{1}{2}$ in both the standard and the spinor representation, and $\psi_2$ and $\psi_4$ to $-\frac{1}{2}$. In both representations, therefore, the matrix $\frac{1}{2}\Sigma$, where
+\[\Sigma = \begin{pmatrix} \sigma & 0 \\ 0 & \sigma \end{pmatrix},\tag{21.21}\]
+in a three-dimensional spin operator: when $\frac{1}{2}\Sigma_z$ acts on a bispinor containing only the components $\psi_1$, $\psi_3$, or $\psi_2$, $\psi_4$, this bispinor is multiplied by $+\frac{1}{2}$ or $-\frac{1}{2}$. In an arbitrary representation, (21.21) may be written in the form
+\[\Sigma = -\alpha\gamma^5 = -\frac{1}{2}i\alpha \times \alpha;\tag{21.22}\]
+the definition of $\gamma^5$ is given in (22.14) below.
+
+\problems
+
+\problem Find the formulae giving the transformations of the wave function under an infinitesimal Lorentz transformation and an infinitesimal three-dimensional rotation.
+
+% Source PDF 94
+\origpage{80}%
+\solution In the spinor representation of $\psi$, an infinitesimal Lorentz transformation gives
+\[\xi' = (1 - \frac{1}{2}\bm{\sigma} \cdot \boldsymbol{\delta V})\xi, \quad \eta' = (1 + \frac{1}{2}\bm{\sigma} \cdot \boldsymbol{\delta V})\eta;\]
+see (18.8), (18.8a), (18.10). These formulae may be combined as
+\[\psi' = (1 - \frac{1}{2}\bm{\alpha} \cdot \boldsymbol{\delta V})\psi.\tag{1}\]
+Similarly, the transformation under an infinitesimal rotation is
+\[\psi' = (1 + \frac{1}{2}i\bm{\Sigma} \cdot \boldsymbol{\delta \theta})\psi.\tag{2}\]
+In this form the results are valid for any representation of $\psi$ if $\bm{\alpha}$ and $\bm{\Sigma}$ are matrices in that representation.
+
+It is easily verified that the matrices $\bm{\alpha}$ and $\bm{\Sigma}$ are the components of an antisymmetric ``matrix 4-tensor'',
+\[\bm{\sigma}^{\mu\nu} = \frac{1}{2}(\gamma^\mu \gamma^\nu - \gamma^\nu \gamma^\mu) = (\bm{\alpha}, i\bm{\Sigma});\]
+the components are arranged as shown in (19.15). Using also the infinitesimal antisymmetric tensor $\boldsymbol{\delta \varepsilon}^{\mu\nu} = (\boldsymbol{\delta V}, \boldsymbol{\delta \theta})$, we have
+\[\bm{\sigma}^{\mu\nu}\boldsymbol{\delta \varepsilon}_{\mu\nu} = 2i\bm{\Sigma} \cdot \boldsymbol{\delta \theta} - 2\bm{\alpha} \cdot \boldsymbol{\delta V},\]
+and formulae (1) and (2) above may be combined as
+\[\psi' = (1 + \frac{1}{4}\bm{\sigma}^{\mu\nu}\boldsymbol{\delta \varepsilon}_{\mu\nu})\psi.\tag{3}\]
+\problem Write Dirac's equation in a representation such that it contains no imaginary coefficients (E. Majorana, 1937).
+
+\solution In the standard representation, the only imaginary quantities in the equation
+\[\left(\frac{\partial}{\partial t} + \alpha_x \frac{\partial}{\partial x} + \alpha_y \frac{\partial}{\partial y} + \alpha_z \frac{\partial}{\partial z} + im\beta\right)\psi = 0\]
+are the matrices $\alpha_y$ and $i\beta$. These may be eliminated by a transformation $\psi' = U\psi$ such that the imaginary matrix $\alpha_y$ and the real matrix $\beta$ are interchanged. This is achieved by putting
+\[U = \frac{1}{\sqrt{2}}(\alpha_y + \beta) = U^{-1};\]
+then $\alpha'_x = U\alpha_x U = -\alpha_x$, $\alpha'_y = \beta$, $\alpha'_z = -\alpha_z$, $\beta' = \alpha_y$, and Dirac's equation becomes
+\[\left(\frac{\partial}{\partial t} - \alpha_x \frac{\partial}{\partial x} + \beta \frac{\partial}{\partial y} - \alpha_z \frac{\partial}{\partial z} + im\alpha_y\right)\psi' = 0,\]
+in which all the coefficients are real.
+
+\section{Algebra of Dirac matrices}
+
+In calculations using Dirac's equation, the matrices $\gamma$ occur repeatedly without reference to their specific form in any particular representation. The rules of operation with these matrices are entirely given by the commutation relations
+\[\gamma^\mu \gamma^\nu + \gamma^\nu \gamma^\mu = 2g^{\mu\nu} \quad (\mu, \nu = 0, 1, 2, 3),\tag{22.1}\]
+which determine all their general properties.
+
+% Source PDF 95
+\origpage{81}%
+In this section we shall give various formulae and rules of the algebra of these matrices which are useful in such calculations.
+
+The ``scalar product'' of the matrices $\gamma$ with themselves is $g_{\mu\nu}\gamma^\mu\gamma^\nu = 4$. For brevity we use the notation $\gamma_\mu = g_{\mu\nu}\gamma^\nu$ by analogy with the covariant components of 4-vectors. Then
+\[\gamma_\mu\gamma^\mu = 4. \tag{22.2}\]
+If the matrices $\gamma_\mu$ and $\gamma^\mu$ are separated by one or more factors $\gamma$, then they can be brought to adjoining positions by one or more interchanges using the rule (22.1), and the summation over $\mu$ is then carried out by means of (22.2). This yields the formulae
+\[\left. \begin{aligned} \gamma_\mu\gamma^\nu\gamma^\mu &= -2\gamma^\nu, \\ \gamma_\mu\gamma^\lambda\gamma^\nu\gamma^\mu &= 4g^{\lambda\nu}, \\ \gamma_\mu\gamma^\lambda\gamma^\nu\gamma^\rho\gamma^\mu &= -2\gamma^\rho\gamma^\nu\gamma^\lambda, \\ \gamma_\mu\gamma^\lambda\gamma^\nu\gamma^\rho\gamma^\sigma\gamma^\mu &= 2(\gamma^\sigma\gamma^\lambda\gamma^\nu\gamma^\rho + \gamma^\rho\gamma^\nu\gamma^\lambda\gamma^\sigma). \end{aligned} \right\} \tag{22.3}\]
+The factors $\gamma^\mu$, etc., usually appear in combination with various 4-vectors as ``scalar products'' with the latter,\fn{In this edition, no special notation is used for such products. Letters with circumflexes or with strokes through them are often found with this meaning in the literature.}
+\[\gamma a \equiv \gamma^\mu a_\mu. \tag{22.4}\]
+For such products, formulae (22.1) become
+\[\left. \begin{aligned} (a\gamma)(b\gamma) + (b\gamma)(a\gamma) &= 2(ab), \\ (a\gamma)(a\gamma) &= a^2, \end{aligned} \right\} \tag{22.5}\]
+and formulae (22.3) become
+\[\left. \begin{aligned} \gamma_\mu(a\gamma)\gamma^\mu &= -2(a\gamma), \\ \gamma_\mu(a\gamma)(b\gamma)\gamma^\mu &= 4(ab), \\ \gamma_\mu(a\gamma)(b\gamma)(c\gamma)\gamma^\mu &= -2(c\gamma)(b\gamma)(a\gamma), \\ \gamma_\mu(a\gamma)(b\gamma)(c\gamma)(\dd \gamma)\gamma^\mu &= 2[(\dd \gamma)(a\gamma)(b\gamma)(c\gamma) + (c\gamma)(b\gamma)(a\gamma)(\dd \gamma)]. \end{aligned} \right\} \tag{22.6}\]
+A frequent operation is taking the trace of the product of a number of matrices $\gamma$. Let us consider the quantities
+\[T^{\mu_1\mu_2\dots\mu_n} \equiv \frac{1}{4} \text{tr} (\gamma^{\mu_1}\gamma^{\mu_2}\dots\gamma^{\mu_n}). \tag{22.7}\]
+On account of a familiar property of the trace of a product of matrices, this tensor is symmetrical with respect to cyclic permutations of the indices $\mu_1, \mu_2, \dots, \mu_n$.
+
+% Source PDF 96
+\origpage{82}%
+Since the matrices $\gamma$ have the same form in any frame of reference, the quantities $T$ are also independent of this frame, and they therefore form a tensor which can be expressed entirely in terms of the metric tensor $g_{\mu\nu}$, which has this property.
+
+From the tensor $g_{\mu\nu}$ of rank two, however, only tensors of even rank can be constructed. Hence it follows immediately that the trace of the product of any odd number of factors $\gamma$ is zero. In particular, the trace of each $\gamma$ is zero:\fn{The trace of a matrix is invariant under the transformations $\gamma = U\gamma U^{-1}$. Thus the result (22.8) is also evident from the expressions (21.3) for the matrices.}
+\[\text{tr } \gamma^\mu = 0.\tag{22.8}\]
+The trace of a unit four-rowed matrix (which is implied on the right-hand side of the commutation rule (22.1)) is 4. Thus, if we take the trace of both sides of (22.1), we find
+\[T^{\mu\nu} = g^{\mu\nu}.\tag{22.9}\]
+The trace of the four-matrix product is
+\[T^{\lambda\mu\nu\rho} = g^{\lambda\mu}g^{\nu\rho} - g^{\lambda\nu}g^{\mu\rho} + g^{\lambda\rho}g^{\mu\nu}.\tag{22.10}\]
+This formula may be derived, for instance, by ``pulling'' the factor $\gamma^\lambda$ in $\text{tr } \gamma^\lambda \gamma^\mu \gamma^\nu \gamma^\rho$ to the right by means of the relation (22.1); after each interchange one of the terms in (22.10) appears:
+\[\begin{aligned} T^{\lambda\mu\nu\rho} &= 2g^{\lambda\mu}T^{\nu\rho} - T^{\mu\lambda\nu\rho} \\ &= 2g^{\lambda\mu}g^{\nu\rho} - T^{\mu\lambda\nu\rho} \end{aligned}\]
+and so on. After all the interchanges there remains on the right $-T^{\mu\nu\rho\lambda} = -T^{\lambda\mu\nu\rho}$, which we take to the left-hand side. The trace of a product of six $\gamma$ can similarly be reduced to the traces of four-factor products, and so on. For instance,
+\[T^{\lambda\mu\nu\rho\sigma\tau} = g^{\lambda\mu}T^{\nu\rho\sigma\tau} - g^{\lambda\nu}T^{\mu\rho\sigma\tau} + g^{\lambda\rho}T^{\mu\nu\sigma\tau} - g^{\lambda\sigma}T^{\mu\nu\rho\tau} + g^{\lambda\tau}T^{\mu\nu\rho\sigma}.\tag{22.11}\]
+All the traces $T^{\lambda\mu\dots}$ are real, and they are non-zero only if each of the matrices $\gamma^0, \gamma^1, \dots$ appears in the product an even number of times; both these results are obvious from the above formulae. Hence we easily find that the trace is unchanged when the order of the factors is reversed:
+\[T^{\lambda\mu\dots\rho\sigma} = T^{\sigma\rho\dots\mu\lambda}.\tag{22.12}\]
+As already mentioned, the factors $\gamma$ usually appear as ``scalar'' products with various 4-vectors. In such cases, formulae (22.9) and (22.10), for example, become
+\[\left. \begin{aligned} \frac{1}{4} \text{tr}(a\gamma)(b\gamma) &= ab, \\ \frac{1}{4} \text{tr}(a\gamma)(b\gamma)(c\gamma)(\dd \gamma) &= (ab)(cd) - (ac)(bd) + (ad)(bc). \end{aligned} \right\}\tag{22.13}\]
+% Source PDF 97
+\origpage{83}%
+The product $\gamma^0\gamma^1\gamma^2\gamma^3$ is of particular importance. There is a special notation for it which is customarily used:
+\[\gamma^5 = -i\gamma^0\gamma^1\gamma^2\gamma^3.\tag{22.14}\]
+It is easily seen that
+\[\gamma^5\gamma^\mu + \gamma^\mu\gamma^5 = 0, \quad (\gamma^5)^2 = 1,\tag{22.15}\]
+i.e.~the matrix $\gamma^5$ anticommutes with all the $\gamma^\mu$. For the matrices $\alpha$ and $\beta$, the rules are
+\[\alpha\gamma^5 - \gamma^5\alpha = 0, \quad \beta\gamma^5 + \gamma^5\beta = 0;\tag{22.16}\]
+the commutability with $\alpha$ follows because $\alpha = \gamma^0\gamma$ is a product of two matrices $\gamma^\mu$. The matrix $\gamma^5$ is Hermitian, since
+\[\gamma^{5+} = i\gamma^{3+}\gamma^{2+}\gamma^{1+}\gamma^{0+} = -i\gamma^3\gamma^2\gamma^1\gamma^0,\]
+and hence
+\[\gamma^{5+} = \gamma^5,\tag{22.17}\]
+because the sequence 3210 is changed to 0123 by an even number of transpositions. The form of this matrix in two particular representations is:
+\[\left. \begin{array}{l} \text{spinor} \quad \gamma^5 = \begin{pmatrix} -1 & 0 \\ 0 & 1 \end{pmatrix}, \\ \text{standard} \quad \gamma^5 = \begin{pmatrix} 0 & -1 \\ -1 & 0 \end{pmatrix}. \end{array} \right\}\tag{22.18}\]
+The trace of the matrix $\gamma^5$ is zero:
+\[\text{tr } \gamma^5 = 0,\tag{22.19}\]
+as can be seen directly from (22.18). The traces of the products $\gamma^5\gamma^\mu\gamma^\nu$ are also zero. For the products of $\gamma^5$ with four factors $\gamma^\mu$ we have
+\[\frac{1}{4} \text{tr } \gamma^5\gamma^\lambda\gamma^\mu\gamma^\nu\gamma^\rho = ie^{\lambda\mu\nu\rho}.\tag{22.20}\]
+Another formula is
+\[\gamma N = i\gamma^5(\gamma a)(\gamma b)(\gamma c), \quad N^\lambda = e^{\lambda\mu\nu\rho} a_\mu b_\nu c_\rho,\tag{22.21}\]
+which is valid for mutually normal 4-vectors $a, b, c$:
+\[ab = ac = bc = 0.\]
+
+% Source PDF 98
+\origpage{84}%
+In some cases (for problems involving non-relativistic particles), it may be necessary to calculate the traces of products which involve $\gamma^0$ and the three-dimensional ``vector'' $\gamma$ separately. The only non-zero traces are those of products containing even numbers of factors $\gamma^0$ and $\gamma$. All the factors $\gamma^0$ become unity, and the traces of products with two and four factors $\gamma$ are respectively
+\[\left. \begin{aligned} \frac{1}{4} \text{tr}(\mathbf{a} \cdot \gamma)(\mathbf{b} \cdot \gamma) &= -\mathbf{a} \cdot \mathbf{b}, \\ \frac{1}{4} \text{tr}(\mathbf{a} \cdot \gamma)(\mathbf{b} \cdot \gamma)(\mathbf{c} \cdot \gamma)(\mathbf{d} \cdot \gamma) &= (\mathbf{a} \cdot \mathbf{b})(\mathbf{c} \cdot \mathbf{d}) - (\mathbf{a} \cdot \mathbf{c})(\mathbf{b} \cdot \mathbf{d}) + (\mathbf{a} \cdot \mathbf{d})(\mathbf{b} \cdot \mathbf{c}). \end{aligned} \right\}\tag{22.22}\]
+\section{Plane waves}
+
+The state of a free particle having definite values of the momentum and energy is described by a plane wave which may be written in the form
+\[\psi_p = \frac{1}{\sqrt{(2\epsilon)}} u_p e^{ipx}.\tag{23.1}\]
+The suffix $p$ indicates the value of the 4-momentum; the wave amplitude $u_p$ is a suitably normalized bispinor. In proceeding with second quantization we need not only the wave functions (23.1) but also functions with a ``negative frequency'', which arise in the relativistic theory because of the two-valuedness of the square root $\pm\sqrt{(\mathbf{p}^2 + m^2)}$, as shown in \S{}11. As in \S{}11, we shall always take $\epsilon$ to be the positive quantity $\epsilon = +\sqrt{(\mathbf{p}^2 + m^2)}$, so that the ``negative frequency'' is $-\epsilon$; on changing also the sign of $\mathbf{p}$, we obtain a function which may naturally be called $\psi_{-p}$:
+\[\psi_{-p} = \frac{1}{\sqrt{(2\epsilon)}} u_{-p} e^{ipx}.\tag{23.2}\]
+The significance of these functions will be explained in \S{}26; here we shall write parallel formulae for $\psi_p$ and $\psi_{-p}$.
+
+The components of the bispinor amplitudes $u_p$ and $u_{-p}$ satisfy the algebraic equations
+\[\left. \begin{aligned} (\gamma p - m)u_p &= 0, \\ (\gamma p + m)u_{-p} &= 0, \end{aligned} \right\}\tag{23.3}\]
+which are obtained by substituting (23.1), (23.2) in Dirac's equation (this is equivalent to replacing the operator $\hat{p}$ in that equation by $\pm p$).\fn{There are also similar equations obtained from Dirac's equation (21.9) for the complex-conjugate function:
+\[\bar{u}_p(\gamma p - m) = 0, \quad \bar{u}_{-p}(\gamma p + m) = 0.\tag{23.3a}\]} The relation $p^2 = m^2$ is then the condition for each such pair of equations to be compatible. We
+% Source PDF 99
+\origpage{85}%
+shall always normalize the bispinor amplitudes by the invariant conditions
+\[\left. \begin{aligned} \bar{u}_p u_p &= 2m, \\ \bar{u}_{-p} u_{-p} &= -2m, \end{aligned} \right\}\tag{23.4}\]
+where the bar over a letter denotes, as usual, Dirac conjugation: $\bar{u} = u^* \gamma^0$. Multiplying equations (23.3) on the left by $\bar{u}_{\pm p}$, we obtain $(\bar{u}_{\pm p} \gamma u_{\pm p})p = 2m^2 = 2p^2$, whence
+\[\bar{u}_p \gamma u_p = \bar{u}_{-p} \gamma u_{-p} = 2p.\tag{23.5}\]
+It may be noted that the change from the formulae for $u_p$ to those for $u_{-p}$ is made by changing the sign of $m$.
+
+The current density 4-vector is
+\[j = \bar{\psi}_{\pm p} \gamma \psi_{\pm p} = \frac{1}{2\epsilon} \bar{u}_{\pm p} \gamma u_{\pm p} = p/\epsilon,\tag{23.6}\]
+i.e.~$j^\mu = (1, \mathbf{v})$, where $\mathbf{v} = \mathbf{p}/\epsilon$ is the velocity of the particle. Hence we see that the functions $\psi_p$ are ``normalized to one particle in the volume $V = 1$''.
+
+Equations (23.3) show that the components of the wave amplitude are related, but the actual form of the relations depends, of course, on the specific representation of $\psi$. For the standard representation they are found as follows.
+
+From equations (21.19) we have, for a plane wave,
+\[\left. \begin{aligned} (\epsilon - m)\phi - \mathbf{p} \cdot \bm{\sigma} \chi &= 0, \\ (\epsilon + m)\chi - \mathbf{p} \cdot \bm{\sigma} \phi &= 0. \end{aligned} \right\}\tag{23.7}\]
+From these we find the relation between $\phi$ and $\chi$ in two equivalent forms:
+\[\phi = \frac{\mathbf{p} \cdot \bm{\sigma}}{\epsilon - m} \chi, \quad \chi = \frac{\mathbf{p} \cdot \bm{\sigma}}{\epsilon + m} \phi;\tag{23.8}\]
+their equivalence is evident on multiplying the first form on the left by $\mathbf{p} \cdot \bm{\sigma}/(\epsilon + m)$ and using the results $(\mathbf{p} \cdot \bm{\sigma})^2 = \mathbf{p}^2$ and $\epsilon^2 - m^2 = \mathbf{p}^2$, which gives the second form. The common factor in $\phi$ and $\chi$ is chosen to satisfy the normalization condition (23.4). Thus we obtain for $u_p$, and correspondingly for $u_{-p}$, the expressions
+\[u_p = \left( \sqrt{(\epsilon + m)w} \right), \quad u_{-p} = \left( \sqrt{(\epsilon - m)(\mathbf{n} \cdot \bm{\sigma})w'} \right);\tag{23.9}\]
+the second formula is obtained from the first by changing the sign of $m$ and replacing $w$ by $(\mathbf{n} \cdot \bm{\sigma})w'$. Here $\mathbf{n}$ is a unit vector in the direction of $\mathbf{p}$, and $w$ is an arbitrary two-component quantity subject only to the normalization condition
+\[w^* w = 1.\tag{23.10}\]
+% Source PDF 100
+\origpage{86}%
+For $\bar{u} = u^* \gamma^0$ (with $\gamma^0$ from (21.20)) we have
+\[\left. \begin{aligned} \bar{u}_p &= (\sqrt{(\epsilon + m)} w^*, -\sqrt{(\epsilon - m)} w^*(\mathbf{n} \cdot \bm{\sigma})), \\ \bar{u}_{-p} &= (\sqrt{(\epsilon - m)} w'^*(\mathbf{n} \cdot \bm{\sigma}), -\sqrt{(\epsilon + m)} w'^*), \end{aligned} \right\}\tag{23.11}\]
+and multiplication shows that in fact $\bar{u}_{\pm p} u_{\pm p} = \pm 2m$.
+
+In the rest frame ($\epsilon = m$), we have
+\[u_p = \sqrt{(2m)} \begin{pmatrix} w \\ 0 \end{pmatrix}, \quad u_{-p} = \sqrt{(2m)} \begin{pmatrix} 0 \\ w \end{pmatrix},\tag{23.12}\]
+i.e.~$w$ is the three-dimensional spinor to which the amplitude of each wave reduces in the non-relativistic limit. In the bispinor $u_{-p}$, the first two components, not the second two, vanish in the rest frame. This property of solutions of Dirac's equation having ``negative frequencies'' is evident, since by putting $\mathbf{p} = 0$ and replacing $\epsilon$ by $-m$ in (23.7), we find $\phi = 0$.\fn{In the spinor representation $\xi = -\eta$, instead of $\xi = \eta$ as in the rest frame for solutions having ``positive frequencies''.}
+
+The amplitude of the plane wave contains one arbitrary two-component quantity. Thus, for a given momentum, there are two different independent states, corresponding to the two possible values of the spin component. But the spin component along an arbitrary $z$-axis cannot have a definite value. This is evident because the Hamiltonian of a particle with definite $\mathbf{p}$ (i.e.~the matrix $H = \alpha \cdot \mathbf{p} + \beta m$) does not commute with the matrix $\Sigma_z = -i\alpha_x \alpha_y$. In accordance with the general conclusions of \S{}16, however, the helicity $\lambda$ (the component of the spin in the direction of $\mathbf{p}$) is conserved: the Hamiltonian commutes with the matrix $\mathbf{n} \cdot \Sigma$.
+
+Helicity states correspond to plane waves in which the three-dimensional spinor $w = w^{(\lambda)}(\mathbf{n})$ is an eigenfunction of the operator $\mathbf{n} \cdot \bm{\sigma}$:
+\[\frac{1}{2}(\mathbf{n} \cdot \bm{\sigma})w^{(\lambda)} = \lambda w^{(\lambda)}.\tag{23.13}\]
+The explicit form of these spinors is
+\[\left. \begin{aligned} w^{(\lambda=\frac{1}{2})} &= \begin{pmatrix} e^{-\frac{1}{2}\ii \phi} \cos \frac{1}{2}\theta \\ e^{\frac{1}{2}\ii \phi} \sin \frac{1}{2}\theta \end{pmatrix}, \\ w^{(\lambda=-\frac{1}{2})} &= \begin{pmatrix} -e^{-\frac{1}{2}\ii \phi} \sin \frac{1}{2}\theta \\ e^{\frac{1}{2}\ii \phi} \cos \frac{1}{2}\theta \end{pmatrix}, \end{aligned} \right\}\tag{23.14}\]
+where $\theta$ and $\phi$ are the polar angle and the azimuth of the direction of $\mathbf{n}$ relative to fixed axes $xyz$.\fn{The solution of equation (23.13) can be multiplied by any phase factor, because of the possibility of an arbitrary rotation about the direction of $\mathbf{n}$.}
+
+Another possible choice of the two independent states of a free particle with given $\mathbf{p}$, which is simpler but less clear, corresponds to the two values of the $z$-component of the spin in the rest frame, which we denote by $\sigma$. The spinors are
+\[w^{(\sigma=\frac{1}{2})} = \begin{pmatrix} 1 \\ 0 \end{pmatrix}, \quad w^{(\sigma=-\frac{1}{2})} = \begin{pmatrix} 0 \\ 1 \end{pmatrix}.\tag{23.15}\]
+% Source PDF 101
+\origpage{87}%
+As the two linearly independent solutions with ``negative frequency'' we take plane waves in which the three-dimensional spinors are
+\[w^{(\sigma)'} = -\sigma_y w^{(-\sigma)} = 2\sigma i w^{(\sigma)};\tag{23.16}\]
+the significance of this choice will be shown in \S{}26.
+
+We can also find a representation of a plane wave such that in any frame of reference (not only in the rest frame) the wave has only two components corresponding to definite values of the same physical property---the spin component in the rest frame (L. Foldy and S. A. Wouthuysen, 1950).
+
+Starting from the amplitude $u_p$ (23.9) in the standard representation, we seek a unitary transformation to such a representation in the form
+\[u_p' = U u_p, \quad U = e^{W\gamma \cdot \mathbf{n}},\]
+where $W$ is real; since $\gamma^+ = -\gamma$, it follows that $U^+ = U^{-1}$. Expanding in series and noting that $(\gamma \cdot \mathbf{n})^2 = -1$, we put
+\[U = \cos W + \gamma \cdot \mathbf{n} \sin W;\]
+cf.~the derivation of (18.14) from (18.13). The condition that the second pair of components in the transformed amplitude $u_p'$ should be zero gives
+\[\tan W = |\mathbf{p}|/(m + \varepsilon),\]
+so that
+\[U = \frac{m + \varepsilon + (\gamma \cdot \mathbf{n})|\mathbf{p}|}{\sqrt{2\varepsilon(\varepsilon + m)}}.\]
+In the new representation,
+\[u_p' = \sqrt{2\varepsilon} \begin{pmatrix} w \\ 0 \end{pmatrix}.\tag{23.17}\]
+The Hamiltonian of the particle in this representation is
+\[\hat{H}' = U(\alpha \cdot \mathbf{p} + \beta m)U^{-1} = \beta \varepsilon,\tag{23.18}\]
+where all the matrices $\beta, \alpha$ and $\gamma$ belong to the standard representation. This Hamiltonian commutes with the matrix
+\[\Sigma = -\alpha \gamma^5 = \begin{pmatrix} \sigma & 0 \\ 0 & \sigma \end{pmatrix},\]
+which is, in the new representation, the operator of a conserved quantity, the spin in the rest frame.
+
+% Source PDF 102
+\origpage{88}%
+\section{Spherical waves}
+
+The wave functions of states of a free particle (with spin $\frac{1}{2}$) having definite values $j$ of the angular momentum are spinor spherical waves. To determine their form, let us first state the corresponding formulae of the non-relativistic theory.
+
+The non-relativistic wave function is a three-dimensional spinor
+\[\psi = \begin{pmatrix} \psi^1 \\ \psi^2 \end{pmatrix}.\]
+For a state having definite values of the energy $\varepsilon$ (and therefore of the momentum $\dot{p}$), the orbital angular momentum $l$, the total angular momentum $j$ and its component $m$, the wave function is
+\[\psi = R_{pl}(r) \Omega_{jlm}(\theta, \phi).\tag{24.1}\]
+The angular functions $\Omega_{jlm}$ are three-dimensional spinors whose components (for the two values $j = l \pm \frac{1}{2}$ which are possible for a given $l$) are
+\[\begin{aligned} \Omega_{l+\frac{1}{2},l,m} &= \left. \begin{pmatrix} \sqrt{\frac{j+m}{2j}} Y_{l,m-\frac{1}{2}} \\ \sqrt{\frac{j-m}{2j}} Y_{l,m+\frac{1}{2}} \end{pmatrix} \right\}, \\ \Omega_{l-\frac{1}{2},l,m} &= \left. \begin{pmatrix} -\sqrt{\frac{j-m+1}{2j+2}} Y_{l,m-\frac{1}{2}} \\ \sqrt{\frac{j+m+1}{2j+2}} Y_{l,m+\frac{1}{2}} \end{pmatrix} \right\} \end{aligned}\tag{24.2}\]
+(see QM, \S{}106, Problem). We shall call the $\Omega_{jlm}$ \emph{spherical harmonic spinors}. They are normalized by the condition
+\[\int \Omega_{jlm}^* \Omega_{j'l'm'} \dd o = \delta_{jj'} \delta_{ll'} \delta_{mm'}.\tag{24.3}\]
+The radial functions $R_{pl}$ are the common factor in the two components of the spinor $\psi$, and are given by
+\[R_{pl} = \sqrt{\frac{2\pi p}{r}} J_{l+\frac{1}{2}}(pr)\tag{24.4}\]
+(QM, (33.10)). They are normalized by the condition
+\[\int_0^\infty r^2 R_{p'l} R_{pl} \dd r = 2\pi \delta(p' - p).\tag{24.5}\]\fn{In this section, $p$ denotes $|\mathbf{p}|$.}
+
+% Source PDF 103
+\origpage{89}%
+Returning now to the relativistic case, let us note first of all that separate laws of conservation of spin and orbital angular momentum do not exist for a moving particle: the operators $\hat{s}$ and $\hat{l}$ do not separately commute with the Hamiltonian. But the parity of the state is still conserved (for a free particle). The quantum number $l$ therefore no longer refers to a definite value of the orbital angular momentum, but it defines the parity of the state (see below).
+
+Let us consider the required wave function (bispinor) in the standard representation:
+\[\psi = \begin{pmatrix} \phi \\ \chi \end{pmatrix}.\]
+Under rotations, $\phi$ and $\chi$ behave like three-dimensional spinors. Their angular dependence is therefore given by the same spherical harmonic spinors $\Omega_{jlm}$. Let $\phi \propto \Omega_{jlm}$, where $l$ is a certain one of the two values $j + \frac{1}{2}$ and $j - \frac{1}{2}$. Under inversion $\phi(\mathbf{r}) \rightarrow \ii \phi(-\mathbf{r})$ (see (21.18)), and $\Omega_{jlm}(-\mathbf{n}) = (-1)^l \Omega_{jlm}(\mathbf{n})$, so that
+\[\phi(\mathbf{r}) \rightarrow i(-1)^l \phi(\mathbf{r}).\]
+The components $\chi(\mathbf{r})$, under inversion, become $-i\chi(-\mathbf{r})$. In order that the state should have a definite parity (i.e.~that all the components should be multiplied by the same factor on inversion), it is therefore necessary that the angular dependence in $\chi$ should be given by the spherical harmonic spinor $\Omega_{jl'm}$ with the other of the two possible values of $l$; since these two values differ by 1, $(-1)'' = -(-1)^l$.
+
+The radial dependence of $\phi$ and $\chi$ will be given by the same functions $R_{pl}$ and $R_{pl'}$ (with the values of $l$ and $l'$ which give the order of the spherical harmonics in $\Omega_{jlm}$). This is clear because each component of $\psi$ satisfies the second-order equation $(\hat{p}^2 - m^2)\psi = 0$, which for a given value of $|\mathbf{p}|$ becomes
+\[(\Delta + \mathbf{p}^2)\psi = 0,\]
+and this is formally identical with Schrödinger's non-relativistic equation for a free particle.
+
+Thus
+\[\phi = AR_{pl}\Omega_{jlm}, \quad \chi = BR_{pl'}\Omega_{jl'm},\tag{24.6}\]
+and it remains to determine the constant coefficients $A$ and $B$. To do so, we consider a distant region, where the spherical wave may be regarded as a plane wave. According to the asymptotic formula (QM, (33.12)),
+\[R_{pl} \approx \frac{1}{\ii \mathbf{r}} \{\e^{i(p\mathbf{r} - \frac{1}{2}\pi l)} - \e^{-i(p\mathbf{r} - \frac{1}{2}\pi l)}\},\tag{24.7}\]
+so that $\phi$ is the difference of two plane waves propagated in the directions $\pm \mathbf{n}$ ($\mathbf{n} = \mathbf{r}/\mathbf{r}$). For each plane wave, by (23.8),
+\[\chi = \frac{p}{\varepsilon + \mathbf{m}} (\pm \mathbf{n} \cdot \bm{\sigma})\phi.\]
+
+% Source PDF 104
+\origpage{90}%
+From the previous results (formulae (24.6)) it is obvious that $(\mathbf{n} \cdot \bm{\sigma})\Omega_{jlm} = a\Omega_{jl'm}$, where $a$ is a constant. This constant is easily found by comparing the values of the two sides of the equation when $m = \frac{1}{2}$ and $\mathbf{n}$ is along the $z$-axis. Using (7.2a), we find
+\[(\mathbf{n} \cdot \bm{\sigma})\Omega_{jlm} = i^{l'-1}\Omega_{jl'm}.\tag{24.8}\]
+These formulae, on comparison with (24.6), show that
+\[B = -\frac{p}{\varepsilon + m} A.\]
+Finally, the coefficient $A$ is determined by the normalization of $\psi$. If this is specified by
+\[\int \psi_{pjlm}^* \psi_{p'j'l'm'} \dd^3x = 2\pi \delta_{jj'} \delta_{ll'} \delta_{mm'} \delta(p - p'),\tag{24.9}\]
+we have
+\[\psi_{pjlm} = \frac{1}{\sqrt{(2\varepsilon)}} \left( \sqrt{(\varepsilon + m)} R_{pl} \Omega_{jlm} \right), \quad l' = 2j - l.\tag{24.10}\]
+Thus, for given values of $j$ and $m$ (and of the energy $\varepsilon$) there exist two states differing in parity. The parity is uniquely defined by the number $l$, which takes the values $j \pm \frac{1}{2}$: on inversion, the bispinor (24.10) is multiplied by $i(-1)^l$. The components of this bispinor, however, contain spherical harmonics of both orders $l$ and $l'$, showing that the orbital angular momentum has no definite value.
+
+When $r \rightarrow \infty$, the spherical waves (24.7) may be regarded as plane waves in any small region of space, with momentum $\mathbf{p} = \pm p\mathbf{n}$. It is therefore clear that the wave functions in the momentum representation differ from (24.10) essentially only in that the radial factors are absent and $\mathbf{n}$ denotes the direction of the momentum.
+
+In order to make a direct change to the momentum representation, we must carry out a Fourier transformation:
+\[\psi(\mathbf{p}') = \int \psi(\mathbf{r}) \e^{-\ii \mathbf{p}' \cdot \mathbf{r}} \dd^3x.\tag{24.11}\]
+The integral is calculated by means of the expansion of a plane wave in spherical waves:
+\[\e^{\ii \mathbf{p} \cdot \mathbf{r}} = \frac{2\pi}{p} \sum_{l=0}^{\infty} \sum_{m=-l}^l i^l R_{pl}(r) Y_{lm}^* \left( \frac{\mathbf{p}}{p} \right) Y_{lm} \left( \frac{\mathbf{r}}{r} \right).\tag{24.12}\]
+With an expansion of this kind for $\e^{-\ii \mathbf{p}' \cdot \mathbf{r}}$ in (24.11) and using (24.5), we find that the Fourier components of the function
+\[\psi(\mathbf{r}) = R_{pl}(r) \Omega_{jlm}(\mathbf{r}/r)\]
+% Source PDF 105
+\origpage{91}%
+are
+\[\psi(\mathbf{p}') = \frac{(2\pi)^2}{p} \delta(p' - p) i^{-l} Y_{lm'} \left( \frac{\mathbf{p}'}{p'} \right) \int \Omega_{jlm} \left( \frac{\mathbf{r}}{r} \right) Y_{lm'}^* \left( \frac{\mathbf{r}}{r} \right) \dd o.\]
+The integral is equal to the coefficient of the spherical harmonic function in the definition (24.2) of the spherical harmonic spinors, and together with the factor $Y_{lm'}(\mathbf{p}'/p')$ it yields the same spherical harmonic spinor, but with argument $\mathbf{p}'/p'$:
+\[\psi(\mathbf{p}') = \frac{(2\pi)^2}{p} \delta(p' - p) i^{-l} \Omega_{jlm} \left( \frac{\mathbf{p}'}{p'} \right).\]
+Applying this result to the bispinor wave function (24.10), we obtain the momentum representation
+\[\psi_{pjlm}(\mathbf{p}') = \delta(p' - p) \frac{(2\pi)^2}{p \sqrt{(2\varepsilon)}} \left( \sqrt{(\varepsilon + m)} i^{-l} \Omega_{jlm}(\mathbf{p}'/p') \right).\tag{24.13}\]
+The states $|pjlm\rangle$ are the same as the states $|pjm|\lambda|\rangle$ (with $|\lambda| = \frac{1}{2}$) discussed in \S{}16: both have definite values of $pjm$ and the parity. The spherical harmonic spinors $\Omega_{jlm}$ are therefore related in a certain way to the functions $D_{\lambda m}^{(j)}$ (both with argument $\mathbf{p}/p$). When $p \rightarrow 0$, the wave functions (24.13) reduce to the three-dimensional spinors $\Omega_{jlm}$, the parity of which is $P = \eta(-1)^l$ (where $\eta = i$ is the ``internal parity'' of the spinor). A comparison with the results of \S{}16 gives the formula
+\[\Omega_{jlm} = i^l \sqrt{\frac{2j+1}{8\pi}} (w^{(-\frac{1}{2})} D_{-\frac{1}{2},m}^{(j)} \pm w^{(\frac{1}{2})} D_{\frac{1}{2},m}^{(j)})\tag{24.14}\]
+where $l = j \mp \frac{1}{2}$, and the $w^{(\lambda)}$ are the three-dimensional spinors (23.14).
+
+\section{The relation between the spin and the statistics}
+
+The second quantization of a field of particles with spin $\frac{1}{2}$ (a spinor field) is carried out in a similar way to that of a scalar field in \S{}11.
+
+Without repeating the arguments, we shall immediately write down expressions for the field operators, which are exactly analogous to (11.2):
+\[\left. \begin{aligned} \hat{\psi} &= \sum_{\mathbf{p}, \sigma} \frac{1}{\sqrt{(2\varepsilon)}} (\hat{a}_{\mathbf{p}\sigma} u_{p\sigma} e^{-ipx} + \hat{b}_{\mathbf{p}\sigma}^+ u_{-p,-\sigma} e^{ipx}), \\ \hat{\hat{\psi}} &\equiv \hat{\psi}^+ \gamma^0 = \sum_{\mathbf{p}, \sigma} \frac{1}{\sqrt{(2\varepsilon)}} (\hat{a}_{\mathbf{p}\sigma}^+ \bar{u}_{p\sigma} e^{ipx} + \hat{b}_{\mathbf{p}\sigma}^- \bar{u}_{-p,-\sigma} e^{-ipx}); \end{aligned} \right\}\tag{25.1}\]
+the summation is over all values of the momentum $\mathbf{p}$ and over $\sigma = \pm \frac{1}{2}$. The antiparticle annihilation operators $\hat{b}_{\mathbf{p}\sigma}$ (like the particle annihilation operators $\hat{a}_{\mathbf{p}\sigma}$) appear as the coefficients of functions whose coordinate dependence $(\e^{\ii \mathbf{p}\cdot\mathbf{r}})$
+% Source PDF 106
+\origpage{92}%
+corresponds to a state having momentum $\mathbf{p}$.\fn{The two functions also correspond to the same value $\sigma$ of the spin component in the rest frame; for the functions $\bar{\psi}_{-\mathbf{p}, -\sigma}$ this will be proved in \S{}26 (see (26.10)).}
+
+To calculate the Hamiltonian of the spinor field, it is not necessary to determine the energy--momentum tensor (as we did for the scalar field), since in this case there exists a particle Hamiltonian which can be used to derive the wave equation (Dirac's equation) (21.12). The mean energy of the particle in a state with wave function $\psi$ is the integral
+\[\begin{aligned} \int \psi^* \hat{H} \psi \dd^3x &= i \int \psi^* \frac{\partial \psi}{\partial t} \dd^3x \\ &= i \int \bar{\psi} \gamma^0 \frac{\partial \psi}{\partial t} \dd^3x. \end{aligned}\tag{25.2}\]
+It should be noticed that the ``energy density'' (the integrand) is here not a positive--definite quantity.
+
+Replacing the functions $\psi$ and $\bar{\psi}$ in (25.2) by $\psi$-operators, using the orthogonality of the wave functions with different $\mathbf{p}$ or $\sigma$, and also using the relation $\bar{u}_{\pm p\sigma} \gamma^0 \mathbf{u}_{\pm p\sigma} = 2\varepsilon$ for the wave amplitudes, we obtain the field Hamiltonian in the form
+\[\hat{H} = \sum_{\mathbf{p}, \sigma} \varepsilon (\hat{a}_{\mathbf{p}\sigma}^+ \hat{a}_{\mathbf{p}\sigma}^- - \hat{b}_{\mathbf{p}\sigma}^+ \hat{b}_{\mathbf{p}\sigma}^-).\tag{25.3}\]
+Hence it is seen that in this case Fermi quantization must be used:
+\[\{\hat{a}_{\mathbf{p}\sigma}, \hat{a}_{\mathbf{p}\sigma}^+\}_+ = 1, \quad \{\hat{b}_{\mathbf{p}\sigma}, \hat{b}_{\mathbf{p}\sigma}^+\}_+ = 1,\tag{25.4}\]
+and all other pairs of operators $\hat{a}$, $\hat{a}^+$, $\hat{b}$, $\hat{b}^+$ anticommute (see QM, \S{}65), since then the Hamiltonian (25.3) may be written
+\[\hat{H} = \sum_{\mathbf{p}, \sigma} \varepsilon (\hat{a}_{\mathbf{p}\sigma}^+ \hat{a}_{\mathbf{p}\sigma}^- + \hat{b}_{\mathbf{p}\sigma}^+ \hat{b}_{\mathbf{p}\sigma}^- - 1),\]
+and the energy eigenvalues are (with the usual omission of an infinite additive constant)
+\[E = \sum_{\mathbf{p}, \sigma} \varepsilon (N_{\mathbf{p}\sigma} + \bar{N}_{\mathbf{p}\sigma}),\tag{25.5}\]
+and are positive--definite, as they should be. With Bose quantization, we should obtain from (25.3) the eigenvalues
+\[\sum \varepsilon (N_{\mathbf{p}\sigma} - \bar{N}_{\mathbf{p}\sigma}),\]
+which are not positive--definite and have no meaning.
+
+% Source PDF 107
+\origpage{93}%
+An expression analogous to (25.5) is obtained for the momentum of the system, i.e.~the eigenvalues of the operator $\int \hat{\psi}^+ \hat{\mathbf{p}} \hat{\psi} \dd^3x$:
+\[\mathbf{P} = \sum_{\mathbf{p}, \sigma} \mathbf{p} (N_{\mathbf{p}\sigma} + \overline{N}_{\mathbf{p}\sigma}).\tag{25.6}\]
+The 4-current operator is
+\[\hat{j}^\mu = \hat{\psi} \gamma^\mu \hat{\psi},\tag{25.7}\]
+and the ``charge'' operator of the field is found to be
+\[\begin{aligned} \hat{Q} &= \int \hat{\psi} \gamma^0 \hat{\psi} \dd^3x \\ &= \sum_{\mathbf{p}, \sigma} (\hat{a}_{\mathbf{p}\sigma}^+ \hat{a}_{\mathbf{p}\sigma} + \hat{b}_{\mathbf{p}\sigma} \hat{b}_{\mathbf{p}\sigma}^+) \\ &= \sum_{\mathbf{p}, \sigma} (\hat{a}_{\mathbf{p}\sigma}^+ \hat{a}_{\mathbf{p}\sigma} - \hat{b}_{\mathbf{p}\sigma}^+ \hat{b}_{\mathbf{p}\sigma} + 1); \end{aligned}\tag{25.8}\]
+its eigenvalues are
+\[Q = \sum_{\mathbf{p}, \sigma} (N_{\mathbf{p}\sigma} - \overline{N}_{\mathbf{p}\sigma}).\tag{25.9}\]
+Thus we again arrive at the concept of particles and antiparticles, and the whole of the discussion of these in \S{}11 is applicable.
+
+But particles with spin $\frac{1}{2}$ are fermions, whereas those with spin zero are bosons. An examination of the formal origin of this difference shows that it is due to the different nature of the expressions for the ``energy density'' in the scalar and spinor fields. In the scalar field the expression is positive--definite, and the terms $\hat{a}^+ \hat{a}$ and $\hat{b} \hat{b}^+$ therefore both have a positive sign in the Hamiltonian (11.3). If the energy eigenvalues are positive, the replacement of $\hat{b} \hat{b}^+$ by $\hat{b}^+ \hat{b}$ must occur without change of sign, i.e.~in accordance with the Bose commutation rule. For the spinor field, however, the ``energy density'' is not a positive--definite quantity, and hence the term $\hat{b} \hat{b}^+$ appears with the minus sign in the Hamiltonian (25.3); to obtain positive eigenvalues, the replacement of $\hat{b} \hat{b}^+$ must be accompanied by a change of sign, i.e.~must occur in accordance with the Fermi commutation rule.
+
+The form of the energy density is directly related to the transformation properties of the wave function and to the requirements of relativistic invariance. In this sense we may say that the relation between the spin and the statistics obeyed by the particles is likewise a direct consequence of these requirements.
+
+The fact that particles with spin $\frac{1}{2}$ are fermions also leads to a general conclusion: all particles with half-integral spin are fermions, and those with integral spin are bosons (including those with spin zero, as demonstrated in \S{}11).\fn{The origin of the relation between the spin of a particle and the statistics which it obeys was first elucidated by W. Pauli (1940).}
+
+% Source PDF 108
+\origpage{94}%
+This is evident because a particle with spin $s$ may be regarded as ``composed'' of $2s$ particles with spin $\frac{1}{2}$. When $s$ is half-integral, $2s$ is odd; when $s$ is integral, $2s$ is even. A ``composite'' particle containing an even number of fermions is a boson, and one containing an odd number of fermions is a fermion.\fn{In this argument it is assumed that all particles with the same spin obey the same statistics (whatever the way in which they are ``compounded''). The truth of this assumption is seen by analogous arguments. For example, if there existed fermions with spin zero, then a fermion with spin zero and one with spin $\frac{1}{2}$ would yield a particle with spin $\frac{1}{2}$, which would be a boson, in contradiction with the general result demonstrated for spin $\frac{1}{2}$.}
+
+If a system consists of particles of various kinds, then creation and annihilation operators must be defined separately for each kind of particle. The operators pertaining to different bosons, or to bosons and fermions, commute. Operators pertaining to different fermions may be regarded, in the non-relativistic theory, as either commuting or anticommuting ($QM$, \S{}65). In the relativistic theory, which allows transformations of particles into one another, the creation and annihilation operators of different fermions must be regarded as anticommuting, like those which pertain to different states of the same fermions.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the Lagrangian of the spinor field.
+
+\solution The Lagrangian corresponding to Dirac's equation is given by the real scalar expression
+\[L = \frac{1}{2}i(\bar{\psi}\gamma^\mu\partial_\mu\psi - \partial_\mu\bar{\psi} \cdot \gamma^\mu\psi) - m\bar{\psi}\psi.\tag{1}\]
+Taking the components of $\psi$ and $\bar{\psi}$ as the ``generalized coordinates'' $q$, we easily see that the corresponding Lagrange's equations (10.10) are the same as Dirac's equations for $\bar{\psi}$ and $\psi$. The overall sign of the Lagrangian (like the common factor in it) is arbitrary. Since $L$ involves the derivatives of $\psi$ and $\bar{\psi}$ linearly, the action $S = \int L \dd^4x$ can in any case have no minimum or maximum. The condition $\delta S = 0$ here gives only a stationary point of the integral, not an extremum.
+
+The Lagrangian of the spinor field is obtained by replacing $\psi$ in (1) by the operator $\hat{\psi}$. Applying formula (12.12) to this Lagrangian, we find the current operator (25.7).
+
+\section{Charge conjugation and time reversal of spinors}
+
+The coefficients $\psi_{p\sigma} = u_{p\sigma}e^{-ipx}$ which appear with the operators $\hat{a}_{p\sigma}$ in (25.1) are the wave functions of free particles (electrons, say) having momenta $\mathbf{p}$ and polarizations $\sigma$:
+\[\psi_{p\sigma}^{(e)} = \psi_{p\sigma}.\]
+The coefficients $\bar{\psi}_{-p,-\sigma}$ of the operators $\hat{b}_{p\sigma}$ are to be regarded as the wave functions of positrons having the same $\mathbf{p}$ and $\sigma$. It is found, however, that the electron and positron functions are expressed in different bispinor representations. This is evident from the fact that $\psi$ and $\bar{\psi}$ differ in their transformation properties and their components satisfy different sets of equations. To eliminate this defect, it is necessary to carry out a certain unitary transformation of the components $\bar{\psi}_{-p,-\sigma}$,
+% Source PDF 109
+\origpage{95}%
+such that the new four-component function satisfies the same equation as $\psi_{p\sigma}$.\fn{For particles with spin zero, this problem did not arise, since the scalar functions $\psi$ and $\psi^*$ satisfy the same equation, and $\psi^{**}$ is identical with $\psi_p$.} This will be referred to as the wave function of the positron (with momentum $\mathbf{p}$ and polarization $\sigma$). Denoting the matrix of the required unitary transformation by $U_C$, we may write
+\[\psi_{p\sigma}^{(p)} = U_C \bar{\psi}_{-p,-\sigma}.\tag{26.1}\]
+The operation $C$ whereby this function is obtained from $\psi_{-p,-\sigma}$ is called \emph{charge conjugation} of the wave function (H. A. Kramers, 1937). This concept is, of course, not restricted to its application to plane waves: for any function $\psi$, there exists a ``charge-conjugate'' function
+\[\hat{C}\psi(t, \mathbf{r}) = U_C \bar{\psi}(t, \mathbf{r}),\tag{26.2}\]
+which has the same transformation properties as $\psi$ and satisfies the same equation.
+
+The properties of the matrix $U_C$ follow from this definition. If $\psi$ is a solution of Dirac's equation $(\gamma\hat{p} - m)\psi = 0$, then $\bar{\psi}$ satisfies the equation
+\[\bar{\psi}(\gamma\hat{p} + m) = 0, \quad \text{or} \quad (\tilde{\gamma}\hat{p} + m)\bar{\psi} = 0.\]
+Multiplying this equation on the left by $U_C$:
+\[U_C \tilde{\gamma}\hat{p} \bar{\psi} + m U_C \bar{\psi} = 0,\]
+we apply the condition that the function $U_C \bar{\psi}$ satisfies the same equation as $\psi$:
+\[(\gamma\hat{p} - m)U_C \bar{\psi} = 0.\]
+A comparison of the two equations gives the following ``commutation relation'' between $U_C$ and the matrices $\gamma^\mu$:\fn{From this there follows also the equation
+\[U_C \tilde{\gamma}^5 = \gamma^5 U_C.\tag{26.3a}\]}
+\[U_C \tilde{\gamma}^\mu = -\gamma^\mu U_C.\tag{26.3}\]
+We shall further suppose that the wave functions are stated in the spinor or standard representation; the general case of any representation will be considered only at the end of this section. In these representations, we have
+\[\left. \begin{aligned} \gamma^{0,2} &= \tilde{\gamma}^{0,2}, & \gamma^{1,3} &= -\tilde{\gamma}^{1,3}, \\ (\gamma^{0,1,3})^* &= \gamma^{0,1,3}, & \gamma^{2*} &= -\gamma^2. \end{aligned} \right\}\tag{26.4}\]
+Then the condition (26.3) is satisfied by the matrix $U_C = \eta_C \gamma^2 \gamma^0$, the constant $\eta_C$ being arbitrary. The condition $\hat{C}^2 = 1$ shows that $|\eta_C|^2 = 1$, and the matrix $U_C$ is
+% Source PDF 110
+\origpage{96}%
+therefore determined apart from a phase factor. We shall take $\eta_C = 1$; thus
+\[U_C = \gamma^2 \gamma^0 = -\alpha_y.\tag{26.5}\]
+Noting also that $\bar{\psi} = \psi^* \gamma^0 = \bar{\gamma}^0 \psi^* = \gamma^0 \psi^*$, we may write the effect of the operator $\hat{C}$ as
+\[\hat{C}\psi = \gamma^2 \gamma^0 \bar{\psi} = \gamma^2 \psi^*.\tag{26.6}\]
+The explicit form of the transformation (26.6) for the spinor representation is
+\[C: \xi^\alpha \rightarrow -i\eta^{\dot{\alpha}*}, \quad \eta_{\dot{\alpha}} \rightarrow -i\xi^{\dot{\alpha}*},\tag{26.7a}\]
+or, equivalently,
+\[C: \xi_\alpha \rightarrow -i\eta^{\dot{\alpha}*}, \quad \eta^{\dot{\alpha}} \rightarrow -i\xi^{\dot{\alpha}*}.\tag{26.7b}\]
+The charge-conjugation transformation for the plane waves $\psi_{\pm p\sigma}$ is easily carried out by using the explicit expressions (23.9) for the plane waves and the matrix $U_C$ in the standard representation:
+\[U_C = \begin{pmatrix} 0 & -\sigma_y \\ -\sigma_y & 0 \end{pmatrix}.\tag{26.8}\]
+Since
+\[\sigma_y \sigma^* = -\sigma_y \sigma_y,\]
+we have, if $w^{(\sigma)'}$ is defined as in (23.16),
+\[U_C \bar{u}_{-p,-\sigma} = u_{p\sigma}, \quad U_C u_{-p,-\sigma} = \bar{u}_{p\sigma}.\tag{26.9}\]
+Thus
+\[\hat{C}\psi_{-p,-\sigma} = \psi_{p\sigma},\tag{26.10}\]
+so that the functions $\psi_{-p,-\sigma}$ which appear with the operators $\hat{b}_{p\sigma}$ in the $\psi$-operators (25.1) do in fact correspond to states of a particle having momentum $\mathbf{p}$ and polarization $\sigma$. We see also that the electron and positron states are described by the same functions:
+\[\psi_{p\sigma}^{(e)} = \psi_{p\sigma}^{(p)} = \psi_{p\sigma}.\]
+This is to be expected, since the functions $\psi_{p\sigma}$ embody information only as to the momentum and polarization of the particle.
+
+The operation of time reversal may be treated similarly. When the sign of the time is changed, the wave function must change to the complex conjugate. In order
+% Source PDF 111
+\origpage{97}%
+to obtain the ``time-reversed'' wave function ($\hat{T}\psi$) in the same representation as the original $\psi$, we must also perform some unitary transformation on the components of $\psi^*$ (or $\bar{\psi}$). Thus the action of the operator $\hat{T}$ on $\psi$ can be written, similarly to (26.2), as
+\[\hat{T}\psi(t, \mathbf{r}) = U_T \bar{\psi}(-t, \mathbf{r}),\tag{26.11}\]
+where $U_T$ is a unitary matrix.
+
+Dirac's equation satisfied by $\psi$ is
+\[\left(i\gamma^0 \frac{\partial}{\partial t} + i\gamma \cdot \nabla - m\right)\psi(t, \mathbf{r}) = 0,\]
+and the equation for $\bar{\psi}$ is
+\[\left(i\tilde{\gamma}^0 \frac{\partial}{\partial t} + i\tilde{\gamma} \cdot \nabla + m\right)\bar{\psi}(t, \mathbf{r}) = 0.\]
+In the latter equation we change $t$ into $-t$ and multiply on the left by $-U_T$:
+\[\left(iU_T \tilde{\gamma}^0 \frac{\partial}{\partial t} - iU_T \tilde{\gamma} \cdot \nabla\right)\bar{\psi}(-t, \mathbf{r}) - mU_T \bar{\psi}(-t, \mathbf{R}) = 0.\]
+We want the function $U_T \bar{\psi}(-t, \mathbf{r})$ to satisfy the same equation as $\psi(t, \mathbf{r})$:
+\[\left(i\gamma^0 \frac{\partial}{\partial t} + i\gamma \cdot \nabla\right)U_T \bar{\psi}(-t, \mathbf{r}) - mU_T \bar{\psi}(-t, \mathbf{r}) = 0.\]
+Comparing the two equations, we find that the matrix $U_T$ must satisfy the conditions
+\[U_T \tilde{\gamma}^0 = \gamma^0 U_T, \quad U_T \tilde{\gamma} = -\gamma U_T.\tag{26.12}\]
+In the spinor and standard representations, these conditions are satisfied by the matrix\fn{The choice of the phase factor in (26.13) depends on that in (26.5); see the second footnote to \S{}27.}
+\[U_T = i\gamma^3 \gamma^1 \gamma^0.\tag{26.13}\]
+Thus the effect of the operator $\hat{T}$ is given by
+\[\hat{T}\psi(t, \mathbf{r}) = i\gamma^3 \gamma^1 \gamma^0 \bar{\psi}(-t, \mathbf{r}) = i\gamma^3 \gamma^1 \psi^*(-t, \mathbf{r}).\tag{26.14}\]
+The explicit form of this transformation for the spinor representation is
+\[T: \quad \xi^\alpha \rightarrow -i\xi_\alpha^*, \quad \eta_\alpha \rightarrow i\eta^{\alpha*},\tag{26.15a}\]
+% Source PDF 112
+\origpage{98}%
+or
+\[T: \xi_\alpha \rightarrow i\xi^\alpha *, \quad \eta^\alpha \rightarrow -i\eta^*.\tag{26.15b}\]
+In the standard representation,
+\[U_T = \begin{pmatrix} \sigma_y & 0 \\ 0 & -\sigma_y \end{pmatrix}.\tag{26.16}\]
+To find the effect on $\psi$ of all three operations $P$, $T$ and $C$, we write successively
+\[\begin{aligned} \hat{T}\psi(t, \mathbf{r}) &= -i\gamma^1\gamma^3\psi^*(-t, \mathbf{r}), \\ \hat{P}\hat{T}\psi(t, \mathbf{r}) &= i\gamma^0(\hat{T}\psi) = \gamma^0\gamma^1\gamma^3\psi^*(-t, -\mathbf{r}), \\ \hat{C}\hat{P}\hat{T}\psi(t, \mathbf{r}) &= \gamma^2(\gamma^0\gamma^1\gamma^3\psi^*)^* = \gamma^2\gamma^0\gamma^1\gamma^3\psi(-t, -\mathbf{r}), \end{aligned}\]
+or
+\[\hat{C}\hat{P}\hat{T}\psi(t, \mathbf{r}) = i\gamma^5\psi(-t, -\mathbf{r}).\tag{26.17}\]
+In the spinor representation,
+\[CPT: \quad \xi^\alpha \rightarrow -i\xi^\alpha, \quad \eta_\alpha \rightarrow i\eta_\alpha,\tag{26.18}\]
+as is also easily seen directly from the transformation rules (20.4), (26.7) and (26.15).\fn{The notation $\hat{C}\hat{P}\hat{T}$ implies that the operators act in the sequence from right to left. The sign of (26.17) and (26.18) depends on this sequence, since $\hat{T}$ does not commute with $\hat{C}$ and $\hat{P}$ (as regards their action on a bispinor).}
+
+The expressions given above for the matrices $U_C$ and $U_T$ assume the spinor or standard representation of $\psi$. Let us finally see which properties of these expressions are retained for any representation of $\psi$.
+
+If $\psi$ is subjected to a unitary transformation:
+\[\psi' = U\psi, \quad \gamma' = U\gamma U^{-1}, \quad \bar{\psi}' = \psi'^*\gamma^0 = \bar{\psi}U^+ = \bar{\psi}U^{-1},\tag{26.19}\]
+then in the new representation we have
+\[(\hat{C}\psi)' = U(C\psi) = UU_C\bar{\psi} = UU_C(\bar{\psi}'U) = UU_C\tilde{U}\bar{\psi}'.\]
+A comparison with the definition of the matrix $U_C$ in the new representation, $(\hat{C}\psi)' = U_C\bar{\psi}'$, shows that
+\[U_C = UU_C\tilde{U}.\tag{26.20}\]
+The transformation (26.20) is the same as that of the matrices $\gamma$ only if $U$ is real. The expression (26.5) also is therefore valid only in representations which are a real transformation of the spinor or standard representation.
+
+% Source PDF 113
+\origpage{99}%
+The matrix (26.5) is unitary, and changes sign when transposed:
+\[U_C U_C^\dagger = 1, \quad \tilde{U}_C = -U_C.\tag{26.21}\]
+These properties are unaffected by the transformation (26.20), and are therefore retained in any representation. The matrix (26.5) is also Hermitian ($U_C = U_C^\dagger$), but this property is in general not preserved by the transformation (26.20).
+
+The above discussion and formulae (26.21) apply likewise to the properties of the matrix $U_T$.
+
+In the second quantization formalism, the transformations $C, P, T$ for $\psi$-operators must be formulated as transformation rules for the particle creation and annihilation operators. These rules can be established (as in \S{}13 for particles with spin zero) from the condition that the transformed $\psi$-operators may be written
+\[\left. \begin{aligned} \hat{\psi}^C(t, \mathbf{r}) &= U_C \hat{\psi}(t, \mathbf{r}), \\ \hat{\psi}^P(t, \mathbf{r}) &= i\gamma^0 \hat{\psi}(t, -\mathbf{r}), \\ \hat{\psi}^T(t, \mathbf{r}) &= U_T \hat{\psi}(-t, \mathbf{r}). \end{aligned} \right\}\tag{26.22}\]
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the charge-conjugation operator in the Majorana representation (\S{}21, Problem 2).
+
+\solution The matrix $U_C$ in the Majorana representation is obtained from the matrix $U_C = -\alpha_y$ in the standard representation by the transformation (26.20) with $U = (\alpha_y + \beta)/\sqrt{2}$, and is $U_C' = -\alpha_y$ (where $\alpha_y$ and $\beta$ denote matrices in the standard representation). If primes denote quantities in the Majorana representation, we have $\hat{C}\psi' = U_C'(\psi'*\beta')$, and since $\beta' = \alpha_y$,
+\[\hat{C}\psi' = \alpha_y(\psi'*\alpha_y) = \alpha_y\tilde{\alpha}_y\psi'* = \psi'*,\]
+i.e.~charge conjugation is the same as complex conjugation.
+
+\section{Internal symmetry of particles and antiparticles}
+
+The wave function of a particle with spin $\frac{1}{2}$, in its rest frame, is a single three-dimensional spinor, which will be denoted by $\Phi^\alpha$. The behaviour of this spinor under inversion is related to the concept of the internal parity of the particle. However, as mentioned in \S{}19, although the two possible laws of transformation of three-dimensional spinors ($\Phi^\alpha \rightarrow \pm i\Phi^\alpha$) are not equivalent, there is no absolute significance in assigning a particular parity to a spinor. We therefore cannot speak of the internal parity of any one particle with spin $\frac{1}{2}$, but we can refer to the relative internal parity of two such particles.
+
+From two (three-dimensional) spinors $\Phi^{(1)}$ and $\Phi^{(2)}$, a scalar $\Phi^{(1)}\Phi^{(2)\alpha}$ can be formed. If this is a true scalar, the particles described by the spinors are said to have the same internal parity; if it is a pseudoscalar, they are said to have opposite internal parities.
+
+We shall show that particles and antiparticles (with spin $\frac{1}{2}$) have opposite parities (V. B. Berestetskiï, 1948).
+
+Firstly, if the operation $C$ (26.7) is applied to both sides of the $P$ transformation
+% Source PDF 114
+\origpage{100}%
+(19.5) (in the spinor representation)
+\[P: \xi^\alpha \rightarrow i\eta_\alpha, \quad \eta_\alpha \rightarrow i\xi^\alpha,\tag{27.1}\]
+we obtain
+\[\eta^{c\alpha*} \rightarrow i\xi_\alpha^{c*}, \quad \xi_\alpha^{c*} \rightarrow i\eta^{c\alpha*},\]
+where the index $c$ marks the components of the bispinor
+\[\psi^c = \begin{pmatrix} \xi^c \\ \eta^c \end{pmatrix} \text{ charge-conjugate to } \psi = \begin{pmatrix} \xi \\ \eta \end{pmatrix}.\]
+Taking the complex conjugate and interchanging the indices, we find
+\[P: \eta_\alpha^c \rightarrow i\xi^{c\alpha}, \quad \xi^{c\alpha} \rightarrow i\eta_\alpha^c.\tag{27.2}\]
+Thus charge-conjugate bispinors are transformed in the same manner by inversion.
+
+Let $\psi^{(e)}$ be the wave function of a particle (say an electron) and $\psi^{(p)}$ that of the antiparticle (a positron). The latter is a bispinor which is the charge conjugate of a ``negative-frequency'' solution of Dirac's equation. In the rest frame, each function becomes a three-dimensional spinor:
+\[\xi^{(e)\alpha} = \eta_\alpha^{(e)} = \Phi^{(e)\alpha}, \quad \xi^{(p)\alpha} = \eta_\alpha^{(p)} = \Phi^{(p)\alpha}.\]
+According to (27.1), (27.2), these spinors are transformed as follows by inversion:
+\[\Phi^\alpha \rightarrow i\Phi^\alpha,\tag{27.3}\]
+the same for both $\Phi^{(e)}$ and $\Phi^{(p)}$. The product $\Phi^{(e)}\Phi^{(p)}$, however, changes sign, and this proves the result stated above.
+
+A strictly neutral particle is one which coincides with its antiparticle (\S{}12). The $\psi$-operator of a field of such particles satisfies the condition
+\[\hat{\psi}(t, \mathbf{r}) = \hat{\psi}^C(t, \mathbf{r}).\]
+For particles with spin $\frac{1}{2}$, this implies the conditions (in the spinor representation)\fn{In the Majorana representation, strict neutrality implies simply that the operator $\hat{\psi}'$ is Hermitian; see \S{}26, Problem.}
+\[\hat{\xi}^\alpha = -i\hat{\eta}^{\alpha+}, \quad \hat{\eta}_\alpha = -i\hat{\xi}_\alpha^+.\tag{27.4}\]
+Like any relation which expresses a physical property, these conditions are invariant under the transformation \emph{CPT}.\fn{More precisely, the transformation \emph{CPT} must here be defined so as to leave relations such as (27.4) unchanged. This is achieved by an appropriate choice of the phase factor in the definition of the matrix $U_T$; see the third footnote to \S{}26.} It is easily verified that they are in fact
+% Source PDF 115
+\origpage{101}%
+invariant not only with respect to CPT but also with respect to each of the three transformations separately.
+
+In \S{}19, inversion of spinors was defined to be a transformation for which $\hat{P}^2 = -1$, and this definition has been used so far. The result derived above concerning the relative parity of particles and antiparticles is easily seen to be, as it should be, independent of the way in which inversion is defined.
+
+If inversion is defined by the condition $\hat{P}^2 = 1$, then (27.1) becomes
+\[P: \xi^\alpha \rightarrow \eta_{\dot{\alpha}}, \eta_{\dot{\alpha}} \rightarrow \xi^\alpha.\tag{27.5}\]
+The charge-conjugate function is then transformed according to
+\[\xi^{c\alpha} \rightarrow -\eta_{\dot{\alpha}}^c, \quad \eta_{\dot{\alpha}}^c \rightarrow -\xi^{c\alpha},\]
+which differs in sign from (27.5). Accordingly, the three-dimensional spinors $\Phi$ will be transformed thus:
+\[\Phi^{(e)\alpha} \rightarrow \Phi^{(e)\alpha}, \quad \Phi^{(p)\alpha} \rightarrow -\Phi^{(p)\alpha},\]
+and the product $\Phi^{(e)}\Phi^{(p)}$ will again be a pseudoscalar.
+
+The only possible difference in the physical consequences of the two views of inversion is that with the definition (27.5) the condition for a strictly neutral field would not be invariant under this transformation (or the transformation CP), which would alter the relative sign of the sides of the equations (27.4). Actually, no strictly neutral particle with spin $\frac{1}{2}$ is known, and we cannot yet say whether this difference between the two definitions of inversion has any real physical meaning.\fn{The incomplete equivalence of the two definitions of inversion was first noted by G. Racah (1937).}
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the charge parity of positronium (a hydrogen-like system consisting of an electron and a positron).
+
+\solution The wave function of two fermions must be antisymmetric with respect to simultaneous interchange of coordinates, spins and charge variables of the particles (cf.~\S{}13, Problem). The interchange of the coordinates multiplies the function by $(-1)^l$, that of the spins by $(-1)^{l+S}$, where $S$ (=0 or 1) is the total spin of the system, and that of the charge variables by the required parity $C$. The condition
+\[(-1)^l(-1)^{l+S}C = -1\]
+gives $C = (-1)^{l+S}$. Since the internal parities of the electron and the positron are opposite, the spatial parity of the system is $P = (-1)^{l+1}$. The combined parity $CP = (-1)^{S+1}$.
+
+\section{Bilinear forms}
+
+Let us consider the transformation properties of various bilinear forms which can be constructed from components of the functions $\psi$ and $\psi^*$. Such forms are of great importance in quantum mechanics. They include the current density 4-vector (21.11).
+
+% Source PDF 116
+\origpage{102}%
+Since $\psi$ and $\psi^*$ have four components each, a total of $4 \times 4 = 16$ independent bilinear combinations can be formed from them. The classification of the transformation properties of these is evident from the ways listed in \S{}19 of multiplying any two bispinors (in this case $\psi$ and $\psi^*$). We can form a scalar (denoted by $S$), a pseudoscalar ($P$), a mixed spinor of rank two equivalent to a true 4-vector $V^\mu$ (four independent quantities), a mixed spinor of rank two equivalent to a 4-pseudovector $A^\mu$ (four quantities), and a bispinor of rank two equivalent to an antisymmetric 4-tensor $T^{\mu\nu}$ (six quantities).
+
+In a symmetrical form (for any representation of $\psi$), these combinations may be written
+\[\left. \begin{aligned} S &= \bar{\psi}\psi, & P &= i\bar{\psi}\gamma^5\psi, \\ V^\mu &= \bar{\psi}\gamma^\mu\psi, & A^\mu &= \bar{\psi}\gamma^\mu\gamma^5\psi, & T^{\mu\nu} &= i\bar{\psi}\sigma^{\mu\nu}\psi, \end{aligned} \right\}\tag{28.1}\]
+where
+\[\sigma^{\mu\nu} = \frac{1}{2}(\gamma^\mu\gamma^\nu - \gamma^\nu\gamma^\mu) = (\alpha, i\Sigma);\tag{28.2}\]
+the components in (28.2) are stated as in (19.15).\fn{For a unitary transformation of $\psi$ (change of representation), we have $\psi \rightarrow U\psi$, $\gamma \rightarrow U\gamma U^{-1}$, $\bar{\psi} \rightarrow \bar{\psi} U^{-1}$, and the invariance of the bilinear forms under such transformations is obvious.} All the expressions given above are real.
+
+The fact that $S$ is a scalar and $P$ a pseudoscalar is evident from their spinor representations:
+\[S = \xi^*\eta + \eta^*\xi, \quad P = i(\xi^*\eta - \eta^*\xi),\]
+which agree with (19.7) and (19.8). The fact that the $V^\mu$ form a vector is then evident from Dirac's equation: multiplying the equation $\hat{p}_\mu\gamma^\mu\psi = m\psi$ on the left by $\bar{\psi}$, we obtain
+\[\bar{\psi}\hat{p}_\mu\gamma^\mu\psi = m\bar{\psi}\psi.\]
+Since the right-hand side is a scalar, so is the left-hand side.
+
+The rule whereby the quantities (28.1) are obtained is obvious: they are constructed as if the matrices $\gamma^\mu$ formed a 4-vector, $\gamma^5$ were a pseudoscalar, and the $\bar{\psi}$ and $\psi$ on either side together formed a scalar.\fn{The ``pseudoscalar'' nature of $\gamma^5$ is itself in accordance with these rules, since
+\[\gamma^5 = \frac{i}{24} e_{\lambda\mu\nu\rho} \gamma^\lambda \gamma^\mu \gamma^\nu \gamma^\rho.\]} The non-existence of bilinear forms which are symmetrical 4-tensors is seen from the spinor representation and also from this rule: since the symmetrical combination of matrices is $\gamma^\mu\gamma^\nu + \gamma^\nu\gamma^\mu = 2g^{\mu\nu}$, any such form would reduce to a scalar.
+
+The second-quantized bilinear forms are obtained by replacing the $\psi$-functions in (28.1) by $\psi$-operators. For greater generality, we shall assume that the two $\psi$-operators relate to fields of different particles, denoted by suffixes $a$ and $b$. Let
+% Source PDF 117
+\origpage{103}%
+us see how such operator forms are transformed under charge conjugation. We have\fn{To derive the second of these equations from the first, we write
+\[\begin{aligned} \hat{\psi}^C &= [U^*(\hat{\psi}\gamma^{0*})]\gamma^0 \\ &= \tilde{\gamma}^0 U^* \gamma^0 \hat{\psi} \\ &= -\tilde{\gamma}^0 U^+ \gamma^0 \hat{\psi} \\ &= \tilde{\gamma}^0 \gamma^{0*} U^+ \hat{\psi} \\ &= U^+ \hat{\psi}, \end{aligned}\]
+using (26.3), (26.21) and the fact that $\gamma^0$ is Hermitian.}
+\[\hat{\psi}^C = U_C \hat{\psi}, \quad \hat{\psi}^C = U^+ \hat{\psi},\tag{28.3}\]
+and therefore, using (26.3) and (26.21),
+\[\begin{aligned} \hat{\psi}_a^C \hat{\psi}_b^C &= \hat{\psi}_a U^* U_C \hat{\psi}_b \\ &= -\hat{\psi}_a U^+ U_C \hat{\psi}_b \\ &= -\hat{\psi}_a \hat{\psi}_b, \\ \hat{\psi}_a^C \gamma^\mu \hat{\psi}_b^C &= \hat{\psi}_a U^* \gamma^\mu U_C \hat{\psi}_b \\ &= -\hat{\psi}_a U^+ \gamma^\mu U_C \hat{\psi}_b \\ &= \hat{\psi}_a \tilde{\gamma}^\mu \hat{\psi}_b. \end{aligned}\]
+When the operators are restored to their original order ($\hat{\psi}$ to the left of $\hat{\psi}$), the Fermi commutation rules (25.4) show that the sign of the product is changed (and moreover terms appear which are independent of the state of the field; we omit these, as in the corresponding treatment in \S{}13). Thus we have
+\[\hat{\psi}_a^C \hat{\psi}_b^C = \hat{\psi}_b \hat{\psi}_a, \quad \hat{\psi}_a^C \gamma^\mu \hat{\psi}_b^C = -\hat{\psi}_b \gamma^\mu \hat{\psi}_a.\]
+Proceeding similarly with the other forms, we find the results for charge conjugation\fn{It should be noticed that, for bilinear forms constructed from $\psi$-functions (not $\psi$-operators), the transformations (28.4) would have the opposite signs, since the return to the original order of the factors $\bar{\psi}$ and $\psi$ would not involve a change of sign.}
+\[\begin{aligned} C: \quad \hat{S}_{ab} \rightarrow \hat{S}_{ba}, & \quad \hat{P}_{ab} \rightarrow \hat{P}_{ba}, & \quad \hat{V}_{ab}^\mu \rightarrow -\hat{V}_{ba}^\mu, \\ \hat{A}_{ab}^\mu \rightarrow \hat{A}_{ba}^\mu, & \quad \hat{T}_{ab}^{\mu\nu} \rightarrow -\hat{T}_{ba}^{\mu\nu}. \end{aligned}\tag{28.4}\]
+The behaviour of these forms under time reversal may be ascertained similarly, remembering (see \S{}13) that this operation brings about a change in the order of the operators, so that, for example,
+\[(\hat{\psi}_a \hat{\psi}_b)^T = \hat{\psi}_b^T \hat{\psi}_a^T.\]
+
+% Source PDF 118
+\origpage{104}%
+Substituting here
+\[\hat{\psi}^T = U_T \hat{\hat{\psi}}, \quad \hat{\hat{\psi}}^T = -U_T^+ \hat{\psi},\tag{28.5}\]
+we obtain
+\[\begin{aligned} (\hat{\hat{\psi}}_a \hat{\hat{\psi}}_b)^T &= -\hat{\hat{\psi}}_b \tilde{U}_T U_T^+ \hat{\psi}_a \\ &= \hat{\hat{\psi}}_b U_T U_T^+ \hat{\psi}_a \\ &= \hat{\hat{\psi}}_b \hat{\psi}_a. \end{aligned}\]
+Treating the other forms in the same way, we obtain
+\[\begin{aligned} T: \quad \hat{S}_{ab} \rightarrow \hat{S}_{ba}, \quad \hat{P}_{ab} \rightarrow -\hat{P}_{ba}, \quad (\hat{V}^0, \hat{\mathbf{V}})_{ab} \rightarrow (\hat{V}^0, -\hat{\mathbf{V}})_{ba}, \\ (\hat{A}^0, \hat{\mathbf{A}})_{ab} \rightarrow (-\hat{A}^0, \hat{\mathbf{A}})_{ba}, \quad \hat{T}_{ab}^\nu = (\hat{\mathbf{p}}, \hat{\mathbf{a}})_{ab} \rightarrow (\hat{\mathbf{p}}, -\hat{\mathbf{a}})_{ba}, \end{aligned}\tag{28.6}\]
+where $\hat{\mathbf{p}}$ and $\hat{\mathbf{a}}$ are three-dimensional vectors equivalent to the components of $\hat{T}^{\mu\nu}$ as shown in (19.15).
+
+Under spatial inversion we have, in accordance with the tensor properties,\fn{To avoid any misunderstanding, it should be mentioned that the transformations $T$ and $P$ also involve a change in the arguments of the functions; the right-hand (transformed) sides in (28.6)--(28.7) are respectively functions of $x^T = (-t, \mathbf{r})$, $x^P = (t, -\mathbf{r})$, when the left-hand sides are functions of $x = (t, \mathbf{r})$.}
+\[\begin{aligned} P: \quad \hat{S}_{ab} \rightarrow \hat{S}_{ab}, \quad \hat{P}_{ab} \rightarrow -\hat{P}_{ab}, \quad (\hat{V}^0, \hat{\mathbf{V}})_{ab} \rightarrow (\hat{V}^0, -\hat{\mathbf{V}})_{ab}, \\ (\hat{A}^0, \hat{\mathbf{A}})_{ab} \rightarrow (-\hat{A}^0, \hat{\mathbf{A}})_{ba}, \quad \hat{T}_{ab}^\nu = (\hat{\mathbf{p}}, \hat{\mathbf{a}})_{ab} \rightarrow (-\hat{\mathbf{p}}, \hat{\mathbf{a}})_{ab}. \end{aligned}\tag{28.7}\]
+Finally, the simultaneous application of all three operations leaves all the $\hat{S}_{ab}$, $\hat{P}_{ab}$ and $\hat{T}_{ab}^{\mu\nu}$ unchanged, and changes the sign of all the $\hat{V}_{ab}^\mu$ and $\hat{A}_{ab}^\mu$, in agreement with the fact that this transformation is a 4-inversion: since 4-inversion is equivalent to a rotation of the 4-coordinates, it creates no difference between true tensors and pseudotensors of any rank.
+
+Let us now consider products of pairs of bilinear forms constructed from four different functions $\psi^a, \psi^b, \psi^c, \psi^d$. The result depends on which pairs of functions are multiplied together. It is possible, however, to reduce any such product to products of bilinear forms with specified pairs of factors (W. Pauli and M. Fierz, 1936). We shall derive the relationship on which this reduction is based.
+
+If we take the set of four-rowed matrices
+\[1, \gamma^5, \gamma^\mu, i\gamma^\mu \gamma^5, i\sigma^{\mu\nu},\tag{28.8}\]
+where 1 is the unit matrix, arrange these 16 ($=1+1+4+4+6$) matrices in any definite order and denote them by $\gamma^A$ ($A = 1, \dots, 16$), and also denote the same matrices with lowered 4-tensor indices ($\mu, \nu$) by $\gamma_A$, then they will have the following properties:
+\[\left. \begin{aligned} \text{tr } \gamma^A &= 0 & (\gamma^A \neq 1), \\ \gamma^A \gamma_A &= 1, & \frac{1}{4} \text{tr } \gamma^A \gamma_B = \delta_B^A. \end{aligned} \right\}\tag{28.9}\]
+% Source PDF 119
+\origpage{105}%
+The last of these shows that the matrices $\gamma^A$ are linearly independent. Since their number is equal to the number $(4 \times 4)$ of elements of a four-rowed matrix, the matrices $\gamma^A$ form a complete set in terms of which an arbitrary four-rowed matrix $\Gamma$ may be expressed:
+\[\Gamma = \sum_A c_A \gamma^A, \quad c_A = \frac{1}{4} \text{tr} \gamma_A \Gamma,\tag{28.10}\]
+or, in explicit form, with matrix suffixes $i, k = 1, 2, 3, 4$,
+\[\Gamma_{ik} = \frac{1}{4} \sum_A \Gamma_{lm} \gamma_{ml}^A \gamma_{Aik}.\]
+Assuming, in particular, that in the matrix $\Gamma$ only the element $\Gamma_{lm}$ is non-zero, we obtain the required relation (the ``completeness condition''):
+\[\delta_{ii} \delta_{km} = \frac{1}{4} \sum_A \gamma_{Aik} \gamma_{ml}^A.\tag{28.11}\]
+Multiplying both sides of this equation by $\bar{\psi}_i^a \psi_k^b \bar{\psi}_m^c \psi_l^d$, we have
+\[(\bar{\psi}^a \psi^d)(\bar{\psi}^c \psi^b) = \frac{1}{4} \sum_A (\bar{\psi}^a \gamma_A \psi^b)(\bar{\psi}^c \gamma^A \psi^d).\tag{28.12}\]
+This is one equation of the type mentioned above, reducing the product of two scalar bilinear forms to products of forms involving other pairs of factors.\fn{It should be mentioned, to avoid any misunderstanding, that we are referring here to forms constructed from $\psi$-functions. The sign of the transformation would be opposite for forms constructed from the anticommuting $\psi$-operators.}
+
+Other equations of the same type may be obtained from (28.12) by the changes
+\[\psi^d \rightarrow \gamma^B \psi^d, \quad \psi^b \rightarrow \gamma^C \psi^b,\]
+using the expansion
+\[\gamma^A \gamma^B = \sum_R c_R \gamma^R, \quad c_R = \frac{1}{4} \text{tr} \gamma^A \gamma^B \gamma_R\]
+(see the Problem).
+
+Here we may also give for future reference, the relation for two-rowed matrices which corresponds to (28.11). The complete set of linearly independent two-rowed matrices $\sigma^A$ ($A = 1, 2, 3, 4$) is
+\[1, \sigma_x, \sigma_y, \sigma_z.\tag{28.13}\]
+These have the properties
+\[\left. \begin{aligned} \text{tr} \sigma^A &= 0 & (\sigma^A \neq 1), \\ \frac{1}{2} \text{tr} \sigma^A \sigma^B &= \delta_{AB}. \end{aligned} \right\}\tag{28.14}\]
+% Source PDF 120
+\origpage{106}%
+The completeness condition is
+\[\begin{aligned}\delta_{\alpha\gamma}\delta_{\beta\delta} &= \frac{1}{2} \sum_A \sigma_{\alpha\beta}^A \sigma_{\delta\gamma}^A \\ &= \frac{1}{2} \sigma_{\alpha\beta} \cdot \sigma_{\delta\gamma} + \frac{1}{2} \delta_{\alpha\beta} \delta_{\delta\gamma}\end{aligned}\tag{28.15}\]
+($\alpha, \beta, \gamma, \delta = 1, 2$), or
+\[\sigma_{\alpha\beta} \cdot \sigma_{\delta\gamma} = -\frac{1}{2} \sigma_{\alpha\gamma} \cdot \sigma_{\delta\beta} + \frac{3}{2} \delta_{\alpha\gamma} \delta_{\delta\beta}.\tag{28.16}\]
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Derive formulae analogous to (28.12) for products of pairs of bilinear forms, $P, V, A, T$. 
+    SOLUTION. We use the notation
+\[\begin{aligned}J_S &= (\bar{\psi}^a \psi^b) (\bar{\psi}^c \psi^d), & J_P &= (\bar{\psi}^a \gamma^5 \psi^b) (\bar{\psi}^c \gamma^5 \psi^d), \\ J_V &= (\bar{\psi}^a \gamma^\mu \psi^b) (\bar{\psi}^c \gamma_\mu \psi^d), & J_A &= (\bar{\psi}^a i \gamma^\mu \gamma^5 \psi^b) (\bar{\psi}^c i \gamma_\mu \gamma^5 \psi^d), \\ J_T &= (\bar{\psi}^a i \sigma^{\mu\nu} \psi^b) (\bar{\psi}^c i \sigma_{\mu\nu} \psi^d),\end{aligned}\]
+and the same symbols with primes to denote the products with $\psi^b$ and $\psi^d$ interchanged. The method used above gives
+\[\begin{aligned}4J_S &= J_S + J_V + J_T + J_A + J_P, \\ 4J_V &= 4J_S - 2J_V + 2J_A - 4J_P, \\ 4J_T &= 6J_S - 2J_T + 6J_P, \\ 4J_A &= 4J_S + 2J_V - 2J_A - 4J_P, \\ 4J_P &= J_S - J_V + J_T - J_A + J_P,\end{aligned}\]
+the first of these equations being the same as (28.12).
+
+\section{The polarization density matrix}
+
+The dependence on the coordinates of the wave function $\psi$ which describes free motion with momentum $\mathbf{p}$ (a plane wave) reduces to a common factor $\e^{\ii \mathbf{p} \cdot \mathbf{r}}$, and the amplitude $u_p$ acts as a spin wave function. In such a state (a pure state), the particle is completely polarized (see QM, \S{}59). In the non-relativistic theory this means that the particle spin has a definite direction in space (more precisely, there exists a direction in which the spin component has the definite value $+\frac{1}{2}$). In the relativistic theory, this description of a state in an arbitrary frame of reference is not possible, because, as already mentioned in \S{}23, the spin vector is not conserved. The term ``pure state'' signifies only that the spin has a definite direction in the rest frame of the particle.
+
+In a state of partial polarization, there is no definite amplitude, but only a \emph{polarization density matrix} $\rho_{ik}$ ($i, k = 1, 2, 3, 4$ being bispinor indices). We define this matrix in such a way that in a pure state it reduces to products:
+\[\rho_{ik} = u_{pi} \bar{u}_{pk}.\tag{29.1}\]
+% Source PDF 121
+\origpage{107}%
+Accordingly the matrix $\rho$ is normalized by the condition
+\[\text{tr } \rho = 2m;\tag{29.2}\]
+cf.~(23.4).
+
+In a pure state, the mean value of the spin is given by the quantity
+\[\begin{aligned} \bar{\mathbf{s}} &= \frac{1}{2} \int \psi^* \Sigma \psi \dd^3x \\ &= \frac{1}{4\varepsilon} u_p^* \Sigma u_p \\ &= \frac{1}{4\varepsilon} \bar{u}_p \gamma^0 \Sigma u_p. \end{aligned}\tag{29.3}\]
+The corresponding expression for a state of partial polarization is
+\[\bar{\mathbf{s}} = \frac{1}{4\varepsilon} \text{tr}(\rho \gamma^0 \Sigma) = \frac{1}{4\varepsilon} \text{tr}(\rho \gamma^5 \gamma).\tag{29.4}\]
+The amplitudes $u_p$ and $\bar{u}_p$ satisfy the algebraic equations $(\gamma p - m)u_p = 0$, $\bar{u}_p(\gamma p - m) = 0$. The matrix (29.1) therefore satisfies the equations
+\[(\gamma p - m)\rho = \rho(\gamma p - m) = 0.\tag{29.5}\]
+The density matrix must satisfy similar linear equations in the general case of a state which is mixed (with respect to the spin); cf.~the analogous argument in QM, \S{}14.
+
+If we consider a free particle in its rest frame, the non-relativistic theory is applicable. In that theory the state of partial polarization is completely defined by three parameters, the components of the mean spin vector $\bar{\mathbf{s}}$ (see QM, \S{}59). It is therefore clear that the same parameters will define the polarization state after any Lorentz transformation, i.e.~for a moving particle.
+
+Let twice the mean spin vector in the rest frame be denoted by $\xi$; in a pure state $|\xi| = 1$, in a mixed state $|\xi| < 1$. For a four-dimensional description of the polarization state it is convenient to define a 4-vector $a^\mu$ which in the rest frame is the same as the three-dimensional vector $\xi$; since $\xi$ is an axial vector, $a^\mu$ is a 4-pseudovector. This 4-vector is orthogonal to the 4-momentum in the rest frame (in which $a^\mu = (0, \xi)$, $p^\mu = (m, 0)$); in any frame, we therefore have
+\[a^\mu p_\mu = 0.\tag{29.6}\]
+In any frame, moreover,
+\[a_\mu a^\mu = -\xi^2.\tag{29.7}\]
+The components of the 4-vector $a^\mu$ in a frame in which the particle is moving
+% Source PDF 122
+\origpage{108}%
+with velocity $\mathbf{v} = \mathbf{p}/\varepsilon$ are found by a Lorentz transformation from the rest frame, and are
+\[a^0 = \frac{|\mathbf{p}|}{m} \zeta_{\parallel}, \quad \mathbf{a}_{\perp} = \zeta_{\perp}, \quad a_{\parallel} = \frac{\varepsilon}{m} \zeta_{\parallel},\tag{29.8}\]
+where the suffixes $\parallel$ and $\perp$ denote the components of the vectors $\zeta$ and $\mathbf{a}$ parallel and perpendicular to the direction of $\mathbf{p}$.\fn{As regards their transformation properties, the components of the mean spin vector $\bar{s}$ (like those of any angular momentum) are, in relativistic mechanics, the space components of an antisymmetric tensor $S^{\lambda\mu}$. The 4-vector $a^\lambda$ is related to this tensor by the equations
+\[S^{\lambda\mu} = \frac{1}{2m} e^{\lambda\mu\nu\rho} a_\nu p_\rho, \quad a^\lambda = -\frac{2}{m} e^{\lambda\mu\nu\rho} S_{\mu\nu} p_\rho.\]
+It must be emphasized that, in an arbitrary frame of reference, the spatial part $\mathbf{a}$ of the 4-vector $a^\lambda$ is not the same as the vector $2\bar{s}$: we easily see that
+\[2\bar{s}_{\parallel} = \frac{1}{m} (a_{\parallel} \varepsilon - a^0 |\mathbf{p}|) = \zeta_{\parallel},\]
+\[2\bar{s}_{\perp} = \frac{\varepsilon}{m} \mathbf{a}_{\perp} = \frac{\varepsilon}{m} \zeta_{\perp}.\]} These formulae may be expressed in vector form:
+\[\mathbf{a} = \zeta + \frac{\mathbf{p}(\zeta \cdot \mathbf{p})}{m(\varepsilon + m)}, \quad a^0 = \frac{\mathbf{a} \cdot \mathbf{p}}{\varepsilon} = \frac{\mathbf{p} \cdot \zeta}{m}, \quad \mathbf{a}^2 = \zeta^2 + \frac{(\mathbf{p} \cdot \zeta)^2}{m^2}.\tag{29.9}\]
+Let us first consider the unpolarized state ($\zeta = 0$). The density matrix in this case can contain as parameters only the 4-momentum $p$. The only form for such a matrix which satisfies the equations (29.5) is
+\[\rho = \frac{1}{2}(\gamma p + m)\tag{29.10}\]
+(I. E. Tamm, 1930; H. B. G. Casimir, 1933). The constant coefficient is chosen in accordance with the normalization condition (29.2).
+
+In the general case of partial polarization ($\zeta \neq 0$), we seek the density matrix in the form
+\[\rho = \frac{1}{4m} (\gamma p + m) \rho'(\gamma p + m),\tag{29.11}\]
+which necessarily satisfies the equations (29.5). When $\zeta = 0$, the auxiliary matrix $\rho'$ must become a unit matrix; since $(\gamma p + m)^2 = 2m(\gamma p + m)$, (29.11) is then the same as (29.10). The matrix $\rho'$ must also contain the 4-vector $a$ linearly as a parameter, i.e.~must be of the form
+\[\rho' = 1 - A\gamma^5(\gamma a);\tag{29.12}\]
+the second term includes the ``scalar'' product of the pseudovector $a$ and the ``matrix 4-pseudovector'' $\gamma^5 \gamma$. To determine the coefficient $A$, we write the density
+% Source PDF 123
+\origpage{109}%
+matrix in the rest frame:
+\[\begin{aligned}\rho &= \frac{1}{4}m(1 + \gamma^0)(1 + A\gamma^5\gamma \cdot \xi)(1 + \gamma^0) \\ &= \frac{1}{2}m(1 + \gamma^0)(1 + A\gamma^5\gamma \cdot \xi)\end{aligned}\]
+and calculate the mean spin by (29.4). Using the rules given in \S{}22, we easily find that the only non-zero term in the trace is
+\[\begin{aligned}2\bar{s} &= \frac{1}{2m} \text{tr} (\rho\gamma^5\gamma) \\ &= -\frac{1}{4}A \text{tr} [(\gamma \cdot \xi)\gamma] \\ &= A\xi.\end{aligned}\]
+Equating this to $\xi$, we have $A = 1$. The final expression for $\rho$ is obtained by substituting (29.12) in (29.11) and interchanging the factors $\rho'$ and $\gamma p + m$; since $a$ and $p$ are orthogonal, the product $\gamma p$ anticommutes with $\gamma a$:
+\[(\gamma a)(\gamma p) = 2ap - (\gamma p)(\gamma a) = -(\gamma p)(\gamma a),\]
+and therefore commutes with $\gamma^5(\gamma a)$.
+
+Thus the density matrix of a partially polarized electron is given by the expression
+\[\rho = \frac{1}{2}(\gamma p + m)(1 - \gamma^5(\gamma a)) \tag{29.13}\]
+(L. Michel and A. S. Wightman, 1955). If the matrix $\rho$ is known, the 4-vector $a$ which describes the state can be found from
+\[a^\mu = \frac{1}{2m} \text{tr} (\rho\gamma^5\gamma^\mu), \tag{29.14}\]
+and the vector $\xi$ is therefore also known.
+
+The formulae for the density matrix of the positron are entirely analogous to those of the electron. If the positron (with 4-momentum $p$) were described by a positron amplitude $u_p^{(\text{pos})}$ and by a density matrix $\rho^{(\text{pos})}$ defined on the basis of this amplitude, then there would be no difference from the case of the electron, and the matrix $\rho^{(\text{pos})}$ would be given by the same formula (29.13). But, in actual calculations of cross-sections of scattering processes involving positrons, it is necessary (as we shall see below) to deal not with $u_p^{(\text{pos})}$ but with the ``negative frequency'' amplitudes $u_{-p}$. Accordingly, the polarization density matrix (which we denote by $\rho^{(-)}$) must be defined so as to reduce to $u_{-p,i}\bar{u}_{-p,k}$ for a pure state.
+
+According to (26.1), the positron amplitude $u_p^{(\text{pos})} = U_C\bar{u}_{-p}$. Conversely,
+\[u_{-p} = U_C\bar{u}_p^{(\text{pos})}, \quad \bar{u}_{-p} = U_C^+u_p^{(\text{pos})} = u_p^{(\text{pos})}U^*;\]
+% Source PDF 124
+\origpage{110}%
+cf.~(28.3). If
+\[\rho_{ik}^{(-)} = u_{-p,i}\bar{u}_{-p,k}, \quad \rho_{ik}^{(\text{pos})} = u_{pi}^{(\text{pos})}\bar{u}_{pk}^{(\text{pos})},\]
+then these formulae give
+\[\rho^{(-)} = U_C \tilde{\rho}^{(\text{pos})} U^*.\tag{29.15}\]
+Substituting for $\rho^{(\text{pos})}$ the expression (29.13), we obtain, after some simple rearrangements using (26.3) and (26.21),
+\[\rho^{(-)} = \frac{1}{2}(\gamma p - m)(1 - \gamma^5(\gamma a))\tag{29.16}\]
+In particular, for an unpolarized state
+\[\rho^{(-)} = \frac{1}{2}(\gamma p - m).\tag{29.17}\]
+In referring to positron density matrices below, we shall intend the matrices $\rho^{(-)}$, and the index (-) will be omitted; the matrices $\rho^{(\text{pos})}$ will not be needed in practice.
+
+In various calculations it will often be necessary to average over spin states an expression such as $\bar{u}Fu$ ($\equiv \bar{u}_i F_{ik} u_k$) where $F$ is a (four-rowed) matrix and $u$ is the bispinor amplitude of a state having a definite 4-momentum $p$. This averaging is equivalent to replacing the products $u_k \bar{u}_i$ by the density matrix $\rho_{ki}$ of a partially polarized state.
+
+In particular, complete averaging over two independent spin states is equivalent to changing to an unpolarized state, and, by (29.10), we have
+\[\frac{1}{2} \sum_{\text{polar}} \bar{u}_p F u_p = \frac{1}{2} \text{tr}(\gamma p + m) F.\tag{29.18}\]
+Similarly, for wave functions with negative frequency,
+\[\frac{1}{2} \sum_{\text{polar}} \bar{u}_{-p} F u_{-p} = \frac{1}{2} \text{tr}(\gamma p - m) F.\tag{29.19}\]
+If summation over spin states replaces averaging, the result is doubled.
+
+Let us see how the density matrix (29.13) tends to its non-relativistic limit. To do so, we use the rest frame of the electron. In the standard representation of the wave functions, the amplitudes $u_p$ in this frame have two components in the limit, and the density matrix must accordingly have two rows. For, in the rest frame,
+\[\rho = \frac{1}{2}m(\gamma^0 + 1)(1 - \gamma^5 \gamma \cdot \xi),\]
+and we find from the expressions (21.20) and (22.18) for the matrices $\gamma$
+\[\rho = \begin{pmatrix} \rho_{\text{non-r}} & 0 \\ 0 & 0 \end{pmatrix}, \quad \rho_{\text{non-r}} = m(1 + \sigma \cdot \xi),\tag{29.20}\]
+% Source PDF 125
+\origpage{111}%
+the zeros denoting two-rowed null matrices. If we use the normalization of the density matrix to unity ($\text{tr } \rho_{\text{non-r}} = 1$), as is customary in the non-relativistic theory, instead of the normalization to $2m$, then the above expression must be divided by $2m$, giving
+\[\frac{1}{2}(1 + \bm{\sigma} \cdot \bm{\zeta})\]
+in agreement with QM, (59.4), (59.5).
+
+Similarly, the non-relativistic limit for the positron density matrix is
+\[\rho = \begin{pmatrix} 0 & 0 \\ 0 & \rho_{\text{non-r}} \end{pmatrix}, \quad \rho_{\text{non-r}} = -m(1 + \bm{\sigma} \cdot \bm{\zeta}).\]
+Finally, there is a simpler expression for the density matrix in the ultra-relativistic case. Putting in (29.8) $|\mathbf{p}| \approx \varepsilon$ (and thereby neglecting small quantities of order $(m/\varepsilon)^2$), substituting these expressions in (29.13) or (29.16), and taking the direction of $\mathbf{p}$ as the $x$-axis, we can write
+\[\rho = \frac{1}{2}[\varepsilon(\gamma^0 - \gamma^1) \pm m] \left[ 1 - \gamma^5 \left( \frac{\varepsilon}{m} (\gamma^0 - \gamma^1) \zeta_{\parallel} + \bm{\zeta}_{\perp} \cdot \bm{\gamma}_{\perp} \right) \right],\]
+where the upper sign refers to the electron and the lower sign to the positron. When the product is expanded, the leading terms cancel, and those of the next order give
+\[\rho = \frac{1}{2}\varepsilon(\gamma^0 - \gamma^1)[1 - \gamma^5(\pm \zeta_{\parallel} + \bm{\zeta}_{\perp} \cdot \bm{\gamma}_{\perp})]\]
+or, again writing $\varepsilon(\gamma^0 - \gamma^1)$ in the form $\gamma p$,
+\[\rho = \frac{1}{2}(\gamma p)[1 - \gamma^5(\pm \zeta_{\parallel} + \bm{\zeta}_{\perp} \cdot \bm{\gamma}_{\perp})].\tag{29.21}\]
+This is the required expression for the density matrix in the ultra-relativistic case. It should be noticed that all the components of the polarization vector $\bm{\zeta}$ appear in this expression equivalently, as terms of the same order of magnitude. It will be recalled that $\zeta_{\parallel}$ is the component of this vector parallel (if $\zeta_{\parallel} > 0$) or antiparallel (if $\zeta_{\parallel} < 0$) to the particle momentum. In particular, for a helicity state of the particle, $\zeta_{\parallel} = 2\lambda = \pm 1$; the density matrix then has an especially simple form,
+\[\rho = \frac{1}{2} \gamma p (1 \pm 2\lambda \gamma^5),\tag{29.22}\]
+which is, as it should be, the same as the neutrino or antineutrino density matrix, these being particles with zero mass and definite helicity (see \S{}30).
+
+\section{Neutrinos}
+
+We have seen in \S{}20 that the necessity of two spinors ($\xi$ and $\eta$) to describe a particle with spin $\frac{1}{2}$ is due to the mass of the particle. This necessity disappears if the mass is zero. The wave equation which describes such a particle can be derived from a
+% Source PDF 126
+\origpage{112}%
+single spinor, say the dotted spinor $\eta$:
+\[\hat{p}^{\alpha\beta}\eta_{\beta} = 0, \tag{30.1}\]
+or, equivalently,
+\[(\hat{p}_0 + \hat{\mathbf{p}} \cdot \bm{\sigma})\eta = 0. \tag{30.2}\]
+It has also been noted in \S{}20 that the wave equation containing the mass $m$ is necessarily symmetrical with respect to inversion (the transformation (20.4)). When the particle is described by a single spinor, this symmetry is lost, but it is not needed, since symmetry with respect to inversion is not a universal property of Nature.
+
+The energy and momentum of a particle with $m = 0$ are related by $\varepsilon = |\mathbf{p}|$. For a plane wave ($\eta_p \sim e^{-ipx}$), equation (30.2) therefore gives
+\[(\mathbf{n} \cdot \bm{\sigma})\eta_p = -\eta_p, \tag{30.3}\]
+where $\mathbf{n}$ is a unit vector in the direction of $\mathbf{p}$. A similar equation,
+\[(\mathbf{n} \cdot \bm{\sigma})\eta_{-p} = -\eta_{-p}, \tag{30.4}\]
+applies to a wave with ``negative frequency'' ($\eta_{-p} \sim e^{ipx}$).
+
+The second-quantized $\psi$-operator is
+\[\left. \begin{aligned} \hat{\eta} &= \sum_{\mathbf{p}} (\eta_p \hat{a}_{\mathbf{p}} + \eta_{-p} \hat{b}_{\mathbf{p}}^+), \\ \hat{\eta}^+ &= \sum_{\mathbf{p}} (\eta_p^* \hat{a}_{\mathbf{p}}^+ + \eta_{-p}^* \hat{b}_{\mathbf{p}}). \end{aligned} \right\} \tag{30.5}\]
+Hence it follows, as usual, that $\eta_{-p}^*$ are the wave functions of the antiparticle.
+
+The definition (20.1) of the operators $\hat{p}^{\alpha\beta}$ shows that $\hat{p}^{\alpha\beta*} = -\hat{p}^{\alpha\beta}$. The complex conjugate spinor $\eta^*$ therefore satisfies the equations $\hat{p}^{\alpha\beta}\eta_{\beta}^* = 0$, or, equivalently,
+\[\hat{p}_{\alpha\beta}\eta^{\beta*} = 0.\]
+We write $\eta^{\beta*} = \xi^{\beta}$, thus expressing the fact that complex conjugation changes the dotted to the undotted spinor. The wave function of the antiparticle then satisfies the equation
+\[\hat{p}_{\alpha\beta}\xi^{\beta} = 0, \tag{30.6}\]
+or
+\[(\hat{p}_0 - \hat{\mathbf{p}} \cdot \bm{\sigma})\xi = 0. \tag{30.7}\]
+Hence, for a plane wave,
+\[(\mathbf{n} \cdot \bm{\sigma})\xi_p = \xi_p. \tag{30.8}\]
+% Source PDF 127
+\origpage{113}%
+But $\frac{1}{2}\mathbf{n} \cdot \bm{\sigma}$ is the operator which projects the spin on the direction of motion. Equations (30.3) and (30.8) therefore signify that states of the particle with a definite momentum are necessarily helicity states, for which the spin component in the direction of motion has a definite value. If the particle spin is opposite to the momentum (helicity $-\frac{1}{2}$), then the antiparticle spin is along the momentum (helicity $+\frac{1}{2}$).
+
+The \emph{neutrinos} which occur in Nature appear to be particles possessing these properties. The particle with helicity $-\frac{1}{2}$ is conventionally called the neutrino, and that with helicity $+\frac{1}{2}$ the antineutrino.\fn{The existence of neutrinos was theoretically predicted by W. Pauli (1931) in order to explain the properties of $\beta$-decay. Equation (30.1) was first discussed by H. Weyl (1929). The neutrino theory based on these equations was evolved by L. D. Landau, T. D. Lee and C. N. Yang, and A. Salam (1957).}
+
+In connection with the fact that the neutrino states are not degenerate with respect to spin directions, reference should be made to the comment in \S{}8 that a massless particle has only axial symmetry about the direction of the momentum. For a strictly neutral particle (the photon), this symmetry includes both rotations about the axis and reflections in planes passing through the axis. For the neutrino, there is no reflection symmetry, leaving only the group of rotations about the axis, which conserve the angular momentum component along the axis and do not change its sign. The symmetry with respect to reflections exists only if the particle is at the same time replaced by the antiparticle.
+
+It should also be noted that the necessarily longitudinal polarization signifies that the spin of the neutrino cannot be distinguished from its orbital momentum, just as with the necessarily transverse photon fields (\S{}6).
+
+From one spinor $\eta$ (or $\xi$), only four bilinear combinations can be constructed, which together form the 4-vector
+\[j^\mu = (\eta^* \eta, \eta^* \bm{\sigma} \eta).\tag{30.9}\]
+It is easily verified that the equations
+\[(\hat{p}_0 + \hat{\mathbf{p}} \cdot \bm{\sigma}) \eta = 0, \quad \eta^* (\hat{p}_0 - \hat{\mathbf{p}} \cdot \bm{\sigma}) = 0\]
+imply the continuity equation $\partial_\mu j^\mu = 0$, so that $j^\mu$ acts as a particle current density 4-vector.
+
+It is convenient to normalize neutrino plane waves in a manner similar to that used in \S{}23 for particles possessing mass:
+\[\eta_p = \frac{1}{\sqrt{(2\varepsilon)}} u_p e^{-ipx}, \quad \eta_{-p} = \frac{1}{\sqrt{(2\varepsilon)}} u_{-p} e^{ipx},\tag{30.10}\]
+the spinor amplitudes being normalized by the invariant condition
+\[\mathbf{u}_{\pm p}^*(1, \bm{\sigma}) u_{\pm p} = 2(\varepsilon, \mathbf{p}).\tag{30.11}\]
+The particle density and particle current density are then $j^0 = 1$, $\mathbf{j} = \mathbf{p}/\varepsilon = \mathbf{n}$.
+
+Since a free neutrino with a given momentum is always completely polarized, there
+% Source PDF 128
+\origpage{114}%
+are no states which are mixed (with respect to the spin). It may nevertheless be convenient to define a two-rowed polarization ``density matrix'' simply as the spinor of rank two
+\[\rho_{\alpha\beta} = u_{\alpha} u_{\beta}^*, \tag{30.12}\]
+for which $\text{tr } \rho = 2\varepsilon$. An expression for this matrix can be obtained by noting that it must satisfy the equations
+\[(\varepsilon + \mathbf{p} \cdot \bm{\sigma})\rho = \rho(\varepsilon + \mathbf{p} \cdot \bm{\sigma}) = 0.\]
+Hence we have
+\[\rho = \varepsilon - \mathbf{p} \cdot \bm{\sigma}. \tag{30.13}\]
+In the consideration of various interaction processes, neutrinos may appear together with other particles having spin $\frac{1}{2}$ and possessing mass, which are therefore described by four-component wave functions. In such cases it is convenient to retain uniformity of notation by formally defining for the neutrino also a ``bispinor'' wave function having two components zero:
+\[\psi = \begin{pmatrix} 0 \\ \eta \end{pmatrix}.\]
+But this form of $\psi$ is in general not preserved in another (non-spinor) representation. This difficulty can be overcome by noting that in the spinor representation we have identically
+\[\frac{1 + \gamma^5}{2} \begin{pmatrix} \xi \\ \eta \end{pmatrix} = \begin{pmatrix} 0 \\ \eta \end{pmatrix}, \quad (\eta^* \xi^*) \frac{1 - \gamma^5}{2} = (\eta^* 0),\]
+where $\xi$ is an arbitrary ``makeweight'' spinor which does not appear in the final result; the matrix $\gamma^5$ is given by (22.18). The condition for a true ``two-component'' neutrino will therefore be maintained when it is described by a four-component $\psi$ in any representation, if $\psi$ is taken to be the solution of Dirac's equation with $m = 0$:
+\[(\gamma p)\psi = 0, \tag{30.14}\]
+subject to the additional condition $\frac{1}{2}(1 + \gamma^5)\psi = \psi$, or
+\[\gamma^5 \psi = \psi, \tag{30.15}\]
+This condition may be taken into account by replacing $\psi$ and $\bar{\psi}$, wherever they would occur, by the following expressions:
+\[\psi \rightarrow \frac{1 + \gamma^5}{2} \psi, \quad \bar{\psi} \rightarrow \bar{\psi} \frac{1 - \gamma^5}{2}. \tag{30.16}\]
+% Source PDF 129
+\origpage{115}%
+For example, using these expressions in $\bar{\psi}\gamma^\mu\psi$, the current density 4-vector may be written in the form
+\[\begin{aligned} j^\mu &= \frac{1}{4}\bar{\psi}(1 - \gamma^5)\gamma^\mu(1 + \gamma^5)\psi \\ &= \frac{1}{2}\bar{\psi}\gamma^\mu(1 + \gamma^5)\psi. \end{aligned}\tag{30.17}\]
+In the same way, the four-rowed neutrino density matrix becomes
+\[\rho = \frac{1}{4}(1 + \gamma^5)(\gamma p)(1 - \gamma^5) = \frac{1}{2}(1 + \gamma^5)(\gamma p).\tag{30.18}\]
+In the spinor representation it reduces, as it should, to the two-rowed matrix (30.13),
+\[\rho = \begin{pmatrix} 0 & 0 \\ \varepsilon - \sigma \cdot \mathbf{p} & 0 \end{pmatrix}.\]
+The corresponding formulae for the antineutrino differ from those given above by a change of the sign of $\gamma^5$.
+
+The neutrino is an electrically neutral particle, but, with the properties described above, it is not a strictly neutral particle. Here it must be noted that the ``neutrino field'' described by a two-component spinor is equivalent, as regards the number of possible particle states (but not, of course, as regards its other physical properties) to a strictly neutral field described by a four-component bispinor. Instead of states of particles and antiparticles with definite helicity, we should here have the same number of states of one particle with two possible values of the helicity, and the property of symmetry with respect to inversion would automatically occur. However, the zero mass of the ``four-component'' neutrino would be, so to speak, ``accidental'', since it would be unrelated to the symmetry properties of the wave equation describing the neutrino (which allows also a non-zero mass). The various interactions of such a particle would therefore necessarily imply the existence of a small but not zero rest mass.
+
+\section{The wave equation for a particle with spin 3/2}
+
+A particle with spin 3/2 is described, in its rest frame, by a three-dimensional symmetrical spinor of rank three (having $2s + 1 = 4$ independent components). Correspondingly, in an arbitrary frame of reference, its description may involve the 4-spinors $\xi^{\alpha\beta\gamma}$, $\eta_{\alpha\beta\gamma}$ and $\zeta^{\alpha\beta\gamma}$, $\chi_{\alpha\beta\gamma}$, each of which is symmetrical in all the indices of one kind (dotted or undotted). The spinors in each pair are interchanged by inversion.
+
+In order that the 4-spinors $\xi^{\alpha\beta\gamma}$ and $\eta_{\alpha\beta\gamma}$ should become in the rest frame 3-spinors symmetrical in all three indices, they must satisfy the conditions
+\[\hat{p}^{\dot{\alpha}\beta} \eta_{\dot{\alpha}\beta\gamma} = 0, \quad \hat{p}_{\alpha\beta} \xi^{\alpha\beta\dot{\gamma}} = 0:\tag{31.1}\]
+in the rest frame we have
+\[\hat{p}^{\dot{\alpha}\beta} \rightarrow \hat{p}_0 \delta_\alpha^\beta = m \delta_\alpha^\beta,\]
+% Source PDF 130
+\origpage{116}%
+as is seen from (20.1), and the conditions (31.1) therefore imply the equations
+\[\delta_\alpha^\beta \eta'^\alpha_{\beta\gamma} = 0, \quad \delta_\alpha^\beta \xi'^\alpha_{\beta\gamma} = 0,\]
+where the primed letters denote the corresponding three-dimensional spinors. Thus these spinors give zero on contraction with respect to the indices $\alpha$, $\beta$, which means that they are symmetrical in these two indices, and hence in all three.
+
+The differential relations between the spinors $\xi$ and $\eta$ are
+\[\left. \begin{aligned} \hat{p}^{\delta\gamma} \eta_{\alpha\delta}^{\beta} &= m \xi_\alpha^{\beta\gamma}, \\ \hat{p}_{\delta\gamma} \xi_\alpha^{\beta\gamma} &= m \eta_{\alpha\delta}^{\beta}. \end{aligned} \right\}\tag{31.2}\]
+The conditions (31.1) ensure that the left-hand sides of (31.2) vanish on contraction with respect to any other pair of indices, and hence that these quantities are symmetrical in $\beta$, $\gamma$ or $\alpha$, $\delta$. In the rest frame, the three-dimensional spinors $\xi'$ and $\eta'$ are the same according to (31.2). On eliminating $\eta$ or $\xi$ from (31.2), we find that each component of the spinors $\xi$ and $\eta$ satisfies the second-order equation
+\[(\hat{p}^2 - m^2) \xi^{\alpha\beta\gamma} = 0.\tag{31.3}\]
+The equations (31.1), (31.2) form a complete set of wave equations for a particle with spin $3/2$. No further results would be obtained by using the spinors $\zeta$ and $\chi$. Their structure is as follows:
+\[\begin{aligned} m \zeta^{\alpha\beta\gamma} &= \hat{p}^{\alpha\delta} \eta_\delta^{\beta\gamma}, \\ m \chi_{\alpha\beta\gamma} &= \hat{p}_{\alpha\delta} \xi_{\beta\gamma}^\delta. \end{aligned}\]
+The equations of particles with spin $3/2$ can also be put in a different form, using the vectorial properties of spinors (W. Rarita and J. Schwinger, 1941; A. S. Davydov and I. E. Tamm, 1942). One four-dimensional vector index $\mu$ is assigned to a pair of spinor indices $\alpha\beta$. Thus the components $\xi^{\alpha\beta\gamma}$ of the spinor of rank three can be put into correspondence with the components of the ``mixed'' quantities $\psi_\mu^\gamma$, which have one vector and one spinor index. Similarly, the spinor $\eta^{\beta\alpha\gamma}$ is correlated with $\psi_\mu^\gamma$, and the two spinors together correspond to a ``vector'' bispinor $\psi_\mu$ (omitting the bispinor index). The wave equation then becomes a ``Dirac equation'' for each of the vector components $\psi_\mu$:
+\[(\gamma \hat{p} - m) \psi_\mu = 0,\tag{31.4}\]
+with the added condition
+\[\gamma^\mu \psi_\mu = 0.\tag{31.5}\]
+Using the expressions for the matrices $\gamma^\mu$ in the spinor representation and the\fn{See the paper by Fierz and Pauli, cited in \S{}15, concerning the Lagrangian formulation of these equations.}
+
+% Source PDF 131
+\origpage{117}%
+relations (18.6), (18.7) between the spinor and vector components, we can easily verify that equation (31.4) implies equations (31.2), and that the condition (31.5) is equivalent to the condition for the spinors $\xi^{\alpha\beta\gamma}$ and $\eta^{\alpha\beta\gamma}$ to be symmetrical in the indices $\beta\gamma$ or $\beta\gamma$. Multiplying (31.4) by $\gamma^\mu$ and using (31.5), we find
+\[\gamma^\mu \gamma^\nu \hat{p}_\nu \psi_\mu = 0,\]
+or, with the commutation rules for the matrices $\gamma^\mu$,
+\[2g^{\mu\nu} \hat{p}_\nu \psi_\mu - \gamma^\nu \hat{p}_\nu \gamma^\mu \psi_\mu = 0.\tag{31.6}\]
+The second term in turn is zero by (31.5), and the first term gives
+\[\hat{p}^\mu \psi_\mu = 0.\tag{31.7}\]
+This condition, which is implied by (31.4), (31.5), is easily seen to be equivalent to the conditions (31.1).
+
+Finally, yet another way of expressing the wave equation is to use quantities $\psi_{ikl}$ ($i, k, l = 1, 2, 3, 4$) with three bispinor indices, in which they are symmetrical (V. Bargmann and E. P. Wigner, 1948). The set of these quantities is equivalent to the components of all four spinors $\xi, \eta, \zeta, \chi$. The wave equation becomes a set of ``Dirac equations''
+\[\hat{p}_\mu \gamma^\mu_{im} \psi_{mkl} = m \psi_{ikl}.\tag{31.8}\]
+We easily see that these equations yield the necessary number (four) of independent components $\psi_{ikl}$, and there is therefore no need to impose any further conditions. In the rest frame, (31.8) becomes
+\[\gamma^0_{im} \psi_{mkl} = \psi_{ikl},\]
+according to which all the components with $i, k, l = 3, 4$ are zero (in the standard representation), i.e.~the $\psi_{ikl}$ reduce to the components of a three-dimensional spinor of rank three.
+
+The results given above have an obvious generalization for particles with any half-integral spin $s$. In the description by equations of the form (31.4), (31.5), the wave function is a symmetrical 4-tensor of rank $\frac{1}{2}(2s-1)$ with one bispinor index. In the description by equations of the form (31.8), the wave function has $2s$ bispinor indices and is symmetrical in these.

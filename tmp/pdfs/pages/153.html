@@ -1,0 +1,54 @@
+<div data-bbox="49 27 91 45" data-label="Page-Header">
+<p>§36</p>
+</div>
+<div data-bbox="348 27 648 45" data-label="Page-Header">
+<p>Motion in a Coulomb Field</p>
+</div>
+<div data-bbox="909 27 953 45" data-label="Page-Header">
+<p>139</p>
+</div>
+<div data-bbox="49 60 402 79" data-label="Text">
+<p>relativistic case (<math>\epsilon \gg m</math>, <math>\nu \approx Z\alpha</math>):</p>
+</div>
+<div data-bbox="302 98 953 136" data-label="Equation-Block">
+<math display="block">e^{2i\delta_\kappa} = \frac{\kappa}{\gamma - iZ\alpha} \frac{\Gamma(\gamma + 1 - iZ\alpha)}{\Gamma(\gamma + 1 + iZ\alpha)} e^{i\pi(1-\gamma)}. \quad (36.19)</math>
+</div>
+<div data-bbox="49 154 953 230" data-label="Text">
+<p>The expression (36.16) differs from (35.8) only by the logarithmic term in the argument of the trigonometric function. As in Schrödinger's equation, the slowness of the decrease of the Coulomb potential affects the phase of the wave, which becomes a slowly varying function of <math>r</math>.</p>
+</div>
+<div data-bbox="85 229 859 250" data-label="Text">
+<p>Analytical continuation into the region <math>\epsilon &lt; m</math> gives, in place of (36.18),</p>
+</div>
+<div data-bbox="272 268 953 305" data-label="Equation-Block">
+<math display="block">e^{2i\delta_\kappa} = \frac{\kappa - Z\alpha m/\lambda}{\gamma - Z\alpha \epsilon/\lambda} \frac{\Gamma(\gamma + 1 - Z\alpha \epsilon/\lambda)}{\Gamma(\gamma + 1 + Z\alpha \epsilon/\lambda)} e^{i\pi(1-\gamma)}. \quad (36.20)</math>
+</div>
+<div data-bbox="49 323 953 400" data-label="Text">
+<p>This expression has poles at the points where <math>\gamma + 1 - Z\alpha \epsilon/\lambda = 1 - n_r</math>, <math>n_r = 1, 2, \dots</math> (poles of the gamma function in the numerator), and also at the point <math>\gamma - Z\alpha \epsilon = -n_r = 0</math> (if also <math>\kappa &lt; 0</math>); these points coincide with the discrete energy levels, as they should.</p>
+</div>
+<div data-bbox="85 401 550 420" data-label="Text">
+<p>Near any of the poles with <math>n_r \neq 0</math>, we have</p>
+</div>
+<div data-bbox="264 437 730 477" data-label="Equation-Block">
+<math display="block">e^{2i\delta_\kappa} \approx \frac{(Z\alpha m/\lambda - \kappa) e^{i\pi(1-\gamma)}}{n_r \Gamma(2\gamma + 1 + n_r)} \Gamma(\gamma + 1 - Z\alpha \epsilon/\lambda).</math>
+</div>
+<div data-bbox="49 496 953 534" data-label="Text">
+<p>The form of the gamma function near its pole is found by means of the familiar formula <math>\Gamma(z)\Gamma(1-z) = \pi/\sin \pi z</math>:</p>
+</div>
+<div data-bbox="205 550 773 664" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Gamma\left(\gamma + 1 - \frac{Z\alpha \epsilon}{\lambda}\right) &amp;\approx \frac{\pi}{\Gamma(n_r) \sin \pi(\gamma + 1 - Z\alpha \epsilon/\lambda)}, \\ \sin \pi(\gamma + 1 - Z\alpha \epsilon/\lambda) &amp;\approx \pi \cos \pi n_r \cdot \frac{d}{d\epsilon} \left( \frac{Z\alpha \epsilon}{\lambda} \right) \cdot (\epsilon - \epsilon_0) \\ &amp;= (-1)^{n_r} (\pi Z\alpha m^2/\lambda^3) (\epsilon - \epsilon_0), \end{aligned}</math>
+</div>
+<div data-bbox="49 680 527 699" data-label="Text">
+<p>where <math>\epsilon_0</math> is the energy level. Thus we have<sup>†</sup></p>
+</div>
+<div data-bbox="254 715 950 753" data-label="Equation-Block">
+<math display="block">e^{2i\delta_\kappa} \approx (-1)^{1+n_r} \frac{e^{-i\pi\gamma} (Z\alpha m/\lambda - \kappa)}{n_r! \Gamma(2\gamma + 1 + n_r)} \frac{\lambda^3}{Z\alpha m^2} \frac{1}{\epsilon - \epsilon_0}. \quad (36.21)</math>
+</div>
+<div data-bbox="45 771 950 886" data-label="Text">
+<p>At the end of §35 a formula (35.11) was derived which relates the residue of the function <math>e^{2i\delta_\kappa}</math> at its pole to the coefficient in the asymptotic expression for the wave function of the corresponding bound state. For a Coulomb field, however, the formula (35.10) must be slightly modified, because the constant phase shift <math>\delta_\kappa</math> in (35.7) is replaced in (36.16) by the sum <math>\delta_\kappa + \nu \log 2pr</math>. We must therefore replace <math>e^{2i\delta_\kappa}</math> on the left-hand side of (35.11) by</p>
+</div>
+<div data-bbox="278 902 708 924" data-label="Equation-Block">
+<math display="block">\exp(2i\delta_\kappa + 2i\nu \log 2pr) \rightarrow e^{2i\delta_\kappa} (2i\lambda r)^{2(n_r+\gamma)}.</math>
+</div>
+<div data-bbox="45 936 525 954" data-label="Footnote">
+<p><sup>†</sup> This formula is easily seen to be valid even if <math>n_r = 0</math>.</p>
+</div>

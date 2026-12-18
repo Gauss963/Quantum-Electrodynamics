@@ -1,0 +1,815 @@
+% Source PDF 132
+\chapter{Particles in an External Field}
+\origpage{118}%
+\section{Dirac's equation for an electron in an external field}
+
+\lead{The} wave equations of free particles express essentially only those properties which depend on the general requirements of space-time symmetry. Physical processes involving the particles, however, depend on their interaction properties.
+
+The description of the electromagnetic interactions of particles in relativistic quantum theory can be effected by a generalization of the method used in classical non-relativistic quantum theory.
+
+This method, however, is applicable to the description of electromagnetic interactions only of particles that are not capable of strong interactions. These include electrons (and positrons), and the very wide domain of electron quantum electrodynamics is therefore accessible to the existing theory. There are also unstable particles, the muons, which are not capable of strong interactions; they are described by the same quantum electrodynamics as regards phenomena occurring in times short in comparison with their lifetime (with respect to weak interactions).
+
+In this chapter we shall discuss problems of quantum electrodynamics which fall within the scope of single-particle theory. These are problems in which the number of particles is unchanged, and the interaction can be represented in terms of an external electromagnetic field. Besides the conditions which ensure that the external field may be regarded as given, there are conditions arising from ``radiative corrections'' which also impose limits on the validity of such a theory.
+
+The wave equation of an electron in a given external field can be derived in the same way as in the non-relativistic theory (QM, \S{}111). Let $A^\mu = (\Phi, \mathbf{A})$ be the 4-potential of the external electromagnetic field ($\mathbf{A}$ being the vector potential and $\Phi$ the scalar potential). We obtain the desired equation on replacing the 4-momentum operator $\hat{p}$ in Dirac's equation by $\hat{p} - e\mathbf{A}$, where $e$ is the charge on the particle\fn{The charge together with its sign is meant, so that for the electron $e = -|e|$.}:
+\[[\gamma(\hat{p} - e\mathbf{A}) - m]\psi = 0.\tag{32.1}\]
+The corresponding Hamiltonian is found by making the same change in (21.13):
+\[\hat{H} = \alpha \cdot (\hat{p} - e\mathbf{A}) + \beta m + e\Phi.\tag{32.2}\]
+The invariance of Dirac's equation under gauge transformations of the electromagnetic field potential is shown by the fact that it is unchanged in form if the transformation $A \rightarrow A + i\hat{p}\chi$ (where $\chi$ is an arbitrary function) is accompanied by
+% Source PDF 133
+\origpage{119}%
+the following transformation of the wave function:\fn{The transformation (32.3) with a function $\chi(t, \mathbf{r})$ is sometimes called a \emph{local gauge transformation}, in contrast to the \emph{global gauge transformation} (12.10) with a constant phase $\alpha$.}
+\[\psi \rightarrow \psi e^{iex};\tag{32.3}\]
+cf.~the corresponding transformation for Schrödinger's equation in QM, \S{}111.
+
+The current density is expressed in terms of the wave function by the same formula (21.11),
+\[j = \bar{\psi}\gamma\psi,\]
+as when there is no external field. It is easily seen that, when the calculations used in deriving (21.11) are repeated with the equation (32.1) (and the equation (32.4) below), the external field disappears, and the continuity equation contains the same expression for the current as previously.
+
+Let us apply the operation of charge conjugation to equation (32.1). To do so, we write the equation
+\[\bar{\psi}[\gamma(\hat{p} + eA) + m] = 0,\tag{32.4}\]
+which is obtained as the complex conjugate of (32.1), in the same way as equation (21.9) was derived in Chapter III, and using the fact that the 4-vector $A$ is real. Putting this equation in the form
+\[[\tilde{\gamma}(\hat{p} + eA) + m]\bar{\psi} = 0,\]
+multiplying it on the left by the matrix $U_C$ and using the relations (26.3), we find
+\[[\gamma(\hat{p} + eA) - m](\hat{C}\psi) = 0.\tag{32.5}\]
+Thus the charge-conjugate wave function satisfies an equation which differs from the original equation by a change in the sign of the charge. The operation of charge conjugation, however, corresponds to a change from particles to antiparticles. We see that, if the particles possess an electric charge, the signs of the electron and positron charges are necessarily opposite.
+
+The first-order equations (32.1) can be transformed into second-order equations by applying to them the operator $\gamma(\hat{p} - eA) + m$:
+\[[\gamma^\mu\gamma^\nu(\hat{p}_\mu - eA_\mu)(\hat{p}_\nu - eA_\nu) - m^2]\psi = 0.\]
+The product $\gamma^\mu\gamma^\nu$ may be written as follows:
+\[\begin{aligned} \gamma^\mu\gamma^\nu &= \frac{1}{2}(\gamma^\mu\gamma^\nu + \gamma^\nu\gamma^\mu) + \frac{1}{2}(\gamma^\mu\gamma^\nu - \gamma^\nu\gamma^\mu) \\ &= g^{\mu\nu} + \sigma^{\mu\nu}, \end{aligned}\]
+% Source PDF 134
+\origpage{120}%
+where $\sigma^{\mu\nu}$ is the antisymmetric ``matrix 4-tensor'' (28.2). On multiplying by $\sigma^{\mu\nu}$ we can antisymmetrize by the substitution
+\[\begin{aligned} (\hat{p}_\mu - eA_\mu)(\hat{p}_\nu - eA_\nu) &\rightarrow \frac{1}{2}\{(\hat{p}_\mu - eA_\mu)(\hat{p}_\nu - eA_\nu)\}_- \\ &= \frac{1}{2}e(-A_\mu\hat{p}_\nu + \hat{p}_\nu A_\mu - \hat{p}_\mu A_\nu + A_\nu\hat{p}_\mu) \\ &= \frac{1}{2}ie(\partial_\nu A_\mu - \partial_\mu A_\nu) \\ &= -\frac{1}{2}ieF_{\mu\nu} \end{aligned}\]
+(with $F_{\mu\nu} = \partial_\mu A_\nu - \partial_\nu A_\mu$ the electromagnetic field tensor). The result is the second-order equation
+\[[(\hat{p} - eA)^2 - m^2 - \frac{1}{2}ieF_{\mu\nu}\sigma^{\mu\nu}]\psi = 0.\tag{32.6}\]
+The product $F_{\mu\nu}\sigma^{\mu\nu}$ may be written in three-dimensional form in terms of the components
+\[\sigma^{\mu\nu} = (\alpha, i\Sigma), \quad F^{\mu\nu} = (-\mathbf{E}, \mathbf{H}).\]
+Then
+\[[(\hat{p} - eA)^2 - m^2 + e\Sigma \cdot \mathbf{H} - ie\alpha \cdot \mathbf{E}]\psi = 0,\tag{32.7}\]
+or, in ordinary units,
+\[\left[ \left( \frac{i\hbar}{c} \frac{\partial}{\partial t} - \frac{e}{c} \Phi \right)^2 - \left( i\hbar \nabla + \frac{e}{c} \mathbf{A} \right)^2 - m^2 c^2 + \frac{e\hbar}{c} \Sigma \cdot \mathbf{H} - i \frac{e\hbar}{c} \alpha \cdot \mathbf{E} \right] \psi = 0.\tag{32.7a}\]
+The occurrence in these equations of terms in the fields $\mathbf{E}$ and $\mathbf{H}$ is due to the spin of the particle, and will be further discussed in \S{}33.
+
+The solutions of the second-order equation include, of course, ``redundant'' solutions which do not satisfy the original first-order equation (32.1), being solutions of that equation with the opposite sign of $m$. The choice of the appropriate solutions in particular cases is usually obvious and causes no difficulty. The customary procedure is that, if $\phi$ is any solution of the second-order equation, then a solution of the correct first-order equation is
+\[\psi = [\gamma(\hat{p} - eA) + m]\phi.\tag{32.8}\]
+For, on multiplying this equation by $\gamma(\hat{p} - eA) - m$, we see that the right-hand side vanishes if $\phi$ satisfies (32.6).
+
+It should be emphasized that the introduction of the external field into the relativistic wave equation by replacing $\hat{p}$ by $\hat{p} - eA$ is not self-evident. In doing so, we have essentially made use of a further principle: this substitution must be applied to first-order equations. For this reason equation (32.6) contains additional terms which would not appear if the substitution were made directly in the second-order equation.
+
+% Source PDF 135
+\origpage{121}%
+The stationary-state solutions of Dirac's equation in an external field may include states of both the continuous spectrum and the discrete spectrum. As in the non-relativistic theory, states of the continuous spectrum correspond to infinite motion, in which the particle can be at infinity; it may there be regarded as a free particle. Since the eigenvalues of the Hamiltonian of a free particle are $\pm\sqrt{(p^2+m^2)}$, it is clear that the continuous spectrum of energy eigenvalues is in the ranges $\varepsilon \geq m$ and $\varepsilon \leq -m$. If $-m < \varepsilon < m$, the particle cannot be at infinity, and the motion is therefore finite and the state belongs to the discrete spectrum.
+
+As in the case of free particles, the wave functions with ``positive frequency'' ($\varepsilon > 0$) and with ``negative frequency'' ($\varepsilon < 0$) appear in a definite manner in the second quantization procedure. For particles in an external field, there is a natural generalization of this procedure, the plane waves in formulae (25.1) being replaced by appropriately normalized eigenfunctions $\psi_n^{(+)}$ and $\psi_n^{(-)}$ of Dirac's equation, corresponding to positive and negative frequencies ($\varepsilon_n^{(+)}$ and $-\varepsilon_n^{(-)}$):
+\[\left. \begin{aligned} \hat{\psi} &= \sum_n \{ \hat{a}_n \psi_n^{(+)} \e^{-i\varepsilon_n^{(+)}t} + \hat{b}_n^+ \psi_n^{(-)} \e^{i\varepsilon_n^{(-)}t} \}, \\ \hat{\bar{\psi}} &= \sum_n \{ \hat{a}_n^+ \bar{\psi}_n^{(+)} \e^{i\varepsilon_n^{(+)}t} + \hat{b}_n \bar{\psi}_n^{(-)} \e^{-i\varepsilon_n^{(-)}t} \}. \end{aligned} \right\}\tag{32.9}\]
+However, as the potential well becomes deeper, the energy levels may cross the boundary $\varepsilon = 0$, so that positive levels become negative (or vice versa when the potential has the opposite sign). Nevertheless, for the sake of continuity we must still regard these as electron (not positron) levels. That is, the electron states are to be regarded as all those which approach the positive limit of the continuous spectrum ($\varepsilon = m$) when the field is removed with infinite slowness.
+
+Although Dirac's equation for an electron in an external field does, as already mentioned, yield solutions for a large class of problems in quantum electrodynamics, we must at the same time emphasize that the applicability of the concept of an external field in the one-particle problem of relativistic theory is nevertheless restricted, because of the spontaneous formation of electron-positron pairs in sufficiently strong fields (see \S{}\S{}35 and 36).
+
+We shall not deal in this book with the inclusion of an external field in the wave equations for particles with spin other than $\frac{1}{2}$, since the topic has no immediate physical significance: actual particles having such spins are hadrons, and their electromagnetic interactions cannot be described by wave equations.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the electron energy levels in a constant magnetic field.
+
+\solution The vector potential is $A_x = A_z = 0$, $A_y = Hx$ (the field $H$ being along the $z$-axis). The components $p_y, p_z$ of the generalized momentum (as well as the energy) are conserved.
+
+We use the second-order equation for the auxiliary function $\phi$ (see (32.8)), and assume that $\phi$ is an eigenfunction of the operator $\Sigma_z$ (with eigenvalue $\sigma = \pm 1$) and of the operators $\hat{p}_y, \hat{p}_z$. The equation for $\phi$ is
+\[\left\{ -\frac{\dd^2}{\dd x^2} + (eHx - p_y)^2 - eH\sigma \right\} \phi = (\varepsilon^2 - m^2 - p_z^2)\phi.\]
+
+% Source PDF 136
+\origpage{122}%
+This equation is the same in form as Schrödinger's equation for a linear oscillator. The eigenvalues of $\epsilon$ are given by
+\[\epsilon^2 - m^2 - p_z^2 = |e|H(2n+1) - eH\sigma, \quad n = 0, 1, 2, \dots;\]
+cf.~QM, \S{}112. The wave function $\psi$, which is to be determined from $\phi$ according to (32.8), is not an eigenfunction of the operator $\Sigma_z$, in accordance with the fact that the spin is not conserved for a particle in motion.
+
+\section{Expansion in powers of 1/c}
+
+We have seen in \S{}21 that, in the non-relativistic limit ($v \rightarrow 0$),
+\[\text{two components } (\chi) \text{ of the bispinor } \psi = \begin{pmatrix} \phi \\ \chi \end{pmatrix} \text{ vanish.}\]
+Hence $\chi \ll \phi$ when the electron velocity is small. This leads to an approximate equation involving only the two-component quantity $\phi$, obtained by a formal expansion of the wave function in powers of $1/c$.
+
+Dirac's equation for an electron in an external field may be written
+\[i\hbar \frac{\partial \psi}{\partial t} = \left\{ c\alpha \cdot \left( \hat{p} - \frac{e}{c} \mathbf{A} \right) + \beta mc^2 + e\Phi \right\} \psi.\tag{33.1}\]
+The relativistic energy of the particle includes also its rest energy $mc^2$. This must be excluded in arriving at the non-relativistic approximation, and we therefore replace $\psi$ by a function $\psi'$ defined as follows:
+\[\psi = \psi' e^{-imc^2t/\hbar}.\]
+Then
+\[\left( i\hbar \frac{\partial}{\partial t} + mc^2 \right) \psi' = \left\{ c\alpha \cdot \left( \hat{p} - \frac{e}{c} \mathbf{A} \right) + \beta mc^2 + e\Phi \right\} \psi'.\]
+Substituting $\psi' = \begin{pmatrix} \phi' \\ \chi' \end{pmatrix}$, we obtain the equations
+\[\left( i\hbar \frac{\partial}{\partial t} - e\Phi \right) \phi' = c\sigma \cdot \left( \hat{p} - \frac{e}{c} \mathbf{A} \right) \chi',\tag{33.2}\]
+\[\left( i\hbar \frac{\partial}{\partial t} - e\Phi + 2mc^2 \right) \chi' = c\sigma \cdot \left( \hat{p} - \frac{e}{c} \mathbf{A} \right) \phi'.\tag{33.3}\]
+The primes to $\phi$ and $\chi$ will henceforth be omitted; this will cause no misunderstanding, since only the transformed function $\psi'$ is used in the present section.\fn{In this section, ordinary units are used.}
+
+% Source PDF 137
+\origpage{123}%
+In the first approximation, only the term $2mc^2\chi$ is retained on the left-hand side of (33.3), which gives
+\[\chi = \frac{1}{2mc} \bm{\sigma} \cdot \left( \hat{\mathbf{p}} - \frac{e}{c} \mathbf{A} \right) \phi\tag{33.4}\]
+(thus $\chi \sim \phi/c$). Substitution of this in (33.2) gives
+\[\left( i\hbar \frac{\partial}{\partial t} - e\Phi \right) \phi = \frac{1}{2m} \left( \bm{\sigma} \cdot \left( \hat{\mathbf{p}} - \frac{e}{c} \mathbf{A} \right) \right)^2 \phi.\]
+For the Pauli matrices we have the relation
+\[(\bm{\sigma} \cdot \mathbf{a})(\bm{\sigma} \cdot \mathbf{b}) = \mathbf{a} \cdot \mathbf{b} + i\bm{\sigma} \cdot \mathbf{a} \times \mathbf{b},\tag{33.5}\]
+where $\mathbf{a}$ and $\mathbf{b}$ are arbitrary vectors (see (20.9)). In the present case, $\mathbf{a} = \mathbf{b} = \hat{\mathbf{p}} - e\mathbf{A}/c$, but the vector product $\mathbf{a} \times \mathbf{b}$ is not zero, since $\hat{\mathbf{p}}$ and $\mathbf{A}$ do not commute:
+\[\begin{aligned} \left[ \left( \hat{\mathbf{p}} - \frac{e}{c} \mathbf{A} \right) \times \left( \hat{\mathbf{p}} - \frac{e}{c} \mathbf{A} \right) \right] \phi &= i \frac{e\hbar}{c} \{ \mathbf{A} \times \nabla + \nabla \times \mathbf{A} \} \phi \\ &= i \frac{e\hbar}{c} \nabla\times  \mathbf{A} \cdot \phi. \end{aligned}\]
+Thus
+\[\left( \bm{\sigma} \cdot \left( \hat{\mathbf{p}} - \frac{e}{c} \mathbf{A} \right) \right)^2 = \left( \hat{\mathbf{p}} - \frac{e}{c} \mathbf{A} \right)^2 - \frac{e\hbar}{c} \bm{\sigma} \cdot \mathbf{H},\tag{33.6}\]
+where $\mathbf{H} = \nabla\times  \mathbf{A}$ is the magnetic field, and for $\phi$ we obtain the equation
+\[i\hbar \frac{\partial \phi}{\partial t} = \hat{H} \phi = \left[ \frac{1}{2m} \left( \hat{\mathbf{p}} - \frac{e}{c} \mathbf{A} \right)^2 + e\Phi - \frac{e\hbar}{2mc} \bm{\sigma} \cdot \mathbf{H} \right] \phi.\tag{33.7}\]
+This is \emph{Pauli's equation}. It differs from the non-relativistic Schrödinger's equation by the last term in the Hamiltonian, which has the form of the potential energy of a magnetic dipole in the external field (cf.~QM, \S{}111). Thus, in the first approximation (with respect to $1/c$), the electron behaves as a particle having both a charge and a magnetic moment
+\[\bm{\mu} = \frac{e}{mc} \hbar s.\tag{33.8}\]
+The gyromagnetic ratio $e/mc$ is twice its value for a magnetic moment due to orbital motion.\fn{This remarkable result was first derived by P. A. M. Dirac in 1928. The two-component wave function satisfying equation (33.7) was introduced by W. Pauli (1927), before Dirac's discovery of his equation.}
+
+% Source PDF 138
+\origpage{124}%
+The density $\rho = \psi^* \psi = \phi^* \phi + \chi^* \chi$. The second term must be omitted in the first approximation, so that $\rho = |\phi|^2$, as would be expected for Schrödinger's equation.
+
+The current density is
+\[\begin{aligned} \mathbf{j} &= c \psi^* \alpha \psi \\ &= c (\phi^* \sigma \chi + \chi^* \sigma \phi). \end{aligned}\]
+We substitute here, from (33.4),
+\[\begin{aligned} \chi &= \frac{1}{2mc} \sigma \cdot \left( -i\hbar \nabla - \frac{e}{c} \mathbf{A} \right) \phi, \\ \chi^* &= \frac{1}{2mc} \left( i\hbar \nabla - \frac{e}{c} \mathbf{A} \right) \phi^* \cdot \sigma, \end{aligned}\]
+and transform the products containing two factors $\sigma$ by means of (33.5) in the form
+\[(\sigma \cdot \mathbf{a}) \sigma = \mathbf{a} + i \sigma \times \mathbf{a}, \quad \sigma (\sigma \cdot \mathbf{a}) = \mathbf{a} + i \mathbf{a} \times \sigma.\tag{33.9}\]
+The result is
+\[\mathbf{j} = \frac{i\hbar}{2m} (\phi \nabla \phi^* - \phi^* \nabla \phi) - \frac{e}{mc} \mathbf{A} \phi^* \phi + \frac{\hbar}{2m} \nabla\times  (\phi^* \sigma \phi),\tag{33.10}\]
+in agreement with the expression in the non-relativistic theory, QM (115.4).
+
+Let us now derive\fn{The method used here is due to V. B. Berestetskií and L. D. Landau (1949).} the second approximation, continuing the expansion as far as terms of order $1/c^2$, and assuming that there is only an electric external field ($\mathbf{A} = 0$).
+
+First, we note that, when terms $\sim 1/c^2$ are included, the density is
+\[\rho = |\phi|^2 + |\chi|^2 = |\phi|^2 + \frac{\hbar^2}{4m^2 c^2} |\sigma \cdot \nabla \phi|^2.\]
+This differs from the Schrödinger expression. In order to find (in the second approximation) the wave equation corresponding to Schrödinger's equation, we must replace $\phi$ by another (two-component) function $\phi_{\text{Sch}}$, for which the time-independent integral would be of the form $\int |\phi_{\text{Sch}}|^2 \dd^3x$, as it should be for Schrödinger's equation.
+
+To obtain the required transformation, we write the condition
+\[\int \phi_{\text{Sch}}^* \phi_{\text{Sch}} \dd^3x = \int \left\{ \phi^* \phi + \frac{\hbar^2}{4m^2 c^2} (\nabla \phi^* \cdot \sigma) (\sigma \cdot \nabla \phi) \right\} \dd^3x\]
+% Source PDF 139
+\origpage{125}%
+and integrate by parts:
+\[\begin{aligned} \int (\nabla \phi^* \cdot \bm{\sigma})(\bm{\sigma} \cdot \nabla \phi) \dd^3x &= - \int \phi^*(\bm{\sigma} \cdot \nabla)(\bm{\sigma} \cdot \nabla) \phi \dd^3x \\ &= - \int \phi^* \Delta \phi \dd^3x \end{aligned}\]
+(or the same with $\phi$ and $\phi^*$ interchanged). Thus
+\[\int \phi_{\text{Sch}}^* \phi_{\text{Sch}} \dd^3x = \int \left\{ \phi^* \phi - \frac{\hbar^2}{8m^2c^2} (\phi^* \Delta \phi + \phi \Delta \phi^*) \right\} \dd^3x,\]
+whence it is evident that
+\[\phi_{\text{Sch}} = \left( 1 + \frac{\hat{\mathbf{p}}^2}{8m^2c^2} \right) \phi, \quad \phi = \left( 1 - \frac{\hat{\mathbf{p}}^2}{8m^2c^2} \right) \phi_{\text{Sch}}.\tag{33.11}\]
+To simplify the notation we shall assume a stationary state, replacing the operator $i\hbar \partial/\partial t$ by the energy $\varepsilon$ (with the rest energy subtracted). In the next approximation after (33.4) we have from (33.3)
+\[\chi = \frac{1}{2mc} \left( 1 - \frac{\varepsilon - e\Phi}{2mc^2} \right) (\bm{\sigma} \cdot \hat{\mathbf{p}}) \phi.\]
+This is to be substituted in (33.2) and $\phi$ then replaced by $\phi_{\text{Sch}}$ according to (33.11), omitting all terms of higher order than $1/c^2$. A simple calculation leads to an equation for $\phi_{\text{Sch}}$ in the form $\varepsilon\phi_{\text{Sch}} = \hat{H}\phi_{\text{Sch}}$, where the Hamiltonian is
+\[\hat{H} = \frac{\hat{\mathbf{p}}^2}{2m} + e\Phi - \frac{\hat{\mathbf{p}}^4}{8m^3c^2} + \frac{e}{4m^2c^2} \{ (\bm{\sigma} \cdot \hat{\mathbf{p}}) \Phi (\bm{\sigma} \cdot \hat{\mathbf{p}}) - \frac{1}{2} (\hat{\mathbf{p}}^2 \Phi + \Phi \hat{\mathbf{p}}^2) \}.\]
+The expression in the braces is transformed by means of the formulae
+\[\begin{aligned} (\bm{\sigma} \cdot \hat{\mathbf{p}}) \Phi (\bm{\sigma} \cdot \hat{\mathbf{p}}) &= \Phi \hat{\mathbf{p}}^2 + (\bm{\sigma} \cdot \hat{\mathbf{p}} \Phi) (\bm{\sigma} \cdot \hat{\mathbf{p}}) \\ &= \Phi \hat{\mathbf{p}}^2 + i\hbar (\bm{\sigma} \cdot \mathbf{E}) (\bm{\sigma} \cdot \hat{\mathbf{p}}), \\ \hat{\mathbf{p}}^2 \Phi - \Phi \hat{\mathbf{p}}^2 &= -\hbar^2 \Delta \Phi + 2i\hbar \mathbf{E} \cdot \hat{\mathbf{p}}, \end{aligned}\]
+where $\mathbf{E} = -\nabla \Phi$ is the electric field. The final expression for the Hamiltonian is
+\[\hat{H} = \frac{\hat{\mathbf{p}}^2}{2m} + e\Phi - \frac{\hat{\mathbf{p}}^4}{8m^3c^2} - \frac{e\hbar}{4m^2c^2} \bm{\sigma} \cdot \mathbf{E} \times \hat{\mathbf{p}} - \frac{e\hbar^2}{8m^2c^2} \nabla\cdot \mathbf{E}.\tag{33.12}\]
+The last three terms are the required corrections of order $1/c^2$. The first of these three terms is due to the relativistic dependence of the kinetic energy on the momentum (the expansion of the difference $c\sqrt{(\mathbf{p}^2 + m^2c^2) - mc^2}$). The second, which may be called the \emph{spin-orbit interaction} energy, is the energy of the
+% Source PDF 140
+\origpage{126}%
+interaction of the moving magnetic moment with the electric field.\fn{With the magnetic moment (33.8) and the velocity $\mathbf{v} = \mathbf{p}/m$, this energy becomes $-\bm{\mu} \cdot \mathbf{E} \times \mathbf{v}/2c$. At first sight this result may appear unlikely, because on changing to a frame of reference fixed to the particle there arises a magnetic field $\mathbf{H} = \mathbf{E} \times \mathbf{v}/c$, in which the energy of the magnetic moment should be $-\bm{\mu} \cdot \mathbf{H}$. The occurrence of the factor $\frac{1}{2}$ (the ``Thomas half''; L. H. Thomas, 1926) is due to the general requirements of relativistic invariance together with the particular properties of the electron as a ``spinor'' particle with the corresponding value of the gyromagnetic ratio (see \S{}41).} The last is zero except at points where there are charges creating the external field (for instance, in the Coulomb field of a point charge $Ze$, $\Delta\Phi = -4\pi Ze\delta(\mathbf{r})$) (C. G. Darwin, 1928).
+
+If the electric field is centrally symmetric, then
+\[\mathbf{E} = -\frac{\mathbf{r}}{r} \frac{\dd \Phi}{\dd \mathbf{r}},\]
+and the spin-orbit interaction operator can be put in the form
+\[\frac{e\hbar}{4m^2c^2r} \bm{\sigma} \cdot \mathbf{r} \times \hat{\mathbf{p}} \frac{\dd \Phi}{\dd \mathbf{r}} = \frac{\hbar^2}{2m^2c^2r} \frac{\dd U}{\dd \mathbf{r}} \hat{\mathbf{I}} \cdot \hat{\mathbf{s}},\tag{33.13}\]
+where $\hat{\mathbf{I}}$ is the orbital angular momentum operator, $\hat{\mathbf{s}} = \frac{1}{2}\bm{\sigma}$ is the electron spin operator, and $U = e\Phi$ is the potential energy of the electron in the field.
+
+\section{Fine structure of levels of the hydrogen atom}
+
+Let us determine the relativistic corrections to the energy levels of the hydrogen atom---an electron in the Coulomb field of a fixed nucleus.\fn{The effect of the motion of the nucleus on these corrections is a quantity of a higher order of smallness, which will not be considered here.} The velocity of the electron in the hydrogen atom is $v/c \sim \alpha \ll 1$. The required corrections can therefore be calculated by the use of perturbation theory, averaging over the unperturbed state (i.e.~over the non-relativistic wave function) the relativistic terms in the approximate Hamiltonian (33.12). For somewhat greater generality we shall take the charge of the nucleus as $Ze$, assuming, however, that $Z\alpha \ll 1$.
+
+The field of the nucleus is $\mathbf{E} = Ze\mathbf{r}/r^3$, and its potential satisfies the equation $\Delta\Phi = -4\pi Ze\delta(\mathbf{r})$. Substituting this in the last three terms in (33.12) and using the fact that the electron charge is negative, we obtain the perturbation operator
+\[\hat{\mathbf{V}} = -\frac{\hat{\mathbf{p}}^4}{8m^3} + \frac{Z\alpha}{2r^3m^2} \hat{\mathbf{I}} \cdot \hat{\mathbf{s}} + \frac{Z\alpha\pi}{2m^2} \delta(\mathbf{r}).\tag{34.1}\]
+Since, according to the non-relativistic Schrödinger's equation,
+\[\hat{\mathbf{p}}^2\psi = 2m\left(\varepsilon_0 + \frac{Z\alpha}{r}\right)\psi\]
+(where $\varepsilon_0 = -mZ^2\alpha^2/2n^2$ is the unperturbed level and $n$ the principal quantum
+% Source PDF 141
+\origpage{127}%
+number), the mean value is
+\[\overline{\mathbf{p}}^4 = 4m^2 \left( \overline{\varepsilon_0 + \frac{Z\alpha}{r}} \right)^2.\]
+This quantity, like the mean value of the second term in (34.1), is calculated by means of the formulae (see QM, \S{}36)
+\[\left. \begin{aligned} \overline{r^{-1}} &= m\alpha Z/n^2, \\ \overline{r^{-2}} &= (m\alpha Z)^2/n^3(l + \frac{1}{2}), \\ \overline{r^{-3}} &= (m\alpha Z)^3/n^3l(l + \frac{1}{2})(l + 1), \end{aligned} \right\}\tag{34.2}\]
+the last of which is valid if $l \neq 0$; the eigenvalue is
+\[\begin{aligned} \mathbf{I} \cdot \mathbf{s} &= \frac{1}{2}[j(j+1) - l(l+1) - \frac{3}{4}] \quad \text{if } l \neq 0, \\ \mathbf{I} \cdot \mathbf{s} &= 0 \quad \quad \quad \text{if } l = 0. \end{aligned}\]
+Finally, the third term is averaged by means of the formulae
+\[\left. \begin{aligned} \psi(0) &= \frac{1}{\sqrt{\pi}} \left( \frac{Z\alpha m}{n} \right)^{3/2}, \quad l = 0; \\ \psi(0) &= 0, \quad \quad \quad l \neq 0. \end{aligned} \right\}\tag{34.3}\]
+The result of a simple calculation using the above formulae may be written for all cases (for all $j$ and $l$) as
+\[\Delta\varepsilon = -\frac{m(Z\alpha)^4}{2n^3} \left( \frac{1}{j + \frac{1}{2}} - \frac{3}{4n} \right).\tag{34.4}\]
+Formula (34.4) gives the required relativistic correction to the energy of the hydrogen levels; that is, it gives the fine-structure energy.\fn{This formula, and the more exact formula (36.10), were first derived by A. Sommerfeld from the old Bohr theory before the development of quantum mechanics.} In the non-relativistic theory, there is both degeneracy with respect to spin direction and Coulomb degeneracy with respect to $l$. The fine structure (spin-orbit interaction) removes this degeneracy, but not completely: there remain levels with mutual double degeneracy, having the same $n$ and $j$ but different $l = j \pm \frac{1}{2}$. The levels with the maximum possible value for $j$ for a given $n$,
+\[j_{\max} = l_{\max} + \frac{1}{2} = n - \frac{1}{2},\]
+are then not degenerate. Thus the sequence of hydrogen levels, with allowance for
+% Source PDF 142
+\origpage{128}%
+the fine structure, is
+\[\begin{aligned}
+ & 1s_{1/2}; \\
+ & 2s_{1/2}, 2p_{1/2}, 2p_{3/2}; \\
+ & 3s_{1/2}, 3p_{1/2}, 3p_{3/2}, 3d_{3/2}, 3d_{5/2}; \\
+ & \dots
+ \end{aligned}\]
+The level with principal quantum number $n$ is split into $n$ fine-structure components.
+
+In non-relativistic mechanics, the ``accidental'' degeneracy of the energy levels in a Coulomb field is due to the existence of a conservation law peculiar to this field, relating to a quantity $\mathbf{A}$ whose operator is
+\[\hat{\mathbf{A}} = \frac{\mathbf{r}}{r} + \frac{1}{2m\alpha} (\hat{\mathbf{I}} \times \hat{\mathbf{p}} - \hat{\mathbf{p}} \times \hat{\mathbf{I}});\]
+see QM, (36.30). This specific conservation law is also responsible for the twofold degeneracy which remains in the relativistic case: the Hamiltonian $\hat{H} = \alpha \cdot \hat{\mathbf{p}} + \beta m - e^2/r$ of Dirac's equation commutes with the operator
+\[\hat{I} = \frac{\mathbf{r}}{r} \cdot \Sigma + \frac{i}{m\alpha} \beta (\Sigma \cdot \hat{\mathbf{I}} + 1) \gamma^5 (\hat{H} - m\beta)\]
+(M. H. Johnson and B. A. Lippmann, 1950). In the non-relativistic limit, $\hat{I} \rightarrow \Sigma \cdot \hat{\mathbf{A}}$.
+
+We shall see later (\S{}123) that this remaining degeneracy is removed by ``radiative corrections'' (the \emph{Lamb shift}), which are neglected in Dirac's equation for the single-electron problem.
+
+To anticipate, it may be mentioned here that the order of magnitude of these corrections is $mZ^4\alpha^5 \log(1/\alpha)$. The second-order spin-orbit interaction correction would be $\sim m(Z\alpha)^6$, and the ratio of this to the radiative corrections is therefore $\sim Z^2\alpha/\log(1/\alpha)$. For hydrogen ($Z = 1$), this ratio is certainly small, and the exact solution of Dirac's equation is therefore of no significance in that case, but it may be significant as regards the electron energy levels in the field of a nucleus with large $Z$ (\S{}36).
+
+\section{Motion in a centrally symmetric field}
+
+Let us now consider the motion of an electron in a centrally symmetric electric field.
+
+Since the angular momentum and the parity (relative to the centre of the field, which is taken as the origin) are conserved in a central field, the discussion in \S{}24 regarding spherical waves of free particles is entirely applicable to the angular dependence of the wave functions of such a motion; only the radial functions vary. Accordingly, we shall seek the wave function of the stationary states (in the
+% Source PDF 143
+\origpage{129}%
+standard representation) in the form
+\[\psi = \begin{pmatrix} \phi \\ \chi \end{pmatrix} = \begin{pmatrix} f(r)\Omega_{jlm} \\ (-1)^{\frac{1}{2}(1+l-l')}g(r)\Omega_{jl'm} \end{pmatrix},\tag{35.1}\]
+where $l = j \pm \frac{1}{2}$, $l' = 2j - l$, and the power of $-1$ is chosen for subsequent convenience.
+
+Dirac's equation in the standard representation yields the following equations for $\phi$ and $\chi$:
+\[\left. \begin{aligned} (\varepsilon - m - U)\phi &= \sigma \cdot \hat{p}\chi, \\ (\varepsilon + m - U)\chi &= \sigma \cdot \hat{p}\phi, \end{aligned} \right\}\tag{35.2}\]
+where $U(r) = e\Phi(r)$ is the potential energy of the electron in the field. The result of substituting the expressions (35.1) is calculated by evaluating the right-hand sides of these equations.
+
+Expressing the spherical harmonic spinor $\Omega_{jl'm}$ in terms of $\Omega_{jlm}$ by
+\[\Omega_{jl'm} = i^{i-l'} \left( \sigma \cdot \frac{r}{r} \right) \Omega_{jlm}\]
+(see (24.8)), we can write
+\[(\sigma \cdot \hat{p})\chi = -i(\sigma \cdot \hat{p})(\sigma \cdot r) \frac{g}{r} \Omega_{jlm}.\]
+Now transforming the product $(\sigma \cdot \hat{p})(\sigma \cdot r)$ by means of the formula (33.5), and expanding the vector operators, we have
+\[\begin{aligned} (\sigma \cdot \hat{p})\chi &= -i\{\hat{p} \cdot r + i\sigma \cdot \hat{p} \times r\} \frac{g}{r} \Omega_{jlm} \\ &= \{-\nabla\cdot r - (r \cdot \nabla) - \sigma \cdot r \times \hat{p}\} \frac{g}{r} \Omega_{jlm} \\ &= -\left\{ g' + \frac{2}{r} g + \frac{g}{r} \sigma \cdot \hat{i} \right\} \Omega_{jlm}, \end{aligned}\]
+where $\hat{i} = r \times \hat{p}$ is the orbital angular momentum operator; the prime denotes differentiation with respect to $r$. The eigenvalues of the product $\sigma \cdot \hat{i} = 2\hat{i} \cdot \hat{s}$ are
+\[\begin{aligned} 2\hat{i} \cdot \hat{s} &= \hat{j}^2 - \hat{l}^2 - \hat{s}^2 \\ &= j(j+1) - l(l+1) - \frac{3}{4} \\ &= \begin{cases} j - \frac{1}{2} & \text{if } l = j - \frac{1}{2}, \\ -j - \frac{3}{2} & \text{if } l = j + \frac{1}{2}. \end{cases} \end{aligned}\]
+In order to be able to use the same formulae for both cases ($l = j \pm \frac{1}{2}$), it is
+% Source PDF 144
+\origpage{130}%
+convenient to write
+\[\left. \begin{aligned} \kappa = -(j + \frac{1}{2}) &= -(l + 1) & \text{for } j = l + \frac{1}{2}, \\ &= +(j + \frac{1}{2}) = l & \text{for } j = l - \frac{1}{2}. \end{aligned} \right\}\tag{35.3}\]
+The number $\kappa$ takes all integral values except zero, the positive numbers corresponding to the case $j = l - \frac{1}{2}$, and the negative numbers to the case $j = l + \frac{1}{2}$. Then $\mathbf{I} \cdot \bm{\sigma} = -(1 + \kappa)$, and
+\[(\bm{\sigma} \cdot \hat{\mathbf{p}})\chi = -\left(g' + \frac{1 - \kappa}{r} g\right)\Omega_{jim}.\]
+When this expression is substituted in the first equation (35.2), the spherical harmonic spinor $\Omega_{jim}$ cancels from the two sides. Proceeding similarly with the second equation, we finally obtain the following equations for the radial functions:
+\[\left. \begin{aligned} f' + \frac{1 + \kappa}{r} f - (\varepsilon + m - U)g &= 0, \\ g' + \frac{1 - \kappa}{r} g + (\varepsilon - m - U)f &= 0, \end{aligned} \right\}\tag{35.4}\]
+or
+\[\left. \begin{aligned} (fr)' + \frac{\kappa}{r} (fr) - (\varepsilon + m - U)gr &= 0, \\ (gr)' - \frac{\kappa}{r} (gr) + (\varepsilon - m - U)fr &= 0. \end{aligned} \right\}\tag{35.5}\]
+Let us examine the behaviour of $f$ and $g$ at small distances, assuming that the field $U(r)$ increases more rapidly than $1/r$ as $r \rightarrow 0$. Then, for small $r$, equations (35.4) become
+\[f' + Ug = 0, \quad g' - Uf = 0.\]
+These have real solutions, of the form
+\[\left. \begin{aligned} f &= \text{constant} \times \sin\left(\int U \dd r + \delta\right), \\ g &= \text{constant} \times \cos\left(\int U \dd r + \delta\right), \end{aligned} \right\}\tag{35.6}\]
+where $\delta$ is an arbitrary constant. These functions oscillate as $r \rightarrow 0$, but tend to no limit. It is easy to see that this situation corresponds, in the non-relativistic theory, to the ``fall'' of a particle to the centre.
+
+First of all, we note that the smallness of $r$ here places no restrictions on the
+% Source PDF 145
+\origpage{131}%
+choice of solution, since there is no condition at $r = 0$ for the oscillatory function, and so the choice of $\delta$ remains arbitrary (the correct behaviour of the wave function for large $r$ can be ensured by an appropriate choice of $\delta$, for any value of $\varepsilon$). This indeterminacy can be eliminated by regarding the potential with a singularity (at $r = 0$) as the limit, when $r_0 \rightarrow 0$, of a potential cut off at some $r_0$, i.e.~equal to $U(r)$ for $r > r_0$ and $U(r_0)$ for $r < r_0$. With $r_0$ finite, we of course obtain a definite set of energy levels, but the energy of the ground state tends to $-\infty$ as $r_0 \rightarrow 0$.
+
+In the non-relativistic theory, this signifies a ``fall'' to the centre, since a particle at a deep level is localized in a small region near $r = 0$. In the relativistic theory, such a situation is impossible, since it would imply that the system was unstable with respect to the spontaneous generation of electron--positron pairs. For, whereas an energy exceeding $2m$ is needed to create such a pair in a vacuum, a smaller energy is sufficient in a field. In the presence of an electron bound state with energy $\varepsilon < m$, a pair can be formed by expending an energy $\varepsilon + m < 2m$, the result being a free positron and an electron in a bound state. If, on the other hand, the bound state energy is $\varepsilon < -m$, such a field can create positrons (with energy $-\varepsilon > m$) spontaneously, without taking energy from an external source. In the field under consideration, as $r_0 \rightarrow 0$, there is an infinity of such ``anomalous'' levels with $\varepsilon < -m$. Thus fields whose potential $\Phi(r)$ increases more rapidly than $1/r$ as $r \rightarrow 0$ cannot be dealt with by means of Dirac's theory. This applies to potentials of \emph{either} sign. Although a ``fall'' can occur, of course, only with attraction, the sign of $U = e\Phi$ depends also on that of the charge, so that electron levels behave anomalously in one case and positron levels in the other; in the latter case, the field generates free electrons.
+
+Let us next consider the behaviour of the wave functions at large distances. If the field $U(r)$ decreases sufficiently rapidly as $r \rightarrow \infty$, it may be entirely neglected in the equations when determining the asymptotic form of the wave functions at large distances. When $\varepsilon > m$, i.e.~in the continuous spectrum, we then return to the equation of free motion, so that the asymptotic form of the wave functions (spherical waves) differs from that for a free particle only by the presence of additional ``phase shifts'', whose values are determined by the form of the field at short distances.\fn{Cf. QM, \S{}33. As in the non-relativistic theory, $U(r)$ must decrease more rapidly than $1/r$. The case $U \sim 1/r$ will be discussed separately in \S{}36.} These shifts depend on the values of $j$ and $l$; that is, on the number $\kappa$ defined above (and also, of course, on the energy $\varepsilon$). Denoting the phase shifts by $\delta_\kappa$ and using the expression (24.7) for a free spherical wave, we can therefore immediately write down the required asymptotic formula:
+\[\psi \approx \frac{2}{r} \frac{1}{\sqrt{(2\varepsilon)}} \left( \frac{\sqrt{(\varepsilon + m)} \Omega_{jlm} \sin(pr - \frac{1}{2}l\pi + \delta_\kappa)}{-\sqrt{(\varepsilon - m)} \Omega_{jl'm} \sin(pr - \frac{1}{2}l'\pi + \delta_\kappa)} \right),\tag{35.7}\]
+or, with the definition (35.1),
+\[\left. \begin{aligned} f \\ g \end{aligned} \right\} = \frac{\sqrt{2}}{r} \sqrt{\frac{\varepsilon \pm m}{\varepsilon}} \frac{\sin(pr - \frac{1}{2}l\pi + \delta_\kappa)}{\cos(\varepsilon)},\tag{35.8}\]
+% Source PDF 146
+\origpage{132}%
+where $p = \sqrt{(\epsilon^2 - m^2)}$. The common coefficient here corresponds to the normalization of the radial functions by (24.5).
+
+The wave functions of the discrete spectrum ($\epsilon < m$) decrease exponentially as $r \rightarrow \infty$:
+\[f = -\sqrt{\frac{m+\epsilon}{m-\epsilon}} g = \frac{A_0}{r} \exp[-r\sqrt{(m^2-\epsilon^2)}],\tag{35.9}\]
+where $A_0$ is a constant.
+
+As in the non-relativistic theory, the phase shifts $\delta_\kappa$ (more precisely, the quantities $e^{2i\delta_\kappa} - 1$) determine the scattering amplitudes in a given field, as will be further discussed in \S{}37. We shall not pause to investigate here the analytical properties of these amplitudes (cf.~QM, \S{}128), but merely note than $e^{2i\delta_\kappa}$ again has, as a function of energy, poles at the points corresponding to the levels for bound states of the particle. The residue of $e^{2i\delta_\kappa}$ at such a pole is related in a certain manner to the coefficient in the asymptotic expression for the corresponding wave function of the discrete spectrum. This relation may be found by a generalization of the non-relativistic formula, QM (128.17). The necessary calculations are entirely similar to those in QM, \S{}128.
+
+Differentiation of equations (35.5) with respect to the energy gives
+\[\begin{aligned} \left( \frac{\partial(rf)}{\partial\epsilon} \right)' + \frac{\kappa}{r} \frac{\partial(rf)}{\partial\epsilon} - (\epsilon + m - U) \frac{\partial(rg)}{\partial\epsilon} &= rg, \\ \left( \frac{\partial(rg)}{\partial\epsilon} \right)' - \frac{\kappa}{r} \frac{\partial(rg)}{\partial\epsilon} + (\epsilon - m - U) \frac{\partial(rf)}{\partial\epsilon} &= -rf. \end{aligned}\]
+We multiply these two equations by $rg$ and $-rf$ respectively, and the two equations (35.5) by $-rg$ and $rf$, and add all four term-by-term. After simplification, we have
+\[\frac{\partial}{\partial r} \left[ r^2 \left( g \frac{\partial f}{\partial\epsilon} - f \frac{\partial g}{\partial\epsilon} \right) \right] = r^2 (f^2 + g^2).\]
+We now integrate with respect to $r$:
+\[r^2 \left( g \frac{\partial f}{\partial\epsilon} - f \frac{\partial g}{\partial\epsilon} \right) = \int_0^r (f^2 + g^2) r^2 \dd r,\]
+and take the limit as $r \rightarrow \infty$. The integral on the right tends to unity, by the normalization condition. On the left-hand side, we use the fact that in the asymptotic region the functions $f$ and $g$ are related by
+\[rg = \frac{(rf)'}{\epsilon + m},\]
+% Source PDF 147
+\origpage{133}%
+which is derived from (35.5) by neglecting terms in $U$ and in $1/r$. The result is
+\[\frac{1}{\varepsilon + m} \left[ (rf)' \frac{\partial(rf)}{\partial \varepsilon} - rf \left( \frac{\partial(rf)}{\partial \varepsilon} \right)' \right] = 1.\tag{35.10}\]
+This formula differs only in the coefficient ($\varepsilon + m$ replacing $2m$) from the corresponding non-relativistic formula (for the function $\chi$). There is therefore no need to repeat the subsequent calculations; the final formula, valid near the point $\varepsilon = \varepsilon_0$ (where $\varepsilon_0$ is the energy level), is
+\[e^{2i\delta_\kappa} = (-1)^l \frac{2A_0^2}{\varepsilon - \varepsilon_0} \sqrt{\frac{m - \varepsilon_0}{m + \varepsilon_0}},\tag{35.11}\]
+where $A_0$ is the coefficient in the asymptotic expression (35.9).
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the limiting form of the wave function for small $r$ in a field $U \sim r^{-s}$, $s < 1$.
+
+\solution For a free particle we have, when $r$ is small, $f \sim r^l$, $g \sim r^l'$, so that $f \gg g$ if $l < l'$, and $f \ll g$ if $l > l'$. We make the assumption (which is confirmed by the result) that this relationship exists also in the field considered here. If $l < l'$ (i.e.~$l = j - \frac{1}{2}$, $\kappa = -l - 1$), the term in $g$ may be omitted from the first equation (35.4), so that $f \sim r^l$ as before. The second equation then gives $g \sim rfU$, i.e.~$g \sim r^{l+l-s} = r^{l-s}$. The case $l > l'$ is treated similarly. The result is
+\[\text{for } l < l', \quad f \sim r^l, \quad g \sim r^{l-s};\]
+\[\text{for } l > l', \quad f \sim r^{l-s}, \quad g \sim r^l.\]
+\section{Motion in a Coulomb field}
+
+We shall begin the study of the properties of the motion in the very important case of a Coulomb field by considering the behaviour of the wave functions at short distances, taking the particular case of an attractive field: $U = -Z\alpha/r$.\fn{In ordinary units, $U = -Ze^2/r$. In relativistic units, $e^2$ is replaced by the dimensionless quantity $\alpha$.}
+
+For small $r$, the terms in $\varepsilon \pm m$ may be omitted in equations (35.5), leaving
+\[(fr)' + \frac{\kappa}{r} fr - \frac{Z\alpha}{r} gr = 0,\]
+\[(gr)' - \frac{\kappa}{r} gr + \frac{Z\alpha}{r} fr = 0.\]
+The two functions $fr$ and $gr$ appear in an equivalent manner in these equations, and we therefore seek them as equal powers of $r$: $fr = ar^\gamma$, $gr = br^\gamma$. Substitution gives
+\[a(\gamma + \kappa) - bZ\alpha = 0, \quad aZ\alpha + b(\gamma - \kappa) = 0,\]
+whence
+\[\gamma^2 = \kappa^2 - (Z\alpha)^2.\tag{36.1}\]
+% Source PDF 148
+\origpage{134}%
+Let $(Z\alpha)^2 < \kappa^2$. Then $\gamma$ is real, and the positive value must be taken: the corresponding solution either does not diverge at $r = 0$ or does so less rapidly than the other. The choice may be justified by considering a potential which is ``cut off'' (see \S{}35) at a certain small $r_0$ and then taking the limit $r_0 \rightarrow 0$; cf.~the analogous discussion in QM, \S{}35. Thus
+\[\left. \begin{aligned} f &= \frac{Z\alpha}{\gamma + \kappa} g = \text{constant} \times r^{-1+\gamma}, \\ \gamma &= \sqrt{(\kappa^2 - Z^2\alpha^2)} = \sqrt{[(j + \frac{1}{2})^2 - Z^2\alpha^2]}. \end{aligned} \right\}\tag{36.2}\]
+Although the wave function may become infinite at $r = 0$ (if $\gamma < 1$), the integral of $|\psi|^2$ remains finite, of course.
+
+If $(Z\alpha)^2 > \kappa^2$, both values of $\gamma$ given by (36.2) are imaginary. The corresponding solutions oscillate as $r^{-1} \cos(|\gamma| \log r)$ when $r \rightarrow 0$, and this again corresponds to a situation which is inadmissible in the relativistic theory, as already shown above. Since $\kappa^2 \geq 1$, this means that a purely Coulomb field can be discussed in Dirac's theory only if $Z\alpha < 1$, i.e.~$Z < 137$.
+
+Let us now give a qualitative description of the situation which arises when $Z > 137$. In order to avoid an indeterminacy in the boundary condition at $r = 0$, we must again consider a potential cut off at a distance $r_0$ (I. Ya. Pomeranchuk and Ya. A. Smorodinskiï, 1945). This has a direct physical significance as well as a formal one. The charge $Z > 137$ can in practice be concentrated only into a ``superheavy'' nucleus of finite radius. Let us therefore see how the configuration of levels varies as $Z$ increases for a given $r_0$.
+
+In the Coulomb field when not cut off, the energy $\varepsilon_1$ of the lowest level tends to zero when $Z\alpha = 1$, and the $\varepsilon_1(Z)$ curve terminates, the level $\varepsilon_1$ becoming imaginary for $Z\alpha > 1$; see (36.10) below. In the cut-off field, for a given $r_0 \neq 0$, the level $\varepsilon_1$ passes through zero only for some $Z\alpha > 1$. The value $\varepsilon_1 = 0$ has no physical distinctiveness, and when $r_0 \neq 0$ it also has no formal distinctiveness, the $\varepsilon_1(Z)$ curve not terminating there. When $Z$ increases further, the levels continue to descend, and at a certain ``critical'' value $Z = Z_c(r_0)$ the energy $\varepsilon_1$ reaches the bottom ($-m$) of the lowest continuum of levels. As explained in \S{}35, this means that zero energy is required for the creation of a free positron. The critical value $Z_c$ is therefore the maximum charge that the ``bare'' nucleus can have for a given $r_0$.
+
+When $Z > Z_c$, the level $\varepsilon_1 < -m$, and the formation of two electron-positron pairs becomes energetically favourable. The positrons go to infinity, carrying kinetic energy $2(|\varepsilon_1| - m)$, and the two electrons occupy the level $\varepsilon_1$. This gives an ``ion'' with an occupied $K$ shell and a charge $Z_{\text{eff}} = Z - 2$ (S. S. Gershteïn and Ya. B. Zel'dovich, 1969). The system is stable for $Z > Z_c$, up to values of $Z$ for which the limit $-m$ reaches the next level.\fn{For example, if the nuclear charge is uniformly distributed in a sphere with radius $r_0 = 1.2 \times 10^{-12}$ cm, the critical value $Z_c = 170$, and the next level reaches the limit $-m$ when $Z = 185$ (V. S. Popov, 1970). A detailed account of the quantitative theory is in the review article by Ya. B. Zel'dovich and V. S. Popov, \emph{Soviet Physics Uspekhi} 14, 673, 1972.}
+
+Lastly, it may be noted that, even for a point charge, the form of the potential at short distances is affected by radiative corrections, but the resulting corrections to $Z_c\alpha$ are only of the order of $\alpha$.
+
+% Source PDF 149
+\origpage{135}%
+Let us now turn to the exact solution of the wave equation (C. G. Darwin, 1928; W. Gordon, 1928).
+
+(a) \emph{Discrete spectrum} ($\varepsilon < m$). We seek the functions $f$ and $g$ in the form
+\[\left. \begin{aligned} f &= \sqrt{(m + \varepsilon)} e^{-\frac{1}{2}\rho} \rho^{\gamma-1} (Q_1 + Q_2), \\ g &= -\sqrt{(m - \varepsilon)} e^{-\frac{1}{2}\rho} \rho^{\gamma-1} (Q_1 - Q_2), \end{aligned} \right\}\tag{36.3}\]
+with the notation
+\[\rho = 2\lambda r, \quad \lambda = \sqrt{(m^2 - \varepsilon^2)}, \quad \gamma = \sqrt{(\kappa^2 - Z^2 \alpha^2)}.\tag{36.4}\]
+This is reasonable, since we already know the behaviour of the functions as $\rho \rightarrow 0$ (36.2) and their exponential decrease ($\sim e^{-\frac{1}{2}\rho}$) as $\rho \rightarrow \infty$. Since, as $\rho \rightarrow \infty$, the functions $f$ and $g$ must have the same asymptotic behaviour, we must expect that $Q_1 \gg Q_2$ as $\rho \rightarrow \infty$.
+
+Substitution of (36.3) in (35.4) yields the equations
+\[\rho(Q_1 + Q_2)' + (\gamma + \kappa)(Q_1 + Q_2) - \rho Q_2 + Z\alpha \sqrt{\frac{m - \varepsilon}{m + \varepsilon}} (Q_1 - Q_2) = 0,\]
+\[\rho(Q_1 - Q_2)' + (\gamma - \kappa)(Q_1 - Q_2) + \rho Q_2 - Z\alpha \sqrt{\frac{m + \varepsilon}{m - \varepsilon}} (Q_1 + Q_2) = 0,\]
+where the prime denotes differentiation with respect to $\rho$. The sum and difference of these give
+\[\left. \begin{aligned} \rho Q_1' + \left( \gamma - \frac{Z\alpha\varepsilon}{\lambda} \right) Q_1 + \left( \kappa - \frac{Z\alpha m}{\lambda} \right) Q_2 &= 0, \\ \rho Q_2' + \left( \gamma + \frac{Z\alpha\varepsilon}{\lambda} - \rho \right) Q_2 + \left( \kappa + \frac{Z\alpha m}{\lambda} \right) Q_1 &= 0, \end{aligned} \right\}\tag{36.5}\]
+or, eliminating either $Q_1$ or $Q_2$,
+\[\begin{aligned} \rho Q_1'' + (2\gamma + 1 - \rho) Q_1' - \left( \gamma - \frac{Z\alpha\varepsilon}{\lambda} \right) Q_1 &= 0, \\ \rho Q_2'' + (2\gamma + 1 - \rho) Q_2' - \left( \gamma + 1 - \frac{Z\alpha\varepsilon}{\lambda} \right) Q_2 &= 0, \end{aligned}\]
+where we have used the fact that $\gamma^2 - (Z\alpha\varepsilon/\lambda)^2 = \kappa^2 - (Z\alpha m/\lambda)^2$. The solution of these equations which is finite when $\rho = 0$ is
+\[\left. \begin{aligned} Q_1 &= AF \left( \gamma - \frac{Z\alpha\varepsilon}{\lambda}, 2\gamma + 1, \rho \right), \\ Q_2 &= BF \left( \gamma + 1 - \frac{Z\alpha\varepsilon}{\lambda}, 2\gamma + 1, \rho \right), \end{aligned} \right\}\tag{36.6}\]
+% Source PDF 150
+\origpage{136}%
+where $F(\alpha, \beta, z)$ is the confluent hypergeometric function. Putting $\rho = 0$ in either of the equations (36.5), we obtain the relation between the constants $A$ and $B$:
+\[B = -\frac{\gamma - Z\alpha\epsilon/\lambda}{\kappa - Z\alpha m/\lambda} A.\tag{36.7}\]
+The two hypergeometric functions in (36.6) must reduce to polynomials, since otherwise they would increase as $e^\rho$ when $\rho \rightarrow \infty$, and the wave function itself would increase as $e^{\frac{1}{2}\rho}$. The function $F(\alpha, \beta, z)$ reduces to a polynomial if $\alpha$ is a negative integer or zero. We write
+\[\gamma - Z\alpha\epsilon/\lambda = -n_r.\tag{36.8}\]
+If $n_r = 1, 2, \dots$, the two hypergeometric functions reduce to polynomials. If $n_r = 0$, only one of them does so. In that case, $\gamma = Z\alpha\epsilon/\lambda$, and $Z\alpha m/\lambda = |\kappa|$, as is easily verified. If $\kappa < 0$, the coefficient $B$ (36.7) is zero, so that $Q_2 = 0$ and the necessary condition is satisfied. If $\kappa > 0$, however, then $B = -A$, and $Q_2$ remains divergent when $n_r = 0$. Thus the following values are possible for the quantum number $n_r$:
+\[\left. \begin{aligned} n_r = 0, 1, 2, \dots & \text{ for } \kappa < 0, \\ & = 1, 2, 3, \dots & \text{ for } \kappa > 0. \end{aligned} \right\}\tag{36.9}\]
+The definition (36.8) then yields the following expression for the discrete energy levels:
+\[\frac{\epsilon}{m} = \left[ 1 + \frac{(Z\alpha)^2}{\{\sqrt{|\kappa|^2 - (Z\alpha)^2} + n_r\}^2} \right]^{-\frac{1}{2}}.\tag{36.10}\]
+In particular, the energy of the $1s^{\frac{1}{2}}$ ground level ($|\kappa| = 1$, $n_r = 0$) is
+\[\epsilon_1 = m\sqrt{[1 - (Z\alpha)^2]}.\]
+For $Z\alpha \ll 1$, the leading terms in the expansion of (36.10) are
+\[\frac{\epsilon}{m} - 1 = -\frac{(Z\alpha)^2}{2(|\kappa| + n_r)^2} \left\{ 1 + \frac{(Z\alpha)^2}{|\kappa| + n_r} \left[ \frac{1}{|\kappa|} - \frac{3}{4(|\kappa| + n_r)} \right] \right\}.\]
+On writing $n_r + |\kappa| = n$ ($= 1, 2, \dots$) and noting that $|\kappa| = j + \frac{1}{2}$, we return to formula (34.4), which was previously derived by means of perturbation theory. As already mentioned at the end of \S{}34, the further terms in this expansion have no significance, since they are certainly exceeded by the radiative corrections. Formula (36.10) as it stands, however, is meaningful when $Z\alpha \sim 1$. The double degeneracy of the levels shown by the approximate formula (34.4) exists also in the exact formula, which involves only $|\kappa|$, so that levels with the same $j$ and different $l$ again coincide.
+
+We have still to determine the common normalization factor $A$ in the wave function. The wave function of the discrete spectrum must, as usual, be normalized
+% Source PDF 151
+\origpage{137}%
+by the condition $\int |\psi|^2 \dd^3x = 1$; the corresponding condition on the functions $f$ and $g$ is
+\[\int_0^\infty (f^2 + g^2) r^2 \dd r = 1.\]
+The value of $A$ is most simply determined from the asymptotic form of the functions as $r \rightarrow \infty$. Using the asymptotic formula
+\[F(-n_r, 2\gamma + 1, \rho) \approx \frac{\Gamma(2\gamma + 1)}{\Gamma(n_r + 2\gamma + 1)} (-\rho)^{n_r}\]
+(see QM, (d. 14)), we find
+\[f \approx (-1)^{n_r} A \sqrt{(m + \varepsilon)} \frac{\Gamma(2\gamma + 1)}{\Gamma(n_r + 2\gamma + 1)} e^{-\lambda r} (2\lambda r)^{\gamma + n_r - 1}.\]
+Comparing this with (36.22) derived below, we can find $A$. Collecting together the formulae, we can write out in full the final expressions for the normalized wave functions:
+\[\begin{gathered} f, g = \frac{\pm(2\lambda)^{3/2}}{\Gamma(2\gamma + 1)} \left[ \frac{(m \pm \varepsilon) \Gamma(2\gamma + n_r + 1)}{4m(Z\alpha m/\lambda)(Z\alpha m/\lambda - \kappa) \cdot n_r!} \right]^{\frac{1}{2}} (2\lambda r)^{\gamma - 1} e^{-\lambda r} \times \\ \times \left\{ \left( \frac{Z\alpha m}{\lambda} - \kappa \right) F(-n_r, 2\gamma + 1, 2\lambda r) \mp n_r F(1 - n_r, 2\gamma + 1, 2\lambda r) \right\}, \end{gathered}\tag{36.11}\]
+where the upper signs refer to $f$ and the lower signs to $g$.
+
+(b) \emph{Continuous spectrum} ($\varepsilon > m$). There is no need to solve the wave equation afresh for the states of the continuous spectrum. The wave functions for this case are obtained from those of the discrete spectrum by the substitutions\fn{In the rest of this section, $p$ denotes $|p| = \sqrt{(\varepsilon^2 - m^2)}$.}
+\[\sqrt{(m - \varepsilon)} \rightarrow -i\sqrt{(\varepsilon - m)}, \quad \lambda \rightarrow -ip, \quad -n_r \rightarrow \gamma - iZ\alpha\varepsilon/p;\tag{36.12}\]
+see QM, \S{}128 concerning the choice of sign in the analytical continuation of the square root $\sqrt{(m - \varepsilon)}$. The normalization of the functions must, however, be done again.
+
+Making these substitutions in (36.11), we may write
+\[\left. \begin{aligned} f &= \sqrt{(\varepsilon + m)} \\ g &= i\sqrt{(\varepsilon - m)} \end{aligned} \right\} \times A' e^{ipr} (2pr)^{\gamma - 1} \times \\ \times [\e^{i\xi} F(\gamma - i\nu, 2\gamma + 1, -2ipr) \mp \e^{-i\xi} F(\gamma + 1 - i\nu, 2\gamma + 1, -2ipr)],\]
+% Source PDF 152
+\origpage{138}%
+where $A'$ is another normalization constant,
+\[\nu = Z\alpha\epsilon/p, \quad e^{-2i\xi} = \frac{\gamma - i\nu}{\kappa - i\nu m/\epsilon};\tag{36.13}\]
+the value of $\xi$ is real, since $\gamma^2 + (Z\alpha\epsilon/p)^2 = \kappa^2 + (Zam/p)^2$.
+
+According to the formula
+\[F(\alpha, \beta, z) = e^z F(\beta - \alpha, \beta, -z)\]
+(see QM, (d. 10)), we have
+\[\begin{aligned} F(\gamma + 1 - i\nu, 2\gamma + 1, -2ipr) &= e^{-2ipr} F(\gamma + i\nu, 2\gamma + 1, 2ipr) \\ &= e^{-2ipr} F^*(\gamma - i\nu, 2\gamma + 1, -2ipr). \end{aligned}\]
+Hence
+\[f, g = 2iA'\sqrt{(\epsilon \pm m)(2pr)^{\gamma-1}} \text{im}, \text{re}\{\e^{i(pr+\xi)} F(\gamma - i\nu, 2\gamma + 1, -2ipr)\}.\tag{36.14}\]
+The normalization coefficient $A'$ is found by comparing the asymptotic expression for this function with the general formula (35.7) for a normalized spherical wave. The resulting expression for the wave functions of the continuous spectrum (which we shall afterwards verify) is\fn{The wave functions for a repulsive field are obtained by changing the sign of $Z\alpha$, i.e.~that of $\nu$.}
+\[\begin{aligned} f, g &= 2^{3/2} \sqrt{\frac{m \pm \epsilon}{\epsilon}} e^{\frac{1}{2}\pi\nu} \frac{|\Gamma(\gamma + 1 + i\nu)| (2pr)^\gamma}{\Gamma(2\gamma + 1)} \times \\ &\times \text{im}, \text{re}\{\e^{i(pr+\xi)} F(\gamma - i\nu, 2\gamma + 1, -2ipr)\}. \end{aligned}\tag{36.15}\]
+The asymptotic expression for this function is derived by means of QM (d. 14), where only the first term is now significant, the second decreasing as a higher power of $1/r$:
+\[f, g = \frac{\sqrt{2}}{r} \sqrt{\frac{\epsilon \pm m}{\epsilon}} \sin \cos(pr + \delta_\kappa + \nu \log 2pr - \frac{1}{2}l\pi),\tag{36.16}\]
+where
+\[\delta_\kappa = \xi - \arg \Gamma(\gamma + 1 + i\nu) - \frac{1}{2}\pi\gamma + \frac{1}{2}l\pi,\tag{36.17}\]
+or
+\[e^{2i\delta_\kappa} = \frac{\kappa - i\nu m/\epsilon}{\gamma - i\nu} \frac{\Gamma(\gamma + 1 - i\nu)}{\Gamma(\gamma + 1 + i\nu)} \e^{\ii \pi(l-\gamma)}.\tag{36.18}\]
+For future reference, we shall give an expression for the phase in the ultra%
+% Source PDF 153
+\origpage{139}%
+relativistic case ($\epsilon \gg m$, $\nu \approx Z\alpha$):
+\[e^{2i\delta_\kappa} = \frac{\kappa}{\gamma - iZ\alpha} \frac{\Gamma(\gamma + 1 - iZ\alpha)}{\Gamma(\gamma + 1 + iZ\alpha)} \e^{\ii \pi(1-\gamma)}.\tag{36.19}\]
+The expression (36.16) differs from (35.8) only by the logarithmic term in the argument of the trigonometric function. As in Schrödinger's equation, the slowness of the decrease of the Coulomb potential affects the phase of the wave, which becomes a slowly varying function of $r$.
+
+Analytical continuation into the region $\epsilon < m$ gives, in place of (36.18),
+\[e^{2i\delta_\kappa} = \frac{\kappa - Z\alpha m/\lambda}{\gamma - Z\alpha \epsilon/\lambda} \frac{\Gamma(\gamma + 1 - Z\alpha \epsilon/\lambda)}{\Gamma(\gamma + 1 + Z\alpha \epsilon/\lambda)} \e^{\ii \pi(1-\gamma)}.\tag{36.20}\]
+This expression has poles at the points where $\gamma + 1 - Z\alpha \epsilon/\lambda = 1 - n_r$, $n_r = 1, 2, \dots$ (poles of the gamma function in the numerator), and also at the point $\gamma - Z\alpha \epsilon = -n_r = 0$ (if also $\kappa < 0$); these points coincide with the discrete energy levels, as they should.
+
+Near any of the poles with $n_r \neq 0$, we have
+\[e^{2i\delta_\kappa} \approx \frac{(Z\alpha m/\lambda - \kappa) \e^{\ii \pi(1-\gamma)}}{n_r \Gamma(2\gamma + 1 + n_r)} \Gamma(\gamma + 1 - Z\alpha \epsilon/\lambda).\]
+The form of the gamma function near its pole is found by means of the familiar formula $\Gamma(z)\Gamma(1-z) = \pi/\sin \pi z$:
+\[\begin{aligned} \Gamma\left(\gamma + 1 - \frac{Z\alpha \epsilon}{\lambda}\right) &\approx \frac{\pi}{\Gamma(n_r) \sin \pi(\gamma + 1 - Z\alpha \epsilon/\lambda)}, \\ \sin \pi(\gamma + 1 - Z\alpha \epsilon/\lambda) &\approx \pi \cos \pi n_r \cdot \frac{\dd }{\dd \epsilon} \left( \frac{Z\alpha \epsilon}{\lambda} \right) \cdot (\epsilon - \epsilon_0) \\ &= (-1)^{n_r} (\pi Z\alpha m^2/\lambda^3) (\epsilon - \epsilon_0), \end{aligned}\]
+where $\epsilon_0$ is the energy level. Thus we have\fn{This formula is easily seen to be valid even if $n_r = 0$.}
+\[e^{2i\delta_\kappa} \approx (-1)^{1+n_r} \frac{\e^{-\ii \pi\gamma} (Z\alpha m/\lambda - \kappa)}{n_r! \Gamma(2\gamma + 1 + n_r)} \frac{\lambda^3}{Z\alpha m^2} \frac{1}{\epsilon - \epsilon_0}.\tag{36.21}\]
+At the end of \S{}35 a formula (35.11) was derived which relates the residue of the function $e^{2i\delta_\kappa}$ at its pole to the coefficient in the asymptotic expression for the wave function of the corresponding bound state. For a Coulomb field, however, the formula (35.10) must be slightly modified, because the constant phase shift $\delta_\kappa$ in (35.7) is replaced in (36.16) by the sum $\delta_\kappa + \nu \log 2pr$. We must therefore replace $e^{2i\delta_\kappa}$ on the left-hand side of (35.11) by
+\[\exp(2i\delta_\kappa + 2i\nu \log 2pr) \rightarrow e^{2i\delta_\kappa} (2i\lambda r)^{2(n_r+\gamma)}.\]
+
+% Source PDF 154
+\origpage{140}%
+Using (36.21) and determining from (35.11) the coefficient $A_0$ (which will now be a power function of $r$), we find the asymptotic form of the normalized wave function of the discrete spectrum:
+\[f = \left[ \frac{(Z\alpha m/\lambda - \kappa)(m + \varepsilon)\lambda^2}{2n_r!Z\alpha m^2\Gamma(2\gamma + 1 + n_r)} \right]^{\frac{1}{2}} (2\lambda r)^{n_r+\gamma} \frac{e^{-\lambda r}}{r}.\tag{36.22}\]
+This has already been used to determine the coefficient in (36.11).
+
+\section{Scattering in a centrally symmetric field}
+
+The asymptotic expression for the wave function which describes the scattering of particles in the field of a fixed centre of force may be written\fn{In \S{}\S{}37 and 38 $p$ denotes $|\mathbf{p}|$, and $\varepsilon$ and $\mathbf{p}$ will be written separately as suffixes to the amplitude.}
+\[\psi = u_{\varepsilon p} e^{ipz} + u'_{\varepsilon p'} \frac{e^{ipr}}{r}.\tag{37.1}\]
+Here $u_{\varepsilon p}$ is the bispinor amplitude of the incident plane wave. The bispinor $u'_{\varepsilon p'}$ is a function of the direction of scattering $\mathbf{n}'$, and for any given value of $\mathbf{n}'$ its form (but not, of course, its normalization) is the same as that of the bispinor amplitude of the plane wave propagated in the direction $\mathbf{n}'$.
+
+We have seen in \S{}24 that the bispinor amplitude of the plane wave is entirely determined by specifying a two-component quantity, the three-dimensional spinor $w$, which is the non-relativistic wave function in the rest frame of the particle. The flux density is expressed in terms of the same spinor, and is proportional to $w^*w$, with a proportionality coefficient which depends only on the energy $\varepsilon$ and is therefore the same for the incident and scattered particles. The scattering cross-section is $\dd \sigma = (w'^*w'/w^*w) \dd o$ or, if as in \S{}24 the incident wave is normalized by the condition $w^*w = 1$,
+\[\dd \sigma = w'^*w' \dd o.\]
+We define the scattering operator $\hat{f}$ by
+\[w' = \hat{f}w.\tag{37.2}\]
+Since the quantities $w$, $w'$ have two components, the operator thus defined is exactly analogous to the operator scattering amplitude which appears in the non-relativistic scattering theory taking account of spin (QM, \S{}140). We can therefore apply immediately the formulae derived there which express the operator in terms of the phase shifts of the wave functions in the scattering field. It is only necessary to transform these phase shifts by expressing $\delta_l^+$ and $\delta_l^-$ from QM, \S{}140, in terms of the phase shift $\delta_k$ which appears in the relativistic formula (35.7). The phases $\delta_l^+$ and $\delta_l^-$ referred to states with orbital angular momentum $l$ and total
+% Source PDF 155
+\origpage{141}%
+angular momentum $j = l + \frac{1}{2}$ and $j = l - \frac{1}{2}$. According to the definition (35.3), $\kappa = -l - 1$ for $j = l + \frac{1}{2}$ and $\kappa = l$ for $j = l - \frac{1}{2}$. We must therefore make the changes
+\[\delta_l^+ \rightarrow \delta_{-(l+1)}, \quad \delta_l^- \rightarrow \delta_l\]
+and remember that the suffix to $\delta$ now represents the value of $\kappa$. Thus we find
+\[\hat{f} = A + B \bm{\nu} \cdot \bm{\sigma},\tag{37.3}\]
+\[A = \frac{1}{2ip} \sum_{l=0}^{\infty} [(l+1)(e^{2i\delta_{l-1}} - 1) + l(e^{2i\delta_l} - 1)] P_l(\cos \theta),\tag{37.4}\]
+\[B = \frac{1}{2p} \sum_{l=1}^{\infty} (e^{2i\delta_{l-1}} - e^{2i\delta_l}) P_l^\dagger(\cos \theta),\tag{37.5}\]
+where $\bm{\nu}$ is a unit vector in the direction of $\mathbf{n} \times \mathbf{n}'$.
+
+Since $w$ is the spinor wave function in the rest frame, the polarization properties of the scattering are given in terms of $\hat{f}$ by the same formulae as in QM, \S{}140.
+
+For a Coulomb field, it is possible to express both functions $A(\theta)$ and $B(\theta)$ in terms of one function. The calculation is briefly as follows.\fn{R. L. Gluckstern and S. R. Lin, \emph{Journal of Mathematical Physics} 5, 1594, 1964.}
+
+In a Coulomb field, the phases $\delta_\kappa$ are given by (36.18), which we write in the form
+\[\left. \begin{aligned} e^{2i\delta_\kappa} &= -\left( \kappa - i \frac{Ze^2 m}{p} \right) \frac{\kappa}{|\kappa|} C_\kappa, \\ C_\kappa &= -\frac{\Gamma(\gamma - i\nu)}{\Gamma(\gamma + 1 + i\nu)} \e^{\ii \pi(|\kappa| - \gamma)}, \end{aligned} \right\}\tag{37.6}\]
+$\e^{\ii \pi l} = \e^{\ii \pi\kappa}$ when $\kappa > 0$, and $\e^{\ii \pi l} = -\e^{\ii \pi\kappa}$ when $\kappa < 0$. Using the quantities thus defined we can put the series (37.4), (37.5) in the form
+\[\left. \begin{aligned} A(\theta) &= \frac{1}{p} G(\theta) - i \frac{Ze^2 m}{p^2} F(\theta), \\ B(\theta) &= -\frac{i}{p} \tan \frac{1}{2} \theta \cdot G(\theta) + \frac{Ze^2 m}{p^2} \cot \frac{1}{2} \theta \cdot F(\theta), \end{aligned} \right\}\tag{37.7}\]
+where
+\[G(\theta) = \frac{1}{2} i \sum_{l=1}^{\infty} l^2 C_l(P_l + P_{l-1}), \quad F(\theta) = \frac{1}{2} i \sum_{l=1}^{\infty} l C_l(P_l - P_{l-1}).\tag{37.8}\]
+In transforming the series $B(\theta)$, we have used the following recurrence relations between Legendre polynomials:
+\[P_l^\dagger + P_{l-1}^\dagger = -\cot \frac{1}{2} \theta \cdot l(P_l - P_{l-1}),\tag{37.9}\]
+\[P_l^\dagger - P_{l-1}^\dagger = \tan \frac{1}{2} \theta \cdot l(P_l + P_{l-1}).\tag{37.10}\]
+% Source PDF 156
+\origpage{142}%
+According to the identity
+\[(1 + \cos \theta) \frac{\dd }{\dd \cos \theta} [P_l(\cos \theta) - P_{l-1}(\cos \theta)] = l[P_l(\cos \theta) + P_{l-1}(\cos \theta)],\tag{37.11}\]
+the functions $F(\theta)$ and $G(\theta)$ are related by
+\[G = (1 - \cos \theta) \frac{\dd F}{\dd \cos \theta} = -\cot \frac{1}{2} \theta \cdot \frac{\dd F}{\dd \theta}.\tag{37.12}\]
+Thus $A(\theta)$ and $B(\theta)$ are expressed in terms of the single function $F(\theta)$.\fn{The function $F(\theta)$ cannot be expressed in a closed form in terms of the elementary functions, but it can be written as a certain double integral; see the paper cited in the last footnote.}
+
+\section{Scattering in the ultra-relativistic case}
+
+We shall now discuss separately the scattering in the ultra-relativistic case ($\epsilon \gg m$). In the first approximation, we neglect altogether the mass $m$ in the wave equation. It is convenient to use for $\psi$ the spinor representation
+\[\psi = \begin{pmatrix} \xi \\ \eta \end{pmatrix},\]
+since the equations for $\xi$ and $\eta$ are separable when $m = 0$:
+\[\left. \begin{aligned} -i\bm{\sigma} \cdot \nabla \xi &= (\epsilon - U)\xi, \\ -i\bm{\sigma} \cdot \nabla \eta &= -(\epsilon - U)\eta \end{aligned} \right\}\tag{38.1}\]
+(the ``neutrino'' form, \S{}30).
+
+A helicity state of an electron polarized in the direction of $\mathbf{p}$ corresponds to
+
+a wave function $\psi = \begin{pmatrix} \xi \\ 0 \end{pmatrix}$, and for polarization opposite to $\mathbf{p}$ we have $\psi = \begin{pmatrix} 0 \\ \eta \end{pmatrix}$.
+
+Since the equations for $\xi$ and $\eta$ are separable, it is evident that this property is unaffected by scattering. Thus helicity is conserved in the scattering of ultra-relativistic electrons. From considerations of symmetry (longitudinal polarization) it is obvious that there is no azimuthal asymmetry in the scattering of helical (longitudinally polarized) particles. We can also say that the scattering cross-section of helical electrons is independent of the sign of the helicity; this follows because a central field is invariant under inversion, while the sign of the helicity is reversed.
+
+In the ultra-relativistic case, formulae (37.3)--(37.5) may be considerably simplified (D. R. Yennie, D. G. Ravenhall and R. N. Wilson, 1954).
+
+% Source PDF 157
+\origpage{143}%
+Let the incident electron be polarized, say in the direction of motion $\mathbf{n}$. For a plane wave with a definite value of $\mathbf{n} \cdot \bm{\sigma}$, the spinor $\xi (=(\phi + \chi)/\sqrt{2})$ is proportional to the same three-dimensional spinor $w$ as appeared in the standard representation of the wave. The relation between the spinor amplitudes of the incident and scattered waves in the new representation is therefore given by the same operator $\hat{f}$.
+
+As a result of the scattering, the polarization is rotated with the momentum to the direction $\mathbf{n}'$. The effect of the operator $\hat{f}$ on the spin wave function of the electron therefore reduces to a rotation of the spin through the angle $\theta$ (between $\mathbf{n}$ and $\mathbf{n}'$) about the axis $\mathbf{v}$. This rotation is itself equivalent to a rotation of the coordinates about that axis but in the opposite direction, i.e.~through an angle $-\theta$. Hence it follows that the operator $\hat{f}$ must be the same (apart from a factor) as the operator which transforms the wave function when the coordinates are changed in the way described, i.e.~the operator (18.17) with $-\theta$ instead of $\theta$. A comparison of (37.3) with (18.17) shows that
+\[B/A = -i \tan^{\frac{1}{2}} \theta.\tag{38.2}\]
+Thus, in the ultra-relativistic limit,
+\[\hat{f} = A(\theta)[1 - i \tan^{\frac{1}{2}} \theta \cdot \mathbf{v} \cdot \bm{\sigma}].\tag{38.3}\]
+The expression (37.4) for $A(\theta)$ can also be simplified if a relation between $\delta_\kappa$ and $\delta_{-\kappa}$ which exists in the ultra-relativistic limit is used. To derive this relation, we note that, when the terms in $m$ are omitted, the equations (35.4) for the functions $f$ and $g$ become invariant with respect to the changes
+\[\kappa \rightarrow -\kappa, \quad f \rightarrow g, \quad g \rightarrow -f,\]
+which do not affect the parameters of the particle or field itself. We must therefore have $f_\kappa/g_\kappa = -g_{-\kappa}/f_{-\kappa}$, and substitution of the asymptotic expressions gives
+\[\begin{aligned} \tan(pr - \frac{1}{2}l\pi + \delta_\kappa) &= -\cot(pr - \frac{1}{2}l'\pi + \delta_{-\kappa}), \\ \delta_\kappa &= \delta_{-\kappa} - \frac{1}{2}(l' - l)\pi + (n + \frac{1}{2})\pi, \end{aligned}\]
+whence
+\[e^{2i\delta_\kappa} = e^{2i\delta_{-\kappa}}.\tag{38.4}\]
+From this relation, and replacing the summation variable $l$ by $l - 1$ in the first term of the sum in (37.4), we find
+\[A(\theta) = \frac{1}{2ip} \sum_{l=1}^{\infty} l(e^{2i\delta_l} - 1)[P_l(\cos \theta) + P_{l-1}(\cos \theta)].\tag{38.5}\]
+From (38.2) it follows that $\text{re}(AB^*) = 0$. Hence, in the approximation considered, the cross-section is independent of the initial polarization of the particles,
+% Source PDF 158
+\origpage{144}%
+and an unpolarized beam remains unpolarized after scattering (see QM, (140.8)--(140.10)). We may also note that, when $\theta \rightarrow \pi$, the expression (38.5) for $A(\theta)$ tends to zero as $(\pi - \theta)^2$ (since $P_1(-1) = (-1)^l$). The cross-section
+\[\frac{\dd \sigma}{\dd o} = |A|^2 + |B|^2 = |A(\theta)|^2 / \cos^2 \frac{1}{2} \theta\tag{38.6}\]
+therefore tends to zero also. These properties do not occur, of course, in higher approximations with respect to the small quantity $m/\varepsilon$. In particular, analysis shows that $\theta \rightarrow \pi$ the cross-section tends to a limit proportional to $(m/\varepsilon)^2$.
+
+For a Coulomb field in the ultra-relativistic case, the phases $\delta_\kappa$ are independent of the energy, as is seen from (36.19).\fn{This is also evident directly from equations (38.1), since for a Coulomb field the energy $\varepsilon$ may be eliminated from the equations by the substitution $\mathbf{r} \rightarrow \mathbf{r}'/\varepsilon$.} Hence, in a purely Coulomb field, the scattering cross-section for $\varepsilon \gg m$ has the form
+\[\dd \sigma = \frac{\tau(\theta)}{\varepsilon^2} \dd o,\tag{38.7}\]
+where $\tau$ is a function of the angle only.
+
+\section{The continuous-spectrum wave functions for scattering in a Coulomb field}
+
+In later sections (\S{}\S{}95, 96) we shall consider various inelastic processes which occur when ultra-relativistic electrons are scattered in the field of a heavy nucleus ($Z\alpha \sim 1$). To calculate the relevant matrix elements, we need wave functions whose asymptotic form (as $r \rightarrow \infty$) is the sum of a plane wave and a spherical wave.
+
+We shall see that, in the ultra-relativistic case (electron energy $\varepsilon \gg m$), the most significant values of the momentum transfer from electron to nucleus in scattering are $q = |\mathbf{p}' - \mathbf{p}| \sim m$. These values of $q$ correspond to impact parameters $\rho \sim 1/q \sim 1/m$, the electron being deflected through angles\fn{In this section, $p$ denotes $|\mathbf{p}|$.}
+\[\theta \sim q/p \sim m/\varepsilon.\tag{39.1}\]
+In terms of the coordinates $r$ (distance from the centre) and $z = r \cos \theta$, this represents the region
+\[\rho \equiv r \sin \theta \sim 1/m, \quad p(r - z) = pr(1 - \cos \theta) \sim 1,\tag{39.2}\]
+and $r \sim \varepsilon/m^2$, so that the distances concerned are large.
+
+We write Dirac's equation in the form
+\[(\varepsilon - U - m\beta + i\alpha \cdot \nabla)\psi = 0, \quad U = -Z\alpha/r,\tag{39.3}\]
+and transform it into a second-order equation by applying the operator $\varepsilon - U +$
+% Source PDF 159
+\origpage{145}%
+$m\beta - i\alpha \cdot \nabla$:
+\[(\Delta + p^2 - 2\varepsilon U)\psi = (-i\alpha \cdot \nabla U - U^2)\psi.\tag{39.4}\]
+Since $r \gg Z\alpha/\varepsilon$ in the region considered, $U \ll \varepsilon$. As a first approximation, the right-hand side of (39.4) may be neglected. The remaining equation,
+\[(\Delta + p^2 + 2\varepsilon Z\alpha/r)\psi = 0,\tag{39.5}\]
+is of the same form as the non-relativistic Schrödinger's equation in a Coulomb field:
+\[\left(\frac{1}{2m} \Delta + \frac{p^2}{2m} + \frac{Z\alpha}{r}\right)\psi = 0,\tag{39.5a}\]
+differing only in an obvious change in the notation for the parameters (the ``potential energy'' containing an extra factor $\varepsilon/m$). We can therefore write down immediately the solution which has the required asymptotic form (see QM, \S{}136).
+
+For example, the wave function which asymptotically comprises a plane wave ($\propto \e^{\ii \mathbf{p}\cdot\mathbf{r}}$) and an outgoing spherical wave is
+\[\begin{aligned} \psi_{\varepsilon \mathbf{p}}^{(+)} &= C \frac{u_{\varepsilon \mathbf{p}}}{\sqrt{(2\varepsilon)}} \e^{\ii \mathbf{p}\cdot\mathbf{r}} F\left(\frac{iZ\alpha\varepsilon}{p}, 1, i(pr - \mathbf{p} \cdot \mathbf{r})\right) \\ C &= e^{\pi Z\alpha\varepsilon/2p} \Gamma(1 - iZ\alpha\varepsilon/p), \end{aligned}\tag{39.6}\]
+where $F$ is the confluent hypergeometric function and $u_{\varepsilon \mathbf{p}}$ the constant bispinor amplitude of the plane wave, normalized by the condition stated earlier (23.4):
+\[\bar{u}_{\varepsilon \mathbf{p}} u_{\varepsilon \mathbf{p}} = 2m.\tag{39.7}\]
+The wave function (39.6) is normalized in such a way that the plane wave in its asymptotic limit has the usual form,
+\[\frac{u_{\varepsilon \mathbf{p}}}{\sqrt{(2\varepsilon)}} \e^{\ii \mathbf{p}\cdot\mathbf{r}},\]
+corresponding to ``one particle in unit volume''. Since $p \approx \varepsilon$ in the ultra-relativistic case, we can write $Z\alpha\varepsilon/p \approx Z\alpha$ in (39.6):
+\[\left. \begin{aligned} \psi_{\varepsilon \mathbf{p}}^{(+)} &= C \frac{u_{\varepsilon \mathbf{p}}}{\sqrt{(2\varepsilon)}} \e^{\ii \mathbf{p}\cdot\mathbf{r}} F(iZ\alpha, 1, i(pr - \mathbf{p} \cdot \mathbf{r})), \\ C &= e^{Z\alpha\pi/2} \Gamma(1 - iZ\alpha). \end{aligned} \right\}\tag{39.8}\]
+It should be noted that, although we are considering distances so large that $pr \gg 1$, the hypergeometric function in (39.8) cannot be replaced by its asymptotic form: the argument of $F$ is not $pr$ but $pr(1 - \cos \theta)$, which is not assumed large.\fn{In QM, \S{}135, we were concerned with arbitrarily large $r$, and this approximation was therefore allowable for all values of $\theta$.}
+
+% Source PDF 160
+\origpage{146}%
+In applications, the next approximation for $\psi$ is also needed, which has a spinor structure different from (39.8) (the latter reducing to the factor $u_{\varepsilon \mathbf{p}}$). To calculate this approximation, we write $\psi$ in the form
+\[\psi = \frac{C}{\sqrt{(2\varepsilon)}} \e^{\ii \mathbf{p} \cdot \mathbf{r}} (u_{\varepsilon \mathbf{p}} F + \phi).\]
+On the right-hand side of (39.4) we now retain the term linear in $U$, obtaining for $\phi$ the equation
+\[(\Delta + 2\ii \mathbf{p} \cdot \nabla - 2\varepsilon U)\phi = -iu_{\varepsilon \mathbf{p}} \bm{\alpha} \cdot \nabla U.\tag{39.9}\]
+The solution of this may be found by noticing that the function $F$ satisfies the equation
+\[(\Delta + 2\ii \mathbf{p} \cdot \nabla - 2\varepsilon U)F = 0,\]
+as may be seen by substituting (39.6) in (39.5). Applying the operator $\nabla$ to this equation, we obtain
+\[(\Delta + 2\ii \mathbf{p} \cdot \nabla - 2\varepsilon U)\nabla F = 2\varepsilon F \nabla U.\]
+A comparison with (39.9) shows that
+\[\phi = -\frac{i}{2\varepsilon} (\bm{\alpha} \cdot \nabla) u_{\varepsilon \mathbf{p}} F.\]
+The final expressions for $\psi^{(+)}$ and for a similar function $\psi^{(-)}$ whose asymptotic form contains an ingoing spherical wave are
+\[\left. \begin{aligned} \psi_{\varepsilon \mathbf{p}}^{(+)} &= \frac{C}{\sqrt{(2\varepsilon)}} \e^{\ii \mathbf{p} \cdot \mathbf{r}} \left(1 - \frac{i}{2\varepsilon} \bm{\alpha} \cdot \nabla\right) F(iZ\alpha, 1, i(p\mathbf{r} - \mathbf{p} \cdot \mathbf{r})) u_{\varepsilon \mathbf{p}}, \\ \psi_{\varepsilon \mathbf{p}}^{(-)} &= \frac{C^*}{\sqrt{(2\varepsilon)}} \e^{\ii \mathbf{p} \cdot \mathbf{r}} \left(1 - \frac{i}{2\varepsilon} \bm{\alpha} \cdot \nabla\right) F(-iZ\alpha, 1, -i(p\mathbf{r} + \mathbf{p} \cdot \mathbf{r})) u_{\varepsilon \mathbf{p}}, \\ C &= e^{\pi Z\alpha/2} \Gamma(1 - iZ\alpha) \end{aligned} \right\}\tag{39.10}\]
+(W. H. Furry, 1934). We shall also write out the corresponding functions $(\psi_{-\varepsilon, -\mathbf{p}})$ with ``negative frequency'', which are needed when dealing with processes which involve positrons. These can be derived from the functions $\psi_{\varepsilon \mathbf{p}}$ by the substitutions $\mathbf{p} \rightarrow -\mathbf{p}$, $\varepsilon \rightarrow -\varepsilon$, with $p = |\mathbf{p}|$ unchanged; the parameter $iZ\alpha$ of the hypergeometric function therefore changes sign, as will be seen from the original expression (39.6), where this parameter occurs in the form $iZ\alpha\varepsilon/p$. Thus we have
+\[\left. \begin{aligned} \psi_{-\varepsilon, -\mathbf{p}}^{(+)} &= \frac{C}{\sqrt{(2\varepsilon)}} \e^{-\ii \mathbf{p} \cdot \mathbf{r}} \left(1 + \frac{i}{2\varepsilon} \bm{\alpha} \cdot \nabla\right) F(-iZ\alpha, 1, i(p\mathbf{r} + \mathbf{p} \cdot \mathbf{r})) u_{-\varepsilon, -\mathbf{p}}, \\ \psi_{-\varepsilon, -\mathbf{p}}^{(-)} &= \frac{C^*}{\sqrt{(2\varepsilon)}} \e^{-\ii \mathbf{p} \cdot \mathbf{r}} \left(1 + \frac{i}{2\varepsilon} \bm{\alpha} \cdot \nabla\right) F(iZ\alpha, 1, -i(p\mathbf{r} - \mathbf{p} \cdot \mathbf{r})) u_{-\varepsilon, -\mathbf{p}}, \\ C &= e^{-\pi Z\alpha/2} \Gamma(1 + iZ\alpha). \end{aligned} \right\}\tag{39.11}\]
+% Source PDF 161
+\origpage{147}%
+The following comment is necessary regarding the above calculations. Our asymptotic condition is not in itself sufficient to provide a unique choice of the solution of the wave equation; this is clear, since we can always add to $\psi$ any outgoing Coulomb spherical wave without violating the condition. By writing the solution of equation (39.5) in the form (39.6), we have tacitly presupposed the choice of a solution finite at $r = 0$. This requirement was necessary in QM, \S{}\S{}135, 136, where we were considering solutions, valid in all space, of the exact Schrödinger's equation.\fn{In the method of solution given in QM, \S{}135, this condition was satisfied by taking the particular integral in the form (135.1) instead of as a general sum of integrals with different values of $\beta_1$ and $\beta_2$.} In the present case, however, equation (39.5) applies only to large distances, and therefore the choice of solution demands further justification.
+
+This is provided by the fact that large impact parameters $\rho = r \sin \theta$ correspond to large orbital angular momenta $l$ and small scattering angles $\theta$: when $\rho \sim 1/m$, we have
+\[l \sim \rho p \sim \rho \varepsilon \sim \varepsilon/m \gg 1,\]
+and the angle $\theta$ may be estimated by a quasi-classical procedure:
+\[\theta \sim \frac{1}{p} \int \frac{\dd U}{\dd r} \dd t \sim \frac{U'(\rho)\rho}{p} \sim \frac{m}{\varepsilon} \ll 1.\]
+Thus, in the expansion of $\psi$ in terms of spherical waves the main contribution (in this range of $r$ and $\theta$) will come from waves with these large values of $l$. But a spherical wave with large $l$ will certainly decrease to small values at distances from the origin $r \ll l/\varepsilon$ which are ``classically inaccessible'' (because of the centrifugal barrier). Hence, if we ``join'' the solution of equation (39.5) to that of the exact equation (39.4) at short distances $r \sim r_1$, where $l/\varepsilon \gg r_1 \gg Z\alpha/\varepsilon$, then the boundary condition for the solution of equation (39.5) will be that it is small, and this justifies our choice.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+For an attractive Coulomb field with $Z\alpha \ll 1$, find the correction (of relative order $Z\alpha$) to the non-relativistic wave function of the discrete spectrum.
+
+\solution The electron velocity in a bound state is $v \sim Z\alpha$, and therefore, for $Z\alpha \ll 1$, the wave function is non-relativistic in the zero-order approximation, i.e.
+\[\psi = u\psi_{\text{non-}r},\]
+where $\psi_{\text{non-}r}$ is the Schrödinger function and $u$ a bispinor of the form
+\[u = \begin{pmatrix} w \\ 0 \end{pmatrix},\]
+with $w$ a spinor describing the polarization state of the electron. In the next approximation, we write $\psi = u\psi_{\text{non-}r} + \psi^{(1)}$ and, substituting this in (39.4), obtain for $\psi^{(1)}$ the equation
+\[\left(\frac{1}{2m} \Delta - |\varepsilon_n| + \frac{Z\alpha}{r}\right)\psi^{(1)} = i \frac{Z\alpha}{2m} \left(\nabla \frac{1}{r}\right) \cdot (\alpha u)\psi_{\text{non-}r},\]
+% Source PDF 162
+\origpage{148}%
+where $\varepsilon_n$ is the non-relativistic discrete energy level. Here we have omitted terms of relative order $\sim (Z\alpha)^2$; in the non-relativistic case, the important distances are of the order of the Bohr radius, $r \sim 1/mZ\alpha$. The solution of this equation is $\psi^{(1)} = -(i/2m)\alpha u \cdot \nabla \psi_{\text{non-r}}$, and therefore
+\[\psi = \left(1 - \frac{i}{2m} \alpha \cdot \nabla\right) u \psi_{\text{non-r}}.\]
+\section{An electron in the field of an electromagnetic plane wave}
+
+Dirac's equation can be solved exactly for an electron moving in the field of an electromagnetic plane wave (D. M. Volkov, 1937).
+
+The field of a plane wave with wave 4-vector $k$ ($k^2 = 0$) depends on the 4-coordinates only in the combination $\phi = kx$, so that the 4-potential is
+\[A^\mu = A^\mu(\phi), \tag{40.1}\]
+and satisfies the Lorentz gauge condition
+\[\partial_\mu A^\mu = k_\mu A^{\mu'} = 0,\]
+the prime denoting differentiation with respect to $\phi$. Since the constant term in $A$ is unimportant, we can omit the prime, writing the condition as
+\[kA = 0. \tag{40.2}\]
+We start from the second-order equation (32.6), in which the field tensor is
+\[F_{\mu\nu} = k_\mu A'_\nu - k_\nu A'_\mu. \tag{40.3}\]
+When expanding the square $(i\partial - eA)^2$ it must be remembered that, from (40.2), $\partial_\mu (A^\mu \psi) = A^\mu \partial_\mu \psi$. The result is
+\[[-\partial^2 - 2ie(A\partial) + e^2 A^2 - m^2 - ie(\gamma k)(\gamma A')]\psi = 0, \tag{40.4}\]
+where $\partial^2 = \partial_\mu \partial^\mu$.
+
+We seek a solution of this equation in the form
+\[\psi = e^{-ipx} F(\phi), \tag{40.5}\]
+where $p$ is a constant 4-vector. This form of the function $\psi$ is unaltered by adding to $p$ any constant multiple of the vector $k$, if the function $F(\phi)$ is appropriately redefined. We can therefore, without loss of generality, impose one further condition on $p$. Let
+\[p^2 = m^2. \tag{40.6}\]
+Then, when the field is removed, the quantum numbers $p^\mu$ become the components
+% Source PDF 163
+\origpage{149}%
+of the free particle 4-momentum. The significance of the components of the 4-vector $p$, when the field is present, is more clearly seen in a particular frame of reference chosen so that $A_0 = 0$. Let the vector $\mathbf{A}$ in this frame be along the $x^1$-axis and $\mathbf{k}$ along the $x^3$-axis; the electric field of the wave is then along $x^1$, the magnetic field along $x^2$, and the wave itself is propagated along $x^3$. Then (40.5) will be an eigenfunction of the operators
+\[\hat{p}_1 = i \frac{\partial}{\partial x^1}, \quad \hat{p}_2 = i \frac{\partial}{\partial x^2}, \quad \hat{p}_0 - \hat{p}_3 = i \left( \frac{\partial}{\partial x^0} - \frac{\partial}{\partial x^3} \right),\]
+with eigenvalues $p_1, p_2, p_0 - p_3$; the operators themselves are easily seen to commute with the Hamiltonian of Dirac's equation. Thus, in this frame of reference, $p^1$ and $p^2$ are the components of the generalized momentum along the $x^1$ and $x^2$ axes; $p^0 - p^3$ is the difference between the total energy and the $x^3$-component of the generalized momentum.
+
+In substituting (40.5) in (40.4), we note that
+\[\partial^\mu F = k^\mu F', \quad \partial_\mu \partial^\mu F = k^2 F'' = 0,\]
+and obtain for $F(\phi)$ the equation
+\[2i(kp)F' + [-2e(pA) + e^2A^2 - ie(\gamma k)(\gamma A')]F = 0.\]
+The integral of this equation is
+\[F = \exp \left\{ -i \int_0^{kx} \left[ \frac{e}{(kp)} (pA) - \frac{e^2}{2(kp)} A^2 \right] \dd \phi + \frac{e(\gamma k)(\gamma A)}{2(kp)} \right\} \frac{u}{\sqrt{(2p_0)}},\]
+where $u/\sqrt{(2p_0)}$ is an arbitrary constant bispinor; the reason for writing it in this form will be shown below.
+
+All powers of $(\gamma k)(\gamma A)$ above the first are zero, since
+\[(\gamma k)(\gamma A)(\gamma k)(\gamma A) = -(\gamma k)(\gamma k)(\gamma A)(\gamma A) + 2(kA)(\gamma k)(\gamma A) = -k^2 A^2 = 0.\]
+We can therefore write
+\[\exp \frac{e(\gamma k)(\gamma A)}{2(kp)} = 1 + \frac{e}{2(kp)} (\gamma k)(\gamma A),\]
+so that $\psi$ becomes
+\[\psi_p = \left[ 1 + \frac{e}{2(kp)} (\gamma k)(\gamma A) \right] \frac{u}{\sqrt{(2p_0)}} \e^{is},\tag{40.7}\]
+% Source PDF 164
+\origpage{150}%
+where\fn{This $S$ is the same as the classical action for a particle moving in the field of a wave; cf.~\emph{Fields}, \S{}47, Problem 2.}
+\[S = -px - \int_0^{kx} \left[ \frac{e}{(kp)} (pA) - \frac{e^2}{2(kp)} A^2 \right] \dd \phi.\tag{40.8}\]
+To determine the conditions to be imposed on the constant bispinor $u$, we must suppose that the wave is ``switched on'' with infinite slowness, starting from $t = -\infty$. Then $A \rightarrow 0$ when $kx \rightarrow -\infty$, and $\psi$ must become the solution of the free Dirac's equation. Consequently, $u = u(p)$ must satisfy
+\[(\gamma p - m)u = 0.\tag{40.9}\]
+This condition rejects the ``redundant'' solutions of the second-order equation. Since $u$ is independent of time, the condition remains valid for finite $kx$. Thus $u(p)$ is the same as the bispinor amplitude of the free plane wave; we shall take it to be normalized by the same condition (23.4): $\bar{u}u = 2m$.
+
+The foregoing arguments also show immediately the normalization of the wave functions (40.7). The infinitely slow application of the field does not alter the normalization integral. Hence it follows that the functions (40.7) satisfy the same normalization condition,
+\[\int \psi_p^* \psi_p \dd^3x = \int \bar{\psi}_p \gamma^0 \psi_p \dd^3x = (2\pi)^3 \delta(\mathbf{p}' - \mathbf{p}),\tag{40.10}\]
+as the free plane waves.
+
+Let us calculate the current density corresponding to the functions (40.7), first noting that
+\[\bar{\psi}_p = \frac{\bar{u}}{\sqrt{(2p_0)}} \left[ 1 + \frac{e}{2(kp)} (\gamma A)(\gamma k) \right] \e^{is},\]
+and hence obtaining by direct multiplication
+\[j^\mu = \bar{\psi}_p \gamma^\mu \psi_p = \frac{1}{p_0} \left\{ p^\mu - eA^\mu + k^\mu \left( \frac{e(pA)}{(kp)} - \frac{e^2 A^2}{2(kp)} \right) \right\}.\tag{40.11}\]
+If the $A^\mu(\phi)$ are periodic functions, and their time-average value is zero, the mean value of the current density is
+\[\bar{j}^\mu = \frac{1}{p_0} \left( p^\mu - \frac{e^2}{2(kp)} \bar{A}^2 k^\mu \right).\tag{40.12}\]
+We can also find the kinetic momentum density in the state $\psi_p$. The kinetic
+% Source PDF 165
+\origpage{151}%
+momentum operator is the difference $\hat{p} - eA = i\partial - eA$. A direct calculation gives
+\[\begin{aligned}\psi_p^*(\hat{p}^\mu - eA^\mu)\psi_p &= \bar{\psi}_p \gamma^0(\hat{p}^\mu - eA^\mu)\psi_p \\ &= p^\mu - eA^\mu + k^\mu \left( \frac{e(pA)}{(kp)} - \frac{e^2 A^2}{2(kp)} \right) + k^\mu \frac{ie}{8(kp)p_0} F_{\lambda\nu}(u^* \sigma^{\lambda\nu} u).\end{aligned}\tag{40.13}\]
+The time-average value of this 4-vector, denoted by $q^\mu$, is
+\[q^\mu = p^\mu - \frac{e^2 \bar{A}^2}{2(kp)} k^\mu.\tag{40.14}\]
+Its square is
+\[q^2 = m_*^2, \quad m_* = m \sqrt{\left(1 - \frac{e^2}{m^2} \bar{A}^2\right)},\tag{40.15}\]
+where $m_*$ acts as an ``effective mass'' of the electron in the field. A comparison of (40.14) with (40.12) shows that
+\[\bar{j}^\mu = q^\mu / p_0.\tag{40.16}\]
+The normalization condition (40.10), expressed in terms of the vector $\mathbf{q}$, is
+\[\int \psi_p^* \psi_p \dd^3x = (2\pi)^3 \frac{q_0}{p_0} \delta(\mathbf{q}' - \mathbf{q});\tag{40.17}\]
+this is most simply proved in the particular frame of reference mentioned above.
+
+\section{Motion of spin in an external field}
+
+The quasi-classical approximation in Dirac's equation is reached in the same way as in the non-relativistic theory. In the second-order equation (32.7a) we substitute\fn{Ordinary units will be used at first.}
+\[\psi = u \e^{i(\hbar)S},\]
+where $S$ is a scalar and $u$ a slowly varying bispinor. The usual condition of the quasi-classical case is assumed to be satisfied: the momentum of the particle must vary only slightly over distances of the order of the wavelength $\hbar/|\mathbf{p}|$.
+
+In the zero-order approximation with respect to $\hbar$, we obtain the usual classical relativistic Hamilton-Jacobi equation for the action $S$. All the terms which contain the spin (and are proportional to $\hbar$) are absent from the equations of motion. The spin would appear only in the next approximation with respect to $\hbar$.
+
+% Source PDF 166
+\origpage{152}%
+Thus the influence of the magnetic moment of the electron on its motion is always of the same order of magnitude as the quantum corrections. This is to be expected, since the spin is a purely quantum property and its magnitude is proportional to $\hbar$.
+
+We can therefore reasonably formulate the question of how the electron spin will behave when the electron is executing a given quasi-classical motion in an external field. The answer to this question is contained in the next approximation with respect to $\hbar$ in Dirac's equation. We shall, however, use another method whose significance is more obvious and which does not directly involve Dirac's equation. It has the advantage of allowing a treatment of the motion of any particle, including a particle which has an ``anomalous'' gyromagnetic ratio not describable by Dirac's equation.
+
+The objective is to derive an ``equation of motion'' for the spin when the particle moves in any (given) manner. Let us first take the non-relativistic case.
+
+The non-relativistic Hamiltonian of a particle in an external field is
+\[\hat{H} = \hat{H}' - \mu \sigma \cdot \mathbf{H},\tag{41.1}\]
+where $\hat{H}'$ includes all terms independent of the spin (see QM, \S{}111), and $\mu$ is the magnetic moment of the particle. This form of the Hamiltonian relates to any kind of particle. For electrons, $\mu = e\hbar/2mc$ (the electron charge being $e = -|e|$), and for nucleons $\mu$ also contains the ``anomalous'' part\fn{When radiative corrections are taken into account the magnetic moment of the electron also contains a very small ``anomalous'' part.}
+\[\mu' = \mu - e\hbar/2mc.\tag{41.2}\]
+According to the general rules of quantum mechanics, the operator equation of motion for the spin is obtained from the formula
+\[\hat{s} = \frac{i}{\hbar} (\hat{H}\hat{s} - \hat{s}\hat{H}) = \frac{i}{2\hbar} (\hat{H}\sigma - \sigma\hat{H}).\tag{41.3}\]
+Substitution of (41.1) gives
+\[\begin{aligned} \hat{s}_i &= -\frac{i\mu}{2\hbar} H_k(\sigma_k\sigma_i - \sigma_i\sigma_k) \\ &= -\frac{\mu}{\hbar} e_{ikl} H_k\sigma_l, \end{aligned}\]
+or
+\[\hat{s} = \frac{2\mu}{\hbar} \hat{s} \times \mathbf{H}.\tag{41.4}\]
+We average this operator equation over the state of the quasi-classical wave packet moving in a given path. This is equivalent to replacing the spin operator by
+% Source PDF 167
+\origpage{153}%
+its mean value $\bar{s}$, and the vector $\mathbf{H}$ by the function $\mathbf{H}(t)$, which represents the change in the magnetic field at the position of the particle (or wave packet) as the latter moves along its path. In the non-relativistic approximation (i.e.~in terms of Pauli's equation), $\hat{s} = \frac{1}{2}\sigma$ is the spin operator of the particle in its rest frame, whose mean value was denoted in \S{}29 by $\frac{1}{2}\zeta$. Thus we obtain the equation
+\[\frac{\dd \zeta}{\dd t} = \frac{2\mu}{\hbar} \zeta \times \mathbf{H}(t).\tag{41.5}\]
+This form of the equation is, in essence purely classical. It signifies that the magnetic moment vector precesses about the direction of the field with angular velocity $-2\mu\mathbf{H}/\hbar$, remaining constant in magnitude.\fn{The classical equation (41.5) can be derived directly from the equation
+\[\dd \mathbf{M}/\dd t = \mu \times \mathbf{H},\]
+where $\mathbf{M}$ is the angular momentum and $\mu$ the magnetic moment of the system; $\mu \times \mathbf{H}$ is the torque acting on the system. Putting $\mathbf{M} = \frac{1}{2}\hbar\zeta$, $\mu = (\mu/2s)\zeta = \mu\zeta$, we have (41.5).}
+
+Again in the non-relativistic case, the velocity $\mathbf{v}$ of the particle varies in accordance with the equation
+\[\dd \mathbf{v}/\dd t = e\mathbf{v} \times \mathbf{H}/mc,\]
+i.e.~the vector $\mathbf{v}$ rotates about the direction of $\mathbf{H}$ with angular velocity $-e\mathbf{H}/mc$. If $\mu' = 0$, then $\mu = e\hbar/2mc$, and this angular velocity is the same as the angular velocity $-2\mu\mathbf{H}/\hbar$ with which the vector $\zeta$ rotates; thus the polarization vector is at a constant angle to the direction of motion. We shall see below that this result remains valid in the relativistic case.
+
+Let us now proceed to the relativistic generalization of equation (41.5). For a covariant description of the polarization it is necessary to use the 4-vector $a$ defined in \S{}29, and the equation of motion of the spin will determine its derivative with respect to the proper time $\tau$.\fn{From here onwards we again take $c = 1$, $\hbar = 1$.}
+
+The form of this equation is given by considerations of relativistic invariance: its right-hand side must be linear and homogeneous in the electromagnetic field tensor $F^{\mu\nu}$ and in the 4-vector $a^\mu$, and apart from these can include only the 4-velocity $u^\mu = p^\mu/m$. The only form of equation satisfying these conditions is
+\[\dd a^\mu/\dd \tau = \alpha F^{\mu\nu} a_\nu + \beta u^\mu F^{\nu\lambda} u_\nu a_\lambda,\tag{41.6}\]
+where $\alpha$ and $\beta$ are constant coefficients. It is easily seen, from the condition $a_\mu u^\mu = 0$ and the antisymmetry of the tensor $F^{\mu\nu}$ (whence $F^{\mu\nu} u_\mu u_\nu = 0$), that no other expressions with the required properties can be constructed.
+
+As $v \rightarrow 0$, this equation must become the same as (41.5). Putting $a^\mu = (0, \zeta)$, $u^\mu = (1, 0)$, $\tau = t$, we have
+\[\dd \zeta/\dd t = \alpha \zeta \times \mathbf{H}.\]
+A comparison with (41.5) shows that $\alpha = 2\mu$.
+
+% Source PDF 168
+\origpage{154}%
+To determine $\beta$, we use the fact that $a^\mu u_\mu = 0$. Differentiating this with respect to $\tau$ and using the classical equation of motion of a charge in a field,
+\[m \dd u^\mu/\dd \tau = e F^{\mu\nu} u_\nu,\]
+(see \emph{Fields}, \S{}23), we obtain
+\[u_\mu \frac{\dd a^\mu}{\dd \tau} = -a_\mu \frac{\dd u^\mu}{\dd \tau} = -a_\mu \frac{e}{m} F^{\mu\nu} u_\nu = \frac{e}{m} F^{\mu\nu} u_\mu a_\nu.\]
+Hence, on multiplying both sides of equation (41.6) by $u_\mu$, using the equation $u_\mu u^\mu = 1$ and cancelling the common factor $F^{\mu\nu} u_\mu a_\nu$, we have
+\[\beta = -2\left(\mu - \frac{e}{2m}\right) = -2\mu'.\]
+Thus the final relativistic equation of motion for the spin is
+\[\frac{\dd a^\mu}{\dd \tau} = 2\mu F^{\mu\nu} a_\nu - 2\mu' u^\mu F^{\nu\lambda} u_\nu a_\lambda\tag{41.7}\]
+(V. Bargmann, L. Michel and V. L. Telegdi, 1959).\fn{This equation was first derived, in another form, by Ya. I. Frenkel' (1926).}
+
+We can change from the 4-vector $a$ to the quantity $\zeta$ which directly represents the polarization of the particle in its ``instantaneous'' rest frame. The relation between $a$ and $\zeta$ is given by formulae (29.7)--(29.9). First of all, from (41.7) we necessarily have $a_\mu \dd a^\mu/\dd \tau = 0$, and therefore $a_\mu a^\mu = \text{constant}$. Since $a_\mu a^\mu = -\zeta^2$, this is equivalent to the obvious result that the polarization $\zeta$ of the particle remains unchanged in magnitude during its motion.
+
+The equation which shows the change in direction of the polarization is obtained by using three-dimensional notation in (41.7). The space components of this equation are, in explicit form,
+\[\begin{aligned} \frac{\dd \mathbf{a}}{\dd t} = \frac{2\mu m}{\varepsilon} \mathbf{a} \times \mathbf{H} + \frac{2\mu m}{\varepsilon} (\mathbf{a} \cdot \mathbf{v}) \mathbf{E} - \frac{2\mu' \varepsilon}{m} \mathbf{v} (\mathbf{a} \cdot \mathbf{E}) + \frac{2\mu' \varepsilon}{m} \mathbf{v} (\mathbf{v} \cdot \mathbf{a} \times \mathbf{H}) + \\ + \frac{2\mu' \varepsilon}{\mu} \mathbf{v} (\mathbf{a} \cdot \mathbf{v}) (\mathbf{v} \cdot \mathbf{E}). \end{aligned}\]
+Here we must substitute (29.9), using in the differentiation the equations $\mathbf{p} = \varepsilon \mathbf{v}$, $\varepsilon^2 = \mathbf{p}^2 + m^2$, and the equations of motion
+\[\dd \mathbf{p}/\dd t = e\mathbf{E} + e\mathbf{v} \times \mathbf{H}, \quad \dd \varepsilon/\dd t = e\mathbf{v} \cdot \mathbf{E}.\tag{41.8}\]
+A lengthy but elementary calculation leads to the result\fn{If the gyromagnetic ratio (Landé factor) $g$ is used (as is often done) for charged particles, with $\mu = g(e/2m) \cdot \frac{1}{2}$ ($= g(e/2mc) \cdot \frac{1}{2}\hbar$), this equation becomes
+\[\frac{\dd \zeta}{\dd t} = \frac{e}{2m} \left( g - 2 + \frac{2m}{\varepsilon} \right) \zeta \times \mathbf{H} + \frac{e}{2m} (g - 2) \frac{\varepsilon}{\varepsilon + m} (\mathbf{v} \cdot \mathbf{H}) \mathbf{v} \times \zeta + \frac{e}{2m} \left( g - \frac{2\varepsilon}{\varepsilon + m} \right) \zeta \times (\mathbf{E} \times \mathbf{v}).\tag{41.9a}\]}
+
+% Source PDF 169
+\origpage{155}%
+\[\frac{\dd \zeta}{\dd t} = \frac{2\mu m + 2\mu'(\varepsilon - m)}{\varepsilon} \zeta \times \mathbf{H} + \frac{2\mu'\varepsilon}{\varepsilon + m} (\mathbf{v} \cdot \mathbf{H}) \mathbf{v} \times \zeta + \frac{2\mu m + 2\mu'\varepsilon}{\varepsilon + m} \zeta \times (\mathbf{E} \times \mathbf{v}).\tag{41.9}\]
+The variation of the direction of polarization relative to the direction of motion is of more interest than the variation of its absolute position in space. We write
+\[\zeta = \mathbf{n}\zeta_{\parallel} + \zeta_{\perp},\tag{41.10}\]
+where $\mathbf{n} = \mathbf{v}/v$, and derive the equation for the component $\zeta_{\parallel}$ of the polarization in the direction of motion. A calculation using (41.8), (41.9) leads to the result\fn{This equation can be obtained a little more directly by writing explicitly the time component of equation (41.7).}
+\[\frac{\dd \zeta_{\parallel}}{\dd t} = 2\mu'\zeta_{\perp} \cdot \mathbf{H} \times \mathbf{n} + \frac{2}{v} \left( \frac{\mu m^2}{\varepsilon^2} - \mu' \right) \zeta_{\perp} \cdot \mathbf{E}.\tag{41.11}\]
+The problems at the end of this section include a number of examples of the application of the above formulae. Here it may be noted that, in motion in a purely magnetic field, the polarization of a particle having no anomalous magnetic moment is at a constant angle to the velocity ($\zeta_{\parallel} = \text{constant}$). Thus this result, already mentioned previously for the non-relativistic case, is in fact a general one.
+
+The conditions for the above formulae to be applicable can be stated more precisely. The requirement specified initially, that the momentum of the particle should vary sufficiently slowly, is equivalent to a certain condition that the fields $\mathbf{E}$ and $\mathbf{H}$ should be small; in particular, the Larmor radius in the magnetic field ($\sim p/eH$) must be large compared with the wavelength of the particle. There is also, however, another condition which must, strictly speaking, be fulfilled: the fields must not vary too rapidly in space, and must vary only slightly within the dimensions of the quasi-classical wave packet. That is, the field must vary only slightly over distances of the order of the particle wavelength ($1/p$) and of the Compton wavelength ($1/m$).\fn{The latter requirement arises from the condition that the spread of velocities in the wave packet, in its rest frame, must be small compared with $c$, since otherwise the non-relativistic formulae could not be applied in this frame.
+If the field varies too rapidly, the equations may contain significant additional terms in the derivatives of the field with respect to the coordinates.}
+
+In practical problems of motion in macroscopic fields, however, the condition of slow variation is certainly satisfied, and only the condition of smallness remains.
+
+In \S{}33 we have derived the first relativistic corrections for the Hamiltonian of an electron moving in an external field. For an electron in an electric field the approximate Hamiltonian is (see (33.12))
+\[\hat{H} = \hat{H}' - \frac{e}{4m} \bm{\sigma} \cdot \mathbf{E} \times \hat{\mathbf{p}}/m, \quad \hat{\mathbf{p}} = -i\nabla,\tag{41.12}\]
+where $\hat{H}'$ includes the terms which do not contain the spin. In our case, since the
+% Source PDF 170
+\origpage{156}%
+field varies slowly, we neglect the term in $\hat{H}'$ which involves derivatives of $\mathbf{E}$ (i.e.~the term in $\nabla\cdot \mathbf{E}$); the small term in $\hat{\mathbf{p}}^4$ may also be omitted, since it is unrelated to the field effects in question here. Thus $\hat{H}'$, in the absence of a magnetic field, reduces to the non-relativistic Hamiltonian $\hat{H}' = \hat{\mathbf{p}}^2/2m + e\Phi$.
+
+Formula (41.12) can also be derived from (41.9) without making direct use of Dirac's equation. This method will generalize it (in the quasi-classical case) to particles with anomalous magnetic moment.
+
+The equation of motion of the spin in an electric field, as far as first-order terms in the velocity $\mathbf{v}$, is obtained from (41.9) as
+\[\frac{\dd \bm{\zeta}}{\dd t} = (\mu + \mu')\bm{\zeta} \times (\mathbf{E} \times \mathbf{v}) = \left(\frac{e}{2m} + 2\mu'\right)\bm{\zeta} \times (\mathbf{E} \times \mathbf{v}).\]
+If we impose the condition that this equation should be derived quantum-mechanically by commuting the spin operator with the Hamiltonian (as in (41.3)), then it is easily seen that we must put
+\[\hat{H} = \hat{H}' - \left(\mu' + \frac{e}{4m}\right)\bm{\sigma} \cdot \mathbf{E} \times \hat{\mathbf{p}}/m.\tag{41.13}\]
+This is the required expression. If $\mu' = 0$, we again obtain (41.12). It should be noted that the ``normal'' magnetic moment $e/2m$ is multiplied by an extra factor $\frac{1}{2}$ in comparison with the anomalous moment $\mu'$.\fn{This is the ``Thomas half'' mentioned in the last footnote to \S{}33. Its origin is clearly shown by the derivation given here.}
+
+\problems
+
+\problem Determine the change of the direction of polarization of a particle when it moves in a plane perpendicular to a uniform magnetic field ($\mathbf{v} \perp \mathbf{H}$).
+
+\solution The right-hand side of equation (41.9) is reduced to its first term, and the vector $\bm{\zeta}$ therefore precesses about the direction of $\mathbf{H}$ (the $z$-axis) with angular velocity
+\[-\frac{2\mu m + 2\mu'(\varepsilon - m)}{\varepsilon} \mathbf{H} = -\left(\frac{e}{\varepsilon} + 2\mu'\right) \mathbf{H}.\]
+The projection of $\bm{\zeta}$ on the $xy$-plane (denoted by $\xi_1$) rotates in that plane with the same angular velocity. The vector $\mathbf{v}$ rotates in that plane with angular velocity $-e\mathbf{H}/\varepsilon$, as can be seen from the equation of motion $\dot{\mathbf{p}} = \varepsilon\dot{\mathbf{v}} = e\mathbf{v} \times \mathbf{H}$. Hence $\xi_1$ rotates with angular velocity $-2\mu'\mathbf{H}$ relative to the direction of $\mathbf{v}$.
+
+\problem The same as Problem 1, but for motion parallel to the magnetic field.
+
+\solution When $\mathbf{v}$ and $\mathbf{H}$ are in the same direction, equation (41.9) reduces to
+\[\frac{\dd \bm{\zeta}}{\dd t} = \frac{2\mu m}{\varepsilon} \bm{\zeta} \times \mathbf{H},\]
+so that $\bm{\zeta}$ precesses about the common direction of $\mathbf{v}$ and $\mathbf{H}$ with angular velocity $-2\mu m\mathbf{H}/\varepsilon$.
+
+\problem The same as Problem 1, but for motion in a uniform electric field.
+
+\solution Let the field $\mathbf{E}$ be along the $x$-axis, and let the motion be in the $xy$-plane (with $p_y = \text{constant}$). According to (41.9), the vector $\bm{\zeta}$ precesses about the $z$-axis with instantaneous angular
+% Source PDF 171
+\origpage{157}%
+velocity
+\[-\left(\frac{e}{\epsilon + m} + 2\mu'\right)E\frac{p_y}{\epsilon}.\]
+We again resolve $\zeta$ into components $\zeta_1$ (in the xy-plane) and $\zeta_2$. Then
+\[\zeta_{\parallel} = \zeta_1 \cos \phi, \quad \zeta_{\perp} \cdot \mathbf{E} = -\zeta_1 \sin \phi \cdot v_y/v.\]
+From (41.11), $\zeta_1$ rotates relative to the direction of $\mathbf{v}$ with instantaneous angular velocity
+\[\dot{\phi} = \frac{2v_y}{v^2}\left(\frac{\mu m^2}{\epsilon^2} - \mu'\right) = \frac{p_y}{\epsilon}\left(\frac{em}{p^2} - 2\mu'\right).\]
+\section{Neutron scattering in an electric field}
+
+In collisions between neutrons and nuclei, the scattering through large angles is determined by the main interaction, the nuclear forces. In small-angle scattering, however, it can be shown that the interaction of the magnetic moment of the neutron with the electric field of the nucleus becomes important (J. Schwinger, 1948).
+
+We shall assume that the neutron is non-relativistic, so that the interaction in question is described by the approximate Hamiltonian (41.13). The magnetic moment of an electrically neutral particle is wholly ``anomalous'' and the operator $\hat{H}'$ reduces in this case to the kinetic-energy operator:\fn{In this section, ordinary units are used, and $m$ denotes the mass of the neutron.}
+\[\hat{H} = -\frac{\hbar^2}{2m} \Delta + i \frac{\mu \hbar}{mc} \bm{\sigma} \cdot \mathbf{E} \times \nabla.\tag{42.1}\]
+Since the electromagnetic interaction of the neutron is small, the corresponding scattering amplitude $f_{em}$ may be calculated by the Born approximation:
+\[f_{em} = -\frac{m}{2\pi\hbar^2} \int \e^{-\ii \mathbf{p} \cdot \mathbf{r}/\hbar} \left( i \frac{\mu \hbar}{mc} \bm{\sigma} \cdot \mathbf{E} \times \nabla \right) \e^{\ii \mathbf{p} \cdot \mathbf{r}/\hbar} \dd^3x\]
+(see QM, \S{}126), or
+\[f_{em} = \frac{\mu}{2\pi c\hbar^2} \bm{\sigma} \cdot \mathbf{E}_q \times \mathbf{p}, \quad \mathbf{E}_q = \int \mathbf{E}(\mathbf{r}) \e^{-\ii \mathbf{q} \cdot \mathbf{r}} \dd^3x,\tag{42.2}\]
+where $\mathbf{p}$ and $\mathbf{p}'$ are the neutron momenta before and after scattering, and $\hbar\mathbf{q} = \mathbf{p}' - \mathbf{p}$. In this form, the amplitude $f_{em}$ is an operator with respect to the spin variable.
+
+Before continuing the calculation, we should note the following point. Formula (42.1) has been derived in \S{}41 for slowly varying fields (which in practice meant neglecting terms in the Hamiltonian containing coordinate derivatives of the field). As applied to the Coulomb field of the nucleus, this means that the wavelength $\hbar/p$
+% Source PDF 172
+\origpage{158}%
+must be small compared with the distances $r \sim 1/q$ which are important in the integral $\mathbf{E}_q$. Hence $\hbar_q \ll p$, so that the scattering angle $\theta \sim \hbar q/p \ll 1$. Thus the required condition is in fact satisfied for small-angle scattering.
+
+For a Coulomb field with potential $\Phi = Ze/r$, the Fourier component of the field is
+\[\mathbf{E}_q = -\ii \mathbf{q}\Phi_q = -\ii \mathbf{q} \frac{4\pi Ze}{q^2};\]
+see \emph{Fields}, (51.5). Substitution in (42.2) gives
+\[f_{\text{em}} = i \frac{2Ze\mu}{q^2 c \hbar^3} \bm{\sigma} \cdot \mathbf{p} \times \mathbf{p}'.\]
+For small scattering angles, $\hbar q \approx p\theta$ and $\mathbf{p} \times \mathbf{p}' \approx p^2 \theta \bm{\nu}$, where $\bm{\nu}$ is a unit vector in the direction of $\mathbf{p} \times \mathbf{p}'$. Thus
+\[f_{\text{em}} = i \frac{2Ze\mu}{\theta \hbar c} \bm{\sigma} \cdot \bm{\nu}.\]
+The nuclear scattering amplitude must be added to this expression. Owing to the rapid decrease of the nuclear forces with increasing distance, this amplitude tends for small angles to a finite (energy-dependent) complex limit, which we denote by $a$. The total scattering amplitude is therefore
+\[f = a + i(b/\theta)\bm{\sigma} \cdot \bm{\nu}, \quad b = 2Ze\mu/c\hbar = 2Z\alpha\mu/e.\tag{42.3}\]
+We see that the electromagnetic scattering is indeed predominant at sufficiently small angles.
+
+The expression (42.3) is the same in form as that discussed in QM, \S{}140. We can therefore make direct use of the formulae derived there. The scattering cross-section summed over all possible final polarization states is
+\[\frac{\dd \sigma}{\dd o} = |a|^2 + \frac{b^2}{\theta^2} + 2b \operatorname{im} a \cdot \bm{\nu} \cdot \bm{\zeta},\tag{42.4}\]
+where $\bm{\zeta}$ is the initial polarization of the neutron beam (called $\mathbf{P}$ in QM, \S{}140). If the initial state is unpolarized ($\bm{\zeta} = 0$), then the polarization after scattering is
+\[\bm{\zeta}' = \frac{2b\theta \operatorname{im} a}{|a|^2 \theta^2 + b^2} \bm{\nu}.\tag{42.5}\]
+This is a maximum when $\theta = b/|a|$, and $\zeta'_{\max} = \operatorname{im} a/|a|$.

@@ -1,0 +1,42 @@
+<div data-bbox="53 29 96 47" data-label="Page-Header">526</div>
+<div data-bbox="380 27 619 45" data-label="Page-Header">Radiative Corrections</div>
+<div data-bbox="897 26 954 44" data-label="Page-Header">§119</div>
+<div data-bbox="50 60 954 100" data-label="Text">
+<p>where we have also used the identity <math>p^2 - m^2 = (\gamma p - m)(\gamma p + m)</math>. The integration over <math>d^4k</math> is immediate: assuming that <math>p^2 - m^2 &lt; 0</math> and using (131.14), we have</p>
+</div>
+<div data-bbox="178 117 821 174" data-label="Equation-Block">
+<math display="block">(\gamma p - m) \frac{e^2}{2\pi} \int_0^1 dx \int_0^1 dz \frac{(\gamma p + m)[2m - \gamma p(1-x)]x(1-x)}{m^2x^2 + \lambda^2(1-x) + (m^2 - p^2)x(1-x)z}.</math>
+</div>
+<div data-bbox="50 195 954 234" data-label="Text">
+<p>We now need to subtract a similar integral with the substitution (119.6), omitting temporarily the factor <math>\gamma p - m</math>; after some simple calculations, we get</p>
+</div>
+<div data-bbox="194 251 951 375" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathcal{M}(p) = &amp; (\gamma p - m)^2 \frac{e^2}{2\pi} \int_0^1 dx \int_0^1 dz \times \\ &amp; \times \frac{m(1-x^2) - (\gamma p + m)(1-x)^2 \left[ 1 - \frac{2x(1+x)z}{x^2 + (\lambda/m)^2} \right]}{m^2x + (m^2 - p^2)(1-x)z} \end{aligned} \quad (119.8)</math>
+</div>
+<div data-bbox="50 393 954 452" data-label="Text">
+<p>(the term in <math>\lambda^2</math> is omitted from the common denominator, since this causes no divergence in the present case; elsewhere, <math>\lambda^2(1-x)</math> is replaced by <math>\lambda^2</math>, since the infra-red divergence will correspond to the divergence as <math>x \rightarrow 0</math>).</p>
+</div>
+<div data-bbox="50 451 954 490" data-label="Text">
+<p>The integration in (119.8) (first over <math>dz</math> and then over <math>dx</math>) is fairly lengthy but elementary, and the result is</p>
+</div>
+<div data-bbox="108 509 952 595" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathcal{M}(p) = &amp; \frac{\alpha}{2\pi m} (\gamma p - m)^2 \left\{ \frac{1}{2(1-\rho)} \left( 1 - \frac{2-3\rho}{1-\rho} \log \rho \right) - \right. \\ &amp; \left. - \frac{\gamma p + m}{m\rho} \left[ \frac{1}{2(1-\rho)} \left( 2 - \rho + \frac{\rho^2 + 4\rho - 4}{1-\rho} \log \rho \right) + 1 + 2 \log \frac{\lambda}{m} \right] \right\}, \end{aligned} \quad (119.9)</math>
+</div>
+<div data-bbox="50 609 102 627" data-label="Text">
+<p>with</p>
+</div>
+<div data-bbox="405 641 588 662" data-label="Equation-Block">
+<math display="block">\rho = (m^2 - p^2)/m^2</math>
+</div>
+<div data-bbox="50 681 954 776" data-label="Text">
+<p>(R. Karplus and N. M. Kroll, 1950). The integral has been calculated on the assumption that <math>\rho &gt; 0</math> and <math>\rho \gg \lambda/m</math>. In accordance with the rule for passing round poles, in the analytical continuation of (119.9) into the region <math>\rho &lt; 0</math> the phase of the logarithm is found by making <math>m \rightarrow m - i0</math>; then <math>\rho \rightarrow \rho - i0</math>, and <math>\log \rho</math> must be taken for <math>\rho &lt; 0</math> as</p>
+</div>
+<div data-bbox="352 794 953 814" data-label="Equation-Block">
+<math display="block">\log \rho = \log |\rho| - i\pi, \quad \rho &lt; 0. \quad (119.10)</math>
+</div>
+<div data-bbox="50 831 954 871" data-label="Text">
+<p>Let us now consider how the mass operator behaves when <math>p^2 \gg m^2</math>. Then <math>-\rho \approx p^2/m^2 \gg 1</math>, and with logarithmic accuracy we have</p>
+</div>
+<div data-bbox="351 887 953 953" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathcal{M}(p) = &amp; -[\mathcal{G}^{-1}(p) - G^{-1}(p)] \\ &amp; \approx \frac{\alpha}{4\pi} (\gamma p) \log \frac{p^2}{m^2}. \end{aligned} \quad (119.11)</math>
+</div>

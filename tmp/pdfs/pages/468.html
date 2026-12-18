@@ -1,0 +1,45 @@
+<div data-bbox="51 30 94 47" data-label="Page-Header">454</div>
+<div data-bbox="292 30 706 48" data-label="Page-Header">Interaction of Electrons with Photons</div>
+<div data-bbox="900 28 957 45" data-label="Page-Header">§101</div>
+<div data-bbox="181 62 962 214" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ W_2 &amp;= \frac{e^2 m^2 \xi^4}{p_0} \int_0^{u_2} \frac{du}{(1+u)^2} \frac{u}{u_2} \left(1 - \frac{u}{u_2}\right) \left[ 2 + \frac{u^2}{1+u} - 4 \frac{u}{u_2} \left(1 - \frac{u}{u_2}\right) \right] \\
+ &amp;= \frac{e^2 m^2 \xi^4}{p_0} \left[ \frac{1}{2} + \frac{1}{3u_1} - \frac{4}{u_1^2} - \frac{2}{u_1^3} - \frac{1}{2(1+2u_1)} - \right. \\
+ &amp;\quad \left. - \left( \frac{1}{2u_1} - \frac{3}{2u_1^2} - \frac{3}{u_1^3} - \frac{1}{u_1^4} \right) \log(1+2u_1) \right]. \tag{101.18}
+ \end{aligned}
+ </math>
+</div>
+<div data-bbox="52 232 735 253" data-label="Text">
+<p>The leading term in <math>W_s</math> for fairly small <math>s</math> is proportional to <math>\xi^{2s}</math>.</p>
+</div>
+<div data-bbox="52 253 962 404" data-label="Text">
+<p>Let us now consider the opposite case (<math>\xi \gg 1</math>). The parameter <math>\xi</math> can be made large, for instance, by decreasing the frequency <math>\omega</math> with a fixed field strength; evidently <math>\xi = eF/m\omega</math>, where <math>F</math> is the amplitude of the field strength. It is therefore clear that the case <math>\xi \gg 1</math> essentially refers to processes in a constant and uniform field where <b>E</b> and <b>H</b> are orthogonal and equal in magnitude; this will be called a <i>crossed</i> field. The probability of emission in this field can be found by taking the limit <math>\xi \rightarrow \infty</math>, but it is simpler to assume a constant field in the calculations, taking the 4-potential in the form</p>
+</div>
+<div data-bbox="312 414 959 433" data-label="Equation-Block">
+<math display="block">A^\mu = a^\mu \phi, \quad \phi = kx, \quad ak = 0 \tag{101.19}</math>
+</div>
+<div data-bbox="51 452 959 491" data-label="Text">
+<p>(so that <math>F_{\mu\nu} = k_\mu a_\nu - k_\nu a_\mu = \text{constant}</math>). The exact wave function of the electron in this field is obtained by substituting (101.19) in (40.7), (40.8):</p>
+</div>
+<div data-bbox="87 509 962 547" data-label="Equation-Block">
+<math display="block">\psi_p = \left[ 1 + e \frac{(\gamma k)(\gamma a)}{2(kp)} \phi \right] \frac{u(p)}{\sqrt{2p_0}} \exp \left\{ -ie \frac{(ap)}{2(kp)} \phi^2 + ie^2 \frac{a^2}{6(kp)} \phi^3 - ipx \right\}. \tag{101.20}</math>
+</div>
+<div data-bbox="51 565 962 660" data-label="Text">
+<p>The result given by using this function is exact for emission by an electron with any energy in a crossed field. However, in the ultra-relativistic case this result (when put in the appropriate form; see below) applies to emission by an electron not only in a crossed field but in any constant and uniform electromagnetic field, including a constant magnetic field as discussed in §90.</p>
+</div>
+<div data-bbox="51 660 962 755" data-label="Text">
+<p>To formulate this assertion we note that the state of a particle in any constant and uniform field is defined by as many quantum numbers as the state of a free particle, and these may always be so chosen as to become, when the field is removed, those of a free particle, i.e. its 4-momentum <math>p^\mu</math> (<math>p^2 = m^2</math>). Thus the state of a particle in a constant field is described by a constant 4-vector <math>p</math>.</p>
+</div>
+<div data-bbox="51 755 962 831" data-label="Text">
+<p>The total intensity of emission, being an invariant, depends only on the invariants which can be constructed from the constant 4-tensor <math>F_{\mu\nu}</math> and the constant 4-vector <math>p^\mu</math>. Since <math>F_{\mu\nu}</math> can appear in the intensity only in combination with the charge <math>e</math>, we obtain three dimensionless invariants:</p>
+</div>
+<div data-bbox="314 840 959 952" data-label="Equation-Block">
+<math display="block">
+ \left. \begin{aligned}
+ \chi^2 &amp;= -\frac{e^2}{m^6} (F_{\mu\nu} p^\nu)^2 = -\frac{e^2}{m^6} a^2(kp)^2, \\
+ f &amp;= e^2 (F_{\mu\nu})^2 / m^4, \\
+ g &amp;= \frac{e^2}{m^4} e_{\lambda\mu\nu\rho} F^{\lambda\mu} F^{\nu\rho}.
+ \end{aligned} \right\} \tag{101.21}
+ </math>
+</div>

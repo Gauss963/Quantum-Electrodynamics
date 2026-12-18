@@ -1,0 +1,48 @@
+<div data-bbox="46 27 100 45" data-label="Page-Header">§115</div>
+<div data-bbox="253 27 739 46" data-label="Page-Header"><i>Imaginary Part of the Polarization Operator</i></div>
+<div data-bbox="908 27 950 45" data-label="Page-Header">511</div>
+<div data-bbox="48 60 953 136" data-label="Text">
+<p>the minus sign is used because the circle around the pole is traversed in the negative direction. In the argument of the delta function, only the zero <math>p_0 = +\varepsilon</math> is to be used (the pole <math>a</math>, not <math>a'</math>); this is automatically done if we agree to integrate over only half of momentum 4-space (<math>p_0 &gt; 0</math>).</p>
+</div>
+<div data-bbox="48 136 953 173" data-label="Text">
+<p>After the substitution (115.6), the discontinuity of the integral <math>I(\mathbf{p}, k_0)</math> can be calculated immediately:</p>
+</div>
+<div data-bbox="249 192 807 324" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Delta I &amp;= \{I(\mathbf{p}, k_0 + i\delta) - I(\mathbf{p}, k_0 - i\delta)\}_{\delta \rightarrow +0} \\ &amp;= -2\pi i \int_0^\infty \delta(p_0^2 - \varepsilon^2) i \phi(p_0, \mathbf{p}) \times \\ &amp;\quad \times \left[ \frac{1}{(k_0 - p_0)^2 - \varepsilon^2 + i\delta} - \frac{1}{(k_0 - p_0)^2 - \varepsilon^2 - i\delta} \right] dp_0. \end{aligned}</math>
+</div>
+<div data-bbox="50 345 248 363" data-label="Text">
+<p>With the equation</p>
+</div>
+<div data-bbox="195 383 799 420" data-label="Equation-Block">
+<math display="block">\frac{1}{(k_0 - p_0)^2 - \varepsilon^2 \pm i\delta} = P \frac{1}{(k_0 - p_0)^2 - \varepsilon^2} \mp i\pi\delta[(k_0 - p_0)^2 - \varepsilon^2]</math>
+</div>
+<div data-bbox="48 460 287 478" data-label="Text">
+<p>(see (111.3)), we have</p>
+</div>
+<div data-bbox="215 500 778 553" data-label="Equation-Block">
+<math display="block">\Delta I = i(2\pi i)^2 \int_0^\infty \delta(p_0^2 - \varepsilon^2) \delta[(k_0 - p_0)^2 - \varepsilon^2] \phi(p_0, \mathbf{p}) dp_0.</math>
+</div>
+<div data-bbox="48 560 950 598" data-label="Text">
+<p>The arguments of the delta functions can be rewritten in an invariant form by adding and subtracting <math>\mathbf{p}^2</math>:</p>
+</div>
+<div data-bbox="236 620 759 642" data-label="Equation-Block">
+<math display="block">p_0^2 - \varepsilon^2 = p^2 - m^2, \quad (k_0 - p_0)^2 - \varepsilon^2 = (k - p)^2 - m^2.</math>
+</div>
+<div data-bbox="50 664 292 682" data-label="Text">
+<p>We then obtain finally</p>
+</div>
+<div data-bbox="186 713 950 760" data-label="Equation-Block">
+<math display="block">\Delta \mathcal{P}(k^2) = i(2\pi i)^2 \int_{p_0 &gt; 0} d^4 p \cdot \phi(p) \delta(p^2 - m^2) \delta[(p - k)^2 - m^2]. \quad (115.7)</math>
+</div>
+<div data-bbox="48 784 950 822" data-label="Text">
+<p>Because of the delta functions, the integration is actually taken only over the region of intersection of the hypersurfaces</p>
+</div>
+<div data-bbox="363 841 950 860" data-label="Equation-Block">
+<math display="block">p^2 = m^2, \quad (p - k)^2 = m^2. \quad (115.8)</math>
+</div>
+<div data-bbox="46 880 950 918" data-label="Text">
+<p>Since in this region all the 4-vectors <math>p</math> are time-like, the condition of integration over <math>p_0 &gt; 0</math> is invariant (the upper interior region of the cone <math>p^2 = m^2</math>).</p>
+</div>
+<div data-bbox="46 917 950 956" data-label="Text">
+<p>Let us compare (115.7) with the original formula (115.2). We see that the discontinuity of the function <math>\mathcal{P}(t)</math> at the cut in the <math>t</math>-plane can be found by applying</p>
+</div>

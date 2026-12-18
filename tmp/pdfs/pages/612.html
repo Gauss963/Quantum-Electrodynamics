@@ -1,0 +1,39 @@
+<div data-bbox="49 27 91 44" data-label="Page-Header">598</div>
+<div data-bbox="215 27 782 47" data-label="Page-Header">Asymptotic Formulae of Quantum Electrodynamics</div>
+<div data-bbox="895 25 950 42" data-label="Page-Header">§132</div>
+<div data-bbox="47 60 535 79" data-label="Text">
+<p>free-photon propagator has the form (76.11):</p>
+</div>
+<div data-bbox="360 99 950 134" data-label="Equation-Block">
+<math display="block">D_{\mu\nu}(k) = \frac{4\pi}{k^2} \left( g_{\mu\nu} - \frac{k_\mu k_\nu}{k^2} \right) \quad (132.5)</math>
+</div>
+<div data-bbox="46 153 950 230" data-label="Text">
+<p>(<math>D^{(1)} = 0</math> in (103.17)). It is found that in this gauge the perturbation-theory series for <math>\mathcal{G}</math> and <math>\Gamma^\mu</math> do not contain any terms with zero power of the logarithms. In (132.4) it is therefore sufficient to substitute the zero-order approximations <math>\mathcal{G} = G</math>, <math>\Gamma^\mu = \gamma^\mu</math>, obtaining</p>
+</div>
+<div data-bbox="254 239 947 276" data-label="Equation-Block">
+<math display="block">\mathcal{P}(k^2) = i \cdot \frac{4\pi\alpha}{3} \text{tr} \int \gamma_\mu G(p+k) \gamma^\mu G(p) \frac{d^4p}{(2\pi)^4}. \quad (132.6)</math>
+</div>
+<div data-bbox="46 297 950 354" data-label="Text">
+<p>This is the Feynman integral corresponding to the diagram (113.1) of the first approximation (with respect to <math>\alpha</math>), and leads (after appropriate renormalization) to (132.1).</p>
+</div>
+<div data-bbox="46 354 950 412" data-label="Text">
+<p>In order to prove the foregoing statements, let us first examine the origin of the logarithm in the integral (132.6). It is easily seen that the logarithmic term comes from the range of integration</p>
+</div>
+<div data-bbox="348 429 947 450" data-label="Equation-Block">
+<math display="block">p^2 \gg |k^2| \quad \text{when} \quad |k^2| \gg m^2; \quad (132.7)</math>
+</div>
+<div data-bbox="45 469 600 489" data-label="Text">
+<p>formally expanding <math>G</math> in powers of <math>1/\gamma p</math>, we, have</p>
+</div>
+<div data-bbox="343 506 815 688" data-label="Equation-Block">
+<math display="block">\begin{aligned} G(p) &amp;\approx 1/\gamma p = \gamma p/p^2, \\ G(p-k) &amp;\approx 1/(\gamma p - \gamma k) \\ &amp;\approx \frac{1}{\gamma p} + \frac{1}{\gamma p} \gamma k \frac{1}{\gamma p} + \frac{1}{\gamma p} \gamma k \frac{1}{\gamma p} \gamma k \frac{1}{\gamma p} \\ &amp;= \frac{\gamma p}{p^2} + \frac{(\gamma p)(\gamma k)(\gamma p)}{(p^2)^2} + \\ &amp;\quad + \frac{(\gamma p)(\gamma k)(\gamma p)(\gamma k)(\gamma p)}{(p^2)^3}. \end{aligned}</math>
+</div>
+<div data-bbox="45 707 950 803" data-label="Text">
+<p>On substitution in (132.6) the first term, which is independent of <math>k</math>, is removed by regularization (in accordance with the condition <math>\mathcal{P}/k^2 \rightarrow 0</math> when <math>k^2 \rightarrow 0</math>); the second term gives zero on integration over the directions of <math>p</math>; the third integral is logarithmically divergent with respect to <math>p^2</math>, and on taking it from <math>p^2 \sim |k^2|</math> (the lower limit of the range (132.7)) to some “cut-off parameter” <math>\Lambda^2</math> we get</p>
+</div>
+<div data-bbox="413 820 947 858" data-label="Equation-Block">
+<math display="block">-\frac{\alpha}{3\pi} k^2 \log \frac{\Lambda^2}{|k^2|}. \quad (132.8)</math>
+</div>
+<div data-bbox="45 876 950 954" data-label="Text">
+<p>In regularizing, we have to subtract from <math>\mathcal{P}/k^2</math> its value for <math>k^2 = 0</math>. But, since logarithmic accuracy presupposes the condition <math>|k^2| \gg m^2</math>, in calculation to this accuracy the regularization is achieved by subtracting the value for <math>|k^2| \sim m^2</math>, and <math>\Lambda^2</math> in the argument of the logarithm is replaced by <math>m^2</math>, giving (132.1).</p>
+</div>

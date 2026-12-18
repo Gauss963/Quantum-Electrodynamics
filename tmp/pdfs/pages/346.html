@@ -1,0 +1,63 @@
+<div data-bbox="46 28 88 45" data-label="Page-Header">
+<p>332</p>
+</div>
+<div data-bbox="363 27 627 45" data-label="Page-Header">
+<p><i>Interaction of Electrons</i></p>
+</div>
+<div data-bbox="903 27 947 43" data-label="Page-Header">
+<p>§82</p>
+</div>
+<div data-bbox="46 58 943 99" data-label="Text">
+<p>where <math>f \equiv e^{-i\mathbf{q} \cdot \mathbf{r}}</math> (see QM, §149), the matrix element of this operator is <math>2i(\dot{f})_{n0} = 2\omega_{n0}f_{n0}</math>. In the second term, <math>e^{-i\mathbf{q} \cdot \mathbf{r}}</math> can be taken as unity, since <math>\mathbf{q}</math> is small. Then</p>
+</div>
+<div data-bbox="284 116 708 154" data-label="Equation-Block">
+<math display="block">M_{fi}^{(n)} = -\frac{8\pi ze^2}{q} \{\varepsilon(e^{-i\mathbf{q} \cdot \mathbf{r}})_{n0} - i\mathbf{p} \cdot \mathbf{r}_{n0}\omega_{n0}\}.</math>
+</div>
+<div data-bbox="46 175 310 192" data-label="Text">
+<p>The squared modulus is</p>
+</div>
+<div data-bbox="130 211 949 248" data-label="Equation-Block">
+<math display="block">|M_{fi}^{(n)}|^2 = \frac{64\pi^2(ze^2)^2}{(q^2)^2} \{\varepsilon^2|(e^{-i\mathbf{q} \cdot \mathbf{r}})_{n0}|^2 + 2(\mathbf{q} \cdot \mathbf{r}_{n0})(\mathbf{p} \cdot \mathbf{r}_{n0})\varepsilon\omega_{n0} + (\mathbf{p} \cdot \mathbf{r}_{n0})^2\omega_{n0}^2\}; \quad (82.9)</math>
+</div>
+<div data-bbox="46 268 949 307" data-label="Text">
+<p>here, in the second term, we have put <math>e^{-i\mathbf{q} \cdot \mathbf{r}} \approx 1 - i\mathbf{q} \cdot \mathbf{r}</math>, but this cannot be done in the first term, for a reason explained in the next footnote but two.</p>
+</div>
+<div data-bbox="46 307 949 345" data-label="Text">
+<p>The energy lost by the fast particle in its inelastic collisions with atoms<sup>†</sup> is given by</p>
+</div>
+<div data-bbox="269 355 949 392" data-label="Equation-Block">
+<math display="block">\kappa = \sum_n \int \omega_{n0} d\sigma_n = \frac{1}{16\pi^2} \sum_n \int \omega_{n0} |M_{fi}^{(n)}|^2 do', \quad (82.10)</math>
+</div>
+<div data-bbox="46 412 949 469" data-label="Text">
+<p>where the summation is over all possible final states of the atom, and the integration is over the directions of the scattered particle; this quantity will be called the <i>effective retardation</i> (<math>\kappa/\varepsilon</math> is known as the <i>energy loss cross-section</i>).</p>
+</div>
+<div data-bbox="46 469 949 526" data-label="Text">
+<p>The integration in (82.10) can be carried out in two stages, by averaging over the azimuth of the direction of <math>\mathbf{p}'</math> relative to <math>\mathbf{p}</math> and then integrating over <math>do' \approx 2\pi\vartheta d\vartheta</math>, where <math>\vartheta</math> is the small scattering angle. The first stage makes the change</p>
+</div>
+<div data-bbox="346 546 647 564" data-label="Equation-Block">
+<math display="block">\mathbf{q} \cdot \mathbf{r}_{n0} \rightarrow q_{\parallel} x_{n0} = -(\omega_{n0}/v) x_{n0},</math>
+</div>
+<div data-bbox="46 583 949 641" data-label="Text">
+<p>where <math>x_{n0}</math> is the matrix element of one of the Cartesian coordinates of the atomic electrons.<sup>‡</sup> The integration over <math>d\vartheta</math> can be replaced by integration with respect to <math>q^2</math>, since</p>
+</div>
+<div data-bbox="215 651 949 689" data-label="Equation-Block">
+<math display="block">-q^2 = -\omega_{n0}^2 + \mathbf{q}^2 \approx -\omega_{n0}^2 + \frac{\omega_{n0}^2}{v^2} + \mathbf{p}^2\vartheta^2 = \frac{\omega_{n0}^2 M^2}{\mathbf{p}^2} + \mathbf{p}^2\vartheta^2 \quad (82.11)</math>
+</div>
+<div data-bbox="46 706 949 728" data-label="Text">
+<p>and therefore <math>2\vartheta d\vartheta = d|q^2|/\mathbf{p}^2</math>, <math>M</math> being the mass of the fast particle. The result is</p>
+</div>
+<div data-bbox="174 745 949 783" data-label="Equation-Block">
+<math display="block">\kappa = 4\pi(ze^2)^2 \sum_n \int \left\{ |(e^{-i\mathbf{q} \cdot \mathbf{r}})_{n0}|^2 \frac{\omega_{n0}}{v^2} - \omega_{n0}^3 |x_{n0}|^2 \left( \frac{M^2}{p^2} + \frac{1}{v^2} \right) \right\} \frac{d|q^2|}{|q^2|^2}. \quad (82.12)</math>
+</div>
+<div data-bbox="81 801 675 821" data-label="Text">
+<p>The lower limit of the integration with respect to <math>q^2</math> is</p>
+</div>
+<div data-bbox="391 838 949 859" data-label="Equation-Block">
+<math display="block">|q^2|_{\min} = (M^2/\mathbf{p}^2)\omega_{n0}^2. \quad (82.13)</math>
+</div>
+<div data-bbox="44 879 949 908" data-label="Footnote">
+<p><sup>†</sup> These are often called <i>ionization losses</i>, although they are due to excitation as well as ionization of atoms.</p>
+</div>
+<div data-bbox="44 907 949 951" data-label="Footnote">
+<p><sup>‡</sup> It does not matter which coordinate: after the summation over the directions of the angular momentum of the atom in the final state, which is implied below, the matrix element does not depend on the direction of the x-axis.</p>
+</div>

@@ -1,0 +1,78 @@
+<div data-bbox="48 29 78 46" data-label="Page-Header">80</div>
+<div data-bbox="442 29 548 46" data-label="Page-Header">Fermions</div>
+<div data-bbox="905 28 950 45" data-label="Page-Header">§22</div>
+<div data-bbox="78 63 878 80" data-label="Text">
+<p>SOLUTION. In the spinor representation of <math>\psi</math>, an infinitesimal Lorentz transformation gives</p>
+</div>
+<div data-bbox="315 90 678 109" data-label="Equation-Block">
+<math display="block">\xi' = (1 - \frac{1}{2}\boldsymbol{\sigma} \cdot \boldsymbol{\delta V})\xi, \quad \eta' = (1 + \frac{1}{2}\boldsymbol{\sigma} \cdot \boldsymbol{\delta V})\eta;</math>
+</div>
+<div data-bbox="48 121 600 138" data-label="Text">
+<p>see (18.8), (18.8a), (18.10). These formulae may be combined as</p>
+</div>
+<div data-bbox="414 147 950 166" data-label="Equation-Block">
+<math display="block">\psi' = (1 - \frac{1}{2}\boldsymbol{\alpha} \cdot \boldsymbol{\delta V})\psi. \quad (1)</math>
+</div>
+<div data-bbox="48 179 587 195" data-label="Text">
+<p>Similarly, the transformation under an infinitesimal rotation is</p>
+</div>
+<div data-bbox="411 204 950 223" data-label="Equation-Block">
+<math display="block">\psi' = (1 + \frac{1}{2}i\boldsymbol{\Sigma} \cdot \boldsymbol{\delta \theta})\psi. \quad (2)</math>
+</div>
+<div data-bbox="48 234 950 266" data-label="Text">
+<p>In this form the results are valid for any representation of <math>\psi</math> if <math>\boldsymbol{\alpha}</math> and <math>\boldsymbol{\Sigma}</math> are matrices in that representation.</p>
+</div>
+<div data-bbox="48 264 950 294" data-label="Text">
+<p>It is easily verified that the matrices <math>\boldsymbol{\alpha}</math> and <math>\boldsymbol{\Sigma}</math> are the components of an antisymmetric “matrix 4-tensor”,</p>
+</div>
+<div data-bbox="363 297 629 315" data-label="Equation-Block">
+<math display="block">\boldsymbol{\sigma}^{\mu\nu} = \frac{1}{2}(\gamma^\mu \gamma^\nu - \gamma^\nu \gamma^\mu) = (\boldsymbol{\alpha}, i\boldsymbol{\Sigma});</math>
+</div>
+<div data-bbox="48 327 950 359" data-label="Text">
+<p>the components are arranged as shown in (19.15). Using also the infinitesimal antisymmetric tensor <math>\boldsymbol{\delta \varepsilon}^{\mu\nu} = (\boldsymbol{\delta V}, \boldsymbol{\delta \theta})</math>, we have</p>
+</div>
+<div data-bbox="369 371 618 387" data-label="Equation-Block">
+<math display="block">\boldsymbol{\sigma}^{\mu\nu}\boldsymbol{\delta \varepsilon}_{\mu\nu} = 2i\boldsymbol{\Sigma} \cdot \boldsymbol{\delta \theta} - 2\boldsymbol{\alpha} \cdot \boldsymbol{\delta V},</math>
+</div>
+<div data-bbox="48 399 503 416" data-label="Text">
+<p>and formulae (1) and (2) above may be combined as</p>
+</div>
+<div data-bbox="408 426 950 444" data-label="Equation-Block">
+<math display="block">\psi' = (1 + \frac{1}{4}\boldsymbol{\sigma}^{\mu\nu}\boldsymbol{\delta \varepsilon}_{\mu\nu})\psi. \quad (3)</math>
+</div>
+<div data-bbox="48 456 950 487" data-label="Text">
+<p><b>PROBLEM 2.</b> Write Dirac’s equation in a representation such that it contains no imaginary coefficients (E. Majorana, 1937).</p>
+</div>
+<div data-bbox="78 493 853 509" data-label="Text">
+<p>SOLUTION. In the standard representation, the only imaginary quantities in the equation</p>
+</div>
+<div data-bbox="332 521 663 552" data-label="Equation-Block">
+<math display="block">\left(\frac{\partial}{\partial t} + \alpha_x \frac{\partial}{\partial x} + \alpha_y \frac{\partial}{\partial y} + \alpha_z \frac{\partial}{\partial z} + im\beta\right)\psi = 0</math>
+</div>
+<div data-bbox="48 565 950 597" data-label="Text">
+<p>are the matrices <math>\alpha_y</math> and <math>i\beta</math>. These may be eliminated by a transformation <math>\psi' = U\psi</math> such that the imaginary matrix <math>\alpha_y</math> and the real matrix <math>\beta</math> are interchanged. This is achieved by putting</p>
+</div>
+<div data-bbox="393 608 602 638" data-label="Equation-Block">
+<math display="block">U = \frac{1}{\sqrt{2}}(\alpha_y + \beta) = U^{-1};</math>
+</div>
+<div data-bbox="48 652 743 669" data-label="Text">
+<p>then <math>\alpha'_x = U\alpha_x U = -\alpha_x</math>, <math>\alpha'_y = \beta</math>, <math>\alpha'_z = -\alpha_z</math>, <math>\beta' = \alpha_y</math>, and Dirac’s equation becomes</p>
+</div>
+<div data-bbox="325 683 667 712" data-label="Equation-Block">
+<math display="block">\left(\frac{\partial}{\partial t} - \alpha_x \frac{\partial}{\partial x} + \beta \frac{\partial}{\partial y} - \alpha_z \frac{\partial}{\partial z} + im\alpha_y\right)\psi' = 0,</math>
+</div>
+<div data-bbox="48 726 365 741" data-label="Text">
+<p>in which all the coefficients are real.</p>
+</div>
+<div data-bbox="45 785 380 803" data-label="Section-Header">
+<h2>§ 22. Algebra of Dirac matrices</h2>
+</div>
+<div data-bbox="45 822 950 879" data-label="Text">
+<p>In calculations using Dirac’s equation, the matrices <math>\gamma</math> occur repeatedly without reference to their specific form in any particular representation. The rules of operation with these matrices are entirely given by the commutation relations</p>
+</div>
+<div data-bbox="288 897 947 918" data-label="Equation-Block">
+<math display="block">\gamma^\mu \gamma^\nu + \gamma^\nu \gamma^\mu = 2g^{\mu\nu} \quad (\mu, \nu = 0, 1, 2, 3), \quad (22.1)</math>
+</div>
+<div data-bbox="45 936 526 955" data-label="Text">
+<p>which determine all their general properties.</p>
+</div>

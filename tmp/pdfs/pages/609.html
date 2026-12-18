@@ -1,0 +1,57 @@
+<div data-bbox="49 28 103 46" data-label="Page-Header">§131</div>
+<div data-bbox="194 28 802 48" data-label="Page-Header">Calculation of Integrals over Four-dimensional Regions</div>
+<div data-bbox="910 28 953 44" data-label="Page-Header">595</div>
+<div data-bbox="49 60 384 81" data-label="Text">
+<p>Putting <math>k'^2 = z</math>, we have finally</p>
+</div>
+<div data-bbox="295 99 954 154" data-label="Equation-Block">
+<math display="block">\int \frac{F(k^2) d^4k}{(k^2 - \alpha^2)^n} = (-1)^n i\pi^2 \int_0^\infty \frac{F(-z)z dz}{(z + \alpha^2)^n}. \quad (131.13)</math>
+</div>
+<div data-bbox="49 156 194 175" data-label="Text">
+<p>In particular,</p>
+</div>
+<div data-bbox="317 174 954 212" data-label="Equation-Block">
+<math display="block">\int \frac{d^4k}{(k^2 - \alpha^2)^n} = \frac{(-1)^n i\pi^2}{\alpha^{2(n-2)}(n-1)(n-2)}. \quad (131.14)</math>
+</div>
+<div data-bbox="85 230 933 250" data-label="Text">
+<p>The logarithmically divergent part of the integrals (131.7) can be separated as</p>
+</div>
+<div data-bbox="407 268 954 306" data-label="Equation-Block">
+<math display="block">\int \frac{d^4k}{[(k-l)^2 - \alpha^2]^2}. \quad (131.15)</math>
+</div>
+<div data-bbox="49 324 954 362" data-label="Text">
+<p>It is easily seen that in an integral of this type we can replace <math>k</math> by <math>k+l</math>: the difference is</p>
+</div>
+<div data-bbox="315 373 680 409" data-label="Equation-Block">
+<math display="block">\int \left\{ \frac{1}{[(k-l)^2 - \alpha^2]^2} - \frac{1}{(k^2 - \alpha^2)^2} \right\} d^4k</math>
+</div>
+<div data-bbox="49 429 954 487" data-label="Text">
+<p>and is a convergent integral, so that the change <math>k \rightarrow k+l</math> is certainly permissible in this integral. On doing so and also changing the sign of <math>k</math>, we get the same quantity with the opposite sign, and it must therefore be zero.</p>
+</div>
+<div data-bbox="85 487 714 506" data-label="Text">
+<p>A linearly divergent integral would have to have the form</p>
+</div>
+<div data-bbox="406 524 954 562" data-label="Equation-Block">
+<math display="block">\int \frac{k^\mu d^4k}{[(k-l)^2 - \alpha^2]^2}, \quad (131.16)</math>
+</div>
+<div data-bbox="49 582 954 659" data-label="Text">
+<p>but in fact such an integral is only logarithmically divergent: the integrand tends asymptotically to <math>k^\mu/(k^2)^2</math> as <math>k \rightarrow \infty</math> and gives zero on averaging over directions. The change of origin, however, adds a constant to the integral (131.16). This can be shown for the infinitesimal change <math>k \rightarrow k + \delta l</math>, by calculating the difference</p>
+</div>
+<div data-bbox="277 677 954 715" data-label="Equation-Block">
+<math display="block">\Delta^\mu = \int \left\{ \frac{k^\mu}{[(k - \delta l)^2 - \alpha^2]^2} - \frac{k^\mu + \delta l^\mu}{(k^2 - \alpha^2)^2} \right\} d^4k. \quad (131.17)</math>
+</div>
+<div data-bbox="49 734 369 753" data-label="Text">
+<p>As far as the first order in <math>\delta l</math>,</p>
+</div>
+<div data-bbox="309 772 683 809" data-label="Equation-Block">
+<math display="block">\Delta^\mu = \int \left\{ \frac{4k^\mu(k \delta l)}{(k^2 - \alpha^2)^3} - \frac{\delta l^\mu}{(k^2 - \alpha^2)^2} \right\} d^4k.</math>
+</div>
+<div data-bbox="49 828 954 867" data-label="Text">
+<p>In the first term, averaging over directions replaces the numerator by <math>k^2 \delta l^\mu</math> (cf. (131.9)), and hence†</p>
+</div>
+<div data-bbox="307 882 954 918" data-label="Equation-Block">
+<math display="block">\Delta^\mu = \alpha^2 \delta l^\mu \int \frac{d^4k}{(k^2 - \alpha^2)^3} = -\frac{1}{2} i\pi^2 \delta l^\mu. \quad (131.18)</math>
+</div>
+<div data-bbox="77 936 833 953" data-label="Footnote">
+<p>† The corresponding result for finite <math>l</math> can be obtained by more laborious calculations.</p>
+</div>

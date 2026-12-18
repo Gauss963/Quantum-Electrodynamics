@@ -1,0 +1,63 @@
+<div data-bbox="49 28 91 46" data-label="Page-Header">380</div>
+<div data-bbox="291 28 704 47" data-label="Page-Header">Interaction of Electrons with Photons</div>
+<div data-bbox="907 26 950 44" data-label="Page-Header">$90$</div>
+<div data-bbox="49 60 372 79" data-label="Text">
+<p>time-shift operator, we have†</p>
+</div>
+<div data-bbox="144 92 950 142" data-label="Equation-Block">
+<math display="block">\begin{aligned} d\hat{L}/d\tau &amp;= (i/\hbar) \exp\{i(\hat{H} - \hbar\omega)\tau/\hbar\}[\hat{H} - \hbar\omega - \hat{H}(\hat{\mathbf{p}}_1 - \hbar\mathbf{k})] \times \\ &amp;\times \exp\{-i\hat{H}(\hat{\mathbf{p}}_1 - \hbar\mathbf{k})\tau/\hbar\} = (i/\hbar)[\hat{H} - \hbar\omega - \hat{H}(\hat{\mathbf{p}}_2 - \hbar\mathbf{k})]\hat{L}(\tau). \end{aligned} \quad (90.16)</math>
+</div>
+<div data-bbox="49 156 950 213" data-label="Text">
+<p>Having thus made use of the non-commutativity of the operators, we can replace all the operators by the corresponding classical quantities (the Hamiltonian <math>\hat{H}</math> by the electron energy <math>\varepsilon</math>). We have identically</p>
+</div>
+<div data-bbox="311 225 764 274" data-label="Equation-Block">
+<math display="block">\begin{aligned} \varepsilon(\mathbf{p}_2 - \hbar\mathbf{k}) &amp;= [(\mathbf{p}_2 - \hbar\mathbf{k})^2 + m^2]^{1/2} \\ &amp;= [(\varepsilon - \hbar\omega)^2 + 2\hbar(\omega\varepsilon - \mathbf{k} \cdot \mathbf{p}_2)]^{1/2}. \end{aligned}</math>
+</div>
+<div data-bbox="49 284 211 301" data-label="Text">
+<p>The difference</p>
+</div>
+<div data-bbox="360 313 637 332" data-label="Equation-Block">
+<math display="block">\omega\varepsilon - \mathbf{k} \cdot \mathbf{p}_2 = \omega\varepsilon(1 - \mathbf{n} \cdot \mathbf{v}_2)</math>
+</div>
+<div data-bbox="49 344 950 383" data-label="Text">
+<p>is small, since from the above analysis <math>1 - \mathbf{v} \cdot \mathbf{n} \sim (m/\varepsilon)^2</math>. As far as the first order in this difference,</p>
+</div>
+<div data-bbox="315 391 687 409" data-label="Equation-Block">
+<math display="block">\varepsilon(\mathbf{p}_2 - \hbar\mathbf{k}) \approx \varepsilon' + (\varepsilon/\varepsilon')\hbar(\omega - \mathbf{k} \cdot \mathbf{v}_2),</math>
+</div>
+<div data-bbox="49 423 914 442" data-label="Text">
+<p>where <math>\varepsilon' = \varepsilon - \hbar\omega</math>. From (90.16), we now find the differential equation for <math>L(\tau)</math>:</p>
+</div>
+<div data-bbox="336 456 950 475" data-label="Equation-Block">
+<math display="block">i\hbar dL/d\tau = (\varepsilon/\varepsilon')\hbar(\omega - \mathbf{k} \cdot \mathbf{v}_2)L. \quad (90.17)</math>
+</div>
+<div data-bbox="49 491 901 510" data-label="Text">
+<p>This equation is to be solved with the obvious initial condition <math>L(0) = 1</math>. Since</p>
+</div>
+<div data-bbox="414 523 592 579" data-label="Equation-Block">
+<math display="block">\int_0^\tau \mathbf{v}_2 d\tau = \mathbf{r}_2 - \mathbf{r}_1,</math>
+</div>
+<div data-bbox="49 586 144 602" data-label="Text">
+<p>we have</p>
+</div>
+<div data-bbox="297 612 950 632" data-label="Equation-Block">
+<math display="block">L(\tau) = \exp\{i(\varepsilon/\varepsilon')(\mathbf{k} \cdot \mathbf{r}_2 - \mathbf{k} \cdot \mathbf{r}_1 - \omega\tau)\}. \quad (90.18)</math>
+</div>
+<div data-bbox="49 651 950 709" data-label="Text">
+<p>So far, no use has been made of the specific form of the electron trajectory. Now expressing <math>\mathbf{r}_2 - \mathbf{r}_1</math> in (90.18) in terms of <math>\mathbf{p}_1</math> by means of the equation of motion of the electron in the plane perpendicular to the field <math>\mathbf{H}</math> (see <i>Fields</i>, §21):</p>
+</div>
+<div data-bbox="263 724 732 759" data-label="Equation-Block">
+<math display="block">\mathbf{r}_2 - \mathbf{r}_1 = \frac{\mathbf{p}_1}{eH} \sin \frac{eH\tau}{\varepsilon} + \frac{\mathbf{p}_1 \times \mathbf{H}}{eH^2} \left( 1 - \cos \frac{eH\tau}{\varepsilon} \right),</math>
+</div>
+<div data-bbox="49 776 438 796" data-label="Text">
+<p>and expanding in powers of <math>\tau</math> gives</p>
+</div>
+<div data-bbox="189 813 950 851" data-label="Equation-Block">
+<math display="block">\mathbf{k} \cdot (\mathbf{r}_2 - \mathbf{r}_1) - \omega\tau \approx \omega\tau \left\{ (\mathbf{n} \cdot \mathbf{v}_1 - 1) + \tau \frac{e\mathbf{n} \cdot \mathbf{p}_1 \times \mathbf{H}}{2\varepsilon^2} - \tau^2 \frac{e^2 H^2}{6\varepsilon^2} \right\}, \quad (90.19)</math>
+</div>
+<div data-bbox="49 871 537 890" data-label="Text">
+<p>where in the last term we have put <math>\mathbf{n} \cdot \mathbf{v}_1 \approx 1</math>.</p>
+</div>
+<div data-bbox="49 907 950 953" data-label="Footnote">
+<p>† Because of the conservation of energy, the Heisenberg operators <math>\hat{H}(\hat{\mathbf{p}}_1)</math> and <math>\hat{H}(\hat{\mathbf{p}}_2)</math> are the same; we therefore omit the arguments of <math>\hat{H}</math> in such cases. However, <math>\hat{H}(\hat{\mathbf{p}}_1 - \hbar\mathbf{k})</math> is of course not the same as <math>\hat{H}(\hat{\mathbf{p}}_2 - \hbar\mathbf{k})</math>.</p>
+</div>

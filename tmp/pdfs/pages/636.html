@@ -1,0 +1,63 @@
+<div data-bbox="51 27 94 45" data-label="Page-Header">
+<p>622</p>
+</div>
+<div data-bbox="220 27 787 47" data-label="Page-Header">
+<p>Asymptotic Formulae of Quantum Electrodynamics</p>
+</div>
+<div data-bbox="898 25 957 43" data-label="Page-Header">
+<p>§137</p>
+</div>
+<div data-bbox="51 60 882 80" data-label="Text">
+<p>and a further differentiation with respect to <math>\xi</math> gives the differential equation</p>
+</div>
+<div data-bbox="402 98 957 136" data-label="Equation-Block">
+<math display="block">\frac{\partial^2 A}{\partial \eta \partial \xi} - \frac{\alpha}{2\pi} A = 0. \quad (137.25)</math>
+</div>
+<div data-bbox="51 156 612 175" data-label="Text">
+<p>This has to be solved with the boundary conditions</p>
+</div>
+<div data-bbox="347 194 957 214" data-label="Equation-Block">
+<math display="block">A(\xi, 0) = 1, \quad [\partial A / \partial \eta]_{\xi=\eta} = 0, \quad (137.26)</math>
+</div>
+<div data-bbox="51 232 630 251" data-label="Text">
+<p>which follow immediately from (137.23) and (137.24).</p>
+</div>
+<div data-bbox="51 251 959 289" data-label="Text">
+<p>The solution can be found by means of a Laplace transformation with respect to <math>\xi</math>:</p>
+</div>
+<div data-bbox="336 298 957 344" data-label="Equation-Block">
+<math display="block">A(\xi, \eta) = \frac{1}{2\pi i} \int_C e^{p\xi} Q(p, \eta) dp, \quad (137.27)</math>
+</div>
+<div data-bbox="51 364 959 403" data-label="Text">
+<p>where the contour <math>C</math> in the complex <math>p</math>-plane is a closed curve around the point <math>p = 0</math>. Substituting (137.27) in (137.25) and equating the integrand to zero, we have</p>
+</div>
+<div data-bbox="327 423 672 459" data-label="Equation-Block">
+<math display="block">p \frac{\partial Q}{\partial \eta} = \frac{\alpha}{2\pi} Q, \quad Q = \phi(p) e^{\alpha\eta/2\pi p},</math>
+</div>
+<div data-bbox="51 479 929 500" data-label="Text">
+<p>with <math>\phi(p)</math> an arbitrary function. The first boundary condition (137.26) now gives</p>
+</div>
+<div data-bbox="409 519 592 555" data-label="Equation-Block">
+<math display="block">\phi(p) = \frac{1}{p} + \psi(p),</math>
+</div>
+<div data-bbox="51 574 957 613" data-label="Text">
+<p>with <math>\psi(p)</math> an analytic function, having no singularity within <math>C</math>. The second condition (137.26) can be satisfied by putting <math>\psi(p) = -2\pi p/\alpha</math>: then</p>
+</div>
+<div data-bbox="286 641 714 687" data-label="Equation-Block">
+<math display="block">\left[ \frac{\partial A}{\partial \eta} \right]_{\xi=\eta} = -\frac{1}{2\pi i \xi} \int_C \frac{d}{dp} e^{\xi(p+\alpha/2\pi p)} dp = 0.</math>
+</div>
+<div data-bbox="87 707 688 727" data-label="Text">
+<p>Combination of these expressions with <math>\xi = \eta = \sigma</math> gives</p>
+</div>
+<div data-bbox="285 756 715 800" data-label="Equation-Block">
+<math display="block">A(\sigma, \sigma) = -\frac{1}{2\pi i} \frac{2\pi}{\alpha \sigma} \int_C p \frac{d}{dp} e^{\sigma(p+\alpha/2\pi p)} dp.</math>
+</div>
+<div data-bbox="51 820 691 840" data-label="Text">
+<p>Finally, integrating by parts and using the familiar formula</p>
+</div>
+<div data-bbox="368 868 630 913" data-label="Equation-Block">
+<math display="block">I_1(z) = \frac{1}{2\pi i} \int_C e^{\frac{1}{2}z(p+1/p)} dp</math>
+</div>
+<div data-bbox="51 933 957 953" data-label="Text">
+<p>(where <math>I_1(z) = -iJ_1(iz)</math> is the Bessel function with imaginary argument), we find the</p>
+</div>

@@ -1,0 +1,60 @@
+<div data-bbox="53 29 95 47" data-label="Page-Header">
+<p>§90</p>
+</div>
+<div data-bbox="375 29 625 48" data-label="Page-Header">
+<p>Synchrotron Radiation</p>
+</div>
+<div data-bbox="913 27 960 45" data-label="Page-Header">
+<p>381</p>
+</div>
+<div data-bbox="51 61 960 101" data-label="Text">
+<p>We next transform the remaining factors in (90.13). A direct expansion of the product in <math>R(t)</math>, using the matrix <math>\alpha</math> from (21.20), leads to</p>
+</div>
+<div data-bbox="234 114 958 222" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} R(t) &amp;= w_f^* e^* \cdot (A + iB \times \sigma) w_b, \\ A &amp;= \frac{1}{2} p \left( \frac{1}{\varepsilon} + \frac{1}{\varepsilon'} \right) = \frac{\varepsilon + \varepsilon'}{2\varepsilon'} v, \\ B &amp;= \frac{1}{2} \left( \frac{p}{\varepsilon + m} - \frac{p'}{\varepsilon' + m} \right) \approx \frac{\hbar\omega}{2\varepsilon'} (n - v + vm/\varepsilon), \end{aligned} \right\} \quad (90.20)</math>
+</div>
+<div data-bbox="51 241 960 279" data-label="Text">
+<p>where <math>p'(t) = p(t) - \hbar k</math>; terms of higher order in <math>m/\varepsilon</math> are omitted. Thus we have finally</p>
+</div>
+<div data-bbox="129 287 960 336" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} e^{-i\omega\tau} \langle i|Q_2^+ Q_1|i \rangle &amp;= R_1^* R_1 L(\tau), \\ R_1^* R_1 &amp;= \text{tr} \frac{1}{2} (1 + \xi_i \cdot \sigma) (A_2 - iB_2 \times \sigma) \cdot e \cdot \frac{1}{2} (1 + \xi_f \cdot \sigma) (A_1 + iB_1 \times \sigma) \cdot e^*. \end{aligned} \right\} \quad (90.21)</math>
+</div>
+<div data-bbox="51 351 960 391" data-label="Text">
+<p>The factors <math>\frac{1}{2}(1 + \xi \cdot \sigma)</math> are two-rowed polarization density matrices of the initial and final electron.</p>
+</div>
+<div data-bbox="51 391 960 448" data-label="Text">
+<p>Let us consider the radiation intensity summed over the polarizations of the photon and of the final electron, and averaged over the polarizations of the initial electron. These operations give, after a simple calculation,†</p>
+</div>
+<div data-bbox="238 460 757 500" data-label="Equation-Block">
+<math display="block">\frac{1}{2} \sum_{\text{polar}} R_1^* R_1 = \frac{\varepsilon^2 + \varepsilon'^2}{2\varepsilon'^2} (v_1 \cdot v_2 - 1) + \frac{1}{2} \left( \frac{\hbar\omega}{\varepsilon'} \right)^2 \left( \frac{m}{\varepsilon} \right)^2.</math>
+</div>
+<div data-bbox="51 515 441 534" data-label="Text">
+<p>With sufficient accuracy we can put</p>
+</div>
+<div data-bbox="360 551 640 612" data-label="Equation-Block">
+<math display="block">\begin{aligned} v_1 \cdot v_2 &amp;= v^2 - \frac{1}{4} \tau^2 \dot{v}^2 + \frac{1}{4} \tau^2 v \cdot \ddot{v} \\ &amp;= 1 - \frac{m^2}{\varepsilon^2} - \frac{1}{2} \omega_0^2 \tau^2. \end{aligned}</math>
+</div>
+<div data-bbox="51 631 814 650" data-label="Text">
+<p>Substitution of these expressions in (90.21) and thence in (90.10) gives</p>
+</div>
+<div data-bbox="97 667 958 766" data-label="Equation-Block">
+<math display="block">\begin{aligned} dI &amp;= -\frac{e^2}{4\pi^2} \omega^2 d\omega do_n \times \\ &amp;\times \int_{-\infty}^{\infty} \left( \frac{m^2}{\varepsilon \varepsilon'} + \frac{\varepsilon^2 + \varepsilon'^2}{4\varepsilon'^2} \omega_0^2 \tau^2 \right) \exp \left\{ -\frac{i\omega\tau\varepsilon}{\varepsilon'} \left( 1 - n \cdot v + \frac{\tau^2}{24} \omega_0^2 \right) \right\} d\tau. \quad (90.22) \end{aligned}</math>
+</div>
+<div data-bbox="77 786 802 803" data-label="Footnote">
+<p>† This calculation makes use also of the following result. In the summation over <math>e</math>,</p>
+</div>
+<div data-bbox="325 819 674 845" data-label="Equation-Block">
+<math display="block">\sum_e (v_1 \cdot e)(v_2 \cdot e^*) = v_1 \cdot v_2 - (v_1 \cdot n)(v_2 \cdot n).</math>
+</div>
+<div data-bbox="51 858 670 876" data-label="Text">
+<p>On substituting (90.21) in (90.10), we can integrate by parts, noting that</p>
+</div>
+<div data-bbox="285 881 720 911" data-label="Equation-Block">
+<math display="block">(v_1 \cdot n) \exp \left( -i \frac{\varepsilon}{\varepsilon'} k \cdot r_1 \right) = \frac{i\varepsilon'}{\varepsilon\omega} \frac{d}{dt_1} \exp \left( -i \frac{\varepsilon}{\varepsilon'} k \cdot r_1 \right),</math>
+</div>
+<div data-bbox="51 922 960 954" data-label="Footnote">
+<p>and similarly for <math>v_2 \cdot n</math>. Consequently, in the remaining integration <math>v_1 \cdot n</math> and <math>v_2 \cdot n</math> can be replaced by unity.</p>
+</div>
+<div data-bbox="51 978 102 990" data-label="Page-Footer">
+<p>QE4 - 2</p>
+</div>

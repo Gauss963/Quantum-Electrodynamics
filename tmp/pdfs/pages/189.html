@@ -1,0 +1,51 @@
+<div data-bbox="47 28 89 46" data-label="Page-Header">
+<p>§48</p>
+</div>
+<div data-bbox="197 28 798 47" data-label="Page-Header">
+<p>Angular Distribution and Polarization of the Radiation</p>
+</div>
+<div data-bbox="910 28 954 45" data-label="Page-Header">
+<p>175</p>
+</div>
+<div data-bbox="45 60 954 137" data-label="Text">
+<p>where <math>\rho^{(i)}, \rho^{(f)}, \rho^{(\gamma)}</math> are the density matrices of the initial nucleus, the final nucleus and the emitted photon; the symbol <math>(m)</math> beneath the summation sign indicates that the sum is taken over all the <math>m</math>-type quantities which occur twice (<math>M_i, M'_i, M_f, M'_f, \lambda, \lambda'</math>). Then (48.3) is to be substituted in (48.4).</p>
+</div>
+<div data-bbox="45 137 954 231" data-label="Text">
+<p>Let <math>w(\mathbf{n})</math> do denote the probability of emission of a photon into the solid angle <math>do</math>. The total probability of emission, in any direction and with any polarizations of the photon and the final nucleus, is evidently independent of the initial polarization state of the nucleus, is given by formulae already known, and is of no interest here. We shall therefore arbitrarily normalize the probability <math>w(\mathbf{n})</math> to unity. The result is†</p>
+</div>
+<div data-bbox="235 251 761 360" data-label="Equation-Block">
+<math display="block">w(\mathbf{n}) = \frac{(2j+1)(2J_i+1)}{8\pi} \sum_{(m)} (-1)^{2J_i-M_i-M'_i} D_{\lambda m}^{(j)} D_{\lambda' m'}^{(j)*} \times \\ \times \begin{pmatrix} J_f &amp; j &amp; J_i \\ -M_f &amp; -m &amp; M_i \end{pmatrix} \begin{pmatrix} J_f &amp; j &amp; J_i \\ -M_f' &amp; -m' &amp; M_i' \end{pmatrix} \times \\ \times \langle M_i | \rho^{(i)} | M_i' \rangle \langle M_f' | \rho^{(f)} | M_f \rangle \langle \lambda' | \rho^{(\gamma)} | \lambda \rangle;</math>
+</div>
+<div data-bbox="43 379 954 434" data-label="Text">
+<p>it will be seen below that the normalization is correct. This formula can be transformed by using the series expansion QM (110.2) for the product of the two <math>D</math> functions:</p>
+</div>
+<div data-bbox="116 452 872 517" data-label="Equation-Block">
+<math display="block">D_{\lambda m}^{(j)} D_{\lambda' m'}^{(j)*} = (-1)^{\lambda'+m'} D_{\lambda m}^{(j)} D_{-\lambda', -m'}^{(j)} \\ = (-1)^{\lambda+m} \sum_L (2L+1) \begin{pmatrix} j &amp; j &amp; L \\ \lambda &amp; -\lambda' &amp; -\Lambda \end{pmatrix} \begin{pmatrix} j &amp; j &amp; L \\ m &amp; -m' &amp; -\mu \end{pmatrix} D_{\Lambda \mu}^{(L)},</math>
+</div>
+<div data-bbox="43 536 954 556" data-label="Text">
+<p>where <math>\Lambda = \lambda - \lambda', \mu = m - m'</math> and <math>L</math> takes integral values <math>\geq 2j</math>. Thus we have finally</p>
+</div>
+<div data-bbox="91 574 954 691" data-label="Equation-Block">
+<math display="block">w(\mathbf{n}) = \frac{(2j+1)(2J_i+1)}{8\pi} \sum_L \sum_{(m)} (-1)^{2J_i-M_i-M'_i+m+1} (2L+1) \times \\ \times \begin{pmatrix} j &amp; j &amp; L \\ \lambda &amp; -\lambda' &amp; -\Lambda \end{pmatrix} \begin{pmatrix} j &amp; j &amp; L \\ m &amp; -m' &amp; -\mu \end{pmatrix} \begin{pmatrix} J_f &amp; j &amp; J_i \\ -M_f &amp; -m &amp; M_i \end{pmatrix} \begin{pmatrix} J_f &amp; j &amp; J_i \\ -M_f' &amp; -m' &amp; M_i' \end{pmatrix} \times \\ \times D_{\Lambda \mu}^{(L)}(\mathbf{n}) \langle M_i | \rho^{(i)} | M_i' \rangle \langle M_f' | \rho^{(f)} | M_f \rangle \langle \lambda' | \rho^{(\gamma)} | \lambda \rangle. \quad (48.5)</math>
+</div>
+<div data-bbox="43 726 190 742" data-label="Text">
+<p>and its square is</p>
+</div>
+<div data-bbox="323 762 657 792" data-label="Equation-Block">
+<math display="block">|\langle f | V | i \rangle|^2 = \sum_{n, n', m, m'} V_{mn} V_{n'n'}^* a_n a^* b_m b_{m'}^*.</math>
+</div>
+<div data-bbox="43 805 568 821" data-label="Text">
+<p>The case of mixed states is obtained by making the changes</p>
+</div>
+<div data-bbox="364 834 620 853" data-label="Equation-Block">
+<math display="block">a_n a^* \rightarrow \rho^{(i)}_{nn'}, \quad b_m b^* \rightarrow \rho^{(f)}_{mm'},</math>
+</div>
+<div data-bbox="43 860 110 875" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="335 886 646 916" data-label="Equation-Block">
+<math display="block">|\langle f | V | i \rangle|^2 \rightarrow \sum_{n, n', m, m'} V_{mn} V_{n'n'}^* \rho^{(i)}_{nn'} \rho^{(f)}_{mm'}.</math>
+</div>
+<div data-bbox="43 923 954 955" data-label="Footnote">
+<p>† In transforming the sign factor note that the numbers <math>2J_i, 2J_f, 2M_i, 2M_f</math> have the same parity; <math>j</math> and <math>m</math> are integers, and <math>\lambda = \pm 1</math>.</p>
+</div>

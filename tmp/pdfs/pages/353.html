@@ -1,0 +1,51 @@
+<div data-bbox="51 28 93 46" data-label="Page-Header">§83</div>
+<div data-bbox="405 28 590 47" data-label="Page-Header">Breit's Equation</div>
+<div data-bbox="911 28 957 46" data-label="Page-Header">339</div>
+<div data-bbox="51 61 957 100" data-label="Text">
+<p>the suffixes 1 and 2 to the Pauli matrices indicate the spinor indices on which they act, <math>\sigma_1</math> acting on <math>w_1</math> and <math>\sigma_2</math> on <math>w_2</math>.</p>
+</div>
+<div data-bbox="51 100 959 156" data-label="Text">
+<p>The function <math>U(\mathbf{p}_1, \mathbf{p}_2, \mathbf{q})</math> is the particle interaction operator in the momentum representation. It is then related to the operator <math>\hat{U}(\hat{\mathbf{p}}_1, \hat{\mathbf{p}}_2, \mathbf{r})</math> in the coordinate representation by</p>
+</div>
+<div data-bbox="80 176 957 242" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int e^{-i(\mathbf{p}'_1 \cdot \mathbf{r}_1 + \mathbf{p}'_2 \cdot \mathbf{r}_2)} \hat{U}(\hat{\mathbf{p}}_1, \hat{\mathbf{p}}_2, \mathbf{r}) e^{i(\mathbf{p}_1 \cdot \mathbf{r}_1 + \mathbf{p}_2 \cdot \mathbf{r}_2)} d^3x_1 d^3x_2 \\ = (2\pi)^3 \delta(\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}'_1 - \mathbf{p}'_2) U(\mathbf{p}_1, \mathbf{p}_2, \mathbf{q}). \end{aligned} \quad (83.10)</math>
+</div>
+<div data-bbox="51 258 957 316" data-label="Text">
+<p>If the operator <math>\hat{U}</math> is simply a function <math>U(\mathbf{r})</math> (<math>\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2</math>), then <math>U(\mathbf{p}_1, \mathbf{p}_2, \mathbf{q})</math> is independent of <math>\mathbf{p}_1</math> and <math>\mathbf{p}_2</math>, and formula (83.10) reduces to the usual definition of the Fourier component:</p>
+</div>
+<div data-bbox="365 336 630 372" data-label="Equation-Block">
+<math display="block">\int e^{-i\mathbf{q} \cdot \mathbf{r}} U(\mathbf{r}) d^3x = U(\mathbf{q}).</math>
+</div>
+<div data-bbox="51 391 829 413" data-label="Text">
+<p>Hence it is clear that, to find <math>\hat{U}(\hat{\mathbf{p}}_1, \hat{\mathbf{p}}_2, \mathbf{r})</math>, we must calculate the integral</p>
+</div>
+<div data-bbox="344 431 652 466" data-label="Equation-Block">
+<math display="block">\int e^{i\mathbf{q} \cdot \mathbf{r}} U(\mathbf{p}_1, \mathbf{p}_2, \mathbf{q}) d^3q / (2\pi)^3,</math>
+</div>
+<div data-bbox="51 487 957 526" data-label="Text">
+<p>and then replace <math>\mathbf{p}_1</math> and <math>\mathbf{p}_2</math> by the operators <math>\hat{\mathbf{p}}_1 = -i\nabla_1</math>, <math>\hat{\mathbf{p}}_2 = -i\nabla_2</math>, writing these to the right of all the other factors.</p>
+</div>
+<div data-bbox="87 525 800 545" data-label="Text">
+<p>The required integrals are found by differentiation of the formula</p>
+</div>
+<div data-bbox="390 563 957 601" data-label="Equation-Block">
+<math display="block">\int e^{i\mathbf{q} \cdot \mathbf{r}} \frac{4\pi}{\mathbf{q}^2} \frac{d^3q}{(2\pi)^3} = \frac{1}{\mathbf{r}}. \quad (83.11)</math>
+</div>
+<div data-bbox="51 621 470 641" data-label="Text">
+<p>For example, taking the gradient gives</p>
+</div>
+<div data-bbox="335 659 957 696" data-label="Equation-Block">
+<math display="block">\int e^{i\mathbf{q} \cdot \mathbf{r}} \frac{4\pi \mathbf{q}}{\mathbf{q}^2} \frac{d^3q}{(2\pi)^3} = -i \nabla \frac{1}{\mathbf{r}} = \frac{i\mathbf{r}}{\mathbf{r}^3}. \quad (83.12)</math>
+</div>
+<div data-bbox="51 717 549 736" data-label="Text">
+<p>Next, with <math>\mathbf{a}</math> and <math>\mathbf{b}</math> constant vectors, we have</p>
+</div>
+<div data-bbox="170 757 840 796" data-label="Equation-Block">
+<math display="block">\int \frac{4\pi(\mathbf{a} \cdot \mathbf{q})(\mathbf{b} \cdot \mathbf{q})}{\mathbf{q}^4} e^{i\mathbf{q} \cdot \mathbf{r}} \frac{d^3q}{(2\pi)^3} = \frac{1}{2} i \left( \mathbf{a} \cdot \frac{\partial}{\partial \mathbf{r}} \right) \int e^{i\mathbf{q} \cdot \mathbf{r}} \left( \mathbf{b} \cdot \frac{\partial}{\partial \mathbf{q}} \right) \frac{1}{\mathbf{q}^2} \frac{d^3q}{(2\pi)^3},</math>
+</div>
+<div data-bbox="51 816 857 837" data-label="Text">
+<p>the resulting integral, after integration by parts, reduces to (83.12), so that</p>
+</div>
+<div data-bbox="198 860 957 949" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int \frac{4\pi(\mathbf{a} \cdot \mathbf{q})(\mathbf{b} \cdot \mathbf{q})}{\mathbf{q}^4} e^{i\mathbf{q} \cdot \mathbf{r}} \frac{d^3q}{(2\pi)^3} &amp;= \frac{1}{2} (\mathbf{a} \cdot \nabla) \frac{\mathbf{b} \cdot \mathbf{r}}{\mathbf{r}} \\ &amp;= \frac{1}{2\mathbf{r}} \left[ \mathbf{a} \cdot \mathbf{b} - \frac{(\mathbf{a} \cdot \mathbf{r})(\mathbf{b} \cdot \mathbf{r})}{\mathbf{r}^2} \right]. \end{aligned} \quad (83.13)</math>
+</div>

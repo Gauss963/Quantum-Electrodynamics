@@ -13,3 +13,14 @@
  motion/.style={postaction={decorate},decoration={markings,mark=at position #1 with {\arrow{Stealth}}}},
  motion/.default=.55
 }
+% Mandelstam coordinates (altitude 3). Axis labels in upper left, upper right, base.
+\newcommand{\mandelaxes}[4]{%
+  \draw[Guide] (-3.95,0)--(3.95,0) node[right,black] {$#3=0$};
+  \draw[Guide] ({(3-#4)/sqrt(3)},#4) node[above left,black] {$#1=0$}--(2.858,-1.95);
+  \draw[Guide] ({(#4-3)/sqrt(3)},#4) node[above right,black] {$#2=0$}--(-2.858,-1.95);}
+\tikzset{channel/.style={font=\small,fill=white,inner sep=1.3pt,rounded corners=1pt},
+ boundary/.style={BodyBlue,line width=1pt}}
+
+% Wigner symbols. Keep the two rows together in displays.
+\newcommand{\threej}[6]{\begin{pmatrix}#1&#2&#3\\#4&#5&#6\end{pmatrix}}
+\newcommand{\sixj}[6]{\begin{Bmatrix}#1&#2&#3\\#4&#5&#6\end{Bmatrix}}

@@ -1,0 +1,54 @@
+<div data-bbox="46 27 87 45" data-label="Page-Header">§75</div>
+<div data-bbox="358 27 634 46" data-label="Page-Header">The Electron Propagator</div>
+<div data-bbox="902 27 947 44" data-label="Page-Header">297</div>
+<div data-bbox="44 59 949 115" data-label="Text">
+<p>commute outside the light cone, as stated in §74. When <math>(x - x')^2 &lt; 0</math> there is always a frame of reference in which <math>t = t'</math>; if then <math>\mathbf{r} \neq \mathbf{r}'</math>, the anticommutator (75.6) is in fact zero.</p>
+</div>
+<div data-bbox="81 116 949 135" data-label="Text">
+<p>Substituting (75.6) in (75.3) (and omitting the bispinor indices), we have finally†</p>
+</div>
+<div data-bbox="323 153 949 173" data-label="Equation-Block">
+<math display="block">(\gamma\hat{p} - m)G(x - x') = \delta^{(4)}(x - x'). \quad (75.7)</math>
+</div>
+<div data-bbox="44 192 949 248" data-label="Text">
+<p>Thus the electron propagator satisfies Dirac's equation with a delta function on the right-hand side. Mathematically speaking, therefore, it is the Green's function for Dirac's equation.</p>
+</div>
+<div data-bbox="44 249 950 286" data-label="Text">
+<p>We shall later be concerned not with the function <math>G(\xi)</math> itself (<math>\xi = x - x'</math>), but with its Fourier components:</p>
+</div>
+<div data-bbox="375 305 949 340" data-label="Equation-Block">
+<math display="block">G(p) = \int G(\xi) e^{ip\xi} d^4\xi \quad (75.8)</math>
+</div>
+<div data-bbox="44 361 949 400" data-label="Text">
+<p>(the propagator in the momentum representation). Taking the Fourier component of each side of (75.7), we find that <math>G(p)</math> satisfies the algebraic equations</p>
+</div>
+<div data-bbox="394 419 949 438" data-label="Equation-Block">
+<math display="block">(\gamma p - m)G(p) = 1, \quad (75.9)</math>
+</div>
+<div data-bbox="44 452 304 469" data-label="Text">
+<p>the solution of which is</p>
+</div>
+<div data-bbox="406 487 949 522" data-label="Equation-Block">
+<math display="block">G(p) = \frac{\gamma p + m}{p^2 - m^2}. \quad (75.10)</math>
+</div>
+<div data-bbox="44 542 949 620" data-label="Text">
+<p>The four components of the 4-vector <math>p</math> in <math>G(p)</math> are independent variables, not related by <math>p^2 \equiv p_0^2 - \mathbf{p}^2 = m^2</math>. Writing the denominator in (75.10) as <math>p_0^2 - (\mathbf{p}^2 + m^2)</math>, we see that <math>G(p)</math>, as a function of <math>p_0</math> for given <math>\mathbf{p}^2</math>, has two poles at <math>p_0 = \pm \varepsilon</math>, where <math>\varepsilon = \sqrt{(\mathbf{p}^2 + m^2)}</math>. Thus, in the integration with respect to <math>p_0</math> in the integral</p>
+</div>
+<div data-bbox="271 639 949 724" data-label="Equation-Block">
+<math display="block">\begin{aligned} G(\xi) &amp;= \frac{1}{(2\pi)^4} \int e^{-ip\xi} G(p) d^4p \\ &amp;= \frac{1}{(2\pi)^4} \int d^3p \cdot e^{i\mathbf{p} \cdot \mathbf{r}} \int dp_0 \cdot e^{-ip_0 \tau} G(p) \end{aligned} \quad (75.11)</math>
+</div>
+<div data-bbox="44 743 949 781" data-label="Text">
+<p>(where <math>\tau = t - t'</math>), the question of avoiding the poles arises; until this is decided, the expression (75.10) remains essentially indeterminate.</p>
+</div>
+<div data-bbox="44 781 949 857" data-label="Text">
+<p>To settle this question, we go back to the original definition (75.1), and substitute in it the <math>\psi</math>-operators as the sums (73.6), noting that the only non-zero vacuum expectation values are those of the following products of creation and annihilation operators:</p>
+</div>
+<div data-bbox="316 868 666 889" data-label="Equation-Block">
+<math display="block">\langle 0 | a_{\mathbf{p}} a_{\mathbf{p}}^\dagger | 0 \rangle = 1, \quad \langle 0 | b_{\mathbf{p}} b_{\mathbf{p}}^\dagger | 0 \rangle = 1.</math>
+</div>
+<div data-bbox="71 906 538 924" data-label="Footnote">
+<p>† The explicit form, including the bispinor indices, is</p>
+</div>
+<div data-bbox="338 934 949 953" data-label="Equation-Block">
+<math display="block">(\gamma\hat{p} - m)_{il} G_{ik}(x - x') = \delta^{(4)}(x - x') \delta_{ik}. \quad (75.7a)</math>
+</div>

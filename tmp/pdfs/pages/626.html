@@ -1,0 +1,57 @@
+<div data-bbox="51 27 94 45" data-label="Page-Header">
+<p>612</p>
+</div>
+<div data-bbox="219 27 786 46" data-label="Page-Header">
+<p>Asymptotic Formulae of Quantum Electrodynamics</p>
+</div>
+<div data-bbox="895 27 951 44" data-label="Page-Header">
+<p>§135</p>
+</div>
+<div data-bbox="351 62 644 77" data-label="Section-Header">
+<p>VIRTUAL ELECTRON LINES</p>
+</div>
+<div data-bbox="85 90 786 108" data-label="Text">
+<p>Let the momenta <math>p_1</math> and <math>p_2</math> correspond to virtual electrons, with</p>
+</div>
+<div data-bbox="423 121 951 142" data-label="Equation-Block">
+<math display="block">|p_1^2|, |p_2^2| \gg m^2. \quad (135.17)</math>
+</div>
+<div data-bbox="49 156 951 194" data-label="Text">
+<p>We shall see that the most important range of integration, which leads to a double-logarithmic expression, is in this case given by the inequalities</p>
+</div>
+<div data-bbox="340 213 951 261" data-label="Equation-Block">
+<math display="block">0 &lt; \rho \ll |tu|, |tv|, \\ |p_1^2/t| \ll |v| \ll 1, |p_2^2/t| \ll |u| \ll 1. \quad (135.18)</math>
+</div>
+<div data-bbox="49 277 951 317" data-label="Text">
+<p>Accordingly, in the denominator of the integrand in (135.9) we can neglect <math>m^2</math>, <math>p_1^2</math>, <math>p_2^2</math> and <math>f^2</math> in comparison with <math>(p_1f)</math> and <math>(p_2f)</math>:</p>
+</div>
+<div data-bbox="345 335 951 374" data-label="Equation-Block">
+<math display="block">I_1 = \int \frac{d^4f}{2(p_2f) \cdot 2(p_1f)(f^2 + i0)}. \quad (135.19)</math>
+</div>
+<div data-bbox="49 393 508 412" data-label="Text">
+<p>The quantities <math>p_1f</math>, <math>p_2f</math> and <math>f^2</math> are given by</p>
+</div>
+<div data-bbox="329 430 718 508" data-label="Equation-Block">
+<math display="block">f^2 = (up_1 + vp_2)^2 - \rho \approx -tuv - \rho, \\ 2(p_1f) = 2p_1(up_1 + vp_2) \approx -tv, \\ 2(p_2f) \approx -tu.</math>
+</div>
+<div data-bbox="49 521 109 538" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="329 538 951 575" data-label="Equation-Block">
+<math display="block">I_1 = -\frac{\pi}{2|t|} \int \frac{d\rho}{\rho + tuv - i0} \frac{du}{u} \frac{dv}{v}. \quad (135.20)</math>
+</div>
+<div data-bbox="49 594 951 632" data-label="Text">
+<p>In accordance with the conditions (135.18), the integration over <math>d\rho</math> is taken from 0 to the smaller of <math>|tv|</math> and <math>|tu|</math>; the result is</p>
+</div>
+<div data-bbox="186 648 951 706" data-label="Equation-Block">
+<math display="block">\int_0^{\min(|tu|, |tv|)} \frac{d\rho}{\rho + tuv - i0} = \log \min \left\{ \frac{1}{|u|}, \frac{1}{|v|} \right\} + \begin{cases} i\pi &amp; \text{when } tuv &lt; 0, \\ 0 &amp; \text{when } tuv &gt; 0. \end{cases} \quad (135.21)</math>
+</div>
+<div data-bbox="49 727 951 841" data-label="Text">
+<p>The logarithmic integration over <math>dv</math> is taken from -1 to <math>-|p_1^2/t|</math> and from <math>|p_1^2/t|</math> to 1 (and similarly over <math>du</math>). When (135.21) is substituted in (135.20), the integral of the first term over <math>du dv</math> is zero, because the integrand is an odd function. The integration of the second term is carried over ranges of <math>u</math> and <math>v</math> having the same sign when <math>t &lt; 0</math> and opposite signs when <math>t &gt; 0</math>. In either case the ranges <math>v &gt; 0</math> and <math>v &lt; 0</math> give the same contribution after integration over <math>du</math>, and the result is</p>
+</div>
+<div data-bbox="225 858 951 917" data-label="Equation-Block">
+<math display="block">I_1 = \frac{i\pi^2}{2t} \cdot 2 \int_{|p_1^2/t|}^1 \frac{du}{u} \int_{|p_2^2/t|}^1 \frac{dv}{v} = \frac{i\pi^2}{t} \log \left| \frac{t}{p_1^2} \right| \log \left| \frac{t}{p_2^2} \right|, \quad (135.22)</math>
+</div>
+<div data-bbox="49 936 436 954" data-label="Text">
+<p>the sign being the same as that of <math>t</math>.</p>
+</div>

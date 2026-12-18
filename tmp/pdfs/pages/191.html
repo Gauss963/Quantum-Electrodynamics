@@ -1,0 +1,54 @@
+<div data-bbox="45 30 87 48" data-label="Page-Header">
+<p>§48</p>
+</div>
+<div data-bbox="194 30 796 49" data-label="Page-Header">
+<p>Angular Distribution and Polarization of the Radiation</p>
+</div>
+<div data-bbox="908 30 953 47" data-label="Page-Header">
+<p>177</p>
+</div>
+<div data-bbox="45 61 956 119" data-label="Text">
+<p>only even-order spherical harmonics <math>D_{0\mu}^{(L)}</math>. This result is obvious a priori, since, by the conservation of parity, the probability must be unchanged by inversion, i.e. by putting <math>\mathbf{n} \rightarrow -\mathbf{n}</math>.</p>
+</div>
+<div data-bbox="82 119 237 136" data-label="Text">
+<p>Thus we have</p>
+</div>
+<div data-bbox="100 156 889 271" data-label="Equation-Block">
+<math display="block">\begin{aligned} \bar{w}(\mathbf{n}) = &amp; \frac{(2j+1)(2J_i+1)}{4\pi} \sum_L (2L+1) \binom{j}{1} \binom{j}{-1} \binom{L}{0} D_{0\mu}^{(L)}(\mathbf{n}) \times \\ &amp; \times \sum_{(m)} (-1)^{m+1} \binom{j}{m} \binom{j}{-m'} \binom{L}{-\mu} \binom{J_f}{-M_f} \binom{j}{-m} \binom{J_i}{M_i} \binom{J_f}{-M_f} \binom{j}{-m'} \binom{J_i}{M_i'} \times \\ &amp; \times \langle M_i | \rho^{(i)} | M_i' \rangle. \end{aligned}</math>
+</div>
+<div data-bbox="45 289 680 308" data-label="Text">
+<p>The normalization here is easily verified: with the formula</p>
+</div>
+<div data-bbox="357 328 627 363" data-label="Equation-Block">
+<math display="block">\int D_{0\mu}^{(L)}(\mathbf{n}) do/4\pi = \delta_{L0} \delta_{\mu 0},</math>
+</div>
+<div data-bbox="45 384 953 421" data-label="Text">
+<p>integration over all directions leaves only the term with <math>L=0</math>, <math>\mu=0</math>, and the formulae</p>
+</div>
+<div data-bbox="247 432 734 520" data-label="Equation-Block">
+<math display="block">\begin{aligned} \binom{j}{m} \binom{j}{-m} \binom{0}{0} &amp;= (-1)^{j-m} \frac{1}{\sqrt{(2j+1)}}, \\ \sum_{M_f, m} \binom{J_f}{-M_f} \binom{j}{-m} \binom{J_i}{M_i}^2 &amp;= \frac{1}{2J_i+1}, \quad \text{tr } \rho^{(i)} = 1 \end{aligned}</math>
+</div>
+<div data-bbox="45 537 525 556" data-label="Text">
+<p>then show that the integral is equal to unity.</p>
+</div>
+<div data-bbox="45 556 953 612" data-label="Text">
+<p>The further summation with respect to <math>m</math>, <math>m'</math>, <math>M_f</math> in the inner sum in <math>\bar{w}(\mathbf{n})</math> is effected by means of QM, (108.4). The final expression for the photon angular distribution is</p>
+</div>
+<div data-bbox="125 631 953 732" data-label="Equation-Block">
+<math display="block">\begin{aligned} \bar{w}(\mathbf{n}) = &amp; (-1)^{1+J_i+J_f} \frac{(2j+1)\sqrt{(2J_i+1)}}{4\pi} \times \\ &amp; \times \sum_{L \text{ even}} (-i)^L \sqrt{(2L+1)} \binom{j}{1} \binom{j}{-1} \binom{L}{0} \left\{ \begin{matrix} J_i &amp; J_i &amp; L \\ &amp; j &amp; J_f \end{matrix} \right\} \sum_{\mu} \mathcal{P}_{L\mu}^{(i)*} D_{0\mu}^{(L)}(\mathbf{n}), \end{aligned} \tag{48.9}</math>
+</div>
+<div data-bbox="45 748 116 764" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="118 785 953 841" data-label="Equation-Block">
+<math display="block">\mathcal{P}_{L\mu}^{(i)} = i^L \sqrt{[(2L+1)(2J_i+1)]} \sum_{M_f, M_i} (-1)^{J_i-M_i} \binom{J_i}{-M_i'} \binom{L}{\mu} \binom{J_i}{M_i} \langle M_i | \rho^{(i)} | M_i' \rangle, \tag{48.10}</math>
+</div>
+<div data-bbox="116 851 340 873" data-label="Equation-Block">
+<math display="block">\mathcal{P}_{L\mu}^{(i)*} = (-1)^{L-\mu} \mathcal{P}_{L,-\mu}^{(i)}.</math>
+</div>
+<div data-bbox="45 888 953 925" data-label="Text">
+<p>The inner sum in (48.9) is taken over all <math>|\mu| \leq L</math>, and the outer sum over all even <math>L</math> such that</p>
+</div>
+<div data-bbox="391 936 953 955" data-label="Equation-Block">
+<math display="block">L \leq 2j, \quad L \leq 2J_i. \tag{48.11}</math>
+</div>

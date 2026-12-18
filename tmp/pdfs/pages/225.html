@@ -1,0 +1,66 @@
+<div data-bbox="52 30 95 48" data-label="Page-Header">
+<p>§56</p>
+</div>
+<div data-bbox="248 30 759 49" data-label="Page-Header">
+<p><i>The Photoelectric Effect: Non-relativistic Case</i></p>
+</div>
+<div data-bbox="911 30 954 47" data-label="Page-Header">
+<p>211</p>
+</div>
+<div data-bbox="48 62 954 119" data-label="Text">
+<p>where <math>e</math> in the denominator is the base of natural logarithms. The cross-section for the photoelectric effect tends to a constant limit near the threshold, as it must for a reaction forming charged particles (see QM, §147).</p>
+</div>
+<div data-bbox="48 119 954 157" data-label="Text">
+<p>The case in which <math>\hbar\omega \gg I</math> (still with <math>\hbar\omega \ll mc^2</math>) corresponds to the Born approximation (<math>\nu = Ze^2/\hbar\nu \ll 1</math>). Formula (56.12) becomes</p>
+</div>
+<div data-bbox="374 175 954 211" data-label="Equation-Block">
+<math display="block">\sigma = \frac{2^8\pi}{3} \alpha a_0^2 Z^5 \left( \frac{I_0}{\hbar\omega} \right)^{7/2}, \quad (56.14)</math>
+</div>
+<div data-bbox="48 231 763 252" data-label="Text">
+<p>where <math>I_0 = e^4 m/2\hbar^2</math> is the ionization energy of the hydrogen atom.</p>
+</div>
+<div data-bbox="48 252 954 347" data-label="Text">
+<p>The process inverse to the photoelectric effect is the radiative recombination of an electron with an ion at rest. The cross-section <math>\sigma_{\text{rec}}</math> for this process can be found from that for the photoelectric effect (<math>\sigma_{\text{ph}}</math>) by means of the principle of detailed balancing (QM, §144). This principle states that the cross-sections for the processes <math>i \rightarrow f</math> and <math>f \rightarrow i</math> (with two particles in each of the states <math>i</math> and <math>f</math>) are related by</p>
+</div>
+<div data-bbox="395 365 597 386" data-label="Equation-Block">
+<math display="block">g_i p_i^2 \sigma_{i \rightarrow f} = g_f p_f^2 \sigma_{f \rightarrow i},</math>
+</div>
+<div data-bbox="48 403 954 461" data-label="Text">
+<p>where <math>p_i, p_f</math> are the momenta of the relative motion of the particles, and <math>g_i, g_f</math> the spin statistical weights of the states <math>i</math> and <math>f</math>. Since <math>g = 2</math> for the photon (which has two possible directions of polarization), we find for the hydrogen atom ground state</p>
+</div>
+<div data-bbox="402 479 954 500" data-label="Equation-Block">
+<math display="block">\sigma_{\text{rec}} = \sigma_{\text{ph}} \cdot 2\mathbf{k}^2/\mathbf{p}^2, \quad (56.15)</math>
+</div>
+<div data-bbox="48 518 954 556" data-label="Text">
+<p>where <math>\mathbf{p} = m\mathbf{v}</math> is the momentum of the incident electron and <math>\mathbf{k}</math> that of the emitted photon.</p>
+</div>
+<div data-bbox="427 586 574 603" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="48 616 954 647" data-label="Text">
+<p><b>PROBLEM 1.</b> Derive formula (56.14) by direct use of the Born approximation in the non-relativistic case.</p>
+</div>
+<div data-bbox="48 645 954 677" data-label="Text">
+<p><b>SOLUTION.</b> In the Born approximation, <math>\psi'</math> in (56.5) is simply the plane wave <math>\psi' = e^{i\mathbf{p} \cdot r}</math>, and <math>\psi</math> is again the function (56.6). Then</p>
+</div>
+<div data-bbox="358 683 634 747" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathbf{v}_{fi} &amp;= \mathbf{v}_{if} = \frac{1}{m} \int \psi \hat{\mathbf{p}} \psi' d^3x \\ &amp;= \frac{\mathbf{p}}{m} \frac{(Ze^2m)^{3/2}}{\sqrt{\pi}} (e^{-Ze^2mr})_{\mathbf{p}}. \end{aligned}</math>
+</div>
+<div data-bbox="48 762 491 778" data-label="Text">
+<p>The Fourier component is given by (57.6b), and so</p>
+</div>
+<div data-bbox="384 787 609 806" data-label="Equation-Block">
+<math display="block">\mathbf{v}_{fi} = 8\sqrt{\pi p^{-3}} m^{3/2} (Ze^2)^{5/2} \mathbf{n}.</math>
+</div>
+<div data-bbox="48 816 954 835" data-label="Text">
+<p>Substitution in (56.5) and integration over <math>d\omega</math> leads to (56.14) (here, with sufficient accuracy, <math>p^2/2m \approx \omega</math>).</p>
+</div>
+<div data-bbox="48 844 954 875" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the total cross-section for radiative recombination of a fast but non-relativistic electron (<math>I \ll mv^2 \ll mc^2</math>) with a nucleus having charge <math>Z \ll 137</math>.</p>
+</div>
+<div data-bbox="48 883 954 914" data-label="Text">
+<p><b>SOLUTION.</b> The cross-section for capture to the K shell (principal quantum number <math>n = 1</math>) is obtained by substituting (56.14) in (56.15):</p>
+</div>
+<div data-bbox="389 923 604 956" data-label="Equation-Block">
+<math display="block">\sigma_1^{\text{rec}} = \frac{2^7\pi}{3} Z^5 \alpha^3 a_0^2 \left( \frac{I_0}{\varepsilon} \right)^{5/2},</math>
+</div>

@@ -1,0 +1,45 @@
+<div data-bbox="48 28 77 46" data-label="Page-Header">§7</div>
+<div data-bbox="341 27 652 46" data-label="Page-Header">Spherical Waves of Photons</div>
+<div data-bbox="918 28 950 45" data-label="Page-Header">21</div>
+<div data-bbox="47 60 847 81" data-label="Text">
+<p>spherical harmonics <math>Y_{jm}</math>. For the vectors <math>Y_{jm}^{(e)}</math> the normalization integral is</p>
+</div>
+<div data-bbox="204 100 790 136" data-label="Equation-Block">
+<math display="block">\frac{1}{j(j+1)} \int \nabla_n Y_{jm} \cdot \nabla_n Y_{j'm'}^* do = -\frac{1}{j(j+1)} \int Y_{j'm'}^* \Delta_n Y_{jm} do,</math>
+</div>
+<div data-bbox="45 156 950 194" data-label="Text">
+<p>and, since <math>\Delta_n Y_{jm} = -j(j+1) Y_{jm}</math>, equation (7.5) follows. The normalization for the vectors <math>Y_{jm}^{(m)}</math> leads to a similar integral.</p>
+</div>
+<div data-bbox="45 194 953 383" data-label="Text">
+<p>The spherical harmonic vectors (7.4) could also be derived without the direct verification of equations (7.1) that has been carried out above, using only general arguments concerning the transformational properties of functions. In §6, these arguments were employed to show that a vector function <math>\mathbf{n}\phi</math> corresponds to an angular momentum <math>j</math> which is the same as the order of the spherical harmonics occurring in <math>\phi</math>. If we put simply <math>\phi = Y_{jm}</math>, the function <math>\mathbf{n}\phi</math> will also correspond to a definite value <math>m</math> of the angular-momentum component. Thus we derive at once the spherical harmonic vectors <math>Y_{jm}^{(l)}</math>. But the discussion of transformational properties in §6 is unaffected if the factor <math>\mathbf{n}</math> in the product <math>\mathbf{n}\phi</math> is replaced by the vector <math>\nabla_n</math> or by <math>\mathbf{n} \times \nabla_n</math>. This leads to the other two types of spherical harmonic vectors.</p>
+</div>
+<div data-bbox="45 383 950 497" data-label="Text">
+<p>Let us now consider the photon wave functions. For an electric photon of type <math>Ej</math>, the parity of the vector <math>\mathbf{A}(\mathbf{k})</math> is <math>(-1)^j</math>. The spherical harmonic vectors <math>Y_{jm}^{(e)}</math> and <math>Y_{jm}^{(l)}</math> possess this parity, but only the former satisfies the transversality condition. For a magnetic photon of type <math>Mj</math>, the parity of the vector <math>\mathbf{A}(\mathbf{k})</math> is <math>(-1)^{j+1}</math>; only <math>Y_{jm}^{(m)}</math> has this parity. The wave functions of a photon having a given angular momentum <math>j</math>, component thereof <math>m</math>, and energy <math>\omega</math>, are therefore</p>
+</div>
+<div data-bbox="329 512 949 548" data-label="Equation-Block">
+<math display="block">\mathbf{A}_{\omega jm}(\mathbf{k}) = \frac{4\pi^2}{\omega^{3/2}} \delta(|\mathbf{k}| - \omega) \mathbf{Y}_{jm}(\mathbf{n}), \quad (7.6)</math>
+</div>
+<div data-bbox="43 565 950 624" data-label="Text">
+<p>where <math>\mathbf{Y}_{jm}</math> must be taken as <math>\mathbf{Y}_{jm}^{(e)}</math> and <math>\mathbf{Y}_{jm}^{(m)}</math> for electric and magnetic photons respectively. The given value of the energy is taken into account by the factor <math>\delta(|\mathbf{k}| - \omega)</math>.</p>
+</div>
+<div data-bbox="79 624 642 643" data-label="Text">
+<p>The functions (7.6) are normalized by the condition</p>
+</div>
+<div data-bbox="208 659 949 695" data-label="Equation-Block">
+<math display="block">\frac{1}{(2\pi)^4} \int \omega \omega' \mathbf{A}_{\omega' j'm'}^*(\mathbf{k}) \cdot \mathbf{A}_{\omega jm}(\mathbf{k}) d^3k = \omega \delta(\omega' - \omega) \delta_{jj'} \delta_{mm'}. \quad (7.7)</math>
+</div>
+<div data-bbox="43 712 950 750" data-label="Text">
+<p>For wave functions of the coordinate representation, the condition (7.7) is equivalent to the condition†</p>
+</div>
+<div data-bbox="131 766 949 801" data-label="Equation-Block">
+<math display="block">\frac{1}{4\pi} \int \{ \mathbf{E}_{\omega' j'm'}^*(\mathbf{r}) \cdot \mathbf{E}_{\omega jm}(\mathbf{r}) + \mathbf{H}_{\omega' j'm'}^*(\mathbf{r}) \cdot \mathbf{H}_{\omega jm}(\mathbf{r}) \} d^3x = \omega \delta(\omega' - \omega) \delta_{jj'} \delta_{mm'}; \quad (7.8)</math>
+</div>
+<div data-bbox="41 818 758 838" data-label="Text">
+<p>the integral on the left, when written in terms of the potentials, is</p>
+</div>
+<div data-bbox="325 856 657 892" data-label="Equation-Block">
+<math display="block">\frac{1}{2\pi} \int \mathbf{A}_{\omega' j'm'}^*(\mathbf{r}) \cdot \mathbf{A}_{\omega jm}(\mathbf{r}) \omega' \omega d^3x,</math>
+</div>
+<div data-bbox="43 908 950 954" data-label="Footnote">
+<p>† This condition is of the same type as (2.22). The factor <math>\delta(\omega' - \omega)</math> on the right-hand side appears because we are now considering a field (spherical wave) throughout infinite space instead of in the finite volume <math>V = 1</math>.</p>
+</div>

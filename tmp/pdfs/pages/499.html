@@ -1,0 +1,48 @@
+<div data-bbox="48 30 103 48" data-label="Page-Header">§109</div>
+<div data-bbox="272 30 733 49" data-label="Page-Header">Electron Propagators in an External Field</div>
+<div data-bbox="909 30 954 47" data-label="Page-Header">485</div>
+<div data-bbox="49 63 954 102" data-label="Text">
+<p>This can be put in a more natural form by returning to the coordinate representation in terms of the spatial variables, using the function</p>
+</div>
+<div data-bbox="251 119 954 156" data-label="Equation-Block">
+<math display="block">\mathcal{G}(\varepsilon, \mathbf{r}, \mathbf{r}') = \iint \mathcal{G}(\varepsilon, \mathbf{p}_2, \mathbf{p}_1) e^{i(\mathbf{p}_2 \cdot \mathbf{r} - \mathbf{p}_1 \cdot \mathbf{r}')} \frac{d^3 p_1 d^3 p_2}{(2\pi)^6}, \quad (109.15)</math>
+</div>
+<div data-bbox="49 177 954 214" data-label="Text">
+<p>and similarly for the other quantities. Taking the inverse Fourier transform of (109.14), we obtain</p>
+</div>
+<div data-bbox="196 231 804 291" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathcal{G}(\varepsilon, \mathbf{r}, \mathbf{r}') - G^{(e)}(\varepsilon, \mathbf{r}, \mathbf{r}') \\ = \iint G^{(e)}(\varepsilon, \mathbf{r}, \mathbf{r}_2) \mathcal{M}(\varepsilon, \mathbf{r}_2, \mathbf{r}_1) \mathcal{G}(\varepsilon, \mathbf{r}_1, \mathbf{r}') d^3 x_1 d^3 x_2. \end{aligned}</math>
+</div>
+<div data-bbox="49 313 500 332" data-label="Text">
+<p>Next we apply to both sides the operator</p>
+</div>
+<div data-bbox="371 349 625 370" data-label="Equation-Block">
+<math display="block">\gamma^0 \varepsilon - \gamma \cdot \hat{\mathbf{p}} - e \gamma^\mu A_\mu^{(e)}(x),</math>
+</div>
+<div data-bbox="49 389 954 427" data-label="Text">
+<p>where <math>\varepsilon</math> is a number, and <math>\hat{\mathbf{p}} = -i \nabla</math> is the operator of differentiation with respect to the coordinates <math>\mathbf{r}</math>. Here it must be noted that, by (109.6),</p>
+</div>
+<div data-bbox="254 445 954 466" data-label="Equation-Block">
+<math display="block">[\gamma^0 \varepsilon - \gamma \cdot \hat{\mathbf{p}} - e \gamma A^{(e)}(x)] G^{(e)}(\varepsilon, \mathbf{r}, \mathbf{r}') = \delta(\mathbf{r} - \mathbf{r}'). \quad (109.16)</math>
+</div>
+<div data-bbox="49 485 320 503" data-label="Text">
+<p>The resulting equation is</p>
+</div>
+<div data-bbox="110 524 954 580" data-label="Equation-Block">
+<math display="block">[\gamma^0 \varepsilon - \gamma \cdot \hat{\mathbf{p}} - e \gamma A^{(e)}(x)] \mathcal{G}(\varepsilon, \mathbf{r}, \mathbf{r}') - \int \mathcal{M}(\varepsilon, \mathbf{r}, \mathbf{r}_1) \mathcal{G}(\varepsilon, \mathbf{r}_1, \mathbf{r}') d^3 x_1 = \delta(\mathbf{r} - \mathbf{r}'). \quad (109.17)</math>
+</div>
+<div data-bbox="49 599 954 695" data-label="Text">
+<p>The function <math>\mathcal{G}(\varepsilon, \mathbf{r}, \mathbf{r}')</math> has the especially valuable property that its poles determine the energy levels of the electron in the external field. We shall prove this first for the approximate function <math>G^{(e)}(\varepsilon, \mathbf{r}, \mathbf{r}')</math>. Substituting the operators (109.2) in the definition of the propagator (109.4), we obtain, in exact analogy to formulae (75.12) for the free-particle propagator,</p>
+</div>
+<div data-bbox="144 704 954 784" data-label="Equation-Block">
+<math display="block">G_{ik}^{(e)}(t - t', \mathbf{r}, \mathbf{r}') = \begin{cases} -i \sum_n \psi_{ni}^{(+)}(\mathbf{r}) \bar{\psi}_{nk}^{(+)}(\mathbf{r}') \exp\{-i\varepsilon_n^{(+)}(t - t')\}, &amp; t &gt; t', \\ i \sum_n \psi_{ni}^{(-)}(\mathbf{r}) \bar{\psi}_{nk}^{(-)}(\mathbf{r}') \exp\{i\varepsilon_n^{(-)}(t - t')\}, &amp; t &lt; t', \end{cases} \quad (109.18)</math>
+</div>
+<div data-bbox="47 804 426 822" data-label="Text">
+<p>and the Fourier time component is</p>
+</div>
+<div data-bbox="240 840 954 878" data-label="Equation-Block">
+<math display="block">G_{ik}^{(e)}(\varepsilon, \mathbf{r}, \mathbf{r}') = \sum_n \left\{ \frac{\psi_{ni}^{(+)}(\mathbf{r}) \bar{\psi}_{nk}^{(+)}(\mathbf{r}')}{\varepsilon - \varepsilon_n^{(+)} + i0} + \frac{\psi_{ni}^{(-)}(\mathbf{r}) \bar{\psi}_{nk}^{(-)}(\mathbf{r}')}{\varepsilon + \varepsilon_n^{(-)} - i0} \right\}. \quad (109.19)</math>
+</div>
+<div data-bbox="47 896 954 956" data-label="Text">
+<p>We see that <math>G^{(e)}(\varepsilon, \mathbf{r}, \mathbf{r}')</math>, as an analytic function of <math>\varepsilon</math>, has poles on the positive real axis which coincide with the electron energy levels, and poles on the negative real axis which coincide with the positron energy levels. The values <math>\varepsilon_n^{(\pm)} &gt; m</math> form a</p>
+</div>

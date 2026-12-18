@@ -1,0 +1,63 @@
+<div data-bbox="52 27 94 45" data-label="Page-Header">
+<p>§92</p>
+</div>
+<div data-bbox="315 27 691 45" data-label="Page-Header">
+<p>Electron–Nucleus Bremsstrahlung</p>
+</div>
+<div data-bbox="909 26 953 42" data-label="Page-Header">
+<p>399</p>
+</div>
+<div data-bbox="50 62 953 92" data-label="Text">
+<p>PROBLEM 4. Determine the energy of the radiation resulting from the reflection of a non-relativistic electron from an infinitely high potential barrier.</p>
+</div>
+<div data-bbox="50 98 953 185" data-label="Text">
+<p>SOLUTION. Let the electron be moving perpendicularly to the barrier. Although the photon may be emitted in any direction, in the non-relativistic case the photon momentum is small compared with the electron momentum, and we may therefore suppose that the reflected electron also is moving perpendicularly to the plane of the barrier. Let the barrier be at <math>x = 0</math>, and the electron be moving on the side where <math>x &gt; 0</math>. The wave functions of the stationary states of one-dimensional motion, normalized by <math>\delta(p/2\pi)</math> (<math>p = p_x</math>), have the form of stationary waves (see QM, §21):</p>
+</div>
+<div data-bbox="368 197 635 212" data-label="Equation-Block">
+<math display="block">\psi_i = 2 \sin px, \quad \psi_f = 2 \sin p'x.</math>
+</div>
+<div data-bbox="52 225 444 241" data-label="Text">
+<p>The matrix element of the operator <math>\hat{p} = \hat{p}_x</math> is</p>
+</div>
+<div data-bbox="365 253 639 335" data-label="Equation-Block">
+<math display="block">\begin{aligned} p_{fi} &amp;= -4i \int_0^\infty \sin p'x \frac{d}{dx} \sin px dx \\ &amp;= -4i \frac{pp'}{p^2 - p'^2}; \end{aligned}</math>
+</div>
+<div data-bbox="52 348 953 378" data-label="Text">
+<p>integrals of this form are to be understood as the limit, as <math>\delta \rightarrow +0</math>, of the values obtained by including a factor <math>e^{-\delta x}</math> in the integrand.</p>
+</div>
+<div data-bbox="52 377 953 421" data-label="Text">
+<p>The energy radiated in a single reflection of the electron is found from (45.8) by multiplying by <math>dp' = d\omega/v'</math> and dividing by <math>v/2\pi</math> (the flux density of the wave approaching the barrier in the initial function <math>\psi_i</math>):</p>
+</div>
+<div data-bbox="398 433 953 500" data-label="Equation-Block">
+<math display="block">\begin{aligned} dE_\omega &amp;= \frac{4\omega^2 e^2}{3m^2} |p_{fi}|^2 \frac{2\pi d\omega}{vv'} \\ &amp;= \frac{8}{3\pi} e^2 vv' d\omega. \end{aligned} \tag{1}</math>
+</div>
+<div data-bbox="52 512 953 587" data-label="Text">
+<p>At low frequencies (<math>\omega \ll \varepsilon = \frac{1}{2}mv^2</math>) we have <math>v' \approx v</math>, and formula (1) becomes the classical formula (Fields (69.5)), which has to be integrated over angles, using the fact that <math>v = \frac{1}{2}\Delta v</math>, where <math>\Delta v</math> is the change in velocity of the electron on reflection; this is as it should be, since the condition for the collision time to be small (Fields, (69.1)) is always satisfied in reflection from a barrier. The quantum formula (1), however, also gives the total emitted energy (in ordinary units):</p>
+</div>
+<div data-bbox="387 600 616 645" data-label="Equation-Block">
+<math display="block">E = \int_0^\varepsilon \frac{dE_\omega}{d\omega} d\omega = \frac{16}{9\pi} \alpha \varepsilon \frac{v^2}{c^2}.</math>
+</div>
+<div data-bbox="80 660 950 676" data-label="Text">
+<p>PROBLEM 5. Determine the bremsstrahlung energy in the scattering of a slow electron by an atom.</p>
+</div>
+<div data-bbox="52 682 953 726" data-label="Text">
+<p>SOLUTION. With the condition <math>pa \ll 1</math> (where <math>a</math> denotes the atomic dimensions), the scattering by the atom is isotropic and does not depend on the electron energy; see QM, §132. The wave functions of the initial and final states of the electron may be written</p>
+</div>
+<div data-bbox="320 737 683 754" data-label="Equation-Block">
+<math display="block">\psi_i = e^{i\mathbf{p} \cdot \mathbf{r}} + f e^{i\mathbf{p}' r}/r, \quad \psi_f = e^{i\mathbf{p}' \cdot \mathbf{r}} + f e^{-i\mathbf{p}' r}/r,</math>
+</div>
+<div data-bbox="52 767 953 811" data-label="Text">
+<p>where <math>f</math> is the constant real scattering amplitude. These expressions pertain to the asymptotic range of distances <math>r \gg a</math>, which in the present case is the important range: <math>r \sim 1/p \gg a</math>. The matrix element calculated from these functions is</p>
+</div>
+<div data-bbox="413 824 589 840" data-label="Equation-Block">
+<math display="block">\mathbf{p}_{fi} = (2\pi f/\omega)(\mathbf{v} - \mathbf{v}');</math>
+</div>
+<div data-bbox="52 852 953 883" data-label="Text">
+<p>the integrals are calculated as in Problem 3. Substituting this expression in (92.12), we obtain the cross-section for radiation with scattering of the electron in the direction <math>\mathbf{p}'</math>, in ordinary units,</p>
+</div>
+<div data-bbox="371 895 953 926" data-label="Equation-Block">
+<math display="block">d\sigma_{\omega \mathbf{p}'} = \frac{2\alpha p'}{3\pi p c^2} (\mathbf{v} - \mathbf{v}')^2 d\sigma_{el} \frac{d\omega}{\omega}, \tag{1}</math>
+</div>
+<div data-bbox="50 936 950 954" data-label="Text">
+<p>where <math>d\sigma_{el} = f^2 do_{\mathbf{p}'}</math> is the differential cross-section for elastic scattering. When <math>\hbar\omega \ll p^2/2m</math>, we can take</p>
+</div>

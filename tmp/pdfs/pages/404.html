@@ -1,0 +1,54 @@
+<div data-bbox="49 27 91 44" data-label="Page-Header">390</div>
+<div data-bbox="291 26 704 45" data-label="Page-Header">Interaction of Electrons with Photons</div>
+<div data-bbox="904 25 947 43" data-label="Page-Header">§92</div>
+<div data-bbox="49 60 379 78" data-label="Text">
+<p>with the normalization factors</p>
+</div>
+<div data-bbox="272 97 949 117" data-label="Equation-Block">
+<math display="block">A_i = e^{\pi\nu/2}\Gamma(1-i\nu), \quad A_f = e^{\pi\nu/2}\Gamma(1+i\nu'). \quad (92.5)</math>
+</div>
+<div data-bbox="49 137 113 154" data-label="Text">
+<p>Since</p>
+</div>
+<div data-bbox="299 174 696 242" data-label="Equation-Block">
+<math display="block">\begin{aligned} \nabla F(i\nu, 1, i(pr - \mathbf{p} \cdot \mathbf{r})) &amp;= i(pr/r - \mathbf{p})F' \\ &amp;= -\frac{p}{r} \left( \frac{\partial F}{\partial \mathbf{p}} \right)_\nu, \end{aligned}</math>
+</div>
+<div data-bbox="49 261 404 280" data-label="Text">
+<p>we can write the gradient <math>\nabla\psi_i</math> as</p>
+</div>
+<div data-bbox="338 298 655 333" data-label="Equation-Block">
+<math display="block">\nabla\psi_i = i\mathbf{p}\psi_i - A_i e^{i\mathbf{p} \cdot \mathbf{r}} \frac{p}{r} \left( \frac{\partial F}{\partial \mathbf{p}} \right)_\nu.</math>
+</div>
+<div data-bbox="49 353 950 393" data-label="Text">
+<p>On multiplication by <math>\psi_i^*</math> and integration, the first term vanishes, because <math>\psi_i</math> and <math>\psi_f</math> are orthogonal. The matrix element <math>\mathbf{p}_{fi}</math> is therefore</p>
+</div>
+<div data-bbox="400 411 949 431" data-label="Equation-Block">
+<math display="block">\mathbf{p}_{fi} = iA_i A_f p \partial J / \partial \mathbf{p}, \quad (92.6)</math>
+</div>
+<div data-bbox="49 450 361 469" data-label="Text">
+<p>where <math>J</math> denotes the integral</p>
+</div>
+<div data-bbox="189 487 949 564" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} J &amp;= \int \frac{e^{-i\mathbf{q} \cdot \mathbf{r}}}{r} F(i\nu', 1, i(p'r + \mathbf{p}' \cdot \mathbf{r})) F(i\nu, 1, i(pr - \mathbf{p} \cdot \mathbf{r})) d^3x, \\ \mathbf{q} &amp;= \mathbf{p}' - \mathbf{p}. \end{aligned} \right\} \quad (92.7)</math>
+</div>
+<div data-bbox="49 582 950 641" data-label="Text">
+<p>The symbol <math>\partial/\partial \mathbf{p}</math> has been taken outside the integral, with the understanding that, in the differentiation of <math>J</math>, the quantities <math>\nu</math>, <math>\nu'</math>, <math>\mathbf{q}</math> are to be regarded as independent parameters, <math>\nu</math> and <math>\mathbf{q}</math> being expressed in terms of <math>\mathbf{p}</math> only after the differentiation.</p>
+</div>
+<div data-bbox="49 640 947 679" data-label="Text">
+<p>The integral is calculated by replacing the confluent hypergeometric functions by their expressions as contour integrals. Here we shall give only the result:†</p>
+</div>
+<div data-bbox="227 697 949 803" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} J &amp;= BF(i\nu', i\nu, 1, z) \\ B &amp;= 4\pi e^{-\pi\nu} (-\mathbf{q}^2 - 2\mathbf{q} \cdot \mathbf{p})^{-i\nu} (\mathbf{q}^2 - 2\mathbf{q} \cdot \mathbf{p}')^{-i\nu'} (\mathbf{q}^2)^{i\nu + i\nu' - 1}, \\ z &amp;= 2 \frac{\mathbf{q}^2 (pp' + \mathbf{p} \cdot \mathbf{p}') - 2(\mathbf{q} \cdot \mathbf{p})(\mathbf{q} \cdot \mathbf{p}')}{(\mathbf{q}^2 - 2\mathbf{q} \cdot \mathbf{p}')(\mathbf{q}^2 + 2\mathbf{q} \cdot \mathbf{p})}. \end{aligned} \right\} \quad (92.8)</math>
+</div>
+<div data-bbox="49 820 707 842" data-label="Text">
+<p>Here <math>F(i\nu', i\nu, 1, z)</math> is the complete hypergeometric function.</p>
+</div>
+<div data-bbox="84 841 703 860" data-label="Text">
+<p>After differentiating in (92.6), we can put <math>\mathbf{q} = \mathbf{p}' - \mathbf{p}</math>; then</p>
+</div>
+<div data-bbox="272 879 947 915" data-label="Equation-Block">
+<math display="block">z = -2 \frac{pp' - \mathbf{p} \cdot \mathbf{p}'}{(p - p')^2}, \quad \mathbf{q}^2 = (p - p')^2(1 - z) \quad (92.9)</math>
+</div>
+<div data-bbox="87 936 752 954" data-label="Footnote">
+<p>†The calculations are given by A. Nordsieck, <i>Physical Review</i> 93, 785, 1954.</p>
+</div>

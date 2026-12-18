@@ -1,0 +1,57 @@
+<div data-bbox="48 28 89 46" data-label="Page-Header">§47</div>
+<div data-bbox="332 28 661 47" data-label="Page-Header">Magnetic Multipole Radiation</div>
+<div data-bbox="910 28 953 45" data-label="Page-Header">171</div>
+<div data-bbox="47 61 955 100" data-label="Text">
+<p>here it is, of course, assumed that the emitter is not in an external field, and that the transition frequency <math>\omega</math> is thus independent of <math>M_i</math> and <math>M_f</math>.</p>
+</div>
+<div data-bbox="47 100 956 193" data-label="Text">
+<p>Summing the probability over all values of <math>M_f</math> (for a given <math>M_i</math>), we have the total probability of emission of a photon of a given frequency from the initial level <math>n_i, J_i</math> of the system. It is obvious from the isotropy of space that this quantity must also be independent of the initial value <math>M_i</math>. The summation is carried out by means of the formula</p>
+</div>
+<div data-bbox="236 205 953 242" data-label="Equation-Block">
+<math display="block">\sum_{M_f} |\langle n_f J_f M_f | Q_{j,-m} | n_i J_i M_i \rangle|^2 = \frac{1}{2J_i+1} |\langle n_f J_f | Q_j | n_i J_i \rangle|^2 \quad (46.20)</math>
+</div>
+<div data-bbox="44 260 253 278" data-label="Text">
+<p>(see QM, (107.11)).</p>
+</div>
+<div data-bbox="44 311 409 330" data-label="Section-Header">
+<h4>§ 47. Magnetic multipole radiation</h4>
+</div>
+<div data-bbox="44 348 949 388" data-label="Text">
+<p>The wave function of a magnetic photon is <math>A^\mu = (0, \mathbf{A})</math>, where <math>\mathbf{A}</math> is given by (7.6). Substitution in (46.1) gives for the transition matrix element</p>
+</div>
+<div data-bbox="240 405 950 442" data-label="Equation-Block">
+<math display="block">V_{fi} = -e \frac{\sqrt{\omega}}{2\pi} \int d^3x \cdot \mathbf{j}_{fi}(\mathbf{r}) \int do_n \cdot e^{-i\mathbf{k} \cdot \mathbf{r}} \mathbf{Y}_{jm}^{(m)*}(\mathbf{n}). \quad (47.1)</math>
+</div>
+<div data-bbox="42 463 950 521" data-label="Text">
+<p>The components of the vector <math>\mathbf{Y}_{jm}^{(m)}</math> can be expressed in terms of the spherical harmonics of order <math>j</math>, as shown in (7.16). Again using the expansion (46.3), we obtain for the inner integral</p>
+</div>
+<div data-bbox="263 537 717 573" data-label="Equation-Block">
+<math display="block">\int e^{-i\mathbf{k} \cdot \mathbf{r}} \mathbf{Y}_{jm}^{(m)*}(\mathbf{n}) do_n = 4\pi i^{-j} g_j(kr) \mathbf{Y}_{jm}^{(m)*}(\mathbf{r}/r),</math>
+</div>
+<div data-bbox="42 590 430 609" data-label="Text">
+<p>and, on substituting <math>g_j</math> from (46.5),<sup>†</sup></p>
+</div>
+<div data-bbox="252 622 731 664" data-label="Equation-Block">
+<math display="block">V_{fi} = -ei^{-j} \frac{2\omega^{j+\frac{1}{2}}}{(2j+1)!!} \int \mathbf{j}_{fi}(\mathbf{r}) r^j \cdot \mathbf{Y}_{jm}^{(m)*}(\mathbf{r}/r) d^3x.</math>
+</div>
+<div data-bbox="78 685 778 703" data-label="Text">
+<p>Here we must substitute, in accordance with the definition (7.4),</p>
+</div>
+<div data-bbox="320 724 661 760" data-label="Equation-Block">
+<math display="block">\mathbf{Y}_{jm}^{(m)}(\mathbf{r}/r) = \frac{1}{\sqrt{[j(j+1)]}} \mathbf{r} \times \nabla Y_{jm};</math>
+</div>
+<div data-bbox="44 780 673 799" data-label="Text">
+<p>we then transform the integrand by means of the formula</p>
+</div>
+<div data-bbox="299 816 684 838" data-label="Equation-Block">
+<math display="block">\mathbf{r}^j \mathbf{j}_{fi} \cdot \mathbf{r} \times \nabla Y_{jm}^* = -\mathbf{r} \times \mathbf{j}_{fi} \cdot \nabla(r^j Y_{jm}^*),</math>
+</div>
+<div data-bbox="44 851 148 869" data-label="Text">
+<p>obtaining</p>
+</div>
+<div data-bbox="238 876 949 917" data-label="Equation-Block">
+<math display="block">V_{fi} = (-1)^m i^j \sqrt{\frac{(2j+1)(j+1)}{\pi j}} \frac{\omega^{j+\frac{1}{2}}}{(2j+1)!!} e(Q_{j,-m}^{(m)})_{fi}, \quad (47.2)</math>
+</div>
+<div data-bbox="80 938 678 956" data-label="Footnote">
+<p><sup>†</sup> The current <math>\mathbf{j}</math> must not be confused with the angular momentum <math>j</math>.</p>
+</div>

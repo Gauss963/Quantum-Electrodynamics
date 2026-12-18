@@ -1,0 +1,45 @@
+<div data-bbox="45 28 87 46" data-label="Page-Header">
+<p>486</p>
+</div>
+<div data-bbox="291 26 691 46" data-label="Page-Header">
+<p><i>Exact Propagators and Vertex Parts</i></p>
+</div>
+<div data-bbox="892 26 950 43" data-label="Page-Header">
+<p>§109</p>
+</div>
+<div data-bbox="46 61 953 119" data-label="Text">
+<p>continuous spectrum,† and the corresponding poles form two cuts in the <math>\varepsilon</math>-plane, from <math>-\infty</math> to <math>-m</math> and from <math>m</math> to <math>\infty</math>. The segment <math>|\varepsilon| &lt; m</math> contains poles which give the discrete energy levels.</p>
+</div>
+<div data-bbox="46 119 953 176" data-label="Text">
+<p>For the exact propagator <math>\mathcal{G}(\varepsilon, \mathbf{r}, \mathbf{r}')</math> we can obtain a similar expansion by expressing it in terms of the matrix elements of Schrödinger operators; the matrix elements of Heisenberg <math>\psi</math>-operators are related to these by</p>
+</div>
+<div data-bbox="307 193 953 214" data-label="Equation-Block">
+<math display="block">\langle m | \psi(t, \mathbf{r}) | n \rangle = \langle m | \psi(\mathbf{r}) | n \rangle e^{-i(E_n - E_m)t}. \quad (109.20)</math>
+</div>
+<div data-bbox="46 231 953 402" data-label="Text">
+<p>Here the <math>E_n</math> are the exact energy levels (i.e. with all radiative corrections) of the system in the external field. The operator <math>\hat{\psi}</math> increases the charge of the system by 1 (i.e. by <math>+|e|</math>), and <math>\hat{\psi}</math> decreases it by one. This means that in the matrix elements <math>\langle n | \psi | 0 \rangle</math> and <math>\langle 0 | \bar{\psi} | n \rangle</math> the states <math>|n\rangle</math> must correspond to a charge of the system of <math>+1</math>, i.e. they can contain, besides a single positron, only a certain number of electron-positron pairs and a certain number of photons; the energies of these states will be denoted by <math>E_n^{(-)}</math>. Similarly, in the matrix elements <math>\langle 0 | \psi | n \rangle</math> and <math>\langle n | \bar{\psi} | 0 \rangle</math> the states <math>|n\rangle</math> contain one electron and some pairs and photons (energy <math>E_n^{(+)}</math>). Instead of (109.18) we now have</p>
+</div>
+<div data-bbox="113 429 953 527" data-label="Equation-Block">
+<math display="block">\mathcal{G}_{ik}(t - t', \mathbf{r}, \mathbf{r}') = \begin{cases} -i \sum_n \langle 0 | \psi_i(\mathbf{r}) | n \rangle \langle n | \bar{\psi}_k(\mathbf{r}') | 0 \rangle \exp\{-iE_n^{(+)}(t - t')\}, &amp; t &gt; t', \\ i \sum_n \langle 0 | \bar{\psi}_k(\mathbf{r}') | n \rangle \langle n | \psi_i(\mathbf{r}) | 0 \rangle \exp\{iE_n^{(-)}(t - t')\}, &amp; t &lt; t', \end{cases} \quad (109.21)</math>
+</div>
+<div data-bbox="46 547 162 564" data-label="Text">
+<p>and hence</p>
+</div>
+<div data-bbox="167 584 953 621" data-label="Equation-Block">
+<math display="block">\mathcal{G}_{ik}(\varepsilon, \mathbf{r}, \mathbf{r}') = \sum_n \left\{ \frac{\langle 0 | \psi_i(\mathbf{r}) | n \rangle \langle n | \bar{\psi}_k(\mathbf{r}') | 0 \rangle}{\varepsilon - E_n^{(+)} + i0} + \frac{\langle 0 | \bar{\psi}_k(\mathbf{r}') | n \rangle \langle n | \psi_i(\mathbf{r}) | 0 \rangle}{\varepsilon + E_n^{(-)} - i0} \right\}. \quad (109.22)</math>
+</div>
+<div data-bbox="46 641 953 756" data-label="Text">
+<p>Let <math>\varepsilon</math> be close to one of the discrete energy levels <math>E_n^{(+)}</math> (or <math>-E_n^{(-)}</math>). Then only the corresponding pole term need be retained in the sum (109.22). Substitution in (109.17) shows that the factors which depend on the second argument <math>\mathbf{r}'</math> (when <math>\mathbf{r} \neq \mathbf{r}'</math>) do not appear in the equation. The result is a homogeneous integro-differential equation for the function <math>\langle 0 | \psi(\mathbf{r}) | n \rangle</math> (or <math>\langle n | \psi(\mathbf{r}) | 0 \rangle</math>), which we denote for brevity by <math>\Psi_n(\mathbf{r})</math>.‡ Omitting the subscript <math>n</math>, we have</p>
+</div>
+<div data-bbox="173 775 953 811" data-label="Equation-Block">
+<math display="block">[\gamma^0 \varepsilon + i\gamma \cdot \nabla - e\gamma A^{(e)}(\mathbf{r})]_{ik} \Psi_k(\mathbf{r}) - \int \mathcal{M}_{ik}(\varepsilon, \mathbf{r}, \mathbf{r}_1) \Psi_k(\mathbf{r}_1) d^3x_1 = 0 \quad (109.23)</math>
+</div>
+<div data-bbox="46 831 953 887" data-label="Text">
+<p>(J. Schwinger, 1951). The discrete energy levels <math>E_n</math> now appear as the eigenvalues of this equation. Thus (109.23) becomes the regular basis for determining these levels.</p>
+</div>
+<div data-bbox="74 908 547 926" data-label="Footnote">
+<p>† We assume that the external field is zero at infinity.</p>
+</div>
+<div data-bbox="46 923 953 955" data-label="Footnote">
+<p>‡ When radiative corrections are neglected, the <math>\Psi_n(\mathbf{r})</math> are the same (for states with one electron or positron) as the wave functions <math>\psi_n^{(+)}</math> or <math>\psi_n^{(-)}</math> which are solutions of Dirac's equation.</p>
+</div>

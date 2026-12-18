@@ -1,0 +1,48 @@
+<div data-bbox="52 27 105 45" data-label="Page-Header">§131</div>
+<div data-bbox="192 28 801 48" data-label="Page-Header">Calculation of Integrals over Four-dimensional Regions</div>
+<div data-bbox="916 30 960 47" data-label="Page-Header">593</div>
+<div data-bbox="50 63 480 82" data-label="Text">
+<p>we get as an equivalent form of (131.2)</p>
+</div>
+<div data-bbox="252 99 955 200" data-label="Equation-Block">
+<math display="block">\frac{1}{a_1 a_2 \dots a_n} = (n-1)! \int_0^1 dx_1 \int_0^{x_1} dx_2 \dots \int_0^{x_{n-2}} dx_{n-1} \times \\ \times \frac{1}{[a_1 x_{n-1} + a_2 (x_{n-2} - x_{n-1}) + \dots + a_n (1 - x_1)]^n}. \quad (131.3)</math>
+</div>
+<div data-bbox="50 219 429 237" data-label="Text">
+<p>When <math>n = 2</math>, this formula becomes</p>
+</div>
+<div data-bbox="358 256 955 311" data-label="Equation-Block">
+<math display="block">\frac{1}{a_1 a_2} = \int_0^1 \frac{dx}{[a_1 x + a_2 (1 - x)]^2}, \quad (131.4)</math>
+</div>
+<div data-bbox="50 332 955 408" data-label="Text">
+<p>as can be easily verified. For any value of <math>n</math>, the formula can be proved by induction: on carrying out the integration over <math>dx_{n-1}</math> in (131.3), we get on the right-hand side the difference of two <math>(n-2)</math>-fold integrals of the same form. If the formula is assumed valid for these, we have</p>
+</div>
+<div data-bbox="320 428 682 465" data-label="Equation-Block">
+<math display="block">\frac{1}{a_1 - a_2} \left[ \frac{1}{a_2 a_3 \dots a_n} - \frac{1}{a_1 a_3 \dots a_n} \right],</math>
+</div>
+<div data-bbox="50 485 553 504" data-label="Text">
+<p>which is equal to the left-hand side of (131.3).</p>
+</div>
+<div data-bbox="50 505 955 562" data-label="Text">
+<p>By differentiating (131.3) with respect to <math>a_1</math>, <math>a_2</math>, etc., we can derive similar formulae which can be used for the parametrization of integrals whose denominators contain any of the polynomials in powers above the first.</p>
+</div>
+<div data-bbox="50 562 955 638" data-label="Text">
+<p>The divergent integrals are regularized by subtracting from them other integrals of similar form. To determine the difference, it may be convenient first to transform the difference of the integrands (each of which is already transformed by means of (131.2)) as follows:</p>
+</div>
+<div data-bbox="330 652 955 708" data-label="Equation-Block">
+<math display="block">\frac{1}{a^n} - \frac{1}{b^n} = - \int_0^1 \frac{n(a-b) dz}{[(a-b)z + b]^{n+1}}. \quad (131.5)</math>
+</div>
+<div data-bbox="50 729 955 748" data-label="Text">
+<p>After the application of (131.3), the four-dimensional integration in (131.1) becomes</p>
+</div>
+<div data-bbox="408 767 955 804" data-label="Equation-Block">
+<math display="block">\int \frac{f(k) d^4 k}{[(k-l)^2 - \alpha^2]^n}, \quad (131.6)</math>
+</div>
+<div data-bbox="50 822 955 862" data-label="Text">
+<p>where <math>l</math> is a 4-vector and <math>\alpha^2</math> is a scalar, both of these depending on the parameters <math>x_1, \dots, x_{n-1}</math>; the scalar <math>\alpha^2</math> will be assumed positive.</p>
+</div>
+<div data-bbox="50 861 955 900" data-label="Text">
+<p>If the integral (131.6) converges, we can make the change of variables <math>k - l \rightarrow k</math> (a shift of the origin), which gives (with a different function <math>f(k)</math>)</p>
+</div>
+<div data-bbox="434 918 955 955" data-label="Equation-Block">
+<math display="block">\int \frac{f(k) d^4 k}{(k^2 - \alpha^2)^n}, \quad (131.7)</math>
+</div>

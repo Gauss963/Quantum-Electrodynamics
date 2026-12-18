@@ -1,0 +1,57 @@
+<div data-bbox="47 30 90 48" data-label="Page-Header">§14</div>
+<div data-bbox="230 30 767 49" data-label="Page-Header">The Wave Equation for a Particle with Spin One</div>
+<div data-bbox="928 30 962 47" data-label="Page-Header">51</div>
+<div data-bbox="47 63 959 102" data-label="Text">
+<p>Equations (14.1), (14.2) can be derived from the variational principle, using the Lagrangian</p>
+</div>
+<div data-bbox="149 118 959 140" data-label="Equation-Block">
+<math display="block">L = \frac{1}{2}\psi_{\mu\nu}\psi^{\mu\nu}* - \frac{1}{2}\psi^{\mu\nu}*(\partial_\mu\psi_\nu - \partial_\nu\psi_\mu) - \frac{1}{2}\psi^{\mu\nu}(\partial_\mu\psi_\nu^* - \partial_\nu\psi_\mu^*) + m^2\psi_\mu\psi^\mu*. \quad (14.5)</math>
+</div>
+<div data-bbox="47 164 962 185" data-label="Text">
+<p>The independent generalized coordinates are here represented by <math>\psi_\mu</math>, <math>\psi_\mu^*</math>, <math>\psi_{\mu\nu}</math>, <math>\psi_{\mu\nu}^*</math>.</p>
+</div>
+<div data-bbox="47 183 962 239" data-label="Text">
+<p>To find the energy–momentum tensor, formula (10.11) is not entirely suitable here, since it would lead to an unsymmetrical tensor requiring further symmetrization. Instead, we can use the formula</p>
+</div>
+<div data-bbox="275 260 962 298" data-label="Equation-Block">
+<math display="block">\frac{1}{2}T_{\mu\nu}\sqrt{-g} = -\frac{\partial}{\partial x^\lambda}\frac{\partial(L\sqrt{-g})}{\partial g^{\mu\nu}} + \frac{\partial(L\sqrt{-g})}{\partial g^{\mu\nu}}, \quad (14.6)</math>
+</div>
+<div data-bbox="47 320 962 397" data-label="Text">
+<p>in which <math>L</math> is assumed to be expressed in a form appropriate to any curvilinear coordinates (see <i>Fields</i>, §94). If <math>L</math> contains only the components of the metric tensor <math>g_{\mu\nu}</math>, and not their derivatives with respect to the coordinates, the formula becomes simply</p>
+</div>
+<div data-bbox="295 415 700 453" data-label="Equation-Block">
+<math display="block">T_{\mu\nu} = \frac{2}{\sqrt{-g}}\frac{\partial(L\sqrt{-g})}{\partial g^{\mu\nu}} = 2\frac{\partial L}{\partial g^{\mu\nu}} - g_{\mu\nu}L</math>
+</div>
+<div data-bbox="47 473 337 493" data-label="Text">
+<p>(since <math>d \log g = -g_{\mu\nu}dg^{\mu\nu}</math>).</p>
+</div>
+<div data-bbox="47 492 962 569" data-label="Text">
+<p>Since the differentiation in formula (14.6) is not with respect to the quantities <math>\psi_\mu</math>, <math>\psi_{\mu\nu}</math>, these quantities need not be regarded as independent when applying the formula; we may immediately make use of the relationship (14.1) to rewrite the Lagrangian (14.5) as</p>
+</div>
+<div data-bbox="315 586 962 607" data-label="Equation-Block">
+<math display="block">L = -\frac{1}{2}\psi_{\mu\nu}\psi_{\lambda\rho}^*g^{\mu\lambda}g^{\nu\rho} + m^2\psi_\mu\psi_\nu^*g^{\mu\nu}. \quad (14.7)</math>
+</div>
+<div data-bbox="47 626 110 644" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="130 662 962 684" data-label="Equation-Block">
+<math display="block">T_{\mu\nu} = -\psi_{\mu\lambda}\psi_\nu^{\lambda*} - \psi_{\mu\lambda}^*\psi_\nu^\lambda + m^2(\psi_\mu^*\psi_\nu + \psi_\nu^*\psi_\mu) + g_{\mu\nu}(\frac{1}{2}\psi_{\lambda\rho}\psi^{\lambda\rho}* - m^2\psi_\lambda^*\psi^\lambda). \quad (14.8)</math>
+</div>
+<div data-bbox="47 704 913 724" data-label="Text">
+<p>In particular, the energy density is given by the essentially positive expression</p>
+</div>
+<div data-bbox="287 743 962 764" data-label="Equation-Block">
+<math display="block">T_{00} = \frac{1}{2}\psi_{ik}\psi_{ik}^* + \psi_{0i}\psi_{0i}^* + m^2(\psi_0\psi_0^* + \psi_i\psi_i^*). \quad (14.9)</math>
+</div>
+<div data-bbox="83 785 640 804" data-label="Text">
+<p>The conserved current density 4-vector is given by</p>
+</div>
+<div data-bbox="370 827 962 848" data-label="Equation-Block">
+<math display="block">j^\mu = i(\psi^{\mu\nu}*\psi_\nu - \psi^{\mu\nu}\psi_\nu^*). \quad (14.10)</math>
+</div>
+<div data-bbox="47 870 962 890" data-label="Text">
+<p>This can be obtained, in accordance with (12.12), by differentiating the Lagrangian</p>
+</div>
+<div data-bbox="47 910 962 956" data-label="Footnote">
+<p>† If the variation were made with respect to <math>\psi_\mu</math> only (assuming <math>\psi_{\mu\nu}</math> already expressed in terms of <math>\psi_\mu</math> by (14.1)), equation (14.3) would have to be imposed as an additional condition unrelated to the variational principle.</p>
+</div>

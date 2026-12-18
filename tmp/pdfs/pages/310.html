@@ -1,0 +1,51 @@
+<div data-bbox="51 29 94 47" data-label="Page-Header">296</div>
+<div data-bbox="333 29 664 48" data-label="Page-Header">Invariant Perturbation Theory</div>
+<div data-bbox="912 29 960 46" data-label="Page-Header">§75</div>
+<div data-bbox="51 62 960 120" data-label="Text">
+<p>shown by its position in the electron scattering amplitude, in which it is multiplied by the transition currents of the two particles. The electron propagator plays a similar part in the electron-photon interaction.</p>
+</div>
+<div data-bbox="51 120 960 159" data-label="Text">
+<p>Let us now calculate the actual values of the propagators, taking first the electron propagator. Let the operator <math>\gamma\hat{p} - m</math>, where <math>\hat{p}_\mu = i\partial_\mu</math>, act on the function</p>
+</div>
+<div data-bbox="320 176 960 196" data-label="Equation-Block">
+<math display="block">G_{ik}(x - x') = -i\langle 0 | T \psi_i(x) \bar{\psi}_k(x') | 0 \rangle, \quad (75.1)</math>
+</div>
+<div data-bbox="53 212 962 290" data-label="Text">
+<p><math>i</math> and <math>k</math> being bispinor indices. Since <math>\hat{\psi}(x)</math> satisfies Dirac's equation <math>(\gamma\hat{p} - m)\hat{\psi}(x) = 0</math>, we find that the result is zero at all points <math>x</math>, except those for which <math>t = t'</math>. The reason is that <math>G(x - x')</math> tends to different limits as <math>t \rightarrow t' + 0</math> and <math>t \rightarrow t' - 0</math>: according to the definition (74.8) these limits are respectively</p>
+</div>
+<div data-bbox="221 307 777 328" data-label="Equation-Block">
+<math display="block">-i\langle 0 | \psi_i(\mathbf{r}, t) \bar{\psi}_k(\mathbf{r}', t) | 0 \rangle \quad \text{and} \quad +i\langle 0 | \bar{\psi}_k(\mathbf{r}', t) \psi_i(\mathbf{r}, t) | 0 \rangle,</math>
+</div>
+<div data-bbox="53 347 960 385" data-label="Text">
+<p>and, as we shall see, they are not the same on the light cone. This causes an additional delta-function term to appear in the derivative <math>\partial G / \partial t</math>:</p>
+</div>
+<div data-bbox="195 404 960 440" data-label="Equation-Block">
+<math display="block">\frac{\partial G}{\partial t} = -i \left\langle 0 \left| T \frac{\partial \psi_i(x)}{\partial t} \bar{\psi}_k(x') \right| 0 \right\rangle + \delta(t - t')(G_{t \rightarrow t'+0} - G_{t \rightarrow t'-0}). \quad (75.2)</math>
+</div>
+<div data-bbox="51 461 960 500" data-label="Text">
+<p>Since the derivative with respect to <math>t</math> appears in the operator <math>\gamma\hat{p} - m</math> in the form <math>i\gamma^0 \partial / \partial t</math>, we therefore have</p>
+</div>
+<div data-bbox="197 517 960 538" data-label="Equation-Block">
+<math display="block">(\gamma\hat{p} - m)_{ik} G_{kl}(x - x') = \delta(t - t') \gamma_{ik}^0 \langle 0 | \{ \psi_k(\mathbf{r}, t), \bar{\psi}_l(\mathbf{r}', t) \}_+ | 0 \rangle. \quad (75.3)</math>
+</div>
+<div data-bbox="51 556 960 614" data-label="Text">
+<p>The anticommutator is calculated as follows. On multiplying the operators <math>\hat{\psi}(\mathbf{r}, t)</math> and <math>\hat{\bar{\psi}}(\mathbf{r}', t)</math> (see (73.6)) and using the rules for interchange of the fermion operators <math>\hat{a}_p</math>, <math>\hat{b}_p</math>, we find</p>
+</div>
+<div data-bbox="209 636 960 671" data-label="Equation-Block">
+<math display="block">\{ \hat{\psi}_i(\mathbf{r}, t), \hat{\bar{\psi}}_k(\mathbf{r}', t) \}_+ = \sum_p [\psi_{pi}(\mathbf{r}) \bar{\psi}_{pk}(\mathbf{r}') + \psi_{-p,i}(\mathbf{r}) \bar{\psi}_{-p,k}(\mathbf{r}')], \quad (75.4)</math>
+</div>
+<div data-bbox="51 689 960 766" data-label="Text">
+<p>where <math>\psi_{\pm p}(\mathbf{r})</math> are wave functions without the time factor; as in §§73 and 74, the polarization indices are omitted for brevity. The set of all functions <math>\psi_{\pm p}(\mathbf{r})</math>, which are eigenfunctions of the electron Hamiltonian, forms a complete set of normalized functions, and according to the general properties of these (cf. QM, (5.12)) we have</p>
+</div>
+<div data-bbox="248 791 960 822" data-label="Equation-Block">
+<math display="block">\sum_p [\psi_{pi}(\mathbf{r}) \psi_{pk}^*(\mathbf{r}') + \psi_{-p,i}(\mathbf{r}) \psi_{-p,k}^*(\mathbf{r}')] = \delta_{ik} \delta(\mathbf{r} - \mathbf{r}'). \quad (75.5)</math>
+</div>
+<div data-bbox="51 840 960 879" data-label="Text">
+<p>The sum on the right-hand side of (75.4) differs from that in (75.5) in that <math>\psi_k^*</math> is replaced by <math>(\psi^* \gamma^0)_k</math>, and its value is <math>\gamma_{ik}^0 \delta(\mathbf{r} - \mathbf{r}')</math>. Thus</p>
+</div>
+<div data-bbox="326 891 960 916" data-label="Equation-Block">
+<math display="block">\{ \hat{\psi}_i(\mathbf{r}, t), \hat{\bar{\psi}}_k(\mathbf{r}', t) \}_+ = \delta(\mathbf{r} - \mathbf{r}') \gamma_{ik}^0. \quad (75.6)</math>
+</div>
+<div data-bbox="87 929 960 954" data-label="Text">
+<p>From this formula it follows, in particular, that the operators <math>\hat{\psi}</math> and <math>\hat{\bar{\psi}}</math> anti-</p>
+</div>

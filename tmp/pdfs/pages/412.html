@@ -1,0 +1,63 @@
+<div data-bbox="49 28 90 45" data-label="Page-Header">398</div>
+<div data-bbox="292 27 706 45" data-label="Page-Header">Interaction of Electrons with Photons</div>
+<div data-bbox="907 26 950 43" data-label="Page-Header">$92</div>
+<div data-bbox="49 63 950 93" data-label="Text">
+<p>Since the two particles (electrons) are identical, the matrix elements are calculated from the wave functions</p>
+</div>
+<div data-bbox="275 107 722 136" data-label="Equation-Block">
+<math display="block">\psi_{\mathbf{p}} = \frac{1}{\sqrt{2}} (e^{i\mathbf{p} \cdot \mathbf{r}} \pm e^{-i\mathbf{p} \cdot \mathbf{r}}), \quad \psi_{\mathbf{p}'} = \frac{1}{\sqrt{2}} (e^{i\mathbf{p}' \cdot \mathbf{r}} \pm e^{-i\mathbf{p}' \cdot \mathbf{r}}),</math>
+</div>
+<div data-bbox="49 151 950 182" data-label="Text">
+<p>where the signs + and - correspond to total spins 0 and 1 of the electrons (interchange of the electrons corresponds to changing the sign of <math>\mathbf{r}</math>).</p>
+</div>
+<div data-bbox="79 181 943 196" data-label="Text">
+<p>The lengthy calculations lead to the following formula for the spectral distribution of the radiation:</p>
+</div>
+<div data-bbox="156 206 840 239" data-label="Equation-Block">
+<math display="block">d\sigma_{\omega} = \frac{4}{15} \alpha r_e^2 \left\{ 17 - \frac{3x^2}{(2-x)^2} + \frac{12(2-x)^4 - 7(2-x)^2 x^2 - 3x^4}{(2-x)^3 \sqrt{1-x}} \cosh^{-1} \frac{1}{\sqrt{x}} \right\} \frac{\sqrt{(1-x)}}{x} dx,</math>
+</div>
+<div data-bbox="49 251 950 283" data-label="Text">
+<p>where <math>x = \omega/\varepsilon</math> and <math>\varepsilon = p^2/m</math> is the initial energy of relative motion of the electrons; the cross-section is averaged over values of the total spin of the electrons. The cross-section for energy loss by radiation is</p>
+</div>
+<div data-bbox="412 295 586 340" data-label="Equation-Block">
+<math display="block">\frac{1}{\varepsilon} \int_0^\varepsilon \omega d\sigma_{\omega} = 8.1 \alpha r_e^2</math>
+</div>
+<div data-bbox="49 355 266 371" data-label="Text">
+<p>(B. K. Fedyushin, 1952).</p>
+</div>
+<div data-bbox="49 376 950 406" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the energy of the radiation resulting from the emission by a nucleus of a non-relativistic electron in the <math>s</math> state.</p>
+</div>
+<div data-bbox="49 413 950 442" data-label="Text">
+<p><b>SOLUTION.</b> The wave function of the emitted electron is an outgoing spherical <math>s</math> wave normalized to unit total flux:</p>
+</div>
+<div data-bbox="423 454 575 486" data-label="Equation-Block">
+<math display="block">\psi_i = \frac{1}{\sqrt{(4\pi v)}} \frac{e^{ipr}}{r};</math>
+</div>
+<div data-bbox="49 500 950 530" data-label="Text">
+<p>see QM, (33.14). As the wave function of the final state of the electron (after emission of the photon), we choose the plane wave</p>
+</div>
+<div data-bbox="453 541 544 559" data-label="Equation-Block">
+<math display="block">\psi_f = e^{i\mathbf{p}' \cdot \mathbf{r}}.</math>
+</div>
+<div data-bbox="49 571 331 587" data-label="Text">
+<p>The transition matrix element is</p>
+</div>
+<div data-bbox="341 598 657 735" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathbf{p}_{fi} &amp;= (\mathbf{p}_{if})^* = \left( \int \psi_i^* \hat{\mathbf{p}} \psi_f d^3x \right)^* \\ &amp;= \frac{\mathbf{p}'}{\sqrt{(4\pi v)}} \int e^{-i\mathbf{p}' \cdot \mathbf{r} + ipr} \frac{d^3x}{r} \\ &amp;= \sqrt{\frac{4\pi}{v}} \frac{\mathbf{p}'}{\mathbf{p}'^2 - \mathbf{p}^2} \\ &amp;= -\sqrt{\frac{\pi}{v}} \frac{\mathbf{v}'}{\omega}; \end{aligned}</math>
+</div>
+<div data-bbox="49 750 950 794" data-label="Text">
+<p>the integral is calculated by means of (57.6a). The radiation energy is given by (45.8) on multiplying by <math>d^3p'/(2\pi)^3</math> and integrating over the directions of <math>\mathbf{p}'</math> (which is equivalent to multiplying by <math>4\pi</math>). The spectral distribution of the emitted energy is then</p>
+</div>
+<div data-bbox="400 805 596 822" data-label="Equation-Block">
+<math display="block">dE_{\omega} = (2e^2 v'^3/3\pi v) d\omega.</math>
+</div>
+<div data-bbox="49 834 950 878" data-label="Text">
+<p>When <math>\omega \rightarrow 0</math>, the final velocity <math>v'</math> of the electron tends to <math>v</math>, and the formula agrees, as it should, with the non-relativistic limit of the classical result; see Fields, $69$, Problem. The total emitted energy is (in ordinary units)</p>
+</div>
+<div data-bbox="419 890 576 921" data-label="Equation-Block">
+<math display="block">E = \frac{4}{15\pi} \alpha \left( \frac{v}{c} \right)^2 \varepsilon,</math>
+</div>
+<div data-bbox="49 933 498 952" data-label="Text">
+<p>where <math>\varepsilon = \frac{1}{2}mv^2</math> is the initial energy of the electron.</p>
+</div>

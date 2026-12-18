@@ -1,0 +1,57 @@
+<div data-bbox="48 30 90 47" data-label="Page-Header">
+<p>382</p>
+</div>
+<div data-bbox="291 28 704 47" data-label="Page-Header">
+<p><i>Interaction of Electrons with Photons</i></p>
+</div>
+<div data-bbox="905 27 947 44" data-label="Page-Header">
+<p>$90$</p>
+</div>
+<div data-bbox="48 62 947 100" data-label="Text">
+<p>This formula shows the frequency and angular distribution of the radiation intensity.</p>
+</div>
+<div data-bbox="48 100 947 138" data-label="Text">
+<p>To find the frequency distribution, we integrate over <math>do_n</math>. If the direction of <math>\mathbf{v}</math> is taken as the polar axis, with an angle <math>\vartheta</math> between <math>\mathbf{n}</math> and <math>\mathbf{v}</math>, then</p>
+</div>
+<div data-bbox="297 157 699 175" data-label="Equation-Block">
+<math display="block">\mathbf{n} \cdot \mathbf{v} = v \cos \vartheta, \quad do_n = \sin \vartheta \, d\vartheta \, d\phi,</math>
+</div>
+<div data-bbox="48 197 91 213" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="185 233 811 270" data-label="Equation-Block">
+<math display="block">\int \exp\left\{\frac{i\omega\tau\varepsilon}{\varepsilon'} \mathbf{n} \cdot \mathbf{v}\right\} do_n = \frac{2\pi\varepsilon'}{i\omega\tau\varepsilon v} \left\{ \exp\left(\frac{i\omega\tau\varepsilon}{\varepsilon'}\right) - \exp\left(-\frac{i\omega\tau\varepsilon}{\varepsilon'}\right) \right\}.</math>
+</div>
+<div data-bbox="48 290 947 346" data-label="Text">
+<p>When this is substituted in (90.22), only the first term need be retained, since the second term yields a faster varying exponential (with a factor <math>1 + v \approx 2</math> instead of the small <math>1 - v \approx m^2/2\varepsilon^2</math>). Hence</p>
+</div>
+<div data-bbox="164 366 829 420" data-label="Equation-Block">
+<math display="block">\frac{dI}{d\omega} = \frac{ie^2\omega}{2\pi} \int_{-\infty}^{\infty} \left( \frac{m^2}{\varepsilon^2\tau} + \frac{\varepsilon^2 + \varepsilon'^2}{2\varepsilon\varepsilon'} \tau \right) \exp\left\{-\frac{i\omega\tau\varepsilon}{\varepsilon'} \left(1 - v + \frac{\tau^2}{24}\omega_0^2\right)\right\} d\tau.</math>
+</div>
+<div data-bbox="48 442 947 500" data-label="Text">
+<p>According to the integral representation of the Airy function <math>\Phi</math> (see QM, §b), the first term reduces to the integral of the Airy function, and the second term to its derivative. The final result is</p>
+</div>
+<div data-bbox="229 519 947 574" data-label="Equation-Block">
+<math display="block">\frac{dI}{d\omega} = -\frac{e^2m^2\omega}{\sqrt{\pi\varepsilon^2}} \left\{ \int_x^{\infty} \Phi(\xi) \, d\xi + \left(\frac{2}{x} + \frac{\hbar\omega}{\varepsilon} \chi \sqrt{x}\right) \Phi'(x) \right\}, \quad (90.23)</math>
+</div>
+<div data-bbox="321 593 947 614" data-label="Equation-Block">
+<math display="block">x = (\hbar\omega/\varepsilon'\chi)^{2/3} = (m^2/\varepsilon^2)(\varepsilon\omega/\varepsilon'\omega_0)^{2/3} \quad (90.24)</math>
+</div>
+<div data-bbox="48 634 947 710" data-label="Text">
+<p>(A. I. Nikishov and V. I. Ritus, 1967). The frequency distribution has a maximum when <math>x \sim 1</math>; for <math>\chi \ll 1</math> we find (90.1), and for <math>\chi \gg 1</math> (90.4). In the classical limit, <math>\hbar\omega \ll \varepsilon' \approx \varepsilon</math>, <math>x \approx (\omega/\omega_0)^{3/2}(m/\varepsilon)^2</math>; the second term in the round brackets is small, and (90.23) becomes the classical formula (Fields, (74.13)).</p>
+</div>
+<div data-bbox="48 710 947 748" data-label="Text">
+<p>Figure 15 shows diagrams of the frequency distribution for various values of <math>\chi</math>. The quantity</p>
+</div>
+<div data-bbox="421 768 571 805" data-label="Equation-Block">
+<math display="block">\frac{1}{3I_{cl}/2} \frac{dI}{d(\omega/\omega_c)}</math>
+</div>
+<div data-bbox="48 824 369 843" data-label="Text">
+<p>is plotted against <math>\omega/\omega_c</math>, where</p>
+</div>
+<div data-bbox="279 859 712 898" data-label="Equation-Block">
+<math display="block">\hbar\omega_c = \frac{\varepsilon\chi}{\frac{2}{3} + \chi}, \quad I_{cl} = \frac{2e^2m^2\chi^2}{3\hbar^2} = \frac{2e^4H^2\varepsilon^2}{3m^4}.</math>
+</div>
+<div data-bbox="48 918 947 956" data-label="Text">
+<p>The quantity <math>I_{cl}</math> is the classical value of the total radiation intensity; cf. Fields, (74.2).</p>
+</div>

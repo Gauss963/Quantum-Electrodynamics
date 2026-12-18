@@ -1,0 +1,63 @@
+<div data-bbox="53 27 95 45" data-label="Page-Header">
+<p>580</p>
+</div>
+<div data-bbox="385 27 623 45" data-label="Page-Header">
+<p>Radiative Corrections</p>
+</div>
+<div data-bbox="898 27 957 44" data-label="Page-Header">
+<p>§129</p>
+</div>
+<div data-bbox="53 61 811 81" data-label="Text">
+<p>levels being independent of <math>p_x</math>), the dimensional argument shows that</p>
+</div>
+<div data-bbox="195 99 957 243" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ \Phi(H, E) &amp;\equiv \partial^2 L' / (\partial m^2)^2 \\
+ &amp;= - \frac{|e|H}{8\pi^2} \sum_{n=0}^{\infty} \sum_{\sigma=\pm 1} \frac{F([m^2 + |e|H(2n + 1 + \sigma)]/|e|H)}{m^2 + |e|H(2n + 1 + \sigma)} \\
+ &amp;= - \frac{b}{8\pi^2} \left\{ F\left(\frac{1}{a}\right) + 2 \sum_{n=1}^{\infty} \frac{F(1 + 2bn/a)}{1 + 2bn} \right\}, \\
+ a &amp;= |e|E/m^2;
+ \end{aligned} \tag{129.14}
+ </math>
+</div>
+<div data-bbox="51 259 957 316" data-label="Text">
+<p>each term in the sum is <math>-d^2 \varepsilon_p^{(-)} / (dm^2)^2</math> summed over all the quantum numbers except <math>n</math>. Here <math>F</math> is a function as yet unknown, which will be derived from considerations of relativistic invariance.</p>
+</div>
+<div data-bbox="86 315 797 336" data-label="Text">
+<p><math>\Phi</math> must be a function of the scalars <math>H^2 - E^2</math> and <math>(EH)^2 = (\mathbf{E} \cdot \mathbf{H})^2</math>:</p>
+</div>
+<div data-bbox="340 354 656 375" data-label="Equation-Block">
+<math display="block">\Phi(H, E) = f(H^2 - E^2, (EH)^2).</math>
+</div>
+<div data-bbox="51 388 127 405" data-label="Text">
+<p>Hence</p>
+</div>
+<div data-bbox="333 422 667 442" data-label="Equation-Block">
+<math display="block">\Phi(0, E) = f(-E^2, 0) = \Phi(iE, 0).</math>
+</div>
+<div data-bbox="53 461 958 500" data-label="Text">
+<p>The function <math>\Phi(iE, 0)</math> is obtained from (129.11) by putting <math>H \rightarrow iE</math>; after a change of notation for the variable of integration, this gives</p>
+</div>
+<div data-bbox="333 519 957 574" data-label="Equation-Block">
+<math display="block">\Phi(iE, 0) = \frac{1}{8\pi^2} \int_0^{\infty} e^{-\eta/a} \cot \eta d\eta. \tag{129.15}</math>
+</div>
+<div data-bbox="51 594 957 652" data-label="Text">
+<p>The function <math>F</math> can be found by comparing this expression with the limit <math>\Phi(H \rightarrow 0, E)</math> given by (129.14). The passage to the limit <math>H \rightarrow 0</math> in (129.14) can be effected by replacing the summation over <math>n</math> by integration over <math>dn = dx/2b</math>:</p>
+</div>
+<div data-bbox="320 671 957 793" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ \Phi(0, E) &amp;= - \frac{1}{8\pi^2} \int_0^{\infty} F\left(\frac{1+x}{\alpha}\right) \frac{dx}{1+x} \\
+ &amp;= - \frac{1}{8\pi^2} \int_{1/a}^{\infty} \frac{F(y)}{y} dy.
+ \end{aligned} \tag{129.16}
+ </math>
+</div>
+<div data-bbox="53 812 957 850" data-label="Text">
+<p>Equating the expressions (129.15) and (129.16) and differentiating with respect to <math>1/a \equiv z</math>, we find</p>
+</div>
+<div data-bbox="342 859 653 914" data-label="Equation-Block">
+<math display="block">F(z)/z = - \int_0^{\infty} e^{-\eta z} \eta \cot \eta d\eta.</math>
+</div>
+<div data-bbox="86 934 957 954" data-label="Text">
+<p>The summation in (129.14) then reduces again to the summation of a geometric</p>
+</div>

@@ -1,0 +1,51 @@
+<div data-bbox="49 26 103 44" data-label="Page-Header">§120</div>
+<div data-bbox="243 26 756 46" data-label="Page-Header">Emission of Soft Photons with Non-zero Mass</div>
+<div data-bbox="907 28 950 45" data-label="Page-Header">533</div>
+<div data-bbox="47 60 533 79" data-label="Text">
+<p>this by putting <math>\mathbf{q} = 0</math>. Using also the formula</p>
+</div>
+<div data-bbox="353 96 640 117" data-label="Equation-Block">
+<math display="block">pp' = \epsilon^2 - \mathbf{p} \cdot \mathbf{p}' = m^2 + \frac{1}{2}\mathbf{q}^2,</math>
+</div>
+<div data-bbox="49 129 126 146" data-label="Text">
+<p>we get</p>
+</div>
+<div data-bbox="116 154 950 229" data-label="Equation-Block">
+<math display="block">d\sigma = \frac{2e^2}{\pi} \int_0^1 dx \int_0^{\omega_{\max}} \frac{\mathbf{k}^2 d|\mathbf{k}|}{\sqrt{(\mathbf{k}^2 + \lambda^2)}} \left\{ \frac{m^2 + \frac{1}{2}\mathbf{q}^2}{[m^2 + \mathbf{q}^2 x(1-x)]\mathbf{k}^2 + \epsilon^2 \lambda^2} - \frac{m^2}{m^2 \mathbf{k}^2 + \epsilon^2 \lambda^2} \right\}. \quad (120.10)</math>
+</div>
+<div data-bbox="49 249 896 268" data-label="Text">
+<p>The integration over <math>d|\mathbf{k}|</math> calls for the calculation of integrals having the form</p>
+</div>
+<div data-bbox="240 287 760 466" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; \int_0^{\omega_{\max}} \frac{\mathbf{k}^2 d|\mathbf{k}|}{(a\mathbf{k}^2 + \lambda^2)\sqrt{(\mathbf{k}^2 + \lambda^2)}} \\ &amp;= \frac{1}{a} \int_0^{\omega_{\max}} \frac{d|\mathbf{k}|}{\sqrt{(\mathbf{k}^2 + \lambda^2)}} - \frac{\lambda^2}{a} \int_0^{\omega_{\max}} \frac{d|\mathbf{k}|}{(a\mathbf{k}^2 + \lambda^2)\sqrt{(\mathbf{k}^2 + \lambda^2)}} \\ &amp;\approx \frac{1}{a} \log \frac{2\omega_{\max}}{\lambda} - \frac{1}{a} \int_0^\infty \frac{dz}{(az^2 + 1)\sqrt{(z^2 + 1)}}. \end{aligned}</math>
+</div>
+<div data-bbox="47 486 950 525" data-label="Text">
+<p>In the second integral we have put <math>\lambda z</math> for <math>|\mathbf{k}|</math> and replaced the upper limit <math>\omega_{\max}/\lambda</math> by infinity; this is permissible, since the integral converges.</p>
+</div>
+<div data-bbox="47 525 950 563" data-label="Text">
+<p>The integrals over <math>dx</math> which then occur in (120.10) cannot be expressed entirely in terms of elementary functions. The result may be written in the form</p>
+</div>
+<div data-bbox="302 583 950 619" data-label="Equation-Block">
+<math display="block">d\sigma = \alpha \left[ F \left( \frac{|\mathbf{q}|}{2m} \right) \log \frac{2\omega_{\max}}{\lambda} + F_1 \right] d\sigma_{el}, \quad (120.11)</math>
+</div>
+<div data-bbox="47 634 129 652" data-label="Text">
+<p>where†</p>
+</div>
+<div data-bbox="255 662 950 700" data-label="Equation-Block">
+<math display="block">F(\xi) = \frac{2}{\pi} \left[ \frac{2\xi^2 + 1}{\xi \sqrt{(\xi^2 + 1)}} \log(\xi + \sqrt{(\xi^2 + 1)}) - 1 \right], \quad (120.12)</math>
+</div>
+<div data-bbox="277 712 950 809" data-label="Equation-Block">
+<math display="block">\begin{aligned} F_1 &amp;= \frac{2\epsilon}{\pi|\mathbf{p}|} \log \frac{\epsilon + |\mathbf{p}|}{m} - \\ &amp;\quad - \frac{2m^2 + \mathbf{q}^2}{\pi\epsilon^2} \int_0^1 \frac{dx}{a\sqrt{(1-a)}} \log \frac{1 + \sqrt{(1-a)}}{\sqrt{a}}, \end{aligned} \quad (120.13)</math>
+</div>
+<div data-bbox="288 817 547 851" data-label="Equation-Block">
+<math display="block">a = \frac{1}{\epsilon^2} [m^2 + \mathbf{q}^2 x(1-x)].</math>
+</div>
+<div data-bbox="44 866 947 912" data-label="Footnote">
+<p>† The function <math>F(\xi)</math> has already occurred in §98, Problems. This is not surprising, since (120.11) can be derived with logarithmic accuracy by integrating the cross-section (98.8) for the emission of zero-mass photons over <math>d\omega</math> from <math>\lambda</math> to <math>\omega_{\max}</math>.</p>
+</div>
+<div data-bbox="74 908 579 926" data-label="Footnote">
+<p>If <math>\xi</math> is replaced by a variable <math>\theta</math> such that <math>\xi = \sinh \frac{1}{2}\theta</math>, then</p>
+</div>
+<div data-bbox="381 937 947 954" data-label="Equation-Block">
+<math display="block">F(\theta) = (2/\pi)(\theta \coth \theta - 1). \quad (120.12a)</math>
+</div>

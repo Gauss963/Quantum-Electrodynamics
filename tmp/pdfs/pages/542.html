@@ -1,0 +1,42 @@
+<div data-bbox="45 30 87 47" data-label="Page-Header">528</div>
+<div data-bbox="378 29 617 46" data-label="Page-Header">Radiative Corrections</div>
+<div data-bbox="892 27 949 44" data-label="Page-Header">§119</div>
+<div data-bbox="45 61 952 253" data-label="Text">
+<p>Lastly, let us consider why it is necessary to use a finite “photon mass” <math>\lambda</math> in regularizing the integral (119.2), which is closely related to its behaviour when <math>p^2 \rightarrow m^2</math>. Firstly, this integral itself is finite when <math>p^2 = m^2</math> and <math>\lambda = 0</math>; to exclude the divergence for large <math>k</math>, which is here unimportant, we assume that the integral is taken over a large but finite region of <math>k</math>-space. The need to use <math>\lambda</math> arises in the subtraction of the renormalization integral, which would otherwise diverge at <math>p^2 = m^2</math>. Let us therefore ascertain how the non-regularized mass operator would behave as <math>p^2 \rightarrow m^2</math>. Since this behaviour depends essentially on the choice of gauge, we shall consider the general case of an arbitrary gauge, whereas the integral (119.2) has been written for the specific gauge (119.13).</p>
+</div>
+<div data-bbox="83 253 650 271" data-label="Text">
+<p>We again apply the transformation (105.14). Writing</p>
+</div>
+<div data-bbox="407 288 950 352" data-label="Equation-Block">
+<math display="block">\begin{aligned} d^{(i)}(q) &amp;= \delta D^{(i)}/q^2 \\ &amp;= \frac{4\pi}{(q^2)^2} \delta a(q^2), \end{aligned} \quad (119.14)</math>
+</div>
+<div data-bbox="45 370 952 448" data-label="Text">
+<p>we assume that <math>\delta a</math> is the variation of a function <math>a(q^2)</math> which changes appreciably only over intervals <math>q^2 \sim m^2</math> and is finite when <math>q^2 \approx m^2</math>. In the integrand on the right of (105.14), the two terms in the difference <math>\mathcal{G}(p) - \mathcal{G}(p - q)</math> are almost equal when <math>q</math> is small, and the integral converges. For small <math>q</math>,</p>
+</div>
+<div data-bbox="356 468 636 505" data-label="Equation-Block">
+<math display="block">\mathcal{G}(p - q) \sim \frac{1}{p^2 - m^2 - 2pq},</math>
+</div>
+<div data-bbox="45 523 950 562" data-label="Text">
+<p>and so <math>\mathcal{G}(p - q)</math> may be neglected in comparison with <math>\mathcal{G}(p)</math> when <math>q \gg (p^2 - m^2)/m</math>. The integral</p>
+</div>
+<div data-bbox="301 568 688 653" data-label="Equation-Block">
+<math display="block">\begin{aligned} \delta \mathcal{G}(p) &amp;= ie^2 \mathcal{G}(p) \int d^{(i)}(q) \frac{d^4 q}{(2\pi)^4} \\ &amp;= -\frac{e^2}{4\pi} \mathcal{G}(p) \int \delta a(q^2) \frac{d(-q^2)}{-q^2} \end{aligned}</math>
+</div>
+<div data-bbox="45 674 444 692" data-label="Text">
+<p>diverges logarithmically in the range</p>
+</div>
+<div data-bbox="383 710 608 746" data-label="Equation-Block">
+<math display="block">\frac{(p^2 - m^2)^2}{m^2} \ll q^2 \ll m^2.</math>
+</div>
+<div data-bbox="45 769 554 787" data-label="Text">
+<p>We therefore have, with logarithmic accuracy,</p>
+</div>
+<div data-bbox="332 805 658 842" data-label="Equation-Block">
+<math display="block">\frac{\delta \mathcal{G}}{\mathcal{G}} = -\frac{e^2}{2\pi} \delta a(m^2) \log \frac{m^2}{p^2 - m^2}.</math>
+</div>
+<div data-bbox="45 862 952 900" data-label="Text">
+<p>This can be integrated as follows. When <math>\alpha \equiv e^2 \rightarrow 0</math>, the exact propagator <math>\mathcal{G}</math> must be the same as the free-particle propagator <math>G</math>, and therefore</p>
+</div>
+<div data-bbox="317 917 950 956" data-label="Equation-Block">
+<math display="block">\mathcal{G}(p) = \frac{1}{\gamma p - m} \left( \frac{m^2}{p^2 - m^2} \right)^{\alpha(C - a_0)/2\pi}, \quad (119.15)</math>
+</div>

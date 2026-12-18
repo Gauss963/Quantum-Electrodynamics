@@ -1,0 +1,48 @@
+<div data-bbox="46 28 89 46" data-label="Page-Header">
+<p>§52</p>
+</div>
+<div data-bbox="251 28 740 47" data-label="Page-Header">
+<p>Radiation from Atoms: The Hydrogen Atom</p>
+</div>
+<div data-bbox="904 28 947 45" data-label="Page-Header">
+<p>193</p>
+</div>
+<div data-bbox="46 61 950 98" data-label="Text">
+<p>The integral in (52.1), containing the product of two confluent hypergeometric functions, is calculated by means of the formulae in QM, §f.† The result is</p>
+</div>
+<div data-bbox="77 114 949 232" data-label="Equation-Block">
+<math display="block">\langle n', l-1 | r | nl \rangle = i \sqrt{l} \frac{(-1)^{n'-1}}{4(2l-1)!} \sqrt{\frac{(n+l)!(n'+l-1)!}{(n-l-1)!(n'-l)!}} \frac{(4nn')^{l+1}(n-n')^{n+n'-2l-2}}{(n+n')^{n+n'}} \times \\ \times \left\{ F(-n+l+1, -n'+l, 2l, -4nn'/(n-n')^2) - \right. \\ \left. - \left( \frac{n-n'}{n+n'} \right)^2 F(-n+l-1, -n'+l, 2l, -4nn'/(n-n')^2) \right\}, \quad (52.3)</math>
+</div>
+<div data-bbox="46 252 950 290" data-label="Text">
+<p>where the <math>F(\alpha, \beta, \gamma, z)</math> are hypergeometric functions. Since the parameters <math>\alpha</math> and <math>\beta</math> in this case are negative integers or zero, these functions reduce to polynomials.‡</p>
+</div>
+<div data-bbox="46 291 950 348" data-label="Text">
+<p>For reference, the following are the expressions obtained from (52.3) in some particular cases (the values of <math>l</math> being indicated by the spectroscopic symbols <math>s, p, d, \dots</math>):</p>
+</div>
+<div data-bbox="296 355 947 523" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} |\langle 1s | r | np \rangle|^2 &amp;= \frac{2^8 n^7 (n-1)^{2n-5}}{(n+1)^{2n+5}}, \\ |\langle 2s | r | np \rangle|^2 &amp;= \frac{2^{17} n^7 (n^2-1)(n-2)^{2n-6}}{(n+2)^{2n+6}}, \\ |\langle 2p | r | nd \rangle|^2 &amp;= \frac{2^{19} n^9 (n^2-1)(n-2)^{2n-7}}{3(n+2)^{2n+7}}, \\ |\langle 2p | r | ns \rangle|^2 &amp;= \frac{2^{15} n^9 (n-2)^{2n-6}}{3(n+2)^{2n+6}}. \end{aligned} \right\} \quad (52.4)</math>
+</div>
+<div data-bbox="46 544 950 620" data-label="Text">
+<p>Formula (52.3) is not applicable to transitions with no change in the principal quantum number <math>n</math> (transitions between the fine structure components of a level). In this case (<math>n = n'</math>), the integration is carried out by expressing the radial functions in terms of generalized Laguerre polynomials:</p>
+</div>
+<div data-bbox="262 638 950 676" data-label="Equation-Block">
+<math display="block">R_{nl} = -\frac{2}{n^2} \sqrt{\frac{(n-l-1)!}{[(n+l)!]^3}} e^{-r/n} \left(\frac{2r}{n}\right)^l L_{n+l}^{2l+1} \left(\frac{2r}{n}\right). \quad (52.5)</math>
+</div>
+<div data-bbox="46 688 206 706" data-label="Text">
+<p>In the integral</p>
+</div>
+<div data-bbox="242 718 746 773" data-label="Equation-Block">
+<math display="block">\int_0^\infty R_{n,l-1} R_{nl} r^3 dr \propto \int_0^\infty e^{-\rho} \rho^{2l+2} L_{n+l}^{2l+1}(\rho) L_{n+l-1}^{2l-1}(\rho) d\rho,</math>
+</div>
+<div data-bbox="46 794 950 831" data-label="Text">
+<p>we replace one of the polynomials by its expression in terms of a generating function (see QM, §d):</p>
+</div>
+<div data-bbox="237 837 765 876" data-label="Equation-Block">
+<math display="block">L_{n+l}^{2l+1}(\rho) = -\frac{(n+l)!}{(n-l-1)!} e^{\rho} \rho^{-2l-1} \left(\frac{d}{d\rho}\right)^{n-l-1} (e^{-\rho} \rho^{n+l}).</math>
+</div>
+<div data-bbox="46 892 950 924" data-label="Footnote">
+<p>† In the notation used there, we have to calculate the integral <math>J_{2l+2}^{12}(-n+l+1, -n'+l)</math>. This is done by means of formulae (f.12)–(f.16).</p>
+</div>
+<div data-bbox="46 922 950 953" data-label="Footnote">
+<p>‡ Numerical tabulations of the matrix elements and transition probabilities for hydrogen are given by H. A. Bethe and E. E. Salpeter, <i>Handbuch der Physik</i> <b>35</b>, 88–436, Springer, Berlin, 1957.</p>
+</div>

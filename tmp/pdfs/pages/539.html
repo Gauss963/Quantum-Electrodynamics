@@ -1,0 +1,43 @@
+<div data-bbox="49 27 103 45" data-label="Page-Header">§119</div>
+<div data-bbox="311 27 683 47" data-label="Page-Header">Calculation of the Mass Operator</div>
+<div data-bbox="908 27 952 44" data-label="Page-Header">525</div>
+<div data-bbox="49 60 952 117" data-label="Text">
+<p>The change of variable <math>k \rightarrow k + px</math> brings the integrand in (119.3) to a form in which its denominator depends only on <math>k^2</math>; according to (131.17), (131.18) a constant is then added to the integral:</p>
+</div>
+<div data-bbox="193 135 952 191" data-label="Equation-Block">
+<math display="block">\bar{M}(p) = -\frac{8\pi i}{(2\pi)^4} e^2 \left\{ \int d^4k \int_0^1 dx \frac{2m - \gamma p(1-x)}{(k^2 - a^2)^2} - \frac{1}{4} i\pi^2 \gamma p \right\}. \quad (119.5)</math>
+</div>
+<div data-bbox="49 211 952 250" data-label="Text">
+<p>(The term in <math>\gamma k</math> in the numerator is here omitted, since it gives zero on integration over the directions of the 4-vector <math>k</math>; cf. (131.8).)</p>
+</div>
+<div data-bbox="49 250 952 343" data-label="Text">
+<p>The regularization of this integral involves subtractions such as to reduce it to the form (110.20). The latter expression gives zero on multiplication by the wave amplitude <math>u(p)</math>, if <math>p</math> is the 4-momentum of a real electron. Without bringing in <math>u(p)</math> explicitly, we can formulate this condition as stating that <math>M(p)</math> vanishes when we substitute</p>
+</div>
+<div data-bbox="398 352 952 373" data-label="Equation-Block">
+<math display="block">\gamma p \rightarrow m, \quad p^2 \rightarrow m^2. \quad (119.6)</math>
+</div>
+<div data-bbox="49 392 952 430" data-label="Text">
+<p>The form of the integral (119.5) is convenient in that the 4-vector <math>p</math> appears in it only as <math>\gamma p</math> and <math>p^2</math>, but not as <math>kp</math>.</p>
+</div>
+<div data-bbox="49 430 952 467" data-label="Text">
+<p>Subtracting from (119.5) a similar expression after the substitution (119.6), we get</p>
+</div>
+<div data-bbox="176 478 952 601" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; -\frac{8\pi i}{(2\pi)^4} \left\{ \int d^4k \int_0^1 dx [2m - \gamma p(1-x)] \left[ \frac{1}{(k^2 - a^2)^2} - \frac{1}{(k^2 - a_0^2)^2} \right] - \right. \\ &amp; \left. - \int d^4k \int_0^1 dx \frac{1-x}{(k^2 - a_0^2)^2} (\gamma p - m) - \frac{1}{4} i\pi^2 (\gamma p - m) \right\}, \end{aligned} \quad (119.7)</math>
+</div>
+<div data-bbox="49 619 333 640" data-label="Text">
+<p>with <math>a_0^2 = m^2 x^2 + \lambda^2 (1-x)</math>.</p>
+</div>
+<div data-bbox="49 640 952 755" data-label="Text">
+<p>To complete the regularization, however, a further subtraction is needed: according to (110.20), the substitution (119.6) should reduce to zero not only <math>M(p)</math> itself but also <math>M(p)</math> without the factor <math>\gamma p - m</math>. A corresponding subtraction removes entirely the second and third terms in the braces in (119.7).<sup>†</sup> The first integral is transformed by incorporating a further integration (using (131.5)), taking <math>n = 2</math>, <math>a = k^2 - a^2</math>, and <math>b = k^2 - a_0^2</math>. Then (119.7) becomes</p>
+</div>
+<div data-bbox="135 771 859 829" data-label="Equation-Block">
+<math display="block">(\gamma p - m) \frac{16\pi i}{(2\pi)^4} e^2 \int d^4k \int_0^1 dx \int_0^1 dz \frac{(\gamma p + m)[2m - \gamma p(1-x)]x(1-x)}{[k^2 - a_0^2 + (p^2 - m^2)x(1-x)z]^3},</math>
+</div>
+<div data-bbox="49 852 952 911" data-label="Footnote">
+<p><sup>†</sup> Thus, in the process of renormalization “en route” (§110) we omit corrections to the renormalization constant <math>Z_1</math>. The corresponding integrals are logarithmically divergent. If we use a “cut-off parameter” <math>\Lambda^2 \gg m^2, p^2</math>, and limit the region of integration over <math>d^4k</math> by the condition <math>k^2 \leq \Lambda^2</math>, the correction can be explicitly calculated; the result is</p>
+</div>
+<div data-bbox="283 921 952 954" data-label="Equation-Block">
+<math display="block">Z_1 = 1 + Z_1^{(1)}, \quad Z_1^{(1)} = -\frac{\alpha}{2\pi} \left[ \frac{1}{2} \log \frac{\Lambda^2}{m^2} + \log \frac{\lambda^2}{m^2} + \frac{9}{4} \right]. \quad (119.7a)</math>
+</div>
+<div data-bbox="49 980 101 992" data-label="Page-Footer">QE4 - III</div>

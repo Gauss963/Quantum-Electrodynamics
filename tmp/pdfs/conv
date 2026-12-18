@@ -1,0 +1,63 @@
+40 note count 0 1
+65 note count 0 1
+81 note count 0 1
+102 note count 0 1
+130 note count 0 1
+136 note count 0 1
+174 note count 0 1
+190 header? ANGULAR DISTRIBUTION
+193 header? PHOTON POLARIZATION
+194 header? SECONDARY NUCLEUS POLARIZATION
+207 note count 4 2
+218 note count 0 1
+221 note count 1 2
+235 List-Group (I) The photon $\mathbf{k}$ is absorbed and the at
+262 note count 1 2
+287 List-Group (a) $\psi_{JM11}$, (b) $\psi_{JM,-1,-1}$, (c) $\ps
+287 List-Group (d) $\psi_{JM1,-1} - \psi_{JM,-1,1}$.
+287 List-Group (a') $\psi_{JM11} + \psi_{JM,-1,-1}$, (b') $\psi_{
+289 header? SCATTERING OF A PARTICLE WITH SPIN 0 BY ONE WITH SPIN $\frac
+289 header? ELASTIC SCATTERING OF TWO IDENTICAL PARTICLES WITH SPIN $\fr
+290 header? ELASTIC SCATTERING OF A PHOTON BY PARTICLES WITH SPIN 0 OR $
+344 header? SMALL MOMENTUM TRANSFER
+348 header? LARGE MOMENTUM TRANSFER
+354 header? TWO ELECTRONS
+355 header? ELECTRON AND POSITRON
+376 header? SCATTERING BY UNPOLARIZED ELECTRONS
+379 header? SCATTERING BY POLARIZED ELECTRONS
+380 header? SYMMETRY RELATIONS
+396 note count 1 0
+401 note count 0 1
+402 note count 1 0
+406 note count 0 1
+419 header? POLARIZATION EFFECTS
+420 header? SCREENING
+421 header? ENERGY LOSS
+422 header? COHERENCE LENGTH
+451 note count 1 2
+485 note count 2 0
+488 note count 0 1
+507 note count 1 2
+523 List-Group (a) $p_0 = \varepsilon - i0$,                     
+552 section mismatch \S{}140. For example, the scattering cross-section for unpolarize
+559 header? THE HIGH-FREQUENCY PART OF THE SHIFT
+561 header? THE LOW-FREQUENCY PART OF THE SHIFT
+563 header? THE TOTAL SHIFT
+564 Table $n$
+1
+2
+3
+4
+$\infty$
+
+
+$L_{n0}$
+-2.984
+-2.812
+-2.7
+580 header? INVARIANT AMPLITUDES
+583 header? CALCULATION OF THE AMPLITUDES
+585 header? SCATTERING CROSS-SECTION
+586 header? LOW FREQUENCIES
+626 header? VIRTUAL ELECTRON LINES
+627 header? PHYSICAL EXTERNAL ELECTRON LINES

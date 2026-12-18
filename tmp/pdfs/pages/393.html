@@ -1,0 +1,60 @@
+<div data-bbox="51 30 93 48" data-label="Page-Header">
+<p>§90</p>
+</div>
+<div data-bbox="373 30 624 48" data-label="Page-Header">
+<p>Synchrotron Radiation</p>
+</div>
+<div data-bbox="911 30 957 46" data-label="Page-Header">
+<p>379</p>
+</div>
+<div data-bbox="51 63 958 139" data-label="Text">
+<p>contribution to the integral over <math>\tau</math>. In the subsequent calculations, we shall therefore expand all quantities in powers of <math>\omega_0\tau</math>. It may, however, be necessary to retain more than just the leading term in the expansion, because of cancellations which occur since <math>1 - \mathbf{n} \cdot \mathbf{v} \sim \theta^2 \sim (m/\varepsilon)^2</math>.</p>
+</div>
+<div data-bbox="51 139 958 215" data-label="Text">
+<p>If the operator <math>\hat{Q}^+\hat{Q}</math> is reduced to a product of operators which commute (to the necessary degree of accuracy), the taking of the diagonal matrix element <math>\langle i| \dots |i\rangle</math> is equivalent to replacing these operators by the classical (time-dependent) values of the corresponding quantities. This is achieved in the following way.</p>
+</div>
+<div data-bbox="51 214 958 271" data-label="Text">
+<p>According to the foregoing discussion, in the expression for <math>\hat{Q}(t)</math> only the non-commutativity of the electron operators with the photon field operator <math>\exp(-i\mathbf{k} \cdot \hat{r}(t))</math> need be taken into account. We have</p>
+</div>
+<div data-bbox="342 288 957 338" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \hat{\mathbf{p}} e^{-i\mathbf{k} \cdot \hat{r}} &amp;= e^{-i\mathbf{k} \cdot \hat{r}}(\hat{\mathbf{p}} - \hbar\mathbf{k}), \\ H(\hat{\mathbf{p}}) e^{-i\mathbf{k} \cdot \hat{r}} &amp;= e^{-i\mathbf{k} \cdot \hat{r}}H(\hat{\mathbf{p}} - \hbar\mathbf{k}). \end{aligned} \right\} \quad (90.11)</math>
+</div>
+<div data-bbox="51 355 958 414" data-label="Text">
+<p>These formulae follow because <math>e^{-i\mathbf{k} \cdot \hat{r}}</math> is the displacement operator in momentum space. Using (90.11), we can take the operator <math>e^{-i\mathbf{k} \cdot \hat{r}(t)}</math> out on the left in (90.8), and write <math>\hat{Q}(t)</math> in the form</p>
+</div>
+<div data-bbox="204 433 957 473" data-label="Equation-Block">
+<math display="block">\hat{Q}(t) = e^{-i\mathbf{k} \cdot \hat{r}(t)}\hat{R}(t), \quad \hat{R}(t) = \frac{u_f^+(\hat{p}')}{\sqrt{2\hat{H}'}}(\alpha \cdot \mathbf{e}^*) \frac{u_i(\hat{p})}{\sqrt{2\hat{H}}}, \quad (90.12)</math>
+</div>
+<div data-bbox="51 491 397 513" data-label="Text">
+<p>where <math>\hat{H}' = \hat{H} - \hbar\omega</math>, <math>\hat{p}' = \hat{\mathbf{p}} - \hbar\mathbf{k}</math>.</p>
+</div>
+<div data-bbox="87 514 148 530" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="337 548 957 569" data-label="Equation-Block">
+<math display="block">\hat{Q}_2^+\hat{Q}_1 = \hat{R}_2 e^{i\mathbf{k} \cdot \hat{r}_2} e^{-i\mathbf{k} \cdot \hat{r}_1}\hat{R}_1; \quad (90.13)</math>
+</div>
+<div data-bbox="51 592 958 668" data-label="Text">
+<p>here and henceforward, the suffixes 1 and 2 denote the values of quantities at the times <math>t_1 = t - \frac{1}{2}\tau</math> and <math>t_2 = t + \frac{1}{2}\tau</math>. It remains to calculate the product of the two non-commuting operators <math>e^{i\mathbf{k} \cdot \hat{r}_2}</math> and <math>e^{-i\mathbf{k} \cdot \hat{r}_1}</math>. This product itself may be regarded as commuting with the remaining factors.</p>
+</div>
+<div data-bbox="87 669 191 685" data-label="Text">
+<p>We write</p>
+</div>
+<div data-bbox="370 703 957 725" data-label="Equation-Block">
+<math display="block">\hat{L}(\tau) = e^{-i\omega\tau} e^{i\mathbf{k} \cdot \hat{r}_2} e^{-i\mathbf{k} \cdot \hat{r}_1}, \quad (90.14)</math>
+</div>
+<div data-bbox="51 744 957 784" data-label="Text">
+<p>this being the combination of operators which appears in (90.10). The operator <math>e^{i\hat{H}\tau/\hbar}</math> is a time-shift operator, and so</p>
+</div>
+<div data-bbox="370 800 632 820" data-label="Equation-Block">
+<math display="block">e^{i\mathbf{k} \cdot \hat{r}_2} = e^{i\hat{H}\tau/\hbar} e^{i\mathbf{k} \cdot \hat{r}_1} e^{-i\hat{H}\tau/\hbar}.</math>
+</div>
+<div data-bbox="51 840 958 879" data-label="Text">
+<p>Substituting this in (90.14) and noting that <math>e^{i\mathbf{k} \cdot \hat{r}_1}</math> is a displacement operator in momentum space, we find</p>
+</div>
+<div data-bbox="243 895 957 917" data-label="Equation-Block">
+<math display="block">\hat{L}(\tau) = \exp\{i[\hat{H} - \hbar\omega]\tau/\hbar\} \exp\{-i\hat{H}(\hat{\mathbf{p}}_1 - \hbar\mathbf{k})\tau/\hbar\}. \quad (90.15)</math>
+</div>
+<div data-bbox="87 936 957 955" data-label="Text">
+<p>Differentiating (90.15) with respect to <math>\tau</math> and again using the properties of the</p>
+</div>

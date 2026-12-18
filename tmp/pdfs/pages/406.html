@@ -1,0 +1,54 @@
+<div data-bbox="47 27 90 45" data-label="Page-Header">392</div>
+<div data-bbox="289 27 702 46" data-label="Page-Header">Interaction of Electrons with Photons</div>
+<div data-bbox="905 27 950 44" data-label="Page-Header">§92</div>
+<div data-bbox="47 61 952 118" data-label="Text">
+<p>In order to integrate with respect to <math>z</math>, we transform the expression in the braces in (92.13) as follows. According to the differential equation of the hypergeometric function (see QM, (e.2)), we have</p>
+</div>
+<div data-bbox="232 137 753 184" data-label="Equation-Block">
+<math display="block">\begin{aligned} z(1-z)F'' + [1 - (1 + i\nu + i\nu')z]F' + \nu\nu'F &amp;= 0, \\ z(1-z)F''* + [1 - (1 - i\nu - i\nu')z]F'* + \nu\nu'F* &amp;= 0. \end{aligned}</math>
+</div>
+<div data-bbox="47 204 886 223" data-label="Text">
+<p>Multiplying these equations by <math>F^*</math> and <math>F</math> respectively and adding, we obtain</p>
+</div>
+<div data-bbox="73 242 923 277" data-label="Equation-Block">
+<math display="block">(1-z) \left[ \frac{d}{dz} z(F'F^* + F'^*F) - 2z|F'|^2 + \frac{i(\nu + \nu')z}{1-z} (F'^*F - F'F^*) + \frac{2\nu\nu'}{1-z} |F|^2 \right] = 0.</math>
+</div>
+<div data-bbox="47 298 683 317" data-label="Text">
+<p>Hence the expression in the braces in (92.13) is seen to be</p>
+</div>
+<div data-bbox="329 338 950 373" data-label="Equation-Block">
+<math display="block">\{\cdot \cdot\} = -\frac{1}{2} \frac{d}{dz} z(F'F^* + FF'^*), \quad (92.14)</math>
+</div>
+<div data-bbox="47 395 404 414" data-label="Text">
+<p>and the integration is immediate.</p>
+</div>
+<div data-bbox="47 414 950 452" data-label="Text">
+<p>Collecting the above formulae, we find as the final expression for the bremstrahlung emission cross-section in the frequency range <math>d\omega^\dagger</math></p>
+</div>
+<div data-bbox="140 475 950 512" data-label="Equation-Block">
+<math display="block">d\sigma_\omega = \frac{64\pi^2}{3} Z^2 \alpha r_e^2 \frac{m^2 c^2}{(p-p')^2} \frac{p'}{p} \frac{1}{(1-e^{-2\pi\nu'})(e^{2\pi\nu}-1)} \left( -\frac{d}{d\xi} |F(\xi)|^2 \right) \frac{d\omega}{\omega}, \quad (92.15)</math>
+</div>
+<div data-bbox="47 533 117 550" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="165 568 846 620" data-label="Equation-Block">
+<math display="block">\begin{aligned} \nu &amp;= Z\alpha mc/p = Ze^2/\hbar v, &amp; \nu' &amp;= Ze^2/\hbar v', &amp; p' &amp;= \sqrt{(p^2 - 2m\hbar\omega)}, \\ F(\xi) &amp;= F(i\nu', i\nu, 1, \xi), &amp; \xi &amp;= -4pp'/(p-p')^2. \end{aligned}</math>
+</div>
+<div data-bbox="47 640 952 697" data-label="Text">
+<p>Let us consider the limiting case where both velocities <math>v</math> and <math>v'</math> are so large that <math>\nu \ll 1</math>, <math>\nu' \ll 1</math> (but, of course, still with <math>\nu \ll 1</math>, so that <math>Z\alpha \ll \nu \ll 1</math>; this is possible only if <math>Z</math> is small). To calculate the derivative <math>F'(\xi)</math> in this case, we use the formula</p>
+</div>
+<div data-bbox="250 718 739 754" data-label="Equation-Block">
+<math display="block">\frac{d}{dz} F(\alpha, \beta, \gamma, z) = \frac{\alpha\beta}{\gamma} F(\alpha + 1, \beta + 1, \gamma + 1, z),</math>
+</div>
+<div data-bbox="47 773 948 810" data-label="Text">
+<p>which is easily obtained by simple differentiation of the hypergeometric series. Then</p>
+</div>
+<div data-bbox="333 830 608 878" data-label="Equation-Block">
+<math display="block">\begin{aligned} F'(\xi) &amp;\approx i\nu \cdot i\nu' F(1, 1, 2, \xi) \\ &amp;= (\nu\nu'/\xi) \log(1 - \xi); \end{aligned}</math>
+</div>
+<div data-bbox="47 896 950 916" data-label="Text">
+<p>the last equation is evident from a direct comparison of the corresponding series.</p>
+</div>
+<div data-bbox="75 937 551 955" data-label="Footnote">
+<p>† Formulae (92.15)–(92.25) are given in ordinary units.</p>
+</div>

@@ -1,0 +1,527 @@
+% Source PDF 19
+\chapter{Photons}
+\origpage{5}%
+\section{Quantization of the free electromagnetic field}
+
+\lead{With} the purpose of treating the electromagnetic field as a quantum object, it is convenient to begin from a classical description of the field in which it is represented by an infinite but discrete set of variables. This description permits the immediate application of the customary formalism of quantum mechanics. The representation of the field by means of potentials specified at every point in space is essentially a description by means of a continuous set of variables.
+
+Let $\mathbf{A}(\mathbf{r}, t)$ be the vector potential of the free electromagnetic field, which satisfies the ``transversality condition''
+\[\nabla\cdot \mathbf{A} = 0.\tag{2.1}\]
+The scalar potential $\Phi = 0$, and the fields $\mathbf{E}$ and $\mathbf{H}$ are
+\[\mathbf{E} = -\dot{\mathbf{A}}, \quad \mathbf{H} = \nabla\times  \mathbf{A}.\tag{2.2}\]
+Maxwell's equations reduce to the wave equation for $\mathbf{A}$:
+\[\nabla^2 \mathbf{A} - \partial^2 \mathbf{A} / \partial t^2 = 0.\tag{2.3}\]
+In classical electrodynamics (see \emph{Fields}, \S{}52) the change to the description by means of a discrete set of variables is brought about by considering the field in a large but finite volume $V$.\fn{We shall take $V = 1$, in order to reduce the number of factors in the formulae.} The following is a brief résumé of the argument.
+
+The field in a finite volume can be expanded in terms of travelling plane waves, and its potential is then represented by a series
+\[\mathbf{A} = \sum_{\mathbf{k}} (\mathbf{a}_{\mathbf{k}} \e^{\ii \mathbf{k} \cdot \mathbf{r}} + \mathbf{a}_{\mathbf{k}}^* \e^{-\ii \mathbf{k} \cdot \mathbf{r}}),\tag{2.4}\]
+where the coefficients $\mathbf{a}_{\mathbf{k}}$ are functions of the time such that
+\[\mathbf{a}_{\mathbf{k}} \sim \e^{-\ii \omega t}, \quad \omega = |\mathbf{k}|.\tag{2.5}\]
+The condition (2.1) shows that the complex vectors $\mathbf{a}_{\mathbf{k}}$ are orthogonal to the corresponding wave vectors: $\mathbf{a}_{\mathbf{k}} \cdot \mathbf{k} = 0$.
+
+The summation in (2.4) is taken over an infinite discrete set of values of the
+% Source PDF 20
+\origpage{6}%
+wave vector (i.e.~of its components $k_x$, $k_y$, $k_z$). The change to an integral over a continuous distribution may be made by means of the expression $\dd^3k/(2\pi)^3$ for the number of possible values of $\mathbf{k}$ belonging to the volume element $\dd^3k = \dd k_x \dd k_y \dd k_z$ in $\mathbf{k}$-space.
+
+If the vectors $\mathbf{a}_{\mathbf{k}}$ are specified, the field in the volume considered is completely determined. Thus these quantities may be regarded as a discrete set of classical ``field variables''. In order to explain the transition to the quantum theory, however, a further transformation of these variables is needed, whereby the field equations take a form analogous to the canonical equations (Hamilton's equations) of classical mechanics. The canonical field variables are defined by
+\[\left. \begin{aligned} \mathbf{Q}_{\mathbf{k}} &= \frac{1}{\sqrt{4\pi}} (\mathbf{a}_{\mathbf{k}} + \mathbf{a}_{\mathbf{k}}^*), \\ \mathbf{P}_{\mathbf{k}} &= \frac{-\ii \omega}{\sqrt{4\pi}} (\mathbf{a}_{\mathbf{k}} - \mathbf{a}_{\mathbf{k}}^*) = \dot{\mathbf{Q}}_{\mathbf{k}}, \end{aligned} \right\}\tag{2.6}\]
+and are evidently real. The vector potential is expressed in terms of the canonical variables by
+\[\mathbf{A} = \sqrt{4\pi} \sum_{\mathbf{k}} \left( \mathbf{Q}_{\mathbf{k}} \cos \mathbf{k} \cdot \mathbf{r} - \frac{1}{\omega} \mathbf{P}_{\mathbf{k}} \sin \mathbf{k} \cdot \mathbf{r} \right).\tag{2.7}\]
+To find the Hamiltonian $H$, we must calculate the total energy of the field,
+\[\frac{1}{8\pi} \int (\mathbf{E}^2 + \mathbf{H}^2) \dd^3x,\]
+and express it in terms of the $\mathbf{Q}_{\mathbf{k}}$ and $\mathbf{P}_{\mathbf{k}}$. When $\mathbf{A}$ is written as the expansion (2.7), and $\mathbf{E}$ and $\mathbf{H}$ are found from (2.2), the result of the integration is
+\[H = \frac{1}{2} \sum_{\mathbf{k}} (\mathbf{P}_{\mathbf{k}}^2 + \omega^2 \mathbf{Q}_{\mathbf{k}}^2).\]
+Each of the vectors $\mathbf{P}_{\mathbf{k}}$ and $\mathbf{Q}_{\mathbf{k}}$ is perpendicular to the wave vector $\mathbf{k}$, and therefore has two independent components. The direction of these vectors determines the direction of polarization of the corresponding wave. Denoting the two components of the vectors $\mathbf{Q}_{\mathbf{k}}$ and $\mathbf{P}_{\mathbf{k}}$ (in the plane perpendicular to $\mathbf{k}$) by $Q_{\mathbf{k}\alpha}$, $P_{\mathbf{k}\alpha}$ ($\alpha = 1, 2$), we can write the Hamiltonian as
+\[H = \sum_{\mathbf{k},\alpha} \frac{1}{2} (P_{\mathbf{k}\alpha}^2 + \omega^2 Q_{\mathbf{k}\alpha}^2).\tag{2.8}\]
+Thus the Hamiltonian is the sum of independent terms, each of which contains only one pair of quantities $Q_{\mathbf{k}\alpha}$, $P_{\mathbf{k}\alpha}$. Each such term corresponds to a travelling wave with a definite wave vector and polarization, and has the form of the Hamiltonian for a one-dimensional harmonic oscillator. This expansion is therefore often referred to as an \emph{oscillator expansion} of the field.
+
+% Source PDF 21
+\origpage{7}%
+Let us now consider the quantization of the free electromagnetic field. The classical description of the field given above makes the manner of transition to the quantum theory obvious. We have now to use canonical variables (generalized coordinates $Q_{\mathbf{k}\alpha}$ and generalized momenta $P_{\mathbf{k}\alpha}$) as operators, with the commutation rule
+\[\hat{P}_{\mathbf{k}\alpha} \hat{Q}_{\mathbf{k}\alpha} - \hat{Q}_{\mathbf{k}\alpha} \hat{P}_{\mathbf{k}\alpha} = -\ii;\tag{2.9}\]
+operators with different values of $\mathbf{k}$ and $\alpha$ always commute. The potential $\mathbf{A}$ and, according to (2.2), the fields $\mathbf{E}$ and $\mathbf{H}$ likewise become (Hermitian) operators.
+
+The consistent determination of the Hamiltonian requires the calculation of the integral
+\[\hat{H} = \frac{1}{8\pi} \int (\hat{\mathbf{E}}^2 + \hat{\mathbf{H}}^2) \dd^3x,\tag{2.10}\]
+in which $\hat{\mathbf{E}}$ and $\hat{\mathbf{H}}$ are expressed in terms of $\hat{P}_{\mathbf{k}\alpha}$ and $\hat{Q}_{\mathbf{k}\alpha}$. However, the fact that the latter do not commute is actually unimportant, since the products $\hat{Q}_{\mathbf{k}\alpha} \hat{P}_{\mathbf{k}\alpha}$ appear multiplied by $\cos \mathbf{k} \cdot \mathbf{r} \sin \mathbf{k} \cdot \mathbf{r}$, which becomes zero on integration over the whole volume. The resulting expression for the Hamiltonian is therefore
+\[\hat{H} = \sum_{\mathbf{k}, \alpha} \frac{1}{2} (\hat{P}_{\mathbf{k}\alpha}^2 + \omega^2 \hat{Q}_{\mathbf{k}\alpha}^2),\tag{2.11}\]
+which is, as we might have expected, exactly the same in form as the classical Hamiltonian.
+
+The determination of the eigenvalues of this Hamiltonian involves no further calculation, since it is equivalent to the familiar problem of the energy levels of linear oscillators (\emph{QM}, \S{}23). We can therefore immediately write down the field energy levels:
+\[E = \sum_{\mathbf{k}, \alpha} (N_{\mathbf{k}\alpha} + \frac{1}{2}) \omega,\tag{2.12}\]
+where the $N_{\mathbf{k}\alpha}$ are integers.
+
+The further discussion of this formula will be left until \S{}3; here we shall write out the matrix elements of the quantities $Q_{\mathbf{k}\alpha}$, which can be done at once by means of the known formulae for the matrix elements of the coordinates of an oscillator (see \emph{QM}, \S{}23). The non-zero matrix elements are
+\[\begin{aligned} \langle N_{\mathbf{k}\alpha} | Q_{\mathbf{k}\alpha} | N_{\mathbf{k}\alpha} - 1 \rangle &= \langle N_{\mathbf{k}\alpha} - 1 | Q_{\mathbf{k}\alpha} | N_{\mathbf{k}\alpha} \rangle \\ &= \sqrt{(N_{\mathbf{k}\alpha}/2\omega)}. \end{aligned}\tag{2.13}\]
+The matrix elements of the quantities $P_{\mathbf{k}\alpha} = \dot{Q}_{\mathbf{k}\alpha}$ differ from those of $Q_{\mathbf{k}\alpha}$ only by a factor $\pm \ii \omega$.
+
+In subsequent calculations, however, it will be more convenient to replace the quantities $Q_{\mathbf{k}\alpha}$ and $P_{\mathbf{k}\alpha}$ by the linear combinations $\omega Q_{\mathbf{k}\alpha} \pm \ii P_{\mathbf{k}\alpha}$, which have non-zero
+% Source PDF 22
+\origpage{8}%
+matrix elements only for transitions $N_{\mathbf{k}\alpha} \rightarrow N_{\mathbf{k}\alpha} \pm 1$. We therefore define the operators
+\[\left. \begin{aligned} \hat{c}_{\mathbf{k}\alpha} &= \frac{1}{\sqrt{2\omega}} (\omega \hat{Q}_{\mathbf{k}\alpha} + \ii \hat{P}_{\mathbf{k}\alpha}), \\ \hat{c}_{\mathbf{k}\alpha}^+ &= \frac{1}{\sqrt{2\omega}} (\omega \hat{Q}_{\mathbf{k}\alpha} - \ii \hat{P}_{\mathbf{k}\alpha}); \end{aligned} \right\}\tag{2.14}\]
+the classical quantities $c_{\mathbf{k}\alpha}$, $c_{\mathbf{k}\alpha}^*$ are the same, apart from a factor $\sqrt{(2\pi/\omega)}$, as the coefficients $a_{\mathbf{k}\alpha}$, $a_{\mathbf{k}\alpha}^*$ in the expansion (2.4). The matrix elements of these operators are
+\[\begin{aligned} \langle N_{\mathbf{k}\alpha} - 1 | \hat{c}_{\mathbf{k}\alpha} | N_{\mathbf{k}\alpha} \rangle &= \langle N_{\mathbf{k}\alpha} | \hat{c}_{\mathbf{k}\alpha}^+ | N_{\mathbf{k}\alpha} - 1 \rangle \\ &= \sqrt{N_{\mathbf{k}\alpha}}. \end{aligned}\tag{2.15}\]
+The commutation rule for $\hat{c}_{\mathbf{k}\alpha}$ and $\hat{c}_{\mathbf{k}\alpha}^+$ is obtained by using the definitions (2.14) and the rule (2.9):
+\[\hat{c}_{\mathbf{k}\alpha} \hat{c}_{\mathbf{k}\alpha}^+ - \hat{c}_{\mathbf{k}\alpha}^+ \hat{c}_{\mathbf{k}\alpha} = 1.\tag{2.16}\]
+For the vector potential, we return to an expansion of the type (2.4), but with operator coefficients, writing it in the form
+\[\hat{\mathbf{A}} = \sum_{\mathbf{k}, \alpha} (\hat{c}_{\mathbf{k}\alpha} \mathbf{A}_{\mathbf{k}\alpha} + \hat{c}_{\mathbf{k}\alpha}^+ \mathbf{A}_{\mathbf{k}\alpha}^*),\tag{2.17}\]
+where
+\[\mathbf{A}_{\mathbf{k}\alpha} = \sqrt{4\pi} \frac{\mathbf{e}^{(\alpha)}}{\sqrt{2\omega}} \e^{\ii \mathbf{k} \cdot \mathbf{r}}.\tag{2.18}\]
+The symbol $\mathbf{e}^{(\alpha)}$ denotes the unit vectors in the direction of polarization of the oscillators; these vectors are perpendicular to the wave vector $\mathbf{k}$, and for every $\mathbf{k}$ there are two independent polarizations.
+
+Similarly, for the operators $\hat{\mathbf{E}}$ and $\hat{\mathbf{H}}$ we write
+\[\left. \begin{aligned} \hat{\mathbf{E}} &= \sum_{\mathbf{k}, \alpha} (\hat{c}_{\mathbf{k}\alpha} \mathbf{E}_{\mathbf{k}\alpha} + \hat{c}_{\mathbf{k}\alpha}^+ \mathbf{E}_{\mathbf{k}\alpha}^*), \\ \hat{\mathbf{H}} &= \sum_{\mathbf{k}, \alpha} (\hat{c}_{\mathbf{k}\alpha} \mathbf{H}_{\mathbf{k}\alpha} + \hat{c}_{\mathbf{k}\alpha}^+ \mathbf{H}_{\mathbf{k}\alpha}^*), \end{aligned} \right\}\tag{2.19}\]
+with
+\[\mathbf{E}_{\mathbf{k}\alpha} = \ii \omega \mathbf{A}_{\mathbf{k}\alpha}, \quad \mathbf{H}_{\mathbf{k}\alpha} = \mathbf{n} \times \mathbf{E}_{\mathbf{k}\alpha}, \quad \mathbf{n} = \mathbf{k}/\omega.\tag{2.20}\]
+The vectors $\mathbf{A}_{\mathbf{k}\alpha}$ are mutually orthogonal, in the sense that
+\[\int \mathbf{A}_{\mathbf{k}\alpha} \cdot \mathbf{A}_{\mathbf{k}'\alpha'}^* \dd^3x = \frac{2\pi}{\omega} \delta_{\alpha\alpha'} \delta_{\mathbf{k}\mathbf{k}'}.\tag{2.21}\]
+% Source PDF 23
+\origpage{9}%
+For, if $\mathbf{A}_{\mathbf{k}\alpha}$ and $\mathbf{A}_{\mathbf{k}'\alpha'}^*$ belong to different wave vectors, then their product contains a factor $\e^{i(\mathbf{k}-\mathbf{k}')\cdot\mathbf{r}}$, which gives zero on integration over the volume; if they differ only in polarization, $\mathbf{e}^{(\alpha)} \cdot \mathbf{e}^{(\alpha')*} = 0$, since the two independent directions of polarization are mutually orthogonal. Similar arguments apply to the vectors $\mathbf{E}_{\mathbf{k}\alpha}$ and $\mathbf{H}_{\mathbf{k}\alpha}$. They are conveniently normalized by imposing the condition
+\[\frac{1}{4\pi} \int (\mathbf{E}_{\mathbf{k}\alpha} \cdot \mathbf{E}_{\mathbf{k}'\alpha'}^* + \mathbf{H}_{\mathbf{k}\alpha} \cdot \mathbf{H}_{\mathbf{k}'\alpha'}^*) \dd^3x = \omega \delta_{\mathbf{k}\mathbf{k}'} \delta_{\alpha\alpha'}.\tag{2.22}\]
+Substituting the operators (2.19) in (2.10), and carrying out the integration by means of (2.22), we obtain the field Hamiltonian expressed in terms of the operators $\hat{c}$, $\hat{c}^+$:
+\[\hat{H} = \sum_{\mathbf{k}, \alpha} \frac{1}{2} \omega (\hat{c}_{\mathbf{k}\alpha} \hat{c}_{\mathbf{k}\alpha}^+ + \hat{c}_{\mathbf{k}\alpha}^+ \hat{c}_{\mathbf{k}\alpha}).\tag{2.23}\]
+This operator is diagonal in the representation considered (the matrix elements of the operators $\hat{c}$ and $\hat{c}^+$ being given by (2.15)), and its eigenvalues are of course (2.12).
+
+In the classical theory, the field momentum is defined as the integral
+\[\mathbf{P} = \frac{1}{4\pi} \int \mathbf{E} \times \mathbf{H} \dd^3x.\]
+In changing to the quantum theory, we replace $\mathbf{E}$ and $\mathbf{H}$ by the operators (2.19), and thus easily find
+\[\hat{\mathbf{P}} = \sum_{\mathbf{k}, \alpha} \frac{1}{2} (\hat{P}_{\mathbf{k}\alpha}^2 + \omega^2 \hat{Q}_{\mathbf{k}\alpha}^2) \mathbf{n},\tag{2.24}\]
+in agreement with the familiar classical relationship between the energy and momentum of plane waves. The eigenvalues of this operator are
+\[\mathbf{P} = \sum_{\mathbf{k}, \alpha} \mathbf{k} (N_{\mathbf{k}\alpha} + \frac{1}{2}).\tag{2.25}\]
+The representation of operators by means of the matrix elements (2.15) is the ``occupation number representation'', corresponding to the description of the state of a system (the field) by specifying the quantum numbers $N_{\mathbf{k}\alpha}$ (the \emph{occupation numbers}). In this representation the field operators (2.19), and therefore the Hamiltonian (2.11), act on the wave function of the system, expressed in terms of the numbers $N_{\mathbf{k}\alpha}$; let this be $\Phi(N_{\mathbf{k}\alpha}, t)$. The field operators (2.19) are not explicit functions of the time. This corresponds to the customary Schrödinger representation of operators in non-relativistic quantum mechanics. The state of the system, $\Phi(N_{\mathbf{k}\alpha}, t)$, does depend on the time, and this dependence is governed by Schrödinger's equation,
+\[\ii \partial \Phi / \partial t = \hat{H} \Phi.\]
+
+% Source PDF 24
+\origpage{10}%
+This description of the field is, by its nature, relativistically invariant, since it is based on the invariant Maxwell's equations. But this invariance is not explicitly shown, primarily because the space coordinates and the time appear in the description in a highly asymmetric manner.
+
+In relativistic theory, it is convenient to put the description in a form which is more obviously invariant. To do so, we must use what is called the Heisenberg representation, in which the explicit time dependence is transferred to the operators themselves (see \emph{QM}, \S{}13). Then the time and the coordinates will appear on an equal footing in the expressions for the field operators, and the state of the system, $\Phi$, will depend only on the occupation numbers.
+
+For the operator $\hat{\mathbf A}$, the change to the Heisenberg representation amounts to replacing the factor $\e^{\ii \mathbf{k}\cdot\mathbf{r}}$ in each term of the sum (2.17) by $\e^{\ii (\mathbf{k}\cdot\mathbf{r}-\omega t)}$, i.e.~to regarding the $\mathbf{A}_{\mathbf{k}\alpha}$ as the time-dependent functions
+\[\mathbf{A}_{\mathbf{k}\alpha} = \sqrt{4\pi} \frac{\mathbf{e}^{(\alpha)}}{\sqrt{2\omega}} \e^{-\ii (\omega t - \mathbf{k}\cdot\mathbf{r})}.\tag{2.26}\]
+This is easily proved by noticing that the matrix element of the Heisenberg operator for the transition $i \rightarrow f$ must include a factor $\exp\{-\ii (E_i - E_f)t\}$, where $E_i$ and $E_f$ are the energies of the initial and final states (see \emph{QM}, \S{}13). For a transition in which $N_{\mathbf{k}}$ decreases or increases by 1, this factor becomes $\e^{-\ii \omega t}$ or $\e^{\ii \omega t}$ respectively, a condition which is satisfied by effecting the change mentioned above.
+
+Henceforward, in discussing both the electromagnetic field and particle fields, we shall always assume that the Heisenberg representation of operators is used.
+
+\section{Photons}
+
+We shall now further analyse the field quantization formulae obtained in \S{}2.
+
+First of all, formula (2.12) for the field energy raises the following difficulty. The lowest energy level of the field corresponds to the case where the quantum numbers $N_{\mathbf{k}\alpha}$ of all the oscillators are zero; this is called the \emph{electromagnetic field vacuum} state. But, even in that state, each oscillator has a non-zero ``zero-point energy'' equal to $\frac{1}{2}\omega$. Summation over an infinite number of oscillators then gives an infinite result. Thus we meet with one of the ``divergences'' which are due to the fact that the present theory is not logically complete and consistent.
+
+So long as only the field energy eigenvalues are under discussion, we can remove this difficulty by simply striking out the zero-point oscillation energy, i.e.~by writing the field energy and momentum as\fn{This procedure can be formally carried out without contradiction if we agree to regard the products of operators in (2.10) as ``normal'' products, that is, as products in which the operators $\hat{c}^+$ are always placed to the left of the operators $\hat{c}$. Then formula (2.23) becomes
+\[\hat{H} = \sum_{\mathbf{k},\alpha} \omega \hat{c}_{\mathbf{k}\alpha}^+ \hat{c}_{\mathbf{k}\alpha}.\]}
+\[E = \sum_{\mathbf{k},\alpha} N_{\mathbf{k}\alpha} \omega, \quad \mathbf{P} = \sum_{\mathbf{k},\alpha} N_{\mathbf{k}\alpha} \mathbf{k}.\tag{3.1}\]
+% Source PDF 25
+\origpage{11}%
+These formulae enable us to introduce the concept of \emph{radiation quanta} or \emph{photons}, which is fundamental throughout quantum electrodynamics.\fn{This concept is originally due to A. Einstein (1905).} We may regard the free electromagnetic field as an ensemble of particles each with energy $\omega$ ($=\hbar\omega$) and momentum $\mathbf{k}$ ($=\mathbf{n}\hbar\omega/c$). The relationship between the photon energy and momentum is as it should be in relativistic mechanics for particles having zero rest-mass and moving with the velocity of light. The occupation numbers $N_{\mathbf{k}\alpha}$ now represent the numbers of photons having given momentum $\mathbf{k}$ and polarization $\mathbf{e}^{(\alpha)}$. The polarization of the photon is analogous to the spin of other particles; the exact properties of the photon in this respect will be discussed in \S{}6 below.
+
+It is easily seen that the whole of the mathematical formalism developed in \S{}2 is fully in accordance with the representation of the electromagnetic field as an ensemble of photons; it is just the second quantization formalism, applied to the system of photons.\fn{The application of the second quantization method to the theory of radiation was first worked out by P. A. M. Dirac (1927).} In this treatment (see \emph{QM}, \S{}64), the independent variables are the occupation numbers of the states, and the operators act on functions of these numbers. The particle ``annihilation'' and ``creation'' operators are of basic importance; they respectively decrease and increase by one the occupation numbers. The $\hat{c}_{\mathbf{k}\alpha}$ and $\hat{c}_{\mathbf{k}\alpha}^+$ are operators of this kind: $\hat{c}_{\mathbf{k}\alpha}$ annihilates a photon in the state $\mathbf{k}$, $\alpha$, and $\hat{c}_{\mathbf{k}\alpha}^+$ creates a photon in that state.
+
+The commutation rule (2.16) corresponds to particles which obey Bose statistics. Photons, therefore, are bosons, as was to be expected, since the number of photons that can be in any one state must be unrestricted. The significance of this will be further discussed in \S{}5.
+
+The plane waves $\mathbf{A}_{\mathbf{k}\alpha}$ (2.26) which appear in the operator $\hat{\mathbf{A}}$ (2.17) as coefficients of the photon annihilation operators may be treated as the wave functions of photons having given momenta $\mathbf{k}$ and polarizations $\mathbf{e}^{(\alpha)}$. This corresponds to an expansion of the $\psi$-operator in terms of the wave functions of stationary states of a particle in the non-relativistic second quantization formalism; however, unlike the latter, the expansion (2.17) includes both particle annihilation and particle creation operators. The meaning of this difference is explained in \S{}12.
+
+The wave function (2.26) is normalized by the condition
+\[\int \frac{1}{4\pi} (|\mathbf{E}_{\mathbf{k}\alpha}|^2 + |\mathbf{H}_{\mathbf{k}\alpha}|^2) \dd^3x = \omega.\tag{3.2}\]
+This is the normalization to ``one photon in the volume $V = 1$'': the integral on the left is the quantum-mechanical mean value of the photon energy in the state having the given wave function.\fn{It should be noted that the factor $1/4\pi$ in the integral (3.2) is twice the usual factor $1/8\pi$ (2.10). This is ultimately due to the fact that the vectors $\mathbf{E}_{\mathbf{k}\alpha}$, $\mathbf{H}_{\mathbf{k}\alpha}$ are complex, whereas the field operators $\hat{\mathbf{E}}$, $\hat{\mathbf{H}}$ are Hermitian.} The right-hand side of (3.2) is just the energy of a single photon.
+
+The ``Schrödinger's equation'' for the photon is represented by Maxwell's equations. In the present case (when the potential $\mathbf{A}(\mathbf{r}, t)$ satisfies the condition
+% Source PDF 26
+\origpage{12}%
+(2.1)), this leads to the wave equation:
+\[\partial^2 \mathbf{A} / \partial t^2 - \nabla^2 \mathbf{A} = 0.\]
+The ``wave functions'' of the photon, in the general case of arbitrary stationary states, are complex solutions of this equation, whose time dependence is given by the factor $\e^{-\ii \omega t}$.
+
+In referring to the photon wave function, we must again emphasize that this cannot be regarded as the probability amplitude of the spatial localization of the photon, in contrast to the fundamental significance of the wave function in non-relativistic quantum mechanics. This is because, as has been shown in \S{}1, the concept of the coordinates of the photon has no physical meaning. The mathematical aspect of this situation will be further discussed at the end of \S{}4.
+
+The components of the Fourier expansion of the function $\mathbf{A}(\mathbf{r}, t)$ with respect to the coordinates form the wave function of the photon in the momentum representation; we denote this by $\mathbf{A}(\mathbf{k}, t) = \mathbf{A}(\mathbf{k}) \e^{-\ii \omega t}$. For example, in a state with a given momentum $\mathbf{k}$ and polarization $\mathbf{e}^{(\alpha)}$, the wave function in the momentum representation is given simply by the coefficient of the exponential factor in (2.26):
+\[\mathbf{A}_{\mathbf{k}\alpha}(\mathbf{k}', \alpha') = \sqrt{4\pi} \frac{\mathbf{e}^{(\alpha)}}{\sqrt{2\omega}} \delta_{\mathbf{k}\mathbf{k}'} \delta_{\alpha'\alpha}.\tag{3.3}\]
+Since the momentum of a free particle is measurable, the wave function in the momentum representation has a more profound physical significance than that in the coordinate representation: it enables us to calculate the probabilities $w_{\mathbf{k}\alpha}$ of various values of the momentum and polarization of a photon in a specified state. According to the general rules of quantum mechanics, $w_{\mathbf{k}\alpha}$ is given by the square of the modulus of the corresponding coefficient in the expansion of the function $\mathbf{A}(\mathbf{k}')$ in terms of the wave functions of states with given $\mathbf{k}$ and $\mathbf{e}^{(\alpha)}$:
+\[w_{\mathbf{k}\alpha} \propto \left| \sum_{\mathbf{k}', \alpha'} \mathbf{A}_{\mathbf{k}\alpha}^*(\mathbf{k}', \alpha') \cdot \mathbf{A}(\mathbf{k}') \right|^2,\]
+the proportionality coefficient depending on the way in which the functions are normalized. Substitution of (3.3) gives
+\[w_{\mathbf{k}\alpha} \propto |\mathbf{e}^{(\alpha)} \cdot \mathbf{A}(\mathbf{k})|^2.\tag{3.4}\]
+Summation over the two polarizations gives the probability that the photon momentum is $\mathbf{k}$:
+\[w_{\mathbf{k}} \propto |\mathbf{A}(\mathbf{k})|^2.\tag{3.5}\]
+\section{Gauge invariance}
+
+The field potential in classical electrodynamics is well known to be subject to an arbitrary choice: the components of the 4-potential $A_\mu$ can undergo any \emph{gauge}
+% Source PDF 27
+\origpage{13}%
+\emph{transformation} of the form
+\[A_\mu \rightarrow A_\mu + \partial_\mu \chi, \tag{4.1}\]
+where $\chi$ is any function of coordinates and time (see \emph{Fields}, \S{}18).
+
+For a plane wave, if we consider only transformations which do not change the form of the potential (proportional to $\exp(-\ii k_\mu x^\mu)$), the freedom of choice reduces to the possibility of adding to the wave amplitude any 4-vector proportional to $k^\mu$.
+
+This arbitrariness in the potential persists in the quantum theory, of course, where it relates to the field operators or to the wave functions of photons. In order not to prejudice the choice of the potentials, we must replace (2.17) by the corresponding expansion for the operator 4-potential,
+\[\hat{A}^\mu = \sum_{\mathbf{k}, \alpha} (\hat{c}_{\mathbf{k}\alpha} A_{\mathbf{k}\alpha}^\mu + \hat{c}_{\mathbf{k}\alpha}^+ A_{\mathbf{k}\alpha}^{\mu*}), \tag{4.2}\]
+where the wave functions $A_{\mathbf{k}\alpha}^\mu$ are 4-vectors of the form
+\[A_{\mathbf{k}}^\mu = \sqrt{4\pi} \frac{e^\mu}{\sqrt{2\omega}} \e^{-\ii k_\nu x^\nu}, \quad e_\mu e^{\mu*} = -1,\]
+or more concisely, omitting the four-dimensional vector indices,
+\[A_{\mathbf{k}} = \sqrt{4\pi} \frac{e}{\sqrt{2\omega}} \e^{-\ii kx}, \quad ee^* = -1. \tag{4.3}\]
+Here the 4-momentum $k^\mu = (\omega, \mathbf{k})$ (and so $kx = \omega t - \mathbf{k} \cdot \mathbf{r}$), and $e$ is the unit polarization 4-vector.\fn{The expression (4.3) is not in a fully relativistic-covariant (4-vector) form; this is because the normalization to a finite volume $V = 1$, used here, is not invariant. This is, however, of no fundamental importance, and is entirely compensated by the advantages of the normalization used. We shall see later that it allows a simple and straightforward deduction of actual physical quantities in the necessary invariant form.}
+
+If we consider only gauge transformations which do not alter the dependence of the function (4.3) on the coordinates and the time, the transformation must be
+\[e_\mu \rightarrow e_\mu + \chi k_\mu, \tag{4.4}\]
+where $\chi = \chi(k^\mu)$ is an arbitrary function. Since the polarization is transverse, it is always possible to choose a gauge such that the 4-vector $e$ is
+\[e^\mu = (0, \mathbf{e}), \quad \mathbf{e} \cdot \mathbf{k} = 0; \tag{4.5}\]
+this will be called the \emph{three-dimensionally transverse} gauge. In invariant four-dimensional form, this condition becomes the condition of \emph{four-dimensional transversality}
+\[ek = 0. \tag{4.6}\]
+% Source PDF 28
+\origpage{14}%
+It should be noticed that this condition (like the normalization condition $ee^* = -1$) is preserved by the transformation (4.4), since $k^2 = 0$. If the square of the 4-momentum of a particle is zero, its mass must also be zero. This demonstrates the relationship between gauge invariance and the zero mass of the photon. Other aspects of the relationship will be discussed in \S{}14.
+
+There can be no change in any measurable physical quantities under a gauge transformation of the wave functions of photons concerned in a process. In quantum electrodynamics this requirement of \emph{gauge invariance} is of even greater importance than in the classical theory. We shall see many examples of the fact that gauge invariance is here, like relativistic invariance, a valuable heuristic principle.
+
+Gauge invariance is, in turn, closely related to the law of conservation of electric charge. This aspect will be discussed in \S{}43.
+
+It has already been mentioned in \S{}3 that the coordinate wave function of the photon cannot be interpreted as the probability amplitude of its spatial localization. Mathematically, this is shown by the impossibility of constructing from the wave function any quantity which has even the formal properties of a probability density. Such a quantity would have to be expressed as a positive-definite bilinear combination of the wave function $A_\mu$ and its complex conjugate. Moreover, it would have to satisfy certain conditions of relativistic covariance by being the time component of a 4-vector. This is because the continuity equation, which expresses the conservation of the number of particles, is given in four-dimensional form by the vanishing of the divergence of the current 4-vector. The time component of the current is here the particle localization probability density; see \emph{Fields}, \S{}29. On the other hand, by the condition of gauge invariance, the 4-vector $A_\mu$ could appear in the current only as the antisymmetric tensor $F_{\mu\nu} = \partial_\mu A_\nu - \partial_\nu A_\mu = -\ii(k_\mu A_\nu - k_\nu A_\mu)$. Thus the current 4-vector would have to be a bilinear combination of $F_{\mu\nu}$ and $F_{\mu\nu}^*$ (and the components of the 4-vector $k_\mu$). But such a 4-vector cannot be formed, since every expression (such as $k^\lambda F_{\mu\nu}^* F_\lambda^\nu$) which satisfies the conditions stated is zero by the transversality condition ($k^\lambda F_{\nu\lambda} = 0$), and in any case could not be positive-definite, since it contains odd powers of the components $k_\mu$.
+
+\section{The electromagnetic field in quantum theory}
+
+The description of the field as an ensemble of photons is the only description that fully accords with the physical significance of the electromagnetic field in quantum theory. It replaces the classical description in terms of field strengths. These appear in the mathematical formalism of the photon picture as second quantization operators.
+
+The properties of a quantum system are known to be similar to the classical properties when the quantum numbers defining the stationary states of the system are large. For a free electromagnetic field (in a given volume) this means that the oscillator quantum numbers, i.e.~the photon numbers $N_{\mathbf{k}\alpha}$, must be large. In this respect the fact that photons obey Bose statistics is of great importance. In the mathematical formalism of the theory, the relationship of the Bose statistics to the properties of the classical field is shown by the commutation rules for the operators
+% Source PDF 29
+\origpage{15}%
+$\hat{c}_{\mathbf{k}\alpha}$, $\hat{c}_{\mathbf{k}\alpha}^+$. When the $N_{\mathbf{k}\alpha}$ are large, and the matrix elements of these operators are therefore large also, we may neglect unity on the right-hand side of the commutation rule (2.16), obtaining
+\[\hat{c}_{\mathbf{k}\alpha} \hat{c}_{\mathbf{k}\alpha}^+ \approx \hat{c}_{\mathbf{k}\alpha}^+ \hat{c}_{\mathbf{k}\alpha};\]
+these operators thus become the commuting classical quantities $c_{\mathbf{k}\alpha}$ and $c_{\mathbf{k}\alpha}^*$, which determine the classical field strengths.
+
+The condition for the field to be quasi-classical needs to be made more precise, however, since, if all the numbers $N_{\mathbf{k}\alpha}$ are large, the energy of the field is certainly infinite on summation over all the states $\mathbf{k}$, $\alpha$, and the condition then becomes meaningless.
+
+A physically meaningful statement of the problem as to the conditions for a quasi-classical field can be based on a consideration of values of the field averaged over some short time interval $\Delta t$. If the classical electric field $\mathbf{E}$ (or magnetic field $\mathbf{H}$) is represented as a Fourier integral expansion with respect to the time, then, when it is averaged over the time interval $\Delta t$, only those Fourier components whose frequencies are such that $\omega \Delta t \leq 1$ will make a significant contribution to the mean value $\bar{\mathbf{E}}$, since otherwise the oscillating factor $\e^{-\ii \omega t}$ almost vanishes on averaging. Thus, in determining the condition for the averaged field to be quasi-classical, we need consider only those quantum oscillators whose frequency $\omega \leq 1/\Delta t$. It is sufficient that the quantum numbers of these oscillators should be large.
+
+The number of oscillators having frequencies between zero and $\omega \sim 1/\Delta t$ (for a volume $V = 1$) is, in order of magnitude,\fn{In this section, ordinary units are used.}
+\[(\omega/c)^3 \sim 1/(c\Delta t)^3.\tag{5.1}\]
+The total field energy per unit volume is proportional to $\bar{\mathbf{E}}^2$. Dividing this by the number of oscillators and by some mean value of the energy of a single photon ($\sim \hbar\omega$), we find as the order of magnitude of the numbers of photons
+\[N_{\mathbf{k}} \sim \bar{\mathbf{E}}^2 c^3 / \hbar\omega^4.\]
+With the condition that this number should be large, we obtain the inequality
+\[|\mathbf{E}| \gg \frac{\sqrt{\hbar c}}{(c\Delta t)^2}.\tag{5.2}\]
+This is the required condition, which allows the field averaged over time intervals $\Delta t$ to be treated as classical. We see that the field must reach a certain strength, which increases as the averaging time $\Delta t$ decreases. For variable fields, this time must not, of course, exceed the time during which the field changes appreciably. Thus variable fields, if sufficiently weak, can never be quasi-classical. Only for static (time-independent) fields can we make $\Delta t \rightarrow \infty$, so that the right-hand side of the inequality (5.2) tends to zero. Thus a static field is always classical.
+
+% Source PDF 30
+\origpage{16}%
+It has already been mentioned that the classical expressions for the electromagnetic field as a superposition of plane waves must be regarded in quantum theory as operator expressions. These operators, however, have only a very limited physical meaning. A physically meaningful field operator would have to give zero field values in the photon vacuum state, whereas the mean value of the squared field operator $\hat{\mathbf E}^2$ in the ground state, which is the same as the zero-point energy of the field apart from a factor, is infinite; by the ``mean value'' is meant the quantum-mechanical mean value, i.e.~the corresponding diagonal matrix element of the operator. This infinity cannot be avoided even by any formal cancelling operation (as was done for the field energy), since here this would have to be carried out by means of some appropriate modification of the operators $\hat{\mathbf E}$ and $\hat{\mathbf H}$ themselves (not their squares), which is impossible.
+
+\section{The angular momentum and parity of the photon}
+
+The photon, like any other particle, can possess a certain angular momentum. In order to determine the properties of this quantity for the photon, let us first recall the relationship between the properties of the wave function of a particle and the angular momentum of the particle, in the mathematical formalism of quantum mechanics.
+
+The angular momentum $\mathbf{j}$ of a particle consists of its orbital angular momentum $\mathbf{l}$ and its intrinsic angular momentum or spin $\mathbf{s}$. The wave function of a particle having spin $s$ is a symmetrical spinor of rank $2s$, i.e.~is a set of $2s + 1$ components which are transformed into definite combinations of one another when the coordinate axes are rotated. The orbital angular momentum is related to the way in which the wave functions depend on the coordinates: states with orbital angular momentum $l$ correspond to wave functions whose components are linear combinations of the spherical harmonic functions of order $l$.
+
+The consistent distinguishability of the spin and the orbital angular momentum therefore requires that the ``spin'' and ``coordinate'' properties of the wave functions should be independent of each other: the dependence of the spinor components on the coordinates (at a given instant) must not be subject to any additional restrictions.
+
+In the momentum representation of the wave functions, their dependence on the coordinates is replaced by their dependence on the momentum $\mathbf{k}$. The photon wave function (in the three-dimensionally transverse gauge) is the vector $\mathbf{A}(\mathbf{k})$. A vector is equivalent to a spinor of rank 2, and in this sense the photon might be said to have spin 1. But this vector wave function satisfies the transversality condition, $\mathbf{k} \cdot \mathbf{A}(\mathbf{k}) = 0$, which is a further condition imposed on the function $\mathbf{A}(\mathbf{k})$. Consequently, this function cannot be arbitrarily specified as regards every component of the vector at the same time, and therefore the orbital angular momentum and the spin cannot be strictly distinguished.
+
+The definition of the spin as the angular momentum of a particle at rest is also inapplicable to the photon, because there is no rest frame for a photon, which moves with the velocity of light.
+
+% Source PDF 31
+\origpage{17}%
+Thus only the total angular momentum of the photon has a meaning. It is, moreover, obvious that this total angular momentum must be integral, since the quantities describing the photon do not include any spinors of odd rank.
+
+The state of a photon, like that of any particle, is also described by its parity, which refers to the behaviour of the wave function under inversion of the coordinates (see \emph{QM}, \S{}30). In the momentum representation, the change of sign of the coordinates is replaced by the change of sign of all the components of $\mathbf{k}$. The effect of the inversion operator $\hat{P}$ on a scalar function $\phi(\mathbf{k})$ is simply to produce this change of sign: $\hat{P}\phi(\mathbf{k}) = \phi(-\mathbf{k})$. When it is applied to a vector function $\mathbf{A}(\mathbf{k})$, we must also take into account the fact that the reversal of the directions of the axes changes the sign of all the components of the vector; hence\fn{We shall choose to define the parity of a state according to the effect of the inversion operator on a polar vector, such as $\mathbf{A}$ (or the corresponding electric vector $\mathbf{E} = \ii \omega\mathbf{A}$). This differs in sign from the effect on the axial vector $\mathbf{H} = \ii \mathbf{k} \times \mathbf{A}$, since the direction of such a vector is unaltered by inversion:
+\[\hat{P}\mathbf{H}(\mathbf{k}) = \mathbf{H}(-\mathbf{k}).\]}
+\[\hat{P}\mathbf{A}(\mathbf{k}) = -\mathbf{A}(-\mathbf{k}).\tag{6.1}\]
+Although the separation of the angular momentum of the photon into the orbital angular momentum and the spin has no physical meaning, it is nevertheless convenient to define a ``spin'' $s$ and an ``orbital angular momentum'' $l$ as formal auxiliary quantities which express the transformation properties of the wave function under rotations: the value $s = 1$ corresponds to the fact that the wave function is a vector, and the value of $l$ is the order of the spherical harmonics which occur in the wave function. Here we are considering the wave functions of states in which the photon angular momentum has a definite value; for a free particle, these are spherical waves. The number $l$, in particular, defines the parity of the photon state, which is
+\[P = (-1)^{l+1}.\tag{6.2}\]
+In the same way, the angular momentum operator $\hat{\mathbf{j}}$ may be represented as the sum $\hat{\mathbf{s}} + \hat{\mathbf{l}}$. The operator $\hat{\mathbf{j}}$ is related to the operator of an infinitesimal rotation of the coordinates, or, in the present case, to the action of this operator on a vector field. In the sum $\hat{\mathbf{s}} + \hat{\mathbf{l}}$, the operator $\hat{\mathbf{s}}$ acts on the vector index, transforming the components of the vector into combinations of one another. The operator $\hat{\mathbf{l}}$ acts on these components as functions of the momentum (or of the coordinates).
+
+We may count the number of states (with a given energy) which are possible for a given value $j$ of the photon angular momentum, ignoring the trivial $(2j+1)$-fold degeneracy with respect to the directions of the angular momentum.
+
+When $\mathbf{l}$ and $\mathbf{s}$ are independent, this calculation is made by simply counting the number of ways in which the angular momenta $\mathbf{l}$ and $\mathbf{s}$ can be added, according to the rules of the vector model, so as to obtain the required value of $j$. For a particle
+% Source PDF 32
+\origpage{18}%
+with spin $s = 1$, and a given non-zero value of $j$, this would give three states, with the following values of $l$ and the parity $P$:
+\[l = j, \quad P = (-1)^{l+1} = (-1)^{j+1};\]
+\[l = j \pm 1, \quad P = (-1)^{l+1} = (-1)^j.\]
+If $j = 0$, however, only one state is obtained, with $l = 1$ and parity $P = +1$.
+
+In this calculation the condition that the vector $\mathbf{A}$ is transverse has not been taken into account; all its three components have been assumed to be independent. We must therefore subtract, from the numbers of states found above, the numbers of states which correspond to a longitudinal vector. This vector may be written in the form $\mathbf{k}\phi(\mathbf{k})$, whence we see that its three components are equivalent, as regards their transformation properties (under rotations), to a single scalar $\phi$.\fn{This is because the transformation of a quantity under rotation is a transformation at a given point, i.e.~for a given value of $\mathbf{k}$. Under such a transformation, $\mathbf{k}\phi(\mathbf{k})$ is unchanged, i.e.~it behaves as a scalar.} We can therefore say that the extra state which is incompatible with the transversality condition would correspond to the state of a particle having a scalar wave function (spinor of rank 0), i.e.~having ``spin zero''.\fn{It should be again emphasized that this does not refer to a state of an actual particle. The calculation given here is a formal one, and amounts mathematically to a classification of the set of quantities which are transformed into combinations of one another, in terms of the irreducible representations of the rotation group.} The angular momentum $j$ of this state is therefore equal to the order of the spherical harmonics which occur in $\phi$. The parity of the state as a state of the photon is determined by the action of the inversion operator on the vector function $\mathbf{k}\phi$:
+\[\hat{P}(\mathbf{k}\phi) = -(-\mathbf{k})\phi(-\mathbf{k}) = (-1)^j \mathbf{k}\phi(\mathbf{k}),\]
+and is therefore $(-1)^j$. Thus we must subtract one from the number of states found above which have the parity $(-1)^j$, i.e.~two for $j \neq 0$ and one for $j = 0$.
+
+The conclusion is, then, that when the photon angular momentum $j$ is non-zero there is one even state and one odd state. When $j = 0$, no states exist. This means that a photon cannot have zero angular momentum; $j$ therefore takes only the values $1,2,3,\ldots$. The impossibility of $j = 0$ is evident a priori, since the wave function of a state with zero angular momentum must be spherically symmetrical, and this cannot be true for a transverse wave.
+
+The following terminology is customary to denote the various states of the photon. A photon with angular momentum $j$ and parity $(-1)^j$ is called an \emph{electric $2^j$-pole} (or \emph{Ej}) \emph{photon}; one with parity $(-1)^{j+1}$ is called a \emph{magnetic $2^j$-pole} (or \emph{Mj}) \emph{photon}. For example, an odd state with $j = 1$ corresponds to an electric dipole photon, an even state with $j = 2$ to an electric quadrupole photon, and an even state with $j = 1$ to a magnetic dipole photon.\fn{This nomenclature corresponds to the terminology of classical radiation theory; we shall see later (\S{}\S{}46, 47) that the emission of electric and magnetic photons is governed by the electric and magnetic moments of a system of charges.}
+
+% Source PDF 33
+\origpage{19}%
+\section{Spherical waves of photons}
+
+Having ascertained the possible values of the photon angular momentum, we must now determine the corresponding wave functions.\fn{This problem was first discussed by W. Heitler (1936). The solution given here is due to V. B. Berestetski\u{\i} (1947).}
+
+Let us first consider the formal problem of determining vector functions which are eigenfunctions of the operators $\hat{\mathbf{j}}^2$ and $\hat{j}_z$, without deciding as yet which of these functions will appear in the desired photon wave functions, and without taking account of the transversality condition.
+
+We shall look for the functions in the momentum representation. In this representation, the coordinate operator is $\hat{\mathbf{r}} = \ii \partial/\partial\mathbf{k}$ (see \emph{QM}, (15.12)). The orbital angular momentum operator is
+\[\hat{\mathbf{l}} = \hat{\mathbf{r}} \times \mathbf{k} = -\ii \mathbf{k} \times \partial/\partial\mathbf{k},\]
+and therefore differs from the angular momentum operator in the coordinate representation only in that $\mathbf{r}$ is replaced by $\mathbf{k}$. The solution of the problem is thus formally identical in the two representations.
+
+Let the required eigenfunctions be denoted by $\mathbf{Y}_{jm}$ and referred to as \emph{spherical harmonic vectors}. They must satisfy the conditions
+\[\hat{\mathbf{j}}^2 \mathbf{Y}_{jm} = j(j+1)\mathbf{Y}_{jm}, \quad \hat{j}_z \mathbf{Y}_{jm} = m \mathbf{Y}_{jm},\tag{7.1}\]
+the $z$-axis being in a specified direction in space. We shall show that these conditions are satisfied by any function of the form $\mathbf{a} Y_{jm}$, where $\mathbf{a}$ is any vector formed from the unit vector $\mathbf{n} = \mathbf{k}/\omega$, and $Y_{jm}$ are the ordinary (scalar) spherical harmonic functions. The latter will everywhere be defined as in \emph{QM}, \S{}28:
+\[Y_{lm}(\mathbf{n}) = (-1)^{\frac{1}{2}(m+|m|)} \ii ^l \sqrt{\frac{(2l+1)(l-|m|)!}{4\pi(l+|m|)!}} P_l^{|m|}(\cos \theta) \e^{\ii m\phi},\tag{7.2}\]
+where $\theta$ and $\phi$ are the spherical polar angles of the direction $\mathbf{n}$.\fn{For future reference, the value of the function when $\theta = 0$ ($\mathbf{n}$ is along the $z$-axis) is
+\[Y_{lm}(\mathbf{n}_z) = \ii ^l \sqrt{\frac{2l+1}{4\pi}} \delta_{m0}.\tag{7.2a}\]}
+
+The proof is based on the commutation rule
+\[\{\hat{l}_i, a_k\}_- = \ii e_{ikl} a_l\]
+(\emph{QM}, (29.4)). The right-hand side may be written as $-\hat{s}_i a_k$, where $\hat{\mathbf{s}}$ is the operator of spin 1; the effect of this operator on a vector function is in fact given by $\hat{s}_i a_k = -\ii e_{ikl} a_l$ (see \emph{QM}, \S{}57, Problem 2). Hence
+\[\hat{l}_i a_k - a_k \hat{l}_i = -\hat{s}_i a_k,\]
+% Source PDF 34
+\origpage{20}%
+and therefore
+\[\hat{j}_i a_k = (\hat{l}_i + \hat{s}_i) a_k = a_k \hat{l}_i.\]
+Consequently
+\[\hat{\mathbf{j}}^2(\mathbf{a} Y_{jm}) = \mathbf{a} \hat{\mathbf{l}}^2 Y_{jm}, \quad \hat{j}_z(\mathbf{a} Y_{jm}) = \mathbf{a} \hat{l}_z Y_{jm}.\]
+Since the spherical harmonic $Y_{jm}$ is the eigenfunction of the operators $\hat{\mathbf{l}}^2$ and $\hat{l}_z$ which corresponds to the respective eigenvalues $j(j+1)$ and $m$, we arrive at equations (7.1).
+
+The three essentially different types of spherical harmonic vectors are obtained by taking as the vector $\mathbf{a}$ the three following vectors:\fn{The operator $\nabla_{\mathbf{n}} \equiv |\mathbf{k}| \nabla_{\mathbf{k}}$, and acts on functions which depend only on the direction of $\mathbf{n}$. In spherical polar coordinates its two components are
+\[\nabla_{\mathbf{n}} = \left( \frac{\partial}{\partial \theta}, \frac{1}{\sin \theta} \frac{\partial}{\partial \phi} \right).\]
+The operator denoted below by $\nabla^2_{\mathbf{n}}$ is the angular part of the Laplacian operator:
+\[\nabla^2_{\mathbf{n}} = \frac{1}{\sin \theta} \frac{\partial}{\partial \theta} \left( \sin \theta \frac{\partial}{\partial \theta} \right) + \frac{1}{\sin^2 \theta} \frac{\partial^2}{\partial \phi^2}.\]}
+\[\frac{\nabla_{\mathbf{n}}}{\sqrt{[j(j+1)]}}, \quad \frac{\mathbf{n} \times \nabla_{\mathbf{n}}}{\sqrt{[j(j+1)]}}, \quad \mathbf{n}.\tag{7.3}\]
+The spherical harmonic vectors are thus defined as
+\[\left. \begin{aligned} \mathbf{Y}_{jm}^{(e)} &= \frac{1}{\sqrt{[j(j+1)]}} \nabla_{\mathbf{n}} Y_{jm}, & P &= (-1)^j; \\ \mathbf{Y}_{jm}^{(m)} &= \mathbf{n} \times \mathbf{Y}_{jm}^{(e)}, & P &= (-1)^{j+1}; \\ \mathbf{Y}_{jm}^{(l)} &= \mathbf{n} Y_{jm}, & P &= (-1)^j. \end{aligned} \right\}\tag{7.4}\]
+The parity $P$ is also shown for each vector. The three vectors are orthogonal, $\mathbf{Y}_{jm}^{(l)}$ being longitudinal and $\mathbf{Y}_{jm}^{(e)}$ and $\mathbf{Y}_{jm}^{(m)}$ transverse with respect to $\mathbf{n}$.
+
+The spherical harmonic vectors can be expressed in terms of the scalar spherical harmonics: $\mathbf{Y}_{jm}^{(m)}$ in terms of spherical harmonics of the order $l = j$ only, and $\mathbf{Y}_{jm}^{(e)}$ and $\mathbf{Y}_{jm}^{(l)}$ in terms of those of order $l = j \pm 1$. This is immediately evident on comparing the parities shown in (7.4) with the parity $(-1)^{l+1}$ of a vector field in terms of the order of the spherical harmonics concerned.
+
+The spherical harmonic vectors of any one type are orthonormal:
+\[\int \mathbf{Y}_{jm} \cdot \mathbf{Y}_{j'm'}^* \dd o = \delta_{jj'} \delta_{mm'}.\tag{7.5}\]
+For the vectors $\mathbf{Y}_{jm}^{(l)}$ this is obvious from the normalization condition for the
+% Source PDF 35
+\origpage{21}%
+spherical harmonics $Y_{jm}$. For the vectors $\mathbf{Y}_{jm}^{(e)}$ the normalization integral is
+\[\frac{1}{j(j+1)} \int \nabla_{\mathbf n} Y_{jm} \cdot \nabla_{\mathbf n} Y_{j'm'}^* \dd o = -\frac{1}{j(j+1)} \int Y_{j'm'}^* \nabla^2_{\mathbf n} Y_{jm} \dd o,\]
+and, since $\nabla^2_{\mathbf n} Y_{jm} = -j(j+1) Y_{jm}$, equation (7.5) follows. The normalization for the vectors $\mathbf{Y}_{jm}^{(m)}$ leads to a similar integral.
+
+The spherical harmonic vectors (7.4) could also be derived without the direct verification of equations (7.1) that has been carried out above, using only general arguments concerning the transformational properties of functions. In \S{}6, these arguments were employed to show that a vector function $\mathbf{n}\phi$ corresponds to an angular momentum $j$ which is the same as the order of the spherical harmonics occurring in $\phi$. If we put simply $\phi = Y_{jm}$, the function $\mathbf{n}\phi$ will also correspond to a definite value $m$ of the angular-momentum component. Thus we derive at once the spherical harmonic vectors $\mathbf{Y}_{jm}^{(l)}$. But the discussion of transformational properties in \S{}6 is unaffected if the factor $\mathbf{n}$ in the product $\mathbf{n}\phi$ is replaced by the vector $\nabla_{\mathbf n}$ or by $\mathbf{n} \times \nabla_{\mathbf n}$. This leads to the other two types of spherical harmonic vectors.
+
+Let us now consider the photon wave functions. For an electric photon of type $Ej$, the parity of the vector $\mathbf{A}(\mathbf{k})$ is $(-1)^j$. The spherical harmonic vectors $\mathbf{Y}_{jm}^{(e)}$ and $\mathbf{Y}_{jm}^{(l)}$ possess this parity, but only the former satisfies the transversality condition. For a magnetic photon of type $Mj$, the parity of the vector $\mathbf{A}(\mathbf{k})$ is $(-1)^{j+1}$; only $\mathbf{Y}_{jm}^{(m)}$ has this parity. The wave functions of a photon having a given angular momentum $j$, component thereof $m$, and energy $\omega$, are therefore
+\[\mathbf{A}_{\omega jm}(\mathbf{k}) = \frac{4\pi^2}{\omega^{3/2}} \delta(|\mathbf{k}| - \omega) \mathbf{Y}_{jm}(\mathbf{n}),\tag{7.6}\]
+where $\mathbf{Y}_{jm}$ must be taken as $\mathbf{Y}_{jm}^{(e)}$ and $\mathbf{Y}_{jm}^{(m)}$ for electric and magnetic photons respectively. The given value of the energy is taken into account by the factor $\delta(|\mathbf{k}| - \omega)$.
+
+The functions (7.6) are normalized by the condition
+\[\frac{1}{(2\pi)^4} \int \omega \omega' \mathbf{A}_{\omega' j'm'}^*(\mathbf{k}) \cdot \mathbf{A}_{\omega jm}(\mathbf{k}) \dd^3k = \omega \delta(\omega' - \omega) \delta_{jj'} \delta_{mm'}.\tag{7.7}\]
+For wave functions of the coordinate representation, the condition (7.7) is equivalent to the condition\fn{This condition is of the same type as (2.22). The factor $\delta(\omega' - \omega)$ on the right-hand side appears because we are now considering a field (spherical wave) throughout infinite space instead of in the finite volume $V = 1$.}
+\[\frac{1}{4\pi} \int \{ \mathbf{E}_{\omega' j'm'}^*(\mathbf{r}) \cdot \mathbf{E}_{\omega jm}(\mathbf{r}) + \mathbf{H}_{\omega' j'm'}^*(\mathbf{r}) \cdot \mathbf{H}_{\omega jm}(\mathbf{r}) \} \dd^3x = \omega \delta(\omega' - \omega) \delta_{jj'} \delta_{mm'};\tag{7.8}\]
+the integral on the left, when written in terms of the potentials, is
+\[\frac{1}{2\pi} \int \mathbf{A}_{\omega' j'm'}^*(\mathbf{r}) \cdot \mathbf{A}_{\omega jm}(\mathbf{r}) \omega' \omega \dd^3x,\]
+% Source PDF 36
+\origpage{22}%
+and with
+\[\left. \begin{aligned} \mathbf{A}_{\omega jm}(\mathbf{r}) &= \int \mathbf{A}_{\omega jm}(\mathbf{k}) \e^{\ii \mathbf{k} \cdot \mathbf{r}} \frac{\dd^3k}{(2\pi)^3}, \\ \mathbf{A}_{\omega' j'm'}^*(\mathbf{r}) &= \int \mathbf{A}_{\omega' j'm'}^*(\mathbf{k}') \e^{-\ii \mathbf{k}' \cdot \mathbf{r}} \frac{\dd^3k'}{(2\pi)^3}, \end{aligned} \right\}\tag{7.9}\]
+the integral over $\dd^3x$ gives the delta function $(2\pi)^3 \delta(\mathbf{k}' - \mathbf{k})$. This is eliminated by integrating over $\dd^3k$, and the integral reduces to (7.7).
+
+So far, we have assumed that the potentials are in the transverse gauge, for which the scalar potential $\Phi = 0$. In certain applications, however, other gauges of the spherical wave may be more convenient.
+
+The transformation of the potentials that can be conducted in the momentum representation is
+\[\mathbf{A} \rightarrow \mathbf{A} + \mathbf{n}f(\mathbf{k}), \quad \Phi \rightarrow \Phi + f(\mathbf{k}),\]
+where $f(\mathbf{k})$ is an arbitrary function. In the present case we shall choose it so that the new potentials are expressed in terms of the same spherical harmonics and again have a definite parity. For an electric photon, these conditions limit the choice of potentials to the following:
+\[\left. \begin{aligned} \mathbf{A}_{\omega jm}^{(e)}(\mathbf{k}) &= \frac{4\pi^2}{\omega^{3/2}} \delta(|\mathbf{k}| - \omega)(\mathbf{Y}_{jm}^{(e)} + C\mathbf{n}Y_{jm}), \\ \Phi_{\omega jm}^{(e)}(\mathbf{k}) &= \frac{4\pi^2}{\omega^{3/2}} \delta(|\mathbf{k}| - \omega)C Y_{jm}, \end{aligned} \right\}\tag{7.10}\]
+where $C$ is an arbitrary constant. For a magnetic photon, this addition to $\mathbf{A}^{(m)}(\mathbf{k})$ would leave it without a definite parity, and (7.6) is therefore the only possible choice under these conditions.
+
+The probability that a photon having a definite angular momentum and parity will be recorded as moving in a direction $\mathbf{n}$ which lies in the solid-angle element $\dd o$ is, according to (3.5) and (7.6),
+\[w(\mathbf{n}) \dd o = |\mathbf{Y}_{jm}^{(e)}(\mathbf{n})|^2 \dd o.\tag{7.11}\]
+This is the expression for an $E$ photon, but, since $|\mathbf{Y}_{jm}^{(m)}|^2 = |\mathbf{Y}_{jm}^{(e)}|^2$, the probability distribution $w(\mathbf{n})$ is the same for both types of photon.
+
+The squared modulus $|\mathbf{Y}_{jm}^{(e)}|^2$ is independent of the azimuthal angle $\phi$, since the factors $\e^{\pm \ii m\phi}$ in the spherical harmonic functions cancel. The probability distribution $w(\mathbf{n})$ is therefore symmetrical about the $z$-axis. Moreover, since each of the spherical harmonic vectors has a definite parity, their squared moduli are unaffected by inversion, i.e.~by the change of polar angle $\theta \rightarrow \pi - \theta$; this means that the expansion of the function $w(\theta)$ in Legendre polynomials will contain only those of even order. The determination of the expansion coefficients is equivalent to a calculation of the integrals of products of three spherical harmonic functions,
+% Source PDF 37
+\origpage{23}%
+followed by summation over components. These processes are effected by means of the formulae derived in \emph{QM}, \S{}\S{}107, 108, and the result is
+\[\begin{aligned}
+w(\theta)&=(-1)^{m+1}\frac{(2j+1)^2}{4\pi}\sum_{n=0}^\infty(4n+1)\\
+&\quad{}\times\threej{j}{j}{2n}{0}{0}{0}\threej{j}{j}{2n}{m}{-m}{0}\sixj{j}{j}{2n}{j}{j}{1}P_{2n}(\cos\theta).
+\end{aligned}\tag{7.12}\]
+Finally, we shall give the expressions for the components of the spherical harmonic vectors as expansions in terms of spherical harmonic functions. To do so, we shall use the ``spherical components'' of a vector, defined as in \emph{QM}, \S{}107. These components $f_\lambda$ of a vector $\mathbf{f}$ are
+\[f_0 = \ii f_z, \quad f_{+1} = -\frac{\ii}{\sqrt{2}}(f_x + \ii f_y), \quad f_{-1} = \frac{\ii}{\sqrt{2}}(f_x - \ii f_y).\tag{7.13}\]
+In terms of the ``spherical unit vectors'',
+\[\mathbf{e}^{(0)} = \ii \mathbf{e}^{(z)}, \quad \mathbf{e}^{(+1)} = -\frac{\ii}{\sqrt{2}}(\mathbf{e}^{(x)} + \ii \mathbf{e}^{(y)}), \quad \mathbf{e}^{(-1)} = \frac{\ii}{\sqrt{2}}(\mathbf{e}^{(x)} - \ii \mathbf{e}^{(y)}),\tag{7.14}\]
+where $\mathbf{e}^{(x, y, z)}$ are unit vectors in the direction of $x$, $y$ and $z$, we have
+\[\begin{gathered} \mathbf{f} = \sum_{\lambda} (-1)^{1-\lambda} f_{-\lambda} \mathbf{e}^{(\lambda)}, \quad f_{\lambda} = (-1)^{1-\lambda} \mathbf{f} \cdot \mathbf{e}^{(-\lambda)*} \\ = \mathbf{f} \cdot \mathbf{e}^{(\lambda)}. \end{gathered}\tag{7.15}\]
+The spherical components of the spherical harmonic vectors are expressed in terms of 3j-symbols and spherical harmonic functions as follows:
+\[\left.\begin{aligned}
+(-1)^{j+m+\lambda+1}(\mathbf Y_{jm}^{(e)})_\lambda &=-\sqrt j \threej{j+1}{1}{j}{m+\lambda}{-\lambda}{-m}Y_{j+1,m+\lambda}\\
+&\quad +\sqrt{j+1}\threej{j-1}{1}{j}{m+\lambda}{-\lambda}{-m}Y_{j-1,m+\lambda},\\[4pt]
+(-1)^{j+m+\lambda+1}(\mathbf Y_{jm}^{(m)})_\lambda &=-\sqrt{2j+1}\threej{j}{1}{j}{m+\lambda}{-\lambda}{-m}Y_{j,m+\lambda},\\[4pt]
+(-1)^{j+m+\lambda+1}(\mathbf Y_{jm}^{(l)})_\lambda &=\sqrt{j+1}\threej{j+1}{1}{j}{m+\lambda}{-\lambda}{-m}Y_{j+1,m+\lambda}\\
+&\quad+\sqrt j\threej{j-1}{1}{j}{m+\lambda}{-\lambda}{-m}Y_{j-1,m+\lambda}.
+\end{aligned}\right\}\tag{7.16}\]
+These formulae are derived in the following way. Each of the three spherical harmonic vectors is of the form $\mathbf{Y}_{jm} = \mathbf{a} Y_{jm}$, where $\mathbf{a}$ is one of the three vectors (7.3). Hence
+\[\mathbf{Y}_{jm} = \sum_{l, m'} \langle lm' | \mathbf{a} | jm \rangle Y_{lm'},\]
+% Source PDF 38
+\origpage{24}%
+and the problem is equivalent to that of finding the matrix elements of the vector $\mathbf{a}$ with respect to the eigenfunctions of the orbital angular momentum. According to \emph{QM}, (107.6), we have
+\[\langle lm'|a_\lambda|jm\rangle = \ii (-1)^{j_{\max}-m'} \begin{pmatrix} l & 1 & j \\ -m' & \lambda & m \end{pmatrix} \langle l\Vert\mathbf a\Vert j\rangle,\]
+where $j_{\max}$ is the larger of $l$ and $j$. It is therefore sufficient to know the non-zero reduced matrix elements $\langle l\Vert\mathbf a\Vert j\rangle$. These are given by the formulae
+\[\left. \begin{aligned} \langle l-1\Vert\mathbf n\Vert l\rangle &= \langle l\Vert\mathbf n\Vert l-1\rangle^* = \ii \sqrt{l}, \\ \langle l\Vert \nabla_{\mathbf n}\Vert l-1\rangle &= i(l-1)\sqrt{l}, \\ \langle l-1\Vert \nabla_{\mathbf n}\Vert l\rangle &= i(l+1)\sqrt{l}, \\ \langle l\Vert \mathbf{n} \times \nabla_{\mathbf n}\Vert l\rangle &= \ii \sqrt{[l(l+1)(2l+1)]}. \end{aligned} \right\}\tag{7.17}\]
+\section{The polarization of the photon}
+
+The polarization vector $\mathbf{e}$ acts for the photon as the ``spin part'' of the wave function (with the limitations stated in \S{}6 in connection with the concept of photon spin).
+
+The various cases which can occur with regard to the polarization of the photon are identical with the possible types of polarization of a classical electromagnetic wave (see \emph{Fields}, \S{}48).
+
+Any polarization $\mathbf{e}$ can be represented as a superposition of two mutually orthogonal polarizations $\mathbf{e}^{(1)}$ and $\mathbf{e}^{(2)}$ ($\mathbf{e}^{(1)} \cdot \mathbf{e}^{(2)*} = 0$), chosen in some specified manner. In the resolution
+\[\mathbf{e} = e_1 \mathbf{e}^{(1)} + e_2 \mathbf{e}^{(2)},\tag{8.1}\]
+the squares of the moduli of the coefficients $e_1$ and $e_2$ determine the probabilities that the photon has polarization $\mathbf{e}^{(1)}$ and $\mathbf{e}^{(2)}$ respectively.
+
+These polarizations may be taken to be two mutually perpendicular linear polarizations. We can also resolve any polarization into two circular polarizations having opposite directions of rotation. The vectors of the right-hand and left-hand circular polarizations will be denoted by $\mathbf{e}^{(+1)}$ and $\mathbf{e}^{(-1)}$ respectively; in coordinates $\xi, \eta, \zeta$, with the $\zeta$-axis in the direction of the photon $\mathbf{n} = \mathbf{k}/\omega$,
+\[\mathbf{e}^{(+1)} = -\frac{\ii}{\sqrt{2}} (\mathbf{e}^{(\xi)} + \ii \mathbf{e}^{(\eta)}), \quad \mathbf{e}^{(-1)} = \frac{\ii}{\sqrt{2}} (\mathbf{e}^{(\xi)} - \ii \mathbf{e}^{(\eta)}).\tag{8.2}\]
+The possibility that the photon has two different polarizations (for a given momentum) is equivalent to the statement that each eigenvalue of the momentum is doubly degenerate. This property is closely related to the fact that the mass of the photon is zero.
+
+% Source PDF 39
+\origpage{25}%
+A freely moving particle with non-zero mass always has a rest frame. The intrinsic symmetry properties of the particle, as such, will evidently appear in this particular frame of reference. Symmetry with respect to all possible rotations about the centre (i.e.~with respect to the entire spherical symmetry group) must be considered. The property which describes the symmetry of the particle with respect to this group is its spin $s$; this determines the degree of degeneracy, the number of different wave functions which are transformed into linear combinations of one another being $2s + 1$. In particular, a particle having a vector (three-component) wave function has spin 1.
+
+If the mass of the particle is zero, however, there is no rest frame, since it moves with the velocity of light in every frame of reference. For such a particle, there is always a distinctive direction in space, the direction of the momentum vector $\mathbf{k}$ (the $\zeta$-axis). In such a case there is clearly no symmetry with respect to the whole group of rotations in three dimensions, but only axial symmetry about the preferred axis.
+
+When there is axial symmetry, only the \emph{helicity} of the particle is conserved, i.e.~the component of its angular momentum along the $\zeta$-axis, which we denote by $\lambda$.\fn{This is to be distinguished from $m$, the component of the angular momentum in a specified direction in space (the $z$-axis), which was used in \S{}7.} If we also impose the condition of symmetry under reflections in planes passing through the $\zeta$-axis, the states differing in the sign of $\lambda$ will be mutually degenerate, and when $\lambda \neq 0$ there is therefore twofold degeneracy.\fn{This is the method of classifying the electron terms of the diatomic molecule (\emph{QM}, \S{}78).} The state of a photon having a definite momentum in fact corresponds to one type of these doubly degenerate states. It is described by a ``spin'' wave function which is a vector $\mathbf{e}$ in the $\xi\eta$-plane; the two components of this vector are transformed into combinations of each other by any rotation about the $\zeta$-axis and by any reflection in a plane passing through that axis.
+
+The various cases of the polarization of the photon are in a certain relationship to the possible values of its helicity. The relationship can be deduced from the formulae in \emph{QM} (57.9), which connect the components of a vector wave function with those of the equivalent spinor of rank two.\fn{It is the contravariant spinor components that correspond to the components of the wave function as the probability amplitudes of various values of the angular momentum of the particle (which are here considered).} Vectors $\mathbf{e}$ with only the component $e_\xi - \ii e_\eta$ or $e_\xi + \ii e_\eta$ non-zero correspond to the components $\lambda = +1$ or $-1$ respectively; these are $\mathbf{e} = \mathbf{e}^{(+1)}$ and $\mathbf{e} = \mathbf{e}^{(-1)}$. In other words, the values $\lambda = +1$ and $-1$ correspond to right-hand and left-hand circular polarization of the photon. In \S{}16 the same result will be derived by direct calculation of the eigenfunctions of the spin component operator.
+
+Thus the component of the photon angular momentum along the direction of its motion can have only the two values $\pm 1$; the value zero is not possible.
+
+A state of the photon having a definite momentum and polarization is a pure state, in the sense defined in \emph{QM}, \S{}14; it is described by a wave function, and corresponds to a complete quantum-mechanical description of the state of the particle (the photon). ``Mixed'' photon states are also possible, which correspond to a less complete description by a density matrix only, not a wave function.
+
+% Source PDF 40
+\origpage{26}%
+Let us consider a state of the photon which is mixed as regards its polarization, but corresponds to a definite value of the momentum $\mathbf{k}$. In such a state (called a state of \emph{partial polarization}), a ``coordinate'' wave function exists.
+
+The polarization density matrix of the photon is a tensor $\rho_{\alpha\beta}$ of rank two, in a plane perpendicular to the vector $\mathbf{n}$ (the $\xi\eta$-plane; the suffixes $\alpha, \beta$ take only two values). This tensor is Hermitian:
+\[\rho_{\alpha\beta} = \rho_{\beta\alpha}^*,\tag{8.3}\]
+and is normalized by the condition
+\[\rho_{\alpha\alpha} \equiv \rho_{11} + \rho_{22} = 1.\tag{8.4}\]
+From (8.3), the diagonal components $\rho_{11}$ and $\rho_{22}$ are real, and either is given in terms of the other by (8.4). The component $\rho_{12}$ is complex, and $\rho_{21} = \rho_{12}^*$. The density matrix therefore involves three real parameters.
+
+If the polarization density matrix is known, we can find the probability that the photon has any given polarization $\mathbf{e}$. This probability is determined by the ``projection'' of the tensor $\rho_{\alpha\beta}$ on the direction of the vector $\mathbf{e}$, i.e.~by the quantity
+\[\rho_{\alpha\beta} e_\alpha^* e_\beta.\tag{8.5}\]
+For example, the components $\rho_{11}$ and $\rho_{22}$ are the probabilities of linear polarizations along the $\xi$ and $\eta$ axes. The probability of the two circular polarizations is given by taking the projections along the vectors (8.2):
+\[\frac{1}{2}[1 \pm \ii (\rho_{12} - \rho_{21})].\tag{8.6}\]
+The properties of the tensor $\rho_{\alpha\beta}$ are essentially the same as those of the tensor $J_{\alpha\beta}$ which describes partially polarized light in the classical theory (see \emph{Fields}, \S{}50). Some of these properties are the following.
+
+For a pure state with a definite polarization $\mathbf{e}$, the tensor $\rho_{\alpha\beta}$ reduces to products of components of the vector $\mathbf{e}$:
+\[\rho_{\alpha\beta} = e_\alpha e_\beta^*,\tag{8.7}\]
+and the determinant $|\rho_{\alpha\beta}| = 0$. In the opposite case of an unpolarized photon, all directions of polarization are equally probable, i.e.
+\[\rho_{\alpha\beta} = \frac{1}{2} \delta_{\alpha\beta},\tag{8.8}\]
+and $|\rho_{\alpha\beta}| = \frac{1}{4}$.
+
+In the general case, it is convenient to describe the partial polarization by means of three real Stokes parameters $\xi_1, \xi_2, \xi_3$,\fn{These are not to be confused with the $\xi$-axis.} in terms of which the density matrix can
+% Source PDF 41
+\origpage{27}%
+be written
+\[\rho_{\alpha\beta} = \frac{1}{2} \begin{pmatrix} 1 + \xi_3 & \xi_1 - \ii \xi_2 \\ \xi_1 + \ii \xi_2 & 1 - \xi_3 \end{pmatrix}.\tag{8.9}\]
+All three parameters take values between $-1$ and $+1$. In the unpolarized state, $\xi_1 = \xi_2 = \xi_3 = 0$; for a completely polarized photon, $\xi_1^2 + \xi_2^2 + \xi_3^2 = 1$.
+
+The parameter $\xi_3$ describes the linear polarization along the $\xi$ or $\eta$ axis; the probability that the photon is linearly polarized along these axes is respectively $\frac{1}{2}(1 + \xi_3)$ and $\frac{1}{2}(1 - \xi_3)$. The values $\xi_3 = +1$ and $-1$ therefore correspond to complete polarization in these directions.
+
+The parameter $\xi_1$ describes the linear polarization along directions at angles $\phi = \pm \frac{1}{4}\pi$ to the $\xi$-axis. The probability that the photon is linearly polarized along these directions is respectively $\frac{1}{2}(1 + \xi_1)$ and $\frac{1}{2}(1 - \xi_1)$. This is easily shown by projecting the tensor $\rho_{\alpha\beta}$ on the directions $\mathbf{e} = (1, \pm 1)/\sqrt{2}$.
+
+Finally, the parameter $\xi_2$ represents the degree of circular polarization: according to (8.6), the probability that the photon has right-hand or left-hand circular polarization is respectively $\frac{1}{2}(1 + \xi_2)$ and $\frac{1}{2}(1 - \xi_2)$. Since these two polarizations correspond to helicities $\lambda = \pm 1$, it is clear that $\xi_2$ is the mean value of the helicity of the photon. Moreover, for a pure state with polarization $\mathbf{e}$,
+\[\xi_2 = \ii \mathbf{e} \times \mathbf{e}^* \cdot \mathbf{n}.\tag{8.10}\]
+The quantities $\xi_2$ and $\sqrt{(\xi_1^2 + \xi_3^2)}$ are invariant under Lorentz transformations (see \emph{Fields}, \S{}50).
+
+We shall later encounter the problem of the behaviour of the Stokes parameters under the operation of time reversal. It is easily seen that they are invariant. This property is evidently independent of the state of polarization, and therefore need be proved only for a pure state. In quantum mechanics, time reversal corresponds to replacing the wave function by its complex conjugate (\emph{QM}, \S{}18). For a plane-polarized wave, this implies the changes\fn{The change in the sign of $\mathbf{e}$ is necessary because time reversal changes the sign of the vector potential of the electromagnetic field. The scalar potential, however, does not change sign, and the effect of time reversal on the 4-vector $\mathbf{e}$ is therefore as follows:
+\[(e_0, \mathbf{e}) \rightarrow (e^*, -\mathbf{e}^*).\tag{8.11a}\]}
+\[\mathbf{k} \rightarrow -\mathbf{k}, \quad \mathbf{e} \rightarrow -\mathbf{e}^*.\tag{8.11}\]
+Under this transformation, the symmetrical part
+\[\frac{1}{2}(e_\alpha e_\beta^* + e_\beta e_\alpha^*)\]
+of the density matrix is unchanged, and therefore so are $\xi_1$ and $\xi_3$. The fact that $\xi_2$ is unchanged by this transformation is seen from (8.10), and is also evident from the fact that $\xi_2$ is the mean value of the helicity: the helicity is the component of the angular momentum $\mathbf{j}$ in the direction of $\mathbf{n}$, i.e.~the product $\mathbf{j} \cdot \mathbf{n}$, and both these vectors change sign under time reversal.
+
+% Source PDF 42
+\origpage{28}%
+In later calculations, we shall need the photon density matrix written in four-dimensional form, i.e.~as a certain 4-tensor $\rho_{\mu\nu}$. For a polarized photon described by the 4-vector $e_\mu$, this tensor can naturally be defined as
+\[\rho_{\mu\nu} = e_\mu e_\nu^*.\tag{8.12}\]
+In the three-dimensionally transverse gauge, $e = (0, \mathbf{e})$, and if one of the spatial coordinate axes is taken to be along $\mathbf{n}$ the non-zero components of this 4-tensor are the same as (8.7).
+
+For an unpolarized photon the three-dimensionally transverse gauge corresponds to a tensor $\rho_{\mu\nu}$ having components
+\[\rho_{ik} = \frac{1}{2}(\delta_{ik} - n_i n_k), \quad \rho_{0i} = \rho_{\ii 0} = \rho_{00} = 0;\tag{8.13}\]
+if one of the axes is in the direction of $\mathbf{n}$, the result is again (8.8). It would, however, be inconvenient to use the tensor $\rho_{\mu\nu}$ in this three-dimensional form. But a gauge transformation can be applied, which for the density matrix is
+\[\rho_{\mu\nu} \rightarrow \rho_{\mu\nu} + \chi_\mu k_\nu + \chi_\nu k_\mu,\tag{8.14}\]
+where the $\chi_\mu$ are arbitrary functions. Putting
+\[\chi_0 = -1/4\omega, \quad \chi_i = k_i/4\omega^2,\]
+we obtain instead of (8.13) the simple four-dimensional expression
+\[\rho_{\mu\nu} = -\frac{1}{2}g_{\mu\nu}.\tag{8.15}\]
+The four-dimensional form of the density matrix for a partially polarized photon is easily found by first writing the two-dimensional tensor (8.9) in three-dimensional form:
+\[\begin{aligned} \rho_{ik} = & \frac{1}{2}(e_i^{(1)}e_k^{(1)} + e_i^{(2)}e_k^{(2)}) + \frac{1}{2}\xi_1(e_i^{(1)}e_k^{(2)} + e_i^{(2)}e_k^{(1)}) - \\ & - \frac{1}{2}\ii \xi_2(e_i^{(1)}e_k^{(2)} - e_i^{(2)}e_k^{(1)}) + \frac{1}{2}\xi_3(e_i^{(1)}e_k^{(1)} - e_i^{(2)}e_k^{(2)}), \end{aligned}\]
+where $\mathbf{e}^{(1)}$ and $\mathbf{e}^{(2)}$ are unit vectors along the $\xi$ and $\eta$ axes. The required generalization is obtained on replacing these 3-vectors by real space-like unit 4-vectors $e^{(1)}$, $e^{(2)}$ which are orthogonal to each other and to the photon 4-momentum $k$:
+\[\left. \begin{aligned} e^{(1)2} = e^{(2)2} &= -1, \\ e^{(1)}e^{(2)} &= 0, \\ e^{(1)}k &= e^{(2)}k = 0. \end{aligned} \right\}\tag{8.16}\]
+In one particular frame of reference, $e^{(1)} = (0, \mathbf{e}^{(1)})$ and $e^{(2)} = (0, \mathbf{e}^{(2)})$. Thus the four-dimensional density matrix of the photon is
+\[\begin{aligned} \rho_{\mu\nu} = & \frac{1}{2}(e_\mu^{(1)}e_\nu^{(1)} + e_\mu^{(2)}e_\nu^{(2)}) + \frac{1}{2}\xi_1(e_\mu^{(1)}e_\nu^{(2)} + e_\mu^{(2)}e_\nu^{(1)}) - \\ & - \frac{1}{2}\ii \xi_2(e_\mu^{(1)}e_\nu^{(2)} - e_\mu^{(2)}e_\nu^{(1)}) + \frac{1}{2}\xi_3(e_\mu^{(1)}e_\nu^{(1)} - e_\mu^{(2)}e_\nu^{(2)}). \end{aligned}\tag{8.17}\]
+% Source PDF 43
+\origpage{29}%
+The convenience of any specific choice of the 4-vectors $e^{(1)}, e^{(2)}$ depends on the conditions of the problem concerned.
+
+It must be noted that the conditions (8.16) do not uniquely define the choice of $e^{(1)}$ and $e^{(2)}$. If a 4-vector $e_\mu$ satisfies these conditions, then so does any 4-vector $e_\mu + \chi k_\mu$, since $k^2 = 0$. This non-uniqueness occurs because the density matrix is not invariant under gauge transformations.
+
+The first term in (8.17) corresponds to the unpolarized state. According to (8.15), it can therefore be replaced by $-\frac{1}{2}g_{\mu\nu}$. This change is again equivalent to a certain gauge transformation.
+
+The following formal device is useful in calculations with 4-tensors of the form (8.17) expressed in terms of two independent 4-vectors. We write the tensor (8.17) in the form
+\[\rho_{\mu\nu} = \sum_{a,b=1}^3 \rho^{(ab)} e_\mu^{(a)} e_\nu^{(b)},\]
+and the coefficients $\rho^{(ab)}$ as a two-rowed matrix:
+\[\rho = \begin{pmatrix} \rho^{(11)} & \rho^{(12)} \\ \rho^{(21)} & \rho^{(22)} \end{pmatrix}.\]
+This, like any two-rowed Hermitian matrix, can be written in terms of four independent two-rowed matrices: the Pauli matrices $\sigma_x, \sigma_y, \sigma_z$ and the unit matrix 1. The result is
+\[\rho = \frac{1}{2}(1 + \xi \cdot \sigma), \quad \xi = (\xi_1, \xi_2, \xi_3),\tag{8.18}\]
+as is easily seen by direct comparison with (8.17), using the expressions (18.5) for the Pauli matrices. The combination of the three quantities $\xi_1, \xi_2, \xi_3$ into a ``vector'' $\xi$ is, of course, purely formal and is done only for convenience of notation.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Write the photon density matrix for the case where the coordinate ``axes'' are the circular unit vectors (8.2).
+
+\solution The components $\rho'_{\alpha\beta}$ of the tensor relative to the new axes ($\alpha, \beta = \pm 1$) are obtained by projecting the tensor (8.9) on the unit vectors (8.2):
+\[\begin{aligned} \rho'_{11} &= \rho_{\alpha\beta} e_\alpha^{(+1)*} e_\beta^{(+1)}, & \rho'_{1,-1} &= \rho_{\alpha\beta} e_\alpha^{(+1)*} e_\beta^{(-1)}, \dots; \\ \rho' &= \frac{1}{2} \begin{pmatrix} 1 + \xi_2 & -\xi_3 + \ii \xi_1 \\ -\xi_3 - \ii \xi_1 & 1 - \xi_2 \end{pmatrix}. \end{aligned}\]
+\section{A two-photon system}
+
+By arguments similar to those in \S{}6, we can calculate the number of possible states in a more complicated case, that of a system of two photons (L. Landau, 1948).
+
+% Source PDF 44
+\origpage{30}%
+We shall consider the photons in their centre-of-mass system; their momenta are $\mathbf{k}_1 = -\mathbf{k}_2 \equiv \mathbf{k}$.\fn{This frame of reference always exists except in the case of two photons moving in the same direction. The total momentum $\mathbf{k}_1 + \mathbf{k}_2$ and the total energy $\omega_1 + \omega_2$ of such photons are related in the same way as those of a single photon, and there is therefore no frame of reference in which $\mathbf{k}_1 + \mathbf{k}_2 = 0$.} The wave function of the two-photon system (in the momentum representation) can be written as a three-dimensional tensor of rank two $A_{ik}(\mathbf{n})$, formed by a bilinear combination of the vector wave functions of the two photons; each of the suffixes of this tensor corresponds to one of the photons ($\mathbf{n}$ being a unit vector in the direction of $\mathbf{k}$). The transversality of each photon is expressed by the orthogonality of the tensor $A_{ik}$ to the vector $\mathbf{n}$:
+\[A_{il}n_l = 0, \quad A_{lk}n_l = 0.\tag{9.1}\]
+An interchange of the photons corresponds to an interchange of the suffixes of the tensor $A_{ik}$ and a simultaneous change in the sign of $\mathbf{n}$. Since photons obey Bose statistics, we have
+\[A_{ik}(-\mathbf{n}) = A_{ki}(\mathbf{n}).\tag{9.2}\]
+The tensor $A_{ik}$ is not in general symmetrical with respect to its suffixes. It can be resolved into symmetric and antisymmetric parts: $A_{ik} = s_{ik} + a_{ik}$. The equation (9.2), and the orthogonality conditions (9.1), must evidently apply to each part separately. Hence we have
+\[s_{ik}(-\mathbf{n}) = s_{ik}(\mathbf{n}),\tag{9.3}\]
+\[a_{ik}(-\mathbf{n}) = -a_{ik}(\mathbf{n}).\tag{9.4}\]
+Inversion of the coordinates does not affect the sign of the components of a tensor of rank two, but changes the sign of $\mathbf{n}$. From (9.3), therefore, the wave function $s_{ik}$ is symmetrical under inversion, i.e.~it corresponds to even states of the two-photon system, while the wave function $a_{ik}$ corresponds to odd states.
+
+An antisymmetric tensor of rank two is equivalent (dual) to a certain axial vector $\mathbf{a}$, whose components are given in terms of those of the tensor by
+\[a_i = \frac{1}{2} e_{ikl} a_{kl},\]
+$e_{ikl}$ being the antisymmetric unit tensor; see \emph{Fields}, \S{}6. The orthogonality of the tensor $a_{kl}$ and the vector $\mathbf{n}$ implies that the vectors $\mathbf{a}$ and $\mathbf{n}$ are parallel.\fn{For $a_{ik} = e_{ikl}a_l$, and the orthogonality condition gives $a_{ik}n_k = e_{ikl}a_ln_k = (\mathbf{n} \times \mathbf{a})_i = 0$.} We can therefore write $\mathbf{a} = \mathbf{n}\phi(\mathbf{n})$, where $\phi$ is a scalar; according to (9.4), we must have $\mathbf{a}(-\mathbf{n}) = -\mathbf{a}(\mathbf{n})$, and therefore
+\[\phi(-\mathbf{n}) = \phi(\mathbf{n}).\]
+This equation signifies that the scalar $\phi$ can be formed linearly only from spherical harmonic functions of even order $L$ (including order zero).
+
+% Source PDF 45
+\origpage{31}%
+We see that the transformation properties of the antisymmetric tensor $a_{ik}$ under rotations are equivalent to those of a single scalar (cf.~the second footnote to \S{}6). When the latter is assigned a ``spin'' zero, the angular momentum of the state is found to be $J = L$. Thus the tensor $a_{ik}$ corresponds to odd states of a photon system with even angular momentum $J$.
+
+Let us now consider the symmetric tensor $s_{ik}$. Since this is unaltered when $\mathbf{n}$ changes sign, it corresponds to even states of the photon system. Hence all the components $s_{ik}$ can be expressed in terms of spherical harmonic functions of even order $L$ (including zero). It is well known that any symmetric tensor $s_{ik}$ of rank two can be expressed as the sum of a scalar $s_{ii}$ and a symmetric tensor $s'_{ik}$ with zero trace ($s'_{ii} = 0$).
+
+The scalar $s_{ii}$ can be assigned a ``spin'' zero, and the angular momentum of the corresponding states is therefore $J = L$, i.e.~is even. The tensor $s'_{ik}$ has ``spin'' two (see \emph{QM}, \S{}57). Adding this ``spin'' to the even ``orbital angular momentum'' $L$ by the law of addition of angular momenta, we find that for a given even $J \neq 0$ three states are possible (with $L = J \pm 2$, $J$), and for odd $J \neq 1$ two states (with $L = J \pm 1$). The exceptions are $J = 0$ with one state ($L = 2$) and $J = 1$ with one state ($L = 2$).
+
+In these calculations, however, we have not yet included the condition that the tensor $s_{ik}$ is orthogonal to the vector $\mathbf{n}$. We must therefore subtract, from the numbers of states found above, the numbers of states corresponding to a symmetric tensor of rank 2 ``parallel'' to the vector $\mathbf{n}$. Such a tensor, which we denote by $s''_{ik}$, can be written as
+\[s''_{ik} = n_i b_k + n_k b_i,\]
+where $\mathbf{b}$ is a certain vector. According to (9.3), this vector must be such that $\mathbf{b}(-\mathbf{n}) = -\mathbf{b}(\mathbf{n})$. Thus the tensor $s''_{ik}$ which gives the ``unwanted'' states is equivalent to an odd vector. The latter must be expressible in terms only of spherical harmonics of odd order $L$. Moreover, the vector has a ``spin'' one, and therefore, for any even angular momentum $J \neq 0$, two states are possible (with $L = J \pm 1$), and for any odd $J$ one state (with $L = J$); an exception is $J = 0$ with one state ($L = 1$).
+
+Summarizing the results obtained, we obtain the following table giving the numbers of possible even and odd states of a two-photon system (with zero total momentum) for various values of the total angular momentum $J$:
+\[\left. \begin{array}{ccc} J & \text{even} & \text{odd} \\ 0 & 1 & 1 \\ 1 & 0 & 0 \\ 2k & 2 & 1 \\ 2k + 1 & 1 & 0 \end{array} \right\}\tag{9.5}\]
+where $k$ is any positive integer (not zero). We see that for odd $J$ there are no odd states, and the value $J = 1$ cannot occur.\fn{Another way of deriving these results is given in \S{}70, Problem 1.}
+
+The wave function $A_{ik}$ of the two-photon system determines the correlation between the polarizations of the photons. The probability that both photons
+% Source PDF 46
+\origpage{32}%
+simultaneously have definite polarizations $\mathbf{e}_1$ and $\mathbf{e}_2$ is proportional to
+\[A_{ik} \mathbf{e}_i^* \mathbf{e}_k^*.\]
+Thus, if the polarization $\mathbf{e}_1$ of one photon is given, the polarization $\mathbf{e}_2$ of the other is
+\[e_{2k} \propto A_{ik} \mathbf{e}_i^*.\tag{9.6}\]
+In odd states of the system, $A_{ik}$ is equal to the antisymmetric tensor $a_{ik}$, and
+\[\mathbf{e}_2 \cdot \mathbf{e}_1^* \propto a_{ik} \mathbf{e}_i^* \mathbf{e}_k^* = 0,\]
+so that the polarizations of the two photons are orthogonal. For linear polarization this means that the directions of polarization are perpendicular; for circular polarization, that the directions of rotation are opposite.
+
+An even state with $J = 0$ corresponds to a symmetric tensor which reduces to a scalar,
+\[s_{ik} = \text{constant} \times (\delta_{ik} - n_i n_k).\]
+From (9.6), therefore, we have $\mathbf{e}_1 = \mathbf{e}_2^*$. For linear polarization this means that the directions of polarization are parallel; for circular polarization, that the directions of rotation are again opposite. The latter result is obvious, since when $J = 0$ the sum of the components of the photon angular momenta in the same direction $\mathbf{k}$ must always be zero, because the components in opposite directions $\mathbf{k}_1$ and $\mathbf{k}_2$, i.e.~the helicities, are equal.

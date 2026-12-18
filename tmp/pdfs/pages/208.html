@@ -1,0 +1,51 @@
+<div data-bbox="45 29 87 47" data-label="Page-Header">194</div>
+<div data-bbox="436 29 547 47" data-label="Page-Header">Radiation</div>
+<div data-bbox="905 27 952 45" data-label="Page-Header">§52</div>
+<div data-bbox="47 61 809 82" data-label="Text">
+<p>After <math>n - l - 1</math> integrations by parts, we obtain an integral of the form</p>
+</div>
+<div data-bbox="312 100 676 156" data-label="Equation-Block">
+<math display="block">\int_0^\infty e^{-\rho} \rho^{n+l} \left( \frac{d}{d\rho} \right)^{n-l-1} (\rho L_{n+l-1}^{2l-1}(\rho)) d\rho,</math>
+</div>
+<div data-bbox="47 176 764 196" data-label="Text">
+<p>in which we replace the Laguerre polynomial by its explicit form:</p>
+</div>
+<div data-bbox="302 214 692 251" data-label="Equation-Block">
+<math display="block">L_n^m(\rho) = (-1)^m n! \sum_{k=0}^{n-m} \binom{n}{m+k} \frac{(-\rho)^k}{k!}.</math>
+</div>
+<div data-bbox="45 270 952 309" data-label="Text">
+<p>After the differentiation in the sum, only three terms remain, and the integration is then elementary. The result is simply</p>
+</div>
+<div data-bbox="308 324 952 347" data-label="Equation-Block">
+<math display="block">\langle n, l - 1 \| r \| nl \rangle = i \sqrt{l} \cdot \frac{3}{2} n \sqrt{(n^2 - l^2)}. \quad (52.6)</math>
+</div>
+<div data-bbox="82 365 217 385" data-label="Text">
+<p>The integral</p>
+</div>
+<div data-bbox="308 402 678 459" data-label="Equation-Block">
+<math display="block">\int_0^\infty R_{n', l-1} R_{nl} r^3 dr = \int_0^\infty \chi_{n', l-1}(r \chi_{nl}) dr,</math>
+</div>
+<div data-bbox="45 479 952 555" data-label="Text">
+<p>where <math>\chi_{nl} = r R_{nl}</math>, is the coefficient in the expansion of the function <math>r \chi_{nl}</math> in terms of the orthogonal functions <math>\chi_{n', l-1}</math> (<math>n' = 1, 2, \dots</math>). The sum of the squared moduli of these coefficients is equal to the integral of the square of the expanded function.<sup>†</sup> Hence</p>
+</div>
+<div data-bbox="310 574 952 630" data-label="Equation-Block">
+<math display="block">\sum_{n'} |\langle n', l - 1 \| r \| nl \rangle|^2 = l \int_0^\infty r^2 \chi_{nl}^2 dr. \quad (52.7)</math>
+</div>
+<div data-bbox="45 650 952 689" data-label="Text">
+<p>Using the known expression for the mean square of <math>r</math> in the state <math>nl</math> (see QM, (36.16)), we obtain the sum rule</p>
+</div>
+<div data-bbox="257 714 952 745" data-label="Equation-Block">
+<math display="block">\sum_{n'} |\langle n', l - 1 \| r \| nl \rangle|^2 = \frac{1}{2} l n^2 [5n^2 + 1 - 3l(l+1)]. \quad (52.8)</math>
+</div>
+<div data-bbox="45 764 952 803" data-label="Text">
+<p>For given <math>n, l</math> and large <math>n'</math>, the matrix element of the transition <math>nl \rightarrow n'l'</math> decreases according to</p>
+</div>
+<div data-bbox="387 818 952 841" data-label="Equation-Block">
+<math display="block">|\langle n'l' \| r \| nl \rangle|^2 \propto 3/n'^3, \quad (52.9)</math>
+</div>
+<div data-bbox="45 858 952 916" data-label="Text">
+<p>as can be seen both from the particular expressions (52.4) and from the general formula (52.3). This result is to be expected: the Coulomb levels of energy <math>E' = -1/2n'^2</math> have an almost continuous distribution when <math>n'</math> is large, and the</p>
+</div>
+<div data-bbox="78 936 884 955" data-label="Footnote">
+<p><sup>†</sup> The summation is over states of both the discrete spectrum and the continuous spectrum.</p>
+</div>

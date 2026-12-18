@@ -1,0 +1,39 @@
+<div data-bbox="47 28 100 46" data-label="Page-Header">§121</div>
+<div data-bbox="318 28 681 47" data-label="Page-Header">The Second Born Approximation</div>
+<div data-bbox="907 28 950 45" data-label="Page-Header">539</div>
+<div data-bbox="47 61 950 100" data-label="Text">
+<p>Instead of <math>\xi_1</math> and <math>\xi_2</math> we use the symmetrical combinations <math>x = \xi_1 + \xi_2</math>, <math>y = \xi_1 - \xi_2</math>. The integration over <math>dy</math> from 0 to <math>x</math> is elementary, and gives</p>
+</div>
+<div data-bbox="141 117 855 174" data-label="Equation-Block">
+<math display="block">J_1 = -\frac{i\pi^2}{2|\mathbf{p}|^3} \int_0^1 \frac{x dx}{[bx^2 - 2x + 1 - (\delta^2/\mathbf{p}^2)x - i0][(1-x)^2 - (\delta^2/\mathbf{p}^2)x - i0]^{1/2}}</math>
+</div>
+<div data-bbox="47 190 118 207" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="398 223 602 269" data-label="Equation-Block">
+<math display="block">\begin{aligned} b &amp;= (\mathbf{p}^2 + \mathbf{p} \cdot \mathbf{p}')/2\mathbf{p}^2 \\ &amp;= \cos^2 \frac{1}{2} \theta. \end{aligned}</math>
+</div>
+<div data-bbox="47 288 950 326" data-label="Text">
+<p>To calculate the integral over <math>dx</math> as <math>\delta \rightarrow 0</math>, we divide the range of integration into two parts:</p>
+</div>
+<div data-bbox="224 343 770 403" data-label="Equation-Block">
+<math display="block">\int_0^1 \cdots dx = \int_0^{1-\delta_1} \cdots dx + \int_{1-\delta_1}^1 \cdots dx, \quad 1 \gg \delta_1 \gg \delta/|\mathbf{p}|.</math>
+</div>
+<div data-bbox="47 422 518 441" data-label="Text">
+<p>In the first integral we can put <math>\delta = 0</math>; then†</p>
+</div>
+<div data-bbox="252 458 750 560" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int_0^{1-\delta_1} \cdots dx &amp;= \frac{1}{2(1-b)} \left[ \log \frac{(1-x)^2}{bx^2 - 2x + 1 - i0} \right]_0^{1-\delta_1} \\ &amp;= \frac{1}{2(1-b)} \left[ \log \frac{\delta_1^2}{1-b} + i\pi \right]. \end{aligned}</math>
+</div>
+<div data-bbox="47 579 950 617" data-label="Text">
+<p>In the second integral we can put <math>x = 1</math> everywhere except in the term <math>(1-x)^2</math> and <math>\delta = 0</math> in the first bracket in the denominator. Then‡</p>
+</div>
+<div data-bbox="266 636 725 875" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int_{1-\delta_1}^1 \cdots dx &amp;= -\frac{1}{1-b} \int_0^{\delta_1} \frac{dx'}{[x'^2 - (\delta^2/\mathbf{p}^2)x - i0]^{1/2}} \\ &amp;= -\frac{1}{1-b} \left[ \int_{\delta/|\mathbf{p}|}^{\delta_1} \frac{dx'}{[x'^2 - (\delta^2/\mathbf{p}^2)x - i0]^{1/2}} + i \int_0^{\delta/|\mathbf{p}|} \frac{dx'}{[(\delta^2/\mathbf{p}^2)x - i0]^{1/2}} \right] \\ &amp;= -\frac{1}{1-b} \left[ \log \frac{2|\mathbf{p}|}{\delta} \frac{\delta_1}{1-b} + \frac{1}{2} i\pi \right]. \end{aligned}</math>
+</div>
+<div data-bbox="47 896 950 928" data-label="Footnote">
+<p>† The term <math>i0</math> arises from the rule for avoiding the singularity, which gives the change in the argument of the logarithm between 0 and <math>1 - \delta_1</math>, namely from 0 to <math>-\pi</math> as we pass below the branch point.</p>
+</div>
+<div data-bbox="47 925 950 956" data-label="Footnote">
+<p>‡ Here again the singularity avoidance rule gives the sign of the square root as we go from positive to negative values of the radicand.</p>
+</div>

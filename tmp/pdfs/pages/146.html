@@ -1,0 +1,42 @@
+<div data-bbox="42 27 83 44" data-label="Page-Header">132</div>
+<div data-bbox="329 26 654 44" data-label="Page-Header">Particles in an External Field</div>
+<div data-bbox="898 26 942 43" data-label="Page-Header">§35</div>
+<div data-bbox="42 58 946 97" data-label="Text">
+<p>where <math>p = \sqrt{(\epsilon^2 - m^2)}</math>. The common coefficient here corresponds to the normalization of the radial functions by (24.5).</p>
+</div>
+<div data-bbox="42 98 946 134" data-label="Text">
+<p>The wave functions of the discrete spectrum (<math>\epsilon &lt; m</math>) decrease exponentially as <math>r \rightarrow \infty</math>:</p>
+</div>
+<div data-bbox="268 154 946 189" data-label="Equation-Block">
+<math display="block">f = -\sqrt{\frac{m+\epsilon}{m-\epsilon}} g = \frac{A_0}{r} \exp[-r\sqrt{(m^2-\epsilon^2)}], \quad (35.9)</math>
+</div>
+<div data-bbox="42 212 300 230" data-label="Text">
+<p>where <math>A_0</math> is a constant.</p>
+</div>
+<div data-bbox="42 230 946 421" data-label="Text">
+<p>As in the non-relativistic theory, the phase shifts <math>\delta_\kappa</math> (more precisely, the quantities <math>e^{2i\delta_\kappa} - 1</math>) determine the scattering amplitudes in a given field, as will be further discussed in §37. We shall not pause to investigate here the analytical properties of these amplitudes (cf. QM, §128), but merely note than <math>e^{2i\delta_\kappa}</math> again has, as a function of energy, poles at the points corresponding to the levels for bound states of the particle. The residue of <math>e^{2i\delta_\kappa}</math> at such a pole is related in a certain manner to the coefficient in the asymptotic expression for the corresponding wave function of the discrete spectrum. This relation may be found by a generalization of the non-relativistic formula, QM (128.17). The necessary calculations are entirely similar to those in QM, §128.</p>
+</div>
+<div data-bbox="79 421 804 440" data-label="Text">
+<p>Differentiation of equations (35.5) with respect to the energy gives</p>
+</div>
+<div data-bbox="245 465 720 560" data-label="Equation-Block">
+<math display="block">\begin{aligned} \left( \frac{\partial(rf)}{\partial\epsilon} \right)' + \frac{\kappa}{r} \frac{\partial(rf)}{\partial\epsilon} - (\epsilon + m - U) \frac{\partial(rg)}{\partial\epsilon} &amp;= rg, \\ \left( \frac{\partial(rg)}{\partial\epsilon} \right)' - \frac{\kappa}{r} \frac{\partial(rg)}{\partial\epsilon} + (\epsilon - m - U) \frac{\partial(rf)}{\partial\epsilon} &amp;= -rf. \end{aligned}</math>
+</div>
+<div data-bbox="42 583 946 640" data-label="Text">
+<p>We multiply these two equations by <math>rg</math> and <math>-rf</math> respectively, and the two equations (35.5) by <math>-rg</math> and <math>rf</math>, and add all four term-by-term. After simplification, we have</p>
+</div>
+<div data-bbox="315 661 671 697" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial r} \left[ r^2 \left( g \frac{\partial f}{\partial\epsilon} - f \frac{\partial g}{\partial\epsilon} \right) \right] = r^2 (f^2 + g^2).</math>
+</div>
+<div data-bbox="42 721 438 740" data-label="Text">
+<p>We now integrate with respect to <math>r</math>:</p>
+</div>
+<div data-bbox="314 764 672 818" data-label="Equation-Block">
+<math display="block">r^2 \left( g \frac{\partial f}{\partial\epsilon} - f \frac{\partial g}{\partial\epsilon} \right) = \int_0^r (f^2 + g^2) r^2 dr,</math>
+</div>
+<div data-bbox="42 838 946 896" data-label="Text">
+<p>and take the limit as <math>r \rightarrow \infty</math>. The integral on the right tends to unity, by the normalization condition. On the left-hand side, we use the fact that in the asymptotic region the functions <math>f</math> and <math>g</math> are related by</p>
+</div>
+<div data-bbox="428 916 559 952" data-label="Equation-Block">
+<math display="block">rg = \frac{(rf)'}{\epsilon + m},</math>
+</div>

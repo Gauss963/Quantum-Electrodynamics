@@ -1,0 +1,75 @@
+<div data-bbox="49 30 92 47" data-label="Page-Header">236</div>
+<div data-bbox="369 29 627 48" data-label="Page-Header">Scattering of Radiation</div>
+<div data-bbox="911 29 957 46" data-label="Page-Header">$60</div>
+<div data-bbox="49 64 111 80" data-label="Text">
+<p>in $58$:</p>
+</div>
+<div data-bbox="382 92 610 125" data-label="Equation-Block">
+<math display="block">d_{p0} = -\frac{4\pi ie}{M\omega_{p0}} \sqrt{\frac{\kappa}{2\pi}} \frac{p}{\kappa^2 + p^2},</math>
+</div>
+<div data-bbox="49 136 383 154" data-label="Text">
+<p>with the frequencies <math>\omega_{p0} = (p^2 + \kappa^2)/M</math>.</p>
+</div>
+<div data-bbox="78 152 313 168" data-label="Text">
+<p>The polarizability tensor is</p>
+</div>
+<div data-bbox="317 179 676 212" data-label="Equation-Block">
+<math display="block">\alpha_{ik} = \left\{ \frac{2}{3} \int \frac{\omega_{p0}}{\omega_{p0}^2 - \omega^2} |d_{p0}|^2 \frac{d^3 p}{(2\pi)^3} - \frac{e^2}{2M\omega^2} \right\} \delta_{ik}.</math>
+</div>
+<div data-bbox="49 225 957 283" data-label="Text">
+<p>The first term is due to the virtual excitation of the internal degrees of freedom of the deuteron, and is written in the form (60.11). The second term is due to the action of the wave field on the translational motion of the deuteron as a whole. Since this motion is quasi-classical, the corresponding part of the scattering tensor is given by (59.14), with <math>m</math> replaced by the deuteron mass <math>2M</math>.</p>
+</div>
+<div data-bbox="78 281 540 297" data-label="Text">
+<p>The calculation of <math>\alpha_{ik}</math> depends on that of the integral</p>
+</div>
+<div data-bbox="222 308 770 353" data-label="Equation-Block">
+<math display="block">J = \int_{-\infty}^{\infty} \frac{z^4 dz}{(z^2 + 1)^3 [(z^2 + 1)^2 - \gamma^2]}, \quad z = p/\kappa, \quad \gamma = M\omega/\kappa^2 = \omega/I.</math>
+</div>
+<div data-bbox="49 367 129 382" data-label="Text">
+<p>We have</p>
+</div>
+<div data-bbox="394 395 594 426" data-label="Equation-Block">
+<math display="block">J = \frac{1}{8} \left[ \frac{d}{d\lambda} \left( \frac{1}{\lambda} \frac{dJ_0}{d\lambda} \right) \right]_{\lambda=1},</math>
+</div>
+<div data-bbox="49 440 105 455" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="354 464 634 508" data-label="Equation-Block">
+<math display="block">J_0 = \frac{1}{2} \int_{-\infty}^{\infty} \frac{z^4 dz}{(z^2 + \lambda^2) [(z^2 + 1)^2 - \gamma^2]}.</math>
+</div>
+<div data-bbox="49 523 956 555" data-label="Text">
+<p>When <math>\gamma &lt; 1</math>, the integrand has poles at the points <math>i\lambda</math>, <math>i\sqrt{1+\gamma}</math>, <math>i\sqrt{1-\gamma}</math> in the upper half-plane of the complex variable <math>z</math>; the integral <math>J_0</math> can be calculated from the residues at these poles. The result is</p>
+</div>
+<div data-bbox="310 565 680 598" data-label="Equation-Block">
+<math display="block">J = \frac{1}{2} \pi \left\{ \frac{(1+\gamma)^{3/2}}{2\gamma^4} + \frac{(1-\gamma)^{3/2}}{2\gamma^4} - \left( \frac{3}{8\gamma^2} + \frac{1}{\gamma^4} \right) \right\}.</math>
+</div>
+<div data-bbox="76 610 926 627" data-label="Text">
+<p>The total scattering cross-section is expressed in terms of <math>\alpha_{ik}</math> by (60.8), and is (in ordinary units)</p>
+</div>
+<div data-bbox="186 638 807 671" data-label="Equation-Block">
+<math display="block">\sigma = \frac{8\pi}{3} \left( \frac{e^2}{Mc^2} \right)^2 \left| -1 - \frac{4}{3\gamma^2} + \frac{2}{3\gamma^2} [(1+\gamma)^{3/2} + (1-\gamma)^{3/2}] \right|^2 \quad \text{for } \gamma = \hbar\omega/I &lt; 1.</math>
+</div>
+<div data-bbox="49 683 958 727" data-label="Text">
+<p>For <math>\gamma &gt; 1</math> the scattering amplitude (above the deuteron dissociation threshold) is found from that for <math>\gamma &lt; 1</math> by analytical continuation; it has an imaginary part, which must be positive (in accordance with the avoidance rule in (59.17)):</p>
+</div>
+<div data-bbox="205 738 792 771" data-label="Equation-Block">
+<math display="block">\sigma = \frac{8\pi}{3} \left( \frac{e^2}{Mc^2} \right)^2 \left| -1 - \frac{4}{3\gamma^2} + \frac{2}{3\gamma^2} (\gamma + 1)^{3/2} + i \frac{2}{3\gamma^2} (\gamma - 1)^{3/2} \right|^2 \quad \text{for } \gamma &gt; 1.</math>
+</div>
+<div data-bbox="49 782 958 813" data-label="Text">
+<p>When <math>\gamma \gg 1</math> we have <math>\sigma = (8\pi/3)(e^2/Mc^2)^2</math>, which agrees, as it should, with (non-relativistic) scattering by a free proton.</p>
+</div>
+<div data-bbox="78 811 417 828" data-label="Text">
+<p>The angular distribution of radiation is</p>
+</div>
+<div data-bbox="378 838 617 856" data-label="Equation-Block">
+<math display="block">d\sigma = \sigma \cdot i^3 (1 + \cos^2 \theta) d\omega/4\pi,</math>
+</div>
+<div data-bbox="49 867 824 885" data-label="Text">
+<p>where <math>\theta</math> is the scattering angle. If the scattering amplitude is defined by (59.24), we have</p>
+</div>
+<div data-bbox="340 894 653 927" data-label="Equation-Block">
+<math display="block">\text{im } f(0) = \frac{2e^2}{3Mc^2} \frac{(\gamma - 1)^{3/2}}{\gamma^2} \quad \text{for } \gamma &gt; 1.</math>
+</div>
+<div data-bbox="52 939 958 957" data-label="Text">
+<p>According to the optical theorem (59.26), this quantity must equal <math>\omega\sigma_i/4\pi</math>, where <math>\sigma_i</math> is the total</p>
+</div>

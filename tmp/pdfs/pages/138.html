@@ -1,0 +1,54 @@
+<div data-bbox="46 28 87 46" data-label="Page-Header">124</div>
+<div data-bbox="332 27 657 45" data-label="Page-Header">Particles in an External Field</div>
+<div data-bbox="905 26 950 43" data-label="Page-Header">§33</div>
+<div data-bbox="48 61 955 100" data-label="Text">
+<p>The density <math>\rho = \psi^* \psi = \phi^* \phi + \chi^* \chi</math>. The second term must be omitted in the first approximation, so that <math>\rho = |\phi|^2</math>, as would be expected for Schrödinger's equation.</p>
+</div>
+<div data-bbox="85 101 327 118" data-label="Text">
+<p>The current density is</p>
+</div>
+<div data-bbox="390 139 624 190" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathbf{j} &amp;= c \psi^* \alpha \psi \\ &amp;= c (\phi^* \sigma \chi + \chi^* \sigma \phi). \end{aligned}</math>
+</div>
+<div data-bbox="48 215 395 233" data-label="Text">
+<p>We substitute here, from (33.4),</p>
+</div>
+<div data-bbox="336 259 656 345" data-label="Equation-Block">
+<math display="block">\begin{aligned} \chi &amp;= \frac{1}{2mc} \sigma \cdot \left( -i\hbar \nabla - \frac{e}{c} \mathbf{A} \right) \phi, \\ \chi^* &amp;= \frac{1}{2mc} \left( i\hbar \nabla - \frac{e}{c} \mathbf{A} \right) \phi^* \cdot \sigma, \end{aligned}</math>
+</div>
+<div data-bbox="48 371 953 390" data-label="Text">
+<p>and transform the products containing two factors <math>\sigma</math> by means of (33.5) in the form</p>
+</div>
+<div data-bbox="253 414 954 432" data-label="Equation-Block">
+<math display="block">(\sigma \cdot \mathbf{a}) \sigma = \mathbf{a} + i \sigma \times \mathbf{a}, \quad \sigma (\sigma \cdot \mathbf{a}) = \mathbf{a} + i \mathbf{a} \times \sigma. \quad (33.9)</math>
+</div>
+<div data-bbox="48 457 189 474" data-label="Text">
+<p>The result is</p>
+</div>
+<div data-bbox="204 500 954 535" data-label="Equation-Block">
+<math display="block">\mathbf{j} = \frac{i\hbar}{2m} (\phi \nabla \phi^* - \phi^* \nabla \phi) - \frac{e}{mc} \mathbf{A} \phi^* \phi + \frac{\hbar}{2m} \text{curl} (\phi^* \sigma \phi), \quad (33.10)</math>
+</div>
+<div data-bbox="46 562 873 581" data-label="Text">
+<p>in agreement with the expression in the non-relativistic theory, QM (115.4).</p>
+</div>
+<div data-bbox="46 581 954 637" data-label="Text">
+<p>Let us now derive† the second approximation, continuing the expansion as far as terms of order <math>1/c^2</math>, and assuming that there is only an electric external field (<math>\mathbf{A} = 0</math>).</p>
+</div>
+<div data-bbox="84 637 801 656" data-label="Text">
+<p>First, we note that, when terms <math>\sim 1/c^2</math> are included, the density is</p>
+</div>
+<div data-bbox="294 679 697 715" data-label="Equation-Block">
+<math display="block">\rho = |\phi|^2 + |\chi|^2 = |\phi|^2 + \frac{\hbar^2}{4m^2 c^2} |\sigma \cdot \nabla \phi|^2.</math>
+</div>
+<div data-bbox="48 742 955 836" data-label="Text">
+<p>This differs from the Schrödinger expression. In order to find (in the second approximation) the wave equation corresponding to Schrödinger's equation, we must replace <math>\phi</math> by another (two-component) function <math>\phi_{\text{Sch}}</math>, for which the time-independent integral would be of the form <math>\int |\phi_{\text{Sch}}|^2 d^3x</math>, as it should be for Schrödinger's equation.</p>
+</div>
+<div data-bbox="84 836 759 855" data-label="Text">
+<p>To obtain the required transformation, we write the condition</p>
+</div>
+<div data-bbox="191 877 799 913" data-label="Equation-Block">
+<math display="block">\int \phi_{\text{Sch}}^* \phi_{\text{Sch}} d^3x = \int \left\{ \phi^* \phi + \frac{\hbar^2}{4m^2 c^2} (\nabla \phi^* \cdot \sigma) (\sigma \cdot \nabla \phi) \right\} d^3x</math>
+</div>
+<div data-bbox="88 937 774 954" data-label="Footnote">
+<p>† The method used here is due to V. B. Berestetskií and L. D. Landau (1949).</p>
+</div>

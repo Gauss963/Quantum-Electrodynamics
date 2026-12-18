@@ -1,0 +1,42 @@
+<div data-bbox="48 28 90 45" data-label="Page-Header">352</div>
+<div data-bbox="366 27 629 45" data-label="Page-Header">Interaction of Electrons</div>
+<div data-bbox="906 27 949 45" data-label="Page-Header">§85</div>
+<div data-bbox="48 60 952 98" data-label="Text">
+<p>where <math>D(\omega, \mathbf{k})</math> is given by (76.8). In the <math>\omega - \mathbf{r}</math> representation, the relationship is correspondingly</p>
+</div>
+<div data-bbox="289 116 952 152" data-label="Equation-Block">
+<math display="block">D_{ik}(\omega, \mathbf{r}) = - \left( \delta_{ik} + \frac{1}{\omega^2} \frac{\partial^2}{\partial x_i \partial x_k} \right) D(\omega, \mathbf{r}). \quad (85.15)</math>
+</div>
+<div data-bbox="48 178 912 197" data-label="Text">
+<p>Substitution of <math>D(\omega, \mathbf{r})</math> from (76.16), and carrying out the differentiations, gives</p>
+</div>
+<div data-bbox="258 217 952 300" data-label="Equation-Block">
+<math display="block">D_{ik}(\omega, \mathbf{r}) = \left[ \delta_{ik} \left( 1 + \frac{i}{|\omega|r} - \frac{1}{\omega^2 r^2} \right) + \frac{x_i x_k}{r^2} \left( \frac{3}{\omega^2 r^2} - \frac{3i}{|\omega|r} - 1 \right) \right] \frac{e^{i|\omega|r}}{r}. \quad (85.16)</math>
+</div>
+<div data-bbox="48 320 952 376" data-label="Text">
+<p>Then, substituting this expression in (85.14), we find by a simple calculation, using the fact that <math>\alpha(\omega)</math> is even, the final expression for the interaction energy of the atoms:</p>
+</div>
+<div data-bbox="152 396 952 452" data-label="Equation-Block">
+<math display="block">U(r) = \frac{i}{\pi r^2} \int_0^\infty \omega^4 \alpha_1(\omega) \alpha_2(\omega) e^{2i\omega r} \left[ 1 + \frac{2i}{\omega r} - \frac{5}{(\omega r)^2} - \frac{6i}{(\omega r)^3} + \frac{3}{(\omega r)^4} \right] d\omega. \quad (85.17)</math>
+</div>
+<div data-bbox="48 474 952 512" data-label="Text">
+<p>This general result can be simplified in the limiting cases of “small” distances (<math>a \ll r \ll \lambda_0</math>) and “large” distances (<math>r \gg \lambda_0</math>).</p>
+</div>
+<div data-bbox="48 512 952 606" data-label="Text">
+<p>When <math>r \ll \lambda_0</math>, the important values in the integral are (see below) <math>\omega \sim \omega_0</math>, where <math>\omega_0 \sim c/\lambda_0</math> are the atomic frequencies, and therefore <math>\omega r \ll 1</math>. Then only the last term in the bracket need be retained, and the exponential may be replaced by unity. Writing the integral as one from <math>-\infty</math> to <math>\infty</math> (with a view to the subsequent calculations), we find</p>
+</div>
+<div data-bbox="335 625 952 680" data-label="Equation-Block">
+<math display="block">U(r) = \frac{3i}{2\pi r^6} \int_{-\infty}^{\infty} \alpha_1(\omega) \alpha_2(\omega) d\omega. \quad (85.18)</math>
+</div>
+<div data-bbox="45 703 952 818" data-label="Text">
+<p>The interaction law at these distances proves to be <math>1/r^6</math>, as it should. The integral in (85.18) is easily calculated, after substitution of <math>\alpha(\omega)</math> from (85.13), by closing the contour of integration with an infinite semicircle in the lower half of the complex <math>\omega</math>-plane; the integral is determined from the residues of the integrand at the poles <math>\omega = \omega_{n0} \sim \omega_0</math>. Assuming (to simplify the result) that the two atoms are identical, we find (in ordinary units)</p>
+</div>
+<div data-bbox="335 836 952 875" data-label="Equation-Block">
+<math display="block">U(r) = - \frac{2}{3r^6} \sum_{n,n'} \frac{|\mathbf{d}_{0n}|^2 |\mathbf{d}_{0n'}|^2}{\hbar(\omega_{n0} + \omega_{n'0})}, \quad (85.19)</math>
+</div>
+<div data-bbox="45 896 784 916" data-label="Text">
+<p>the same as the familiar London’s formula (see QM, §89, Problem).</p>
+</div>
+<div data-bbox="45 915 952 955" data-label="Text">
+<p>In the limit of large distances (<math>r \gg \lambda_0</math>), the important values in the integral are <math>\omega \ll c/r \ll \omega_0</math>; when <math>\omega \gg \omega_0</math>, the integral is made small by the rapidly oscillating</p>
+</div>

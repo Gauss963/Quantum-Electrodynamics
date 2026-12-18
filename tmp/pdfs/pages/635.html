@@ -1,0 +1,52 @@
+<div data-bbox="51 27 104 45" data-label="Page-Header">§137</div>
+<div data-bbox="266 27 723 46" data-label="Page-Header">The Electron–Muon Scattering Amplitude</div>
+<div data-bbox="906 27 950 44" data-label="Page-Header">621</div>
+<div data-bbox="47 60 361 78" data-label="Text">
+<p>with the range of integration</p>
+</div>
+<div data-bbox="280 97 950 116" data-label="Equation-Block">
+<math display="block">\xi_i &gt; \eta_i \quad (i = 1, 2, \dots, n), \quad \sigma &gt; \xi_n, \eta_n &gt; 0. \quad (137.18)</math>
+</div>
+<div data-bbox="47 136 402 154" data-label="Text">
+<p>The total scattering amplitude is</p>
+</div>
+<div data-bbox="352 173 950 209" data-label="Equation-Block">
+<math display="block">M_{fi} = M_{fi}^{(1)} \left[ 1 + \sum_{n=1}^{\infty} J^{(n)}(\sigma) \right]. \quad (137.19)</math>
+</div>
+<div data-bbox="47 230 950 270" data-label="Text">
+<p>To calculate this sum, we use auxiliary functions <math>A^{(n)}(\xi, \eta)</math>, given by the same integrals (137.17) but with ranges of integration</p>
+</div>
+<div data-bbox="249 291 950 312" data-label="Equation-Block">
+<math display="block">\xi_i &gt; \eta_i \quad (i = 1, 2, \dots, n), \quad \xi &gt; \xi_n &gt; 0, \quad \eta &gt; \eta_n &gt; 0 \quad (137.20)</math>
+</div>
+<div data-bbox="47 332 950 373" data-label="Text">
+<p>(i.e. with different limits of integration with respect to <math>\xi_n</math> and <math>\eta_n</math>, instead of uniform limits as in (137.18)). It is evident that <math>M_{fi} = M_{fi}^{(1)} A(\sigma, \sigma)</math>, where</p>
+</div>
+<div data-bbox="319 394 950 431" data-label="Equation-Block">
+<math display="block">A(\xi, \eta) = \sum_{n=0}^{\infty} A^{(n)}(\xi, \eta), \quad A^{(0)} = 1. \quad (137.21)</math>
+</div>
+<div data-bbox="45 453 950 491" data-label="Text">
+<p>The definition of the functions <math>A^{(n)}(\xi, \eta)</math> shows that they satisfy the recurrence relations</p>
+</div>
+<div data-bbox="321 511 714 546" data-label="Equation-Block">
+<math display="block">A^{(n)}(\xi, \eta) = \frac{\alpha}{2\pi} \int d\xi_1 d\eta_1 A^{(n-1)}(\xi_1, \eta_1),</math>
+</div>
+<div data-bbox="45 571 950 610" data-label="Text">
+<p>and summation of this equation with respect to <math>n</math> from 1 to <math>\infty</math> gives an integral equation for the function <math>A(\xi, \eta)</math>:</p>
+</div>
+<div data-bbox="292 629 950 699" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} A(\xi, \eta) &amp;= 1 + \frac{\alpha}{2\pi} \int A(\xi_1, \eta_1) d\xi_1 d\eta_1, \\ \xi_1 &gt; \eta_1, \quad \xi &gt; \xi_1 &gt; 0, \quad \eta &gt; \eta_1 &gt; 0. \end{aligned} \right\} \quad (137.22)</math>
+</div>
+<div data-bbox="45 717 947 756" data-label="Text">
+<p>For the subsequent analysis it will be sufficient to consider <math>A(\xi, \eta)</math> in the range <math>\xi &gt; \eta</math>. Then equation (137.22) can be written</p>
+</div>
+<div data-bbox="287 772 947 831" data-label="Equation-Block">
+<math display="block">A(\xi, \eta) = 1 + \frac{\alpha}{2\pi} \int_0^{\eta} \int_{\eta_1}^{\xi} A(\xi_1, \eta_1) d\xi_1 d\eta_1. \quad (137.23)</math>
+</div>
+<div data-bbox="45 850 548 869" data-label="Text">
+<p>Differentiating this with respect to <math>\eta</math>, we have</p>
+</div>
+<div data-bbox="337 889 947 947" data-label="Equation-Block">
+<math display="block">\frac{\partial A(\xi, \eta)}{\partial \eta} = \frac{\alpha}{2\pi} \int_{\eta}^{\xi} A(\xi_1, \eta) d\xi_1, \quad (137.24)</math>
+</div>
+<div data-bbox="45 978 106 989" data-label="Page-Footer">QE4 - QO</div>

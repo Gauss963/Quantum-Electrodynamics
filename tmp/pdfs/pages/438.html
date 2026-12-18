@@ -1,0 +1,45 @@
+<div data-bbox="47 30 90 47" data-label="Page-Header">424</div>
+<div data-bbox="289 28 706 47" data-label="Page-Header">Interaction of Electrons with Photons</div>
+<div data-bbox="908 27 953 45" data-label="Page-Header">§96</div>
+<div data-bbox="49 62 825 82" data-label="Text">
+<p>QM (131.7). The cross-section for scattering with a given transfer <math>q_{\perp}</math> is</p>
+</div>
+<div data-bbox="364 99 953 137" data-label="Equation-Block">
+<math display="block">d\sigma = |a(q_{\perp})|^2 \frac{d^3k}{(2\pi)^3} \frac{d^2q_{\perp}}{(2\pi)^2}. \quad (96.16)</math>
+</div>
+<div data-bbox="47 157 953 232" data-label="Text">
+<p>Let us now calculate <math>S(\mathbf{p})</math>. In the case of a Coulomb field considered here, the integral in the exponent diverges, in accordance with the phase divergence in Coulomb scattering. The integral must therefore be first calculated between finite limits:</p>
+</div>
+<div data-bbox="270 250 744 366" data-label="Equation-Block">
+<math display="block">\begin{aligned} \int_{-R}^R U dz &amp;= -2\nu \int_0^R \frac{dz}{\sqrt{(\rho^2 + z^2)}} \\ &amp;= -2\nu [\log(R + \sqrt{(R^2 + \rho^2)}) - \log \rho] \\ &amp;\approx -2\nu \log 2R + 2\nu \log \rho \end{aligned}</math>
+</div>
+<div data-bbox="47 385 850 405" data-label="Text">
+<p>(<math>R \gg \rho</math>). The first term, which is a constant, is unimportant, and therefore</p>
+</div>
+<div data-bbox="377 426 950 447" data-label="Equation-Block">
+<math display="block">S(\mathbf{p}) = e^{-2i\nu \log \rho} = \rho^{-2i\nu}. \quad (96.17)</math>
+</div>
+<div data-bbox="45 471 950 510" data-label="Text">
+<p>Substituting (96.9) and (96.17) in (96.15) and integrating over the directions of the vector <math>\mathbf{p}</math> in the xy-plane, we find</p>
+</div>
+<div data-bbox="318 532 953 588" data-label="Equation-Block">
+<math display="block">a(q_{\perp}) \propto \nu \int_0^{\infty} \rho^{-2i\nu} K_1(\chi) J_1(q_{\perp} \rho) \rho d\rho, \quad (96.18)</math>
+</div>
+<div data-bbox="47 613 953 650" data-label="Text">
+<p>where <math>J_1</math> is the Bessel function. The factors not involving <math>\nu = Z\alpha</math> have not been written here.</p>
+</div>
+<div data-bbox="47 651 953 766" data-label="Text">
+<p>We see that the dependence of the amplitude <math>a(q_{\perp})</math> (and therefore of the cross-section (96.16)) on <math>\nu</math> is contained in a separate factor. On the other hand, when <math>\nu \rightarrow 0</math>, the cross-section must tend to its value in the Born approximation. It is therefore immediately clear that the cross-section will differ from the Born value only by a factor which is independent of the electron polarization and hence does not influence the polarization effects.</p>
+</div>
+<div data-bbox="47 766 953 804" data-label="Text">
+<p>The integral (96.18) can be expressed in terms of the hypergeometric function by means of the formula</p>
+</div>
+<div data-bbox="64 823 928 879" data-label="Equation-Block">
+<math display="block">\int_0^{\infty} x^{-\lambda} K_1(ax) J_1(bx) x dx = \frac{b \Gamma(2 - \frac{1}{2}\lambda) \Gamma(1 - \frac{1}{2}\lambda)}{2^{\lambda} a^{3-\lambda}} \left(1 + \frac{b^2}{a^2}\right)^{-1+\frac{1}{2}\lambda} F\left(\frac{1}{2}\lambda, 1 - \frac{1}{2}\lambda, 2, \frac{b^2}{a^2 + b^2}\right).</math>
+</div>
+<div data-bbox="45 898 161 918" data-label="Text">
+<p>This gives</p>
+</div>
+<div data-bbox="237 935 950 956" data-label="Equation-Block">
+<math display="block">a(q_{\perp}) \propto \nu (1 - i\nu) \left(\frac{1}{2}q\right)^{2i\nu} \Gamma^2(1 - i\nu) F(i\nu, 1 - i\nu, 2, z), \quad (96.19)</math>
+</div>

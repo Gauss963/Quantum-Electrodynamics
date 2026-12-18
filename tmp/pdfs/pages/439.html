@@ -1,0 +1,51 @@
+<div data-bbox="48 26 90 44" data-label="Page-Header">
+<p>§96</p>
+</div>
+<div data-bbox="251 25 742 45" data-label="Page-Header">
+<p>Bremsstrahlung in the Ultra-relativistic Case</p>
+</div>
+<div data-bbox="907 26 950 43" data-label="Page-Header">
+<p>425</p>
+</div>
+<div data-bbox="49 60 120 77" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="286 86 953 124" data-label="Equation-Block">
+<math display="block">z = 1 - \frac{m^4 \omega^2}{4q^2 \varepsilon^2 \varepsilon'^2} (1 + \delta^2)^2, \quad \delta = \varepsilon \theta / m; \quad (96.20)</math>
+</div>
+<div data-bbox="47 144 953 182" data-label="Text">
+<p>here we have used the fact that, in region II (see (96.2)), the component of the vector <math>\mathbf{q}</math> parallel to <math>\mathbf{p}</math> is</p>
+</div>
+<div data-bbox="338 190 953 226" data-label="Equation-Block">
+<math display="block">q_{\parallel}^2 \equiv q^2 - \mathbf{q}_{\perp}^2 \approx \frac{m^4 \omega^2}{4\varepsilon^2 \varepsilon'^2} (1 + \delta^2)^2. \quad (96.21)</math>
+</div>
+<div data-bbox="47 247 953 286" data-label="Text">
+<p>This is easily proved, since in that region the angles between the momenta <math>\mathbf{p}</math>, <math>\mathbf{p}'</math> and <math>\mathbf{k}</math> satisfy the conditions (93.15).</p>
+</div>
+<div data-bbox="47 285 953 323" data-label="Text">
+<p>The hypergeometric function in (96.19) can be reduced to the function <math>F(z)</math> in (95.15) by means of the formula</p>
+</div>
+<div data-bbox="157 343 837 379" data-label="Equation-Block">
+<math display="block">F(a, b+1, c+1, z) = \frac{c}{c-a} F(a, b, c, z) + \frac{c(1-z)}{b(a-c)} F'(a, b, c, z).</math>
+</div>
+<div data-bbox="47 399 294 417" data-label="Text">
+<p>The final result is then</p>
+</div>
+<div data-bbox="284 437 953 474" data-label="Equation-Block">
+<math display="block">d\sigma = d\sigma_B \frac{1}{F^2(1)} \left[ F^2(z) + \frac{(1-z)^2}{\nu^2} F'^2(z) \right], \quad (96.22)</math>
+</div>
+<div data-bbox="47 494 953 628" data-label="Text">
+<p>where <math>d\sigma_B</math> is the Born cross-section (93.13) (H. A. Bethe and L. C. Maximon, 1954). When <math>q \gg m^2/\varepsilon</math>, we have <math>z \approx 1</math>, and the whole coefficient of <math>d\sigma_B</math> tends to unity; in this sense formula (96.22), which has been derived for region II, is automatically satisfied for all <math>q \approx m</math>. When <math>q \approx m^2/\varepsilon</math> and the correction factor in (96.22) is different from unity, the vectors <math>\mathbf{p}</math>, <math>\mathbf{p}'</math> and <math>\mathbf{k}</math> are almost coplanar, and the quantities <math>\delta</math> and <math>\delta'</math> are almost equal; this has already been taken into account in (96.22). Thus <math>q^2</math> in the expression (96.20) for <math>z</math> can be written as</p>
+</div>
+<div data-bbox="268 645 953 683" data-label="Equation-Block">
+<math display="block">\frac{q^2}{m^2} = \delta^2 + \delta'^2 - 2\delta\delta' \cos \phi + \frac{m^2 \omega^2}{4\varepsilon^2 \varepsilon'^2} (1 + \delta^2)^2, \quad (96.23)</math>
+</div>
+<div data-bbox="47 704 953 742" data-label="Text">
+<p>i.e. we can put <math>\delta = \delta'</math> in the second term in (93.14), but not in the first term, which does not contain a small coefficient (<math>\sim m^2/\varepsilon^2</math>).</p>
+</div>
+<div data-bbox="47 742 953 893" data-label="Text">
+<p>To find the cross-section integrated over angles, there is no need to repeat the integration: we can proceed as follows (H. Olsen, 1955). Various directions of <math>\mathbf{p}'</math> (for a given energy <math>\varepsilon'</math>) correspond to degeneracy of the final state of the electron. It is evident that the result of summing over states which belong to one degenerate level is independent of how the complete set of these states is chosen. We can therefore use, in summing over directions of <math>\mathbf{p}'</math>, the set of functions <math>\psi_{\varepsilon'\mathbf{p}'}^{(+)}</math> instead of the <math>\psi_{\varepsilon'\mathbf{p}'}^{(-)}</math> which are needed in calculating the differential cross-section, i.e. we can define the bremsstrahlung matrix element as</p>
+</div>
+<div data-bbox="313 911 678 947" data-label="Equation-Block">
+<math display="block">M_{fi}^{\text{br}} = \int \psi_{\varepsilon\mathbf{p}'}^{(+)*}(\boldsymbol{\alpha} \cdot \mathbf{e}^*) e^{-i\mathbf{k} \cdot \mathbf{r}} \psi_{\varepsilon\mathbf{p}}^{(+)} d^3x.</math>
+</div>
