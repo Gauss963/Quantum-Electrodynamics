@@ -1,0 +1,43 @@
+\begin{tikzpicture}[qed]
+\begin{scope}[shift={(-4.03,0)},scale=.86]
+\node at (-2.16,0) {(a)};
+\photonbubble00
+\node at (0,-.78) {$r=2$};
+\end{scope}
+\begin{scope}[shift={(.34,0)}]
+\node at (-1.74,0) {(b)};
+\draw[fermion] (1.36,0)--(.59,0);
+\draw[fermion] (.59,0) to[bend left=54] (-.59,0);
+\draw[virtual] (.59,0) to[bend right=54] (-.59,0);
+\draw[fermion] (-.59,0)--(-1.36,0);
+\node at (0,-.68) {$r=1$};
+\end{scope}
+\begin{scope}[shift={(4.24,-.28)}]
+\node at (-1.13,.22) {(c)};
+\draw[fermion] (.52,-.35)--(0,.56);
+\draw[fermion] (0,.56)--(-.52,-.35);
+\draw[fermion] (-.52,-.35)--(.52,-.35);
+\draw[virtual] (-1.04,-.67)--(-.52,-.35) (1.04,-.67)--(.52,-.35) (0,.56)--(0,1.18);
+\node at (0,-.89) {$r=1$};
+\end{scope}
+\begin{scope}[shift={(-3.65,-2.87)}]
+\node at (-2.2,.87) {(d)};
+\draw[photon] (0,1.92)--node[right] {$k$} (0,1.04);
+\draw[fermion] (1.26,-1.06) node[right] {$p_1$}--(.63,-.01);
+\draw[fermion] (.63,-.01)--node[right=3pt] {$p_1-f$} (0,1.04);
+\draw[fermion] (0,1.04)--node[left=3pt] {$p_2-f$} (-.63,-.01);
+\draw[fermion] (-.63,-.01)--(-1.26,-1.06) node[left] {$p_2$};
+\draw[photon] (.63,-.01)--node[below=2pt] {$f$} (-.63,-.01);
+\node at (0,-1.11) {$r=0$};
+\end{scope}
+\begin{scope}[shift={(2.21,-2.52)}]
+\node at (-1.66,0) {(e)};
+\draw[fermion] (.6,.46)--(-.6,.46);
+\draw[fermion] (-.6,.46)--(-.6,-.46);
+\draw[fermion] (-.6,-.46)--(.6,-.46);
+\draw[fermion] (.6,-.46)--(.6,.46);
+\foreach \x in {1,-1}\foreach \y in {1,-1}
+ \draw[virtual] (.6*\x,.46*\y)--(1.4*\x,1.26*\y);
+\node at (0,-1.45) {$r=0$};
+\end{scope}
+\end{tikzpicture}

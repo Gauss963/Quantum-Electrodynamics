@@ -1,0 +1,163 @@
+\contentsline {chapter}{Preface to the Second Edition}{iii}{chapter*.1}%
+\contentsline {chapter}{From the Preface to the First Edition}{iv}{chapter*.2}%
+\contentsline {chapter}{Notation}{ix}{chapter*.4}%
+\contentsline {chapter}{Introduction}{1}{chapter*.5}%
+\contentsline {section}{\numberline {1}The uncertainty principle in the relativistic case}{1}{section.0.1}%
+\contentsline {chapter}{\numberline {I}Photons}{4}{chapter.1}%
+\contentsline {section}{\numberline {2}Quantization of the free electromagnetic field}{4}{section.1.2}%
+\contentsline {section}{\numberline {3}Photons}{8}{section.1.3}%
+\contentsline {section}{\numberline {4}Gauge invariance}{10}{section.1.4}%
+\contentsline {section}{\numberline {5}The electromagnetic field in quantum theory}{11}{section.1.5}%
+\contentsline {section}{\numberline {6}The angular momentum and parity of the photon}{12}{section.1.6}%
+\contentsline {section}{\numberline {7}Spherical waves of photons}{14}{section.1.7}%
+\contentsline {section}{\numberline {8}The polarization of the photon}{18}{section.1.8}%
+\contentsline {section}{\numberline {9}A two-photon system}{23}{section.1.9}%
+\contentsline {chapter}{\numberline {II}Bosons}{26}{chapter.2}%
+\contentsline {section}{\numberline {10}The wave equation for particles with spin zero}{26}{section.2.10}%
+\contentsline {section}{\numberline {11}Particles and antiparticles}{29}{section.2.11}%
+\contentsline {section}{\numberline {12}Strictly neutral particles}{32}{section.2.12}%
+\contentsline {section}{\numberline {13}The transformations \textit {C}, \textit {P} and \textit {T}}{34}{section.2.13}%
+\contentsline {section}{\numberline {14}The wave equation for a particle with spin one}{39}{section.2.14}%
+\contentsline {section}{\numberline {15}The wave equation for particles with higher integral spins}{42}{section.2.15}%
+\contentsline {section}{\numberline {16}Helicity states of a particle}{43}{section.2.16}%
+\contentsline {chapter}{\numberline {III}Fermions}{49}{chapter.3}%
+\contentsline {section}{\numberline {17}Four-dimensional spinors}{49}{section.3.17}%
+\contentsline {section}{\numberline {18}The relation between spinors and 4-vectors}{51}{section.3.18}%
+\contentsline {section}{\numberline {19}Inversion of spinors}{54}{section.3.19}%
+\contentsline {section}{\numberline {20}Dirac's equation in the spinor representation}{57}{section.3.20}%
+\contentsline {section}{\numberline {21}The symmetrical form of Dirac's equation}{59}{section.3.21}%
+\contentsline {section}{\numberline {22}Algebra of Dirac matrices}{64}{section.3.22}%
+\contentsline {section}{\numberline {23}Plane waves}{66}{section.3.23}%
+\contentsline {section}{\numberline {24}Spherical waves}{69}{section.3.24}%
+\contentsline {section}{\numberline {25}The relation between the spin and the statistics}{72}{section.3.25}%
+\contentsline {section}{\numberline {26}Charge conjugation and time reversal of spinors}{74}{section.3.26}%
+\contentsline {section}{\numberline {27}Internal symmetry of particles and antiparticles}{78}{section.3.27}%
+\contentsline {section}{\numberline {28}Bilinear forms}{80}{section.3.28}%
+\contentsline {section}{\numberline {29}The polarization density matrix}{84}{section.3.29}%
+\contentsline {section}{\numberline {30}Neutrinos}{88}{section.3.30}%
+\contentsline {section}{\numberline {31}The wave equation for a particle with spin 3/2}{91}{section.3.31}%
+\contentsline {chapter}{\numberline {IV}Particles in an External Field}{93}{chapter.4}%
+\contentsline {section}{\numberline {32}Dirac's equation for an electron in an external field}{93}{section.4.32}%
+\contentsline {section}{\numberline {33}Expansion in powers of 1/c}{96}{section.4.33}%
+\contentsline {section}{\numberline {34}Fine structure of levels of the hydrogen atom}{99}{section.4.34}%
+\contentsline {section}{\numberline {35}Motion in a centrally symmetric field}{101}{section.4.35}%
+\contentsline {section}{\numberline {36}Motion in a Coulomb field}{104}{section.4.36}%
+\contentsline {section}{\numberline {37}Scattering in a centrally symmetric field}{109}{section.4.37}%
+\contentsline {section}{\numberline {38}Scattering in the ultra-relativistic case}{111}{section.4.38}%
+\contentsline {section}{\numberline {39}The continuous-spectrum wave functions for scattering in a Coulomb field}{113}{section.4.39}%
+\contentsline {section}{\numberline {40}An electron in the field of an electromagnetic plane wave}{116}{section.4.40}%
+\contentsline {section}{\numberline {41}Motion of spin in an external field}{118}{section.4.41}%
+\contentsline {section}{\numberline {42}Neutron scattering in an electric field}{123}{section.4.42}%
+\contentsline {chapter}{\numberline {V}Radiation}{125}{chapter.5}%
+\contentsline {section}{\numberline {43}The electromagnetic interaction operator}{125}{section.5.43}%
+\contentsline {section}{\numberline {44}Emission and absorption}{127}{section.5.44}%
+\contentsline {section}{\numberline {45}Dipole radiation}{129}{section.5.45}%
+\contentsline {section}{\numberline {46}Electric multipole radiation}{130}{section.5.46}%
+\contentsline {section}{\numberline {47}Magnetic multipole radiation}{134}{section.5.47}%
+\contentsline {section}{\numberline {48}Angular distribution and polarization of the radiation}{136}{section.5.48}%
+\contentsline {section}{\numberline {49}Radiation from atoms: the electric type}{142}{section.5.49}%
+\contentsline {section}{\numberline {50}Radiation from atoms: the magnetic type}{146}{section.5.50}%
+\contentsline {section}{\numberline {51}Radiation from atoms: the Zeeman and Stark effects}{149}{section.5.51}%
+\contentsline {section}{\numberline {52}Radiation from atoms: the hydrogen atom}{151}{section.5.52}%
+\contentsline {section}{\numberline {53}Radiation from diatomic molecules: electronic spectra}{156}{section.5.53}%
+\contentsline {section}{\numberline {54}Radiation from diatomic molecules: vibrational and rotational spectra}{161}{section.5.54}%
+\contentsline {section}{\numberline {55}Radiation from nuclei}{162}{section.5.55}%
+\contentsline {section}{\numberline {56}The photoelectric effect: non-relativistic case}{164}{section.5.56}%
+\contentsline {section}{\numberline {57}The photoelectric effect: relativistic case}{168}{section.5.57}%
+\contentsline {section}{\numberline {58}Photodisintegration of the deuteron}{171}{section.5.58}%
+\contentsline {chapter}{\numberline {VI}Scattering of Radiation}{175}{chapter.6}%
+\contentsline {section}{\numberline {59}The scattering tensor}{175}{section.6.59}%
+\contentsline {section}{\numberline {60}Scattering by freely oriented systems}{183}{section.6.60}%
+\contentsline {section}{\numberline {61}Scattering by molecules}{188}{section.6.61}%
+\contentsline {section}{\numberline {62}Natural width of spectral lines}{191}{section.6.62}%
+\contentsline {section}{\numberline {63}Resonance fluorescence}{194}{section.6.63}%
+\contentsline {chapter}{\numberline {VII}The Scattering Matrix}{196}{chapter.7}%
+\contentsline {section}{\numberline {64}The scattering amplitude}{196}{section.7.64}%
+\contentsline {section}{\numberline {65}Reactions involving polarized particles}{200}{section.7.65}%
+\contentsline {section}{\numberline {66}Kinematic invariants}{203}{section.7.66}%
+\contentsline {section}{\numberline {67}Physical regions}{205}{section.7.67}%
+\contentsline {section}{\numberline {68}Expansion in partial amplitudes}{212}{section.7.68}%
+\contentsline {section}{\numberline {69}Symmetry of helicity scattering amplitudes}{214}{section.7.69}%
+\contentsline {section}{\numberline {70}Invariant amplitudes}{219}{section.7.70}%
+\contentsline {section}{\numberline {71}The unitarity condition}{223}{section.7.71}%
+\contentsline {chapter}{\numberline {VIII}Invariant Perturbation Theory}{227}{chapter.8}%
+\contentsline {section}{\numberline {72}The chronological product}{227}{section.8.72}%
+\contentsline {section}{\numberline {73}Feynman diagrams for electron scattering}{229}{section.8.73}%
+\contentsline {section}{\numberline {74}Feynman diagrams for photon scattering}{234}{section.8.74}%
+\contentsline {section}{\numberline {75}The electron propagator}{236}{section.8.75}%
+\contentsline {section}{\numberline {76}The photon propagator}{240}{section.8.76}%
+\contentsline {section}{\numberline {77}General rules of the diagram technique}{243}{section.8.77}%
+\contentsline {section}{\numberline {78}Crossing invariance}{248}{section.8.78}%
+\contentsline {section}{\numberline {79}Virtual particles}{249}{section.8.79}%
+\contentsline {chapter}{\numberline {IX}Interaction of Electrons}{253}{chapter.9}%
+\contentsline {section}{\numberline {80}Scattering of an electron in an external field}{253}{section.9.80}%
+\contentsline {section}{\numberline {81}Scattering of electrons and positrons by an electron}{256}{section.9.81}%
+\contentsline {section}{\numberline {82}Ionization losses of fast particles}{264}{section.9.82}%
+\contentsline {section}{\numberline {83}Breit's equation}{269}{section.9.83}%
+\contentsline {section}{\numberline {84}Positronium}{275}{section.9.84}%
+\contentsline {section}{\numberline {85}The interaction of atoms at large distances}{278}{section.9.85}%
+\contentsline {chapter}{\numberline {X}Interaction of Electrons with Photons}{283}{chapter.10}%
+\contentsline {section}{\numberline {86}Scattering of a photon by an electron}{283}{section.10.86}%
+\contentsline {section}{\numberline {87}Scattering of a photon by an electron. Polarization effects}{287}{section.10.87}%
+\contentsline {section}{\numberline {88}Two-photon annihilation of an electron pair}{294}{section.10.88}%
+\contentsline {section}{\numberline {89}Annihilation of positronium}{297}{section.10.89}%
+\contentsline {section}{\numberline {90}Synchrotron radiation}{300}{section.10.90}%
+\contentsline {section}{\numberline {91}Pair production by a photon in a magnetic field}{308}{section.10.91}%
+\contentsline {section}{\numberline {92}Electron-nucleus bremsstrahlung. The non-relativistic case}{310}{section.10.92}%
+\contentsline {section}{\numberline {93}Electron-nucleus bremsstrahlung. The relativistic case}{319}{section.10.93}%
+\contentsline {section}{\numberline {94}Pair production by a photon in the field of a nucleus}{327}{section.10.94}%
+\contentsline {section}{\numberline {95}Exact theory of pair production in the ultra-relativistic case}{329}{section.10.95}%
+\contentsline {section}{\numberline {96}Exact theory of bremsstrahlung in the ultra-relativistic case}{335}{section.10.96}%
+\contentsline {section}{\numberline {97}Electron--electron bremsstrahlung in the ultra-relativistic case}{340}{section.10.97}%
+\contentsline {section}{\numberline {98}Emission of soft photons in collisions}{343}{section.10.98}%
+\contentsline {section}{\numberline {99}The method of equivalent photons}{349}{section.10.99}%
+\contentsline {section}{\numberline {100}Pair production in collisions between particles}{354}{section.10.100}%
+\contentsline {section}{\numberline {101}Emission of a photon by an electron in the field of a strong electromagnetic wave}{358}{section.10.101}%
+\contentsline {chapter}{\numberline {XI}Exact Propagators and Vertex Parts}{363}{chapter.11}%
+\contentsline {section}{\numberline {102}Field operators in the Heisenberg representation}{363}{section.11.102}%
+\contentsline {section}{\numberline {103}The exact photon propagator}{365}{section.11.103}%
+\contentsline {section}{\numberline {104}The self-energy function of the photon}{370}{section.11.104}%
+\contentsline {section}{\numberline {105}The exact electron propagator}{372}{section.11.105}%
+\contentsline {section}{\numberline {106}Vertex parts}{375}{section.11.106}%
+\contentsline {section}{\numberline {107}Dyson's equations}{378}{section.11.107}%
+\contentsline {section}{\numberline {108}Ward's identity}{380}{section.11.108}%
+\contentsline {section}{\numberline {109}Electron propagators in an external field}{382}{section.11.109}%
+\contentsline {section}{\numberline {110}Physical conditions for renormalization}{387}{section.11.110}%
+\contentsline {section}{\numberline {111}Analytical properties of photon propagators}{391}{section.11.111}%
+\contentsline {section}{\numberline {112}Regularization of Feynman integrals}{394}{section.11.112}%
+\contentsline {chapter}{\numberline {XII}Radiative Corrections}{397}{chapter.12}%
+\contentsline {section}{\numberline {113}Calculation of the polarization operator}{397}{section.12.113}%
+\contentsline {section}{\numberline {114}Radiative corrections to Coulomb's law}{400}{section.12.114}%
+\contentsline {section}{\numberline {115}Calculation of the imaginary part of the polarization operator from the Feynman integral}{402}{section.12.115}%
+\contentsline {section}{\numberline {116}Electromagnetic form factors of the electron}{406}{section.12.116}%
+\contentsline {section}{\numberline {117}Calculation of electron form factors}{409}{section.12.117}%
+\contentsline {section}{\numberline {118}Anomalous magnetic moment of the electron}{412}{section.12.118}%
+\contentsline {section}{\numberline {119}Calculation of the mass operator}{414}{section.12.119}%
+\contentsline {section}{\numberline {120}Emission of soft photons with non-zero mass}{418}{section.12.120}%
+\contentsline {section}{\numberline {121}Electron scattering in an external field in the second Born approximation}{422}{section.12.121}%
+\contentsline {section}{\numberline {122}Radiative corrections to electron scattering in an external field}{426}{section.12.122}%
+\contentsline {section}{\numberline {123}Radiative shift of atomic levels}{429}{section.12.123}%
+\contentsline {section}{\numberline {124}Radiative shift of mesic-atom levels}{435}{section.12.124}%
+\contentsline {section}{\numberline {125}The relativistic equation for bound states}{436}{section.12.125}%
+\contentsline {section}{\numberline {126}The double dispersion relation}{441}{section.12.126}%
+\contentsline {section}{\numberline {127}Photon-photon scattering}{446}{section.12.127}%
+\contentsline {section}{\numberline {128}Coherent scattering of a photon in the field of a nucleus}{452}{section.12.128}%
+\contentsline {section}{\numberline {129}Radiative corrections to the electromagnetic field equations}{454}{section.12.129}%
+\contentsline {section}{\numberline {130}Photon splitting in a magnetic field}{461}{section.12.130}%
+\contentsline {section}{\numberline {131}Calculation of integrals over four-dimensional regions}{467}{section.12.131}%
+\contentsline {chapter}{\numberline {XIII}Asymptotic Formulae of Quantum Electrodynamics}{471}{chapter.13}%
+\contentsline {section}{\numberline {132}Asymptotic form of the photon propagator for large momenta}{471}{section.13.132}%
+\contentsline {section}{\numberline {133}The relation between unrenormalized and actual charges}{474}{section.13.133}%
+\contentsline {section}{\numberline {134}Asymptotic form of the scattering amplitudes at high energies}{476}{section.13.134}%
+\contentsline {section}{\numberline {135}Separation of the double-logarithmic terms in the vertex operator}{480}{section.13.135}%
+\contentsline {section}{\numberline {136}Double-logarithmic asymptotic form of the vertex operator}{484}{section.13.136}%
+\contentsline {section}{\numberline {137}Double-logarithmic asymptotic form of the electron-muon scattering amplitude}{486}{section.13.137}%
+\contentsline {chapter}{\numberline {XIV}Electrodynamics of Hadrons}{492}{chapter.14}%
+\contentsline {section}{\numberline {138}Electromagnetic form factors of hadrons}{492}{section.14.138}%
+\contentsline {section}{\numberline {139}Electron-hadron scattering}{496}{section.14.139}%
+\contentsline {section}{\numberline {140}The low-energy theorem for bremsstrahlung}{498}{section.14.140}%
+\contentsline {section}{\numberline {141}The low-energy theorem for photon-hadron scattering}{501}{section.14.141}%
+\contentsline {section}{\numberline {142}Multipole moments of hadrons}{503}{section.14.142}%
+\contentsline {section}{\numberline {143}Inelastic electron-hadron scattering}{507}{section.14.143}%
+\contentsline {section}{\numberline {144}Hadron formation from an electron-positron pair}{509}{section.14.144}%
+\contentsline {chapter}{Index}{512}{chapter*.2258}%

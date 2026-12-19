@@ -580,28 +580,30 @@ File: tikzlibrary3d.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 (tikzlibraryintersections.code.tex (pgflibraryintersections.code.tex
 (pgflibraryfpu.code.tex)
 \pgf@intersect@solutions=\count319
-))) (pgfplots.sty (pgfplots.revision.tex)
+)) (tikzlibrarydecorations.pathreplacing.code.tex
+(pgflibrarydecorations.pathreplacing.code.tex))) (pgfplots.sty
+(pgfplots.revision.tex)
 Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
-
-(pgfplots.code.tex (pgfplotscore.code.tex
+ (pgfplots.code.tex (pgfplotscore.code.tex
 \t@pgfplots@toka=\toks42
 \t@pgfplots@tokb=\toks43
 \t@pgfplots@tokc=\toks44
 \pgfplots@tmpa=\dimen289
 \c@pgfplots@coordindex=\count320
 \c@pgfplots@scanlineindex=\count321
- (pgfplotssysgeneric.code.tex))
-(pgfplotslibrary.code.tex) (pgfplotsoldpgfsupp_loader.code.tex)
-(pgfplotsutil.code.tex (pgfplotsliststructure.code.tex)
-(pgfplotsliststructureext.code.tex) (pgfplotsarray.code.tex
+
+(pgfplotssysgeneric.code.tex)) (pgfplotslibrary.code.tex)
+(pgfplotsoldpgfsupp_loader.code.tex) (pgfplotsutil.code.tex
+(pgfplotsliststructure.code.tex) (pgfplotsliststructureext.code.tex)
+(pgfplotsarray.code.tex
 \c@pgfplotsarray@tmp=\count322
-)
-(pgfplotsmatrix.code.tex) (pgfplotstableshared.code.tex
+) (pgfplotsmatrix.code.tex)
+(pgfplotstableshared.code.tex
 \c@pgfplotstable@counta=\count323
 \t@pgfplotstable@a=\toks45
-)
-(pgfplotsdeque.code.tex) (pgfplotsbinary.code.tex (pgfplotsbinary.data.code.tex
-)) (pgfplotsutil.verb.code.tex) (pgflibrarypgfplots.surfshading.code.tex
+) (pgfplotsdeque.code.tex)
+(pgfplotsbinary.code.tex (pgfplotsbinary.data.code.tex))
+(pgfplotsutil.verb.code.tex) (pgflibrarypgfplots.surfshading.code.tex
 \c@pgfplotslibrarysurf@no=\count324
 
 (pgflibrarypgfplots.surfshading.pgfsys-xetex.def
@@ -614,8 +616,6 @@ Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
 (pgfplots.scaling.code.tex) (pgfplotscoordprocessing.code.tex)
 (pgfplots.errorbars.code.tex) (pgfplots.markers.code.tex)
 (pgfplotsticks.code.tex) (pgfplots.paths.code.tex)
-(tikzlibrarydecorations.pathreplacing.code.tex
-(pgflibrarydecorations.pathreplacing.code.tex))
 (tikzlibrarypgfplots.contourlua.code.tex)
 \pgfplots@numplots=\count326
 \pgfplots@xmin@reg=\dimen290
@@ -901,31 +901,31 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 (cover.aux))
 \openout1 = `main.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 155.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 167.
 LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 1
-55.
+67.
  (ts1cmr.fd
 File: ts1cmr.fd 2019/12/16 v2.5j Standard LaTeX font definitions
 )
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 155.
-LaTeX Font Info:    ... okay on input line 155.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 167.
+LaTeX Font Info:    ... okay on input line 167.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -961,11 +961,11 @@ LaTeX Font Info:    ... okay on input line 155.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 155.
-Package microtype Info: Applying patch `item' on input line 155.
-Package microtype Info: Applying patch `toc' on input line 155.
-Package microtype Info: Applying patch `eqnum' on input line 155.
-Package microtype Info: Applying patch `footnote' on input line 155.
+LaTeX Info: Redefining \microtypecontext on input line 167.
+Package microtype Info: Applying patch `item' on input line 167.
+Package microtype Info: Applying patch `toc' on input line 167.
+Package microtype Info: Applying patch `eqnum' on input line 167.
+Package microtype Info: Applying patch `footnote' on input line 167.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
 Package microtype Info: No adjustment of tracking.
@@ -982,7 +982,7 @@ Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring OFF on input line 155.
+Package hyperref Info: Link coloring OFF on input line 167.
 (nameref.sty
 Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
  (refcount.sty
@@ -992,14 +992,14 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 )
 \c@section@level=\count360
 )
-LaTeX Info: Redefining \ref on input line 155.
-LaTeX Info: Redefining \pageref on input line 155.
-LaTeX Info: Redefining \nameref on input line 155.
+LaTeX Info: Redefining \ref on input line 167.
+LaTeX Info: Redefining \pageref on input line 167.
+LaTeX Info: Redefining \nameref on input line 167.
  (main.out) (main.out)
 \@outlinefile=\write4
 \openout4 = `main.out'.
 
-Package hyperref Info: Option `pageanchor' set `false' on input line 160.
+Package hyperref Info: Option `pageanchor' set `false' on input line 172.
 \openout2 = `cover.aux'.
 
 
@@ -1153,7 +1153,7 @@ Package fontspec Info: Font family 'texgyreheros(8)' created for font
 
 
 ]
-Package hyperref Info: Option `pageanchor' set `true' on input line 163.
+Package hyperref Info: Option `pageanchor' set `true' on input line 175.
  (publication (figures/imprint)
 LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 2
 7.
@@ -1267,322 +1267,121 @@ Chapter V.
 
 ] [126] [127] [128] [129] [130] [131] [132] [133] [134] [135] [136]
 [137] [138] [139] [140] [141] [142] [143] [144] [145] (figures/fig001) [146]
-[147] [148] [149] [150] [151] [152] [153] [154] [155] [156] [157]
-Overfull \hbox (19.25705pt too wide) detected at line 822
-[][]
- []
-
-[158] (figures/fig002) (figures/fig003) [159] (figures/fig004) [160] [161]
-[162] [163] [164] [165] [166] [167]
-Overfull \hbox (1.27837pt too wide) detected at line 1063
-\OML/lmm/m/it/10.95 M[] \OT1/lmr/m/n/10.95 = [] [] [] [][]\OML/lmm/m/it/10.95 x
-:
- []
-
-[168] [169] [170] [171] [172]) (chapter6 [173]
+[147] [148] [149] [150] [151] [152] [153] [154] [155] [156] [157] [158]
+(figures/fig002) (figures/fig003) [159] (figures/fig004) [160] [161] [162]
+[163] [164] [165] [166] [167] [168] [169] [170] [171] [172] [173]) (chapter6
+[174]
 Chapter VI.
-[174
+[175
 
-] [175] [176] [177] [178] [179] [180] [181] [182] [183] [184] [185]
-[186] [187] [188] [189] [190] [191] [192] [193]) (chapter7 [194]
+] [176] [177] [178] [179] [180] [181] [182] [183] [184] [185] [186]
+[187] [188] [189] [190] [191] [192] [193] [194]) (chapter7 [195]
 Chapter VII.
-[195
+[196
 
-] [196] [197] [198] [199] [200] [201] [202] [203] [204] (figures/fig005)
-(figures/fig006) (figures/fig007) [205] (figures/fig008) (figures/fig009)
-[206] [207] (figures/fig010) [208] (figures/fig011) (figures/fig012) [209]
-[210] [211]
-Overfull \hbox (230.60497pt too wide) detected at line 428
-[]\OML/lmm/m/it/10.95 ^^[ \OT1/lmr/m/n/10.95 = [] [](\OMS/lmsy/m/n/10.95 ^^@\OT
-1/lmr/m/n/10.95 1)[](2\OML/lmm/m/it/10.95 J \OT1/lmr/m/n/10.95 + 1)(2\OML/lmm/m
-/it/10.95 J[] \OT1/lmr/m/n/10.95 + 1) \OMS/lmsy/m/n/10.95 ^^B []  ^^B h\OML/lmm
-/m/it/10.95 ^^U[]^^U[]\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 f[]\OMS/lmsy/m/n
-/10.95 j\OML/lmm/m/it/10.95 ^^U[]^^U[]\OMS/lmsy/m/n/10.95 ih\OML/lmm/m/it/10.95
- ^^U[]^^U[]\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 f[]\OMS/lmsy/m/n/10.95 j\OM
-L/lmm/m/it/10.95 ^^U[]^^U[]\OMS/lmsy/m/n/10.95 i[] ^^B []  ^^B []\OT1/lmr/m/n/1
-0.95 (2\OML/lmm/m/it/10.95 L \OT1/lmr/m/n/10.95 + 1) [] [] \OML/lmm/m/it/10.95 
-P[]\OT1/lmr/m/n/10.95 ([] \OML/lmm/m/it/10.95 ^^R\OT1/lmr/m/n/10.95 )\OML/lmm/m
-/it/10.95 ;
- []
+] [197] [198] [199] [200] [201] [202] [203] [204] [205] (figures/fig005)
+(figures/fig006) (figures/fig007) [206] (figures/fig008) (figures/fig009)
+[207] [208] (figures/fig010) [209] (figures/fig011) (figures/fig012) [210]
+[211] [212
 
-[212] [213] [214] [215] [216] [217] [218] [219] [220] [221] [222] [223])
-(chapter8 [224]
+] [213] [214] [215] [216] [217] [218] [219]
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <12> on input line 579.
+ [220] [221] [222]
+[223] [224] [225]) (chapter8 [226]
 Chapter VIII.
-[225
+[227
 
-] [226] [227]
-Overfull \hbox (126.1472pt too wide) detected at line 102
-\OT1/lmr/m/n/10.95 (73\OML/lmm/m/it/10.95 :\OT1/lmr/m/n/10.95 5) = [] [] + [] [
-] + [] [] + [] []\OML/lmm/m/it/10.95 ;
- []
-
-[228]
-Overfull \hbox (37.54907pt too wide) detected at line 104
-\OMS/lmsy/m/n/10.95 h\OT1/lmr/m/n/10.95 34\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10
-.95 Tj[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 x\OT1/lmr/m/n/10.95 )\OML/lmm/m
-/it/10.95 j[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 x[]\OT1/lmr/m/n/10.95 )\OM
-S/lmsy/m/n/10.95 j\OT1/lmr/m/n/10.95 12\OMS/lmsy/m/n/10.95 i \OT1/lmr/m/n/10.95
- = ([]\OML/lmm/m/it/10.95 ^^M[] []\OT1/lmr/m/n/10.95 )([]\OML/lmm/m/it/10.95 ^^
-M[] []\OT1/lmr/m/n/10.95 ) + ([]\OML/lmm/m/it/10.95 ^^M[] []\OT1/lmr/m/n/10.95 
-)([]\OML/lmm/m/it/10.95 ^^M[] []\OT1/lmr/m/n/10.95 ) \OMS/lmsy/m/n/10.95 ^^@ \O
-T1/lmr/m/n/10.95 ([]\OML/lmm/m/it/10.95 ^^M[] []\OT1/lmr/m/n/10.95 )([]\OML/lmm
-/m/it/10.95 ^^M[] []\OT1/lmr/m/n/10.95 ) \OMS/lmsy/m/n/10.95 ^^@ \OT1/lmr/m/n/1
-0.95 ([]\OML/lmm/m/it/10.95 ^^M[] []\OT1/lmr/m/n/10.95 )([]\OML/lmm/m/it/10.95 
-^^M[] []\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 :
- []
-
-[229]
-Overfull \hbox (75.53998pt too wide) detected at line 136
-\OML/lmm/m/it/10.95 M[] \OT1/lmr/m/n/10.95 = \OMS/lmsy/m/n/10.95 ^^@\OML/lmm/m/
-it/10.95 e[]\OT1/lmr/m/n/10.95 ([](\OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 )\
-OML/lmm/m/it/10.95 ^^M[]u\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 p[]\OT1/lmr/m/
-n/10.95 ))\OML/lmm/m/it/10.95 D[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 p[] \O
-MS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 )([](\OMS/lmsy/
-m/n/10.95 ^^@\OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 ^^M
-[]u\OT1/lmr/m/n/10.95 (\OMS/lmsy/m/n/10.95 ^^@\OML/lmm/m/it/10.95 p[]\OT1/lmr/m
-/n/10.95 )) + \OML/lmm/m/it/10.95 e[]\OT1/lmr/m/n/10.95 ([](\OMS/lmsy/m/n/10.95
- ^^@\OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 ^^M[]u\OT1/l
-mr/m/n/10.95 (\OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 ))\OML/lmm/m/it/10.95 D
-[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 p[] \OT1/lmr/m/n/10.95 + \OML/lmm/m/i
-t/10.95 p[]\OT1/lmr/m/n/10.95 )([](\OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 )\
-OML/lmm/m/it/10.95 ^^M[]u\OT1/lmr/m/n/10.95 (\OMS/lmsy/m/n/10.95 ^^@\OML/lmm/m/
-it/10.95 p[]\OT1/lmr/m/n/10.95 ))\OML/lmm/m/it/10.95 :
- []
-
-[230] [231] [232] [233] [234] [235] [236] [237] [238] [239] [240] [241]
-Overfull \hbox (341.74174pt too wide) detected at line 445
-[]
- []
+] [228] [229] (figures/eq73-8) [230] (figures/eq73-13)
+Overfull \vbox (1.27185pt too high) has occurred while \output is active []
 
 
-Overfull \hbox (283.87285pt too wide) detected at line 449
-[]
- []
-
-[242] [243] [244] [245] [246] [247]) (chapter9 [248]
+[231] (figures/eq73-14) [232] (figures/eq73-16) (figures/eq73-17) [233]
+(figures/eq73-19) (figures/eq74-2) (figures/eq74-4) [234] [235]
+(figures/eq74-14) [236] [237] (figures/eq75-14) [238] (figures/eq75-16)
+[239] [240] [241] [242] [243] [244] (figures/eq77-4) (figures/eq77-5) [245]
+(figures/loop77) (figures/chain77) [246] [247] [248] (figures/eq79-1) [249]
+[250] (figures/eq79-6) [251]) (chapter9 [252]
 Chapter IX.
-[249
+(figures/eq80-1) [253
 
-] [250] [251]
-Overfull \hbox (197.41246pt too wide) detected at line 96
-\OMS/lmsy/m/n/10.95 j\OML/lmm/m/it/10.95 M[]\OMS/lmsy/m/n/10.95 j[] ! \OT1/lmr/
-m/n/10.95 16\OML/lmm/m/it/10.95 ^^Y[]e[] [] :
- []
-
-[252]
-Overfull \hbox (86.62828pt too wide) detected at line 108
-[]\OML/lmm/m/it/10.95 ^^[ \OT1/lmr/m/n/10.95 = \OML/lmm/m/it/10.95 r[][] [] ;
- []
-
-
-Overfull \hbox (185.54309pt too wide) detected at line 114
-[]\OML/lmm/m/it/10.95 ^^[ \OT1/lmr/m/n/10.95 = \OML/lmm/m/it/10.95 r[][] [] \OT
-1/lmr/m/n/10.95 = [][] [] []\OML/lmm/m/it/10.95 o \OT1/lmr/m/n/10.95 = [][] [][
-]\OML/lmm/m/it/10.95 o \OT1/lmr/m/n/10.95 ([])\OML/lmm/m/it/10.95 ;
- []
-
-[253]
-Overfull \hbox (88.89949pt too wide) detected at line 136
-[]\OML/lmm/m/it/10.95 ^^[ \OT1/lmr/m/n/10.95 = \OML/lmm/m/it/10.95 r[][] [] :
- []
-
-
-Overfull \hbox (59.4406pt too wide) detected at line 146
-[]\OML/lmm/m/it/10.95 ^^[ \OT1/lmr/m/n/10.95 = []\OML/lmm/m/it/10.95 o[][] [] :
-
- []
-
-[254] [255]
-Overfull \hbox (13.05765pt too wide) detected at line 171
-[][]
- []
-
-[256] [257] [258] [259] [260] [261] [262] [263] [264] [265] [266] [267]
-[268] [269] [270] [271] [272] [273]
-Overfull \hbox (86.56548pt too wide) detected at line 659
-\OMS/lmsy/m/n/10.95 h\OML/lmm/m/it/10.95 S\OT1/lmr/m/n/10.95 (\OT1/lmr/bx/n/10.
-95 r\OT1/lmr/m/n/10.95 )\OMS/lmsy/m/n/10.95 i \OT1/lmr/m/n/10.95 = [] [] []\OML
-/lmm/m/it/10.95 t[]  [] [] []t[]\OMS/lmsy/m/n/10.95 h\OML/lmm/m/it/10.95 T\OT1/
-lmr/m/n/10.95 (\OML/lmm/m/it/10.95 E[]\OT1/lmr/m/n/10.95 (\OT1/lmr/bx/n/10.95 r
-[]\OML/lmm/m/it/10.95 ; t[]\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 E[]\OT1/lmr/
-m/n/10.95 (\OT1/lmr/bx/n/10.95 r[]\OML/lmm/m/it/10.95 ; t[]\OT1/lmr/m/n/10.95 )
-)\OMS/lmsy/m/n/10.95 i ^^B h\OML/lmm/m/it/10.95 T\OT1/lmr/m/n/10.95 (\OML/lmm/m
-/it/10.95 E[]\OT1/lmr/m/n/10.95 (\OT1/lmr/bx/n/10.95 r[]\OML/lmm/m/it/10.95 ; t
-[]\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 E[]\OT1/lmr/m/n/10.95 (\OT1/lmr/bx/n/
-10.95 r[]\OML/lmm/m/it/10.95 ; t[]\OT1/lmr/m/n/10.95 ))\OMS/lmsy/m/n/10.95 ih\O
-ML/lmm/m/it/10.95 T\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 d[]\OT1/lmr/m/n/10.9
-5 (\OML/lmm/m/it/10.95 t[]\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 d[]\OT1/lmr/m
-/n/10.95 (\OML/lmm/m/it/10.95 t[]\OT1/lmr/m/n/10.95 ))\OMS/lmsy/m/n/10.95 ih\OM
-L/lmm/m/it/10.95 T\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 d[]\OT1/lmr/m/n/10.95
- (\OML/lmm/m/it/10.95 t[]\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 d[]\OT1/lmr/m/
-n/10.95 (\OML/lmm/m/it/10.95 t[]\OT1/lmr/m/n/10.95 ))\OMS/lmsy/m/n/10.95 i\OML/
-lmm/m/it/10.95 ;
- []
-
-[274] [275] [276]) (chapter10 [277]
+] [254] [255] [256] [257] [258] [259] [260] [261] [262]
+[263] [264] [265] [266] [267] [268] (figures/breit83) [269] [270] [271]
+(figures/exchange83) [272] [273] [274] [275] [276] [277] [278] (figures/eq85-6)
+[279] [280] [281]) (chapter10 [282]
 Chapter X.
-[278
+[283
 
-]
-Overfull \hbox (12.30612pt too wide) detected at line 45
-[]\OML/lmm/m/it/10.95 ^^[ \OT1/lmr/m/n/10.95 = 8\OML/lmm/m/it/10.95 ^^Yr[][] []
- ;
- []
-
-[279] [280] (figures/fig013) [281] [282] [283] [284] [285] [286] [287] [288]
-[289] [290] [291] [292] [293] (figures/fig014) [294] [295] [296] [297] [298]
-[299] (figures/fig015) [300] (figures/fig016) [301] [302] [303]
-Overfull \hbox (1.71033pt too wide) in paragraph at lines 679--680
-\TU/lmr/m/n/10.95 This section and those following are concerned with the impor
-tant phenomenon of \TU/lmr/m/it/10.95 bremsstrahlung\TU/lmr/m/n/10.95 ,
- []
-
-[304] [305] [306] [307] [308] (figures/fig017) [309] [310] [311]
-Overfull \hbox (16.87015pt too wide) detected at line 865
-[] \OT1/lmr/m/n/10.95 = [] [] \OML/lmm/m/it/10.95 :
- []
-
-[312] [313] [314] [315] [316]
-Overfull \vbox (1.88489pt too high) has occurred while \output is active []
-
-
-[317] [318] [319] [320] [321]
-Overfull \hbox (164.58557pt too wide) detected at line 1125
-[]\OML/lmm/m/it/10.95 ^^[ \OT1/lmr/m/n/10.95 = []\OML/lmm/m/it/10.95 Z[]^^Kr[][
-][]"[] [] ^^N[]^^N[] \OMS/lmsy/m/n/10.95 ^^A []\OML/lmm/m/it/10.95 ^^N[][]^^N[]
-[]^^^;
- []
-
-[322] [323] [324] [325] [326] [327] (figures/fig018) [328] [329] [330] [331]
-[332] [333] [334] [335] [336] [337] [338] [339] [340] [341] [342] [343]
-[344] [345] [346] [347] [348] [349]
-Overfull \hbox (100.71198pt too wide) detected at line 1813
-[]\OMS/lmsy/m/n/10.95 f[] g \OT1/lmr/m/n/10.95 = 4 [] \OML/lmm/m/it/10.95 ;
- []
-
-[350] [351]
-Overfull \hbox (49.42957pt too wide) detected at line 1848
-\OML/lmm/m/it/10.95  [] \OT1/lmr/m/n/10.95 = [] [] \OMS/lmsy/m/n/10.95 ^^B [] [
-] \OML/lmm/m/it/10.95 ;
- []
-
-[352] [353] [354] [355]) (chapter11 [356]
+] [284] [285] (figures/fig013) [286] [287] [288] [289] [290] [291] [292]
+(figures/eq88-1) [293] [294] [295] [296] [297] (figures/annihilation89)
+[298] (figures/fig014) [299] [300] [301] [302] [303] [304] (figures/fig015)
+(figures/fig016) [305] [306] [307] [308] [309] [310] [311] [312] [313]
+(figures/fig017) [314] [315] [316] [317] [318] [319] (figures/eq93-2) [320]
+[321] [322] [323] [324] [325] [326] [327] [328] [329] [330] [331] [332]
+(figures/fig018) [333] [334] [335] [336] [337] [338] [339] (figures/eq97-1a)
+(figures/eq97-1b) [340] [341] [342] (figures/exchange97) (figures/eq97-18)
+(figures/eq98-2) [343] (figures/emission98) [344] [345] (figures/twophotons98)
+[346] [347] [348] (figures/eq99-1) [349] [350] [351] [352] [353]
+(figures/eq100-1) (figures/eq100-2) [354] (figures/eq100-6) [355] [356]
+[357] [358] [359] [360] [361]) (chapter11 [362]
 Chapter XI.
-[357
+[363
 
-] [358] [359] [360] [361] [362] [363] [364] [365] [366] [367] [368]
-[369] [370] [371] [372] [373] [374] [375] [376] [377] [378] [379] [380]
-[381] [382] [383] [384] [385]) (chapter12 [386]
+] [364] [365] (figures/eq103-8) [366] (figures/numerator103)
+(figures/denominator103) (figures/quotient103) (figures/eq103-9)
+(figures/eq103-11) [367] (figures/tadpole103) (figures/compact103)
+(figures/series103) [368] [369] (figures/selfenergy104) [370] [371]
+(figures/tadpole105) [372] (figures/eq105-4) (figures/eq105-5) [373] [374]
+(figures/eq106-4) [375] (figures/eq106-7) (figures/eq106-8) (figures/eq106-10)
+[376] (figures/eq106-11) (figures/eq106-12) [377] (figures/disconnected106)
+(figures/irreducible107) (figures/assignment107) [378] (figures/eq107-1)
+(figures/eq107-3) [379] (figures/external108) [380] (figures/eq108-5)
+(figures/eq108-10) (figures/eq108-11) [381] (figures/derivative108)
+(figures/eq108-15) [382] [383] (figures/eq109-8) (figures/eq109-9)
+(figures/eq109-10) [384] (figures/eq109-13) [385] [386] (figures/eq110-1)
+(figures/eq110-4) [387] [388] (figures/eq110-8) [389] (figures/amplitude110)
+(figures/eq110-16) [390] [391] (figures/eq111-7) [392] [393] (figures/eq112-2)
+[394] [395]) (chapter12 [396]
 Chapter XII.
-[387
+(figures/eq113-1) (figures/pair113) [397
 
-] (figures/fig019) [388] [389] (figures/fig020) [390] [391] [392]
-(figures/fig021) (figures/fig022)
-Overfull \hbox (6.13412pt too wide) has occurred while \output is active
-\TU/lmr/m/sl/10.95 §115.Calculation of the imaginary part of the polarization o
-perator from the Feynman integral \TU/lmr/m/n/10.95 393
- []
-
-[393] [394]
-Overfull \hbox (6.13412pt too wide) has occurred while \output is active
-\TU/lmr/m/sl/10.95 §115.Calculation of the imaginary part of the polarization o
-perator from the Feynman integral \TU/lmr/m/n/10.95 395
- []
-
-[395] [396] [397] [398] [399] [400] [401] [402] [403] [404] [405] [406]
-[407] [408] [409] [410] [411] [412] [413] [414] [415] [416] [417] [418]
-[419] [420] [421] [422] [423] [424] [425]
-Overfull \hbox (262.72615pt too wide) detected at line 1025
-\OML/lmm/m/it/10.95 i\OT1/lmr/m/n/10.95 ^^@[](\OML/lmm/m/it/10.95 p[]; \OMS/lms
-y/m/n/10.95 ^^@\OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 ; \OML/lmm/m/it/10.95 
-p[]; \OMS/lmsy/m/n/10.95 ^^@\OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 ) = \OML/
-lmm/m/it/10.95 i[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 p[]; \OMS/lmsy/m/n/10
-.95 ^^@\OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 ; \OML/lmm/m/it/10.95 p[]; \OM
-S/lmsy/m/n/10.95 ^^@\OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 ) + [] [](\OML/lm
-m/m/it/10.95 p[]; q \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 p[] \OMS/lmsy/m
-/n/10.95 ^^@ \OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 ; \OML/lmm/m/it/10.95 q;
- \OMS/lmsy/m/n/10.95 ^^@\OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 )\OMS/lmsy/m/
-n/10.95 G[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 q\OT1/lmr/m/n/10.95 )\OMS/lm
-sy/m/n/10.95 G[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 q \OMS/lmsy/m/n/10.95 ^
-^@ \OML/lmm/m/it/10.95 p[] \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 p[]\OT1/
-lmr/m/n/10.95 ) \OMS/lmsy/m/n/10.95 ^^B ^^B\OT1/lmr/m/n/10.95 ^^@[](\OML/lmm/m/
-it/10.95 q; \OMS/lmsy/m/n/10.95 ^^@\OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 ; 
-\OML/lmm/m/it/10.95 p[]; q \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 p[] \OMS
-/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 )[][]\OML/lmm/m/i
-t/10.95 q=\OT1/lmr/m/n/10.95 (2\OML/lmm/m/it/10.95 ^^Y\OT1/lmr/m/n/10.95 )[]\OM
-L/lmm/m/it/10.95 :
- []
-
-[426]
-Overfull \hbox (27.85237pt too wide) detected at line 1029
-\OML/lmm/m/it/10.95 i\OT1/lmr/m/n/10.95 ^^@[](\OML/lmm/m/it/10.95 p[]\OT1/lmr/m
-/n/10.95 ; \OMS/lmsy/m/n/10.95 ^^@\OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 ) =
- [] [](\OML/lmm/m/it/10.95 p[]; q \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 p
-[] \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 ; \OML/lmm
-/m/it/10.95 q; \OMS/lmsy/m/n/10.95 ^^@\OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95
- )\OMS/lmsy/m/n/10.95 G[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 q\OT1/lmr/m/n/
-10.95 ) \OMS/lmsy/m/n/10.95 ^^B ^^BG[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 q
- \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 p[] \OMS/lmsy/m/n/10.95 ^^@ \OML/l
-mm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 )^^@[](\OML/lmm/m/it/10.95 q\OT1/lmr/m/n/10
-.95 ; \OML/lmm/m/it/10.95 q \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 p[] \OM
-S/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 )[][]\OML/lmm/m/
-it/10.95 q=\OT1/lmr/m/n/10.95 (2\OML/lmm/m/it/10.95 ^^Y\OT1/lmr/m/n/10.95 )[]
- []
-
-
-Overfull \hbox (2.0492pt too wide) detected at line 1037
-\OT1/lmr/m/n/10.95 i[\OMS/lmsy/m/n/10.95 G[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/1
-0.95 p[]\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 ^^_\OT1/lmr/m/n/10.95 (\OML/lmm
-/m/it/10.95 p[]; \OMS/lmsy/m/n/10.95 ^^@\OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.
-95 )\OMS/lmsy/m/n/10.95 G[]\OT1/lmr/m/n/10.95 (\OMS/lmsy/m/n/10.95 ^^@\OML/lmm/
-m/it/10.95 p[]\OT1/lmr/m/n/10.95 )][] = [] [](\OML/lmm/m/it/10.95 p[]; q \OMS/l
-msy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 p[] \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it
-/10.95 p[]\OT1/lmr/m/n/10.95 ; \OML/lmm/m/it/10.95 q; \OMS/lmsy/m/n/10.95 ^^@\O
-ML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 ^^_[]\OT1/lmr/m/n/
-10.95 (\OML/lmm/m/it/10.95 q; q \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 p[]
- \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 p[]\OT1/lmr/m/n/10.95 )[][]\OML/lm
-m/m/it/10.95 q=\OT1/lmr/m/n/10.95 (2\OML/lmm/m/it/10.95 ^^Y\OT1/lmr/m/n/10.95 )
-[]\OML/lmm/m/it/10.95 ;
- []
-
-[427] [428] [429] [430] [431] (figures/fig023) [432] [433] [434] [435] [436]
-[437] (figures/fig024) [438] [439] [440] [441] [442] [443] [444] [445] [446]
-[447] [448] [449] [450] [451] [452] [453] [454] (figures/fig025) [455] [456])
-(chapter13 [457]
+] (figures/fig019) [398] [399]
+(figures/fig020) [400] [401] [402] (figures/fig021) [403] (figures/fig022)
+[404] [405] [406] [407] [408] (figures/eq117-1) [409] [410] [411]
+(figures/eq118-5) [412] [413] (figures/eq119-1) [414] [415] [416] [417]
+[418] [419] [420] [421] (figures/eq121-1) (figures/eq121-2) [422] [423]
+[424] [425] [426] [427] [428] (figures/eq123-2) [429] [430] [431] [432]
+[433] [434] [435] (figures/eq125-2) (figures/eq125-4) [436] [437]
+(figures/eq125-9) (figures/ladder125) (figures/eq125-10) [438] [439] [440]
+(figures/eq126-1) (figures/eq126-2) [441] (figures/channel126)
+(figures/crossed126) [442] [443] [444] (figures/fig023) [445] (figures/eq127-1)
+[446] [447] [448] [449] [450] (figures/fig024) [451] [452] [453] [454] [455]
+[456] [457] [458] [459] [460] [461] [462] [463] (figures/eq130-15) [464]
+(figures/eq130-16) [465] [466] [467] (figures/fig025) [468] [469]) (chapter13
+[470]
 Chapter XIII.
-[458
+[471
 
-] [459] [460] [461] [462] [463] [464] [465]
-Overfull \hbox (20.32906pt too wide) in paragraph at lines 222--223
-[]\TU/lmr/m/n/10.95 First of all, with the condition (135.3) the single-logarit
-hmic corrections are $\OMS/lmsy/m/n/10.95 ^^X \OT1/lmr/m/n/10.95 (\OML/lmm/m/it
-/10.95 ^^K=^^Y\OT1/lmr/m/n/10.95 ) [](\OML/lmm/m/it/10.95 "[]=m[]\OT1/lmr/m/n/1
-0.95 ) \U/msa/m/n/10.95 .
- []
-
-[466] [467] [468] [469]
-Overfull \hbox (30.45251pt too wide) detected at line 342
-\OML/lmm/m/it/10.95 I[] \OT1/lmr/m/n/10.95 = [] [] []\OML/lmm/m/it/10.95 ;
- []
-
-[470] [471] [472] [473] [474] [475]) (chapter14 [476]
+] (figures/vertex132a) [472] (figures/vertex132b) (figures/eq132-12)
+(figures/eq132-13) [473] [474] [475] [476] (figures/eq134-9) [477]
+(figures/eq134-10) [478] (figures/eq134-11) (figures/eq134-13) [479]
+(figures/eq135-4) [480] [481] [482] [483] (figures/eq136-1) [484] [485]
+[486] (figures/eq137-3) (figures/eq137-5) (figures/eq137-6) [487] [488]
+(figures/eq137-14) [489] [490]) (chapter14 [491]
 Chapter XIV.
-[477
+(figures/eq138-2) [492
 
-] [478] [479] [480]
-Overfull \hbox (142.68217pt too wide) detected at line 108
-[]\OML/lmm/m/it/10.95 ^^[ \OT1/lmr/m/n/10.95 = [] \OMS/lmsy/m/n/10.95 ^^B [] \O
-ML/lmm/m/it/10.95 ;
- []
+] [493] [494] [495] (figures/eq139-2) [496] [497]
+(figures/eq140-2) [498] (figures/eq140-3) (figures/eq140-5) [499] [500]
+(figures/eq141-2) [501] [502] (figures/eq142-1) [503] [504] [505]
+(figures/conversion142) [506] [507] [508] (figures/eq144-1) [509]) [510] (index
+[511
 
-[481] [482] [483] [484] [485] [486] [487] [488] [489] [490] [491] [492]
-[493]) [494] (index [495
-
-] [496
+] [512
 
 
-] [497] [498]) [499] (main.aux (cover.aux))
+] [513] [514]) [515] (main.aux (cover.aux))
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: B7C60C6D340FDB9405EC9FA38143DE41;40751.
+(rerunfilecheck)             Checksum: E20A0E7DC0675F035273E1B85F0AD5E7;40754.
  )
-Output written on main.xdv (512 pages, 13208528 bytes).
+Output written on main.xdv (528 pages, 14105144 bytes).

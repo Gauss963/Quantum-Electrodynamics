@@ -145,7 +145,7 @@ where $P$ is a constant factor. On repeating the inversion, we return to the ori
 \origpage{69}%
 and one where
 \[P^2 = -1, \quad P = \pm i.\tag{19.3}\]
-Here it is important to note that the concept of inversion must be defined in the same way for all spinors. It is not permissible for different spinors to behave differently under inversion (i.e.~in accordance with both (19.2) and (19.3)), since in that case it would not be possible to construct a scalar (or a pseudoscalar) from every pair of spinors: if the spinor $\psi^\alpha$ were transformed according to (19.2), and $\phi^\alpha$ according to (19.3), then the quantity $\psi^\alpha \phi_\alpha$ would be multiplied by $\pm i$ under inversion, instead of remaining constant (or simply changing sign).
+Here it is important to note that the concept of inversion must be defined in the same way for all spinors. It is not permissible for different spinors to behave differently under inversion (i.e.~in accordance with both (19.2) and (19.3)), since in that case it would not be possible to construct a scalar (or a pseudoscalar) from every pair of spinors: if the spinor $\psi^\alpha$ were transformed according to (19.2), and $\phi^\alpha$ according to (19.3), then the quantity $\psi^\alpha \phi_\alpha$ would be multiplied by $\pm \ii$ under inversion, instead of remaining constant (or simply changing sign).
 
 It should be emphasized that (whatever the definition of inversion) the assignment of a particular parity $P$ to a spinor has no absolute significance, since spinors change sign on rotation through $2\pi$, and this can always be carried out simultaneously with inversion. The ``relative parity'' of two spinors, defined as the parity of the scalar $\psi^\alpha \phi_\alpha$ formed from them, has absolute significance, however; on rotation through $2\pi$, both spinors change sign, and the indeterminacy therefore does not influence the parity of this scalar.
 
@@ -162,16 +162,16 @@ since the lowering and raising of the same index lead to opposite signs (cf.~(17
 \origpage{70}%
 and (17.9)).\fn{The definition (19.4) is, of course, to some extent arbitrary, since the quantities $\xi^\alpha$ and $\eta_{\dot{\alpha}}$ are independent. For instance, if $\eta_{\dot{\alpha}}$ is replaced by a new spinor $\eta'_{\dot{\alpha}} = \e^{\ii \delta} \eta_{\dot{\alpha}}$, (19.4) is replaced by the equivalent definition
 \[\xi^\alpha \rightarrow \e^{-\ii \delta} \eta'_{\dot{\alpha}}, \quad \eta'_{\dot{\alpha}} \rightarrow \e^{\ii \delta} \xi^\alpha.\]} If, however, inversion is taken in the sense such that $P^2 = -1$, its effect is given by
-\[\xi^\alpha \rightarrow i\eta_{\dot{\alpha}}, \quad \eta_{\dot{\alpha}} \rightarrow \ii \xi^\alpha\tag{19.5}\]
+\[\xi^\alpha \rightarrow \ii \eta_{\dot{\alpha}}, \quad \eta_{\dot{\alpha}} \rightarrow \ii \xi^\alpha\tag{19.5}\]
 or, equivalently,
 \[\xi_\alpha \rightarrow -\ii \eta^{\dot{\alpha}}, \quad \eta^{\dot{\alpha}} \rightarrow -\ii \xi_\alpha.\tag{19.5a}\]
-There is a certain difference between the two definitions of inversion in that with the second definition complex-conjugate spinors are transformed in the same manner: if $\Xi_\alpha = \eta_{\dot\alpha}^*$, $H^{\dot{\alpha}} = \xi^{\alpha*}$, then by (19.5) $\Xi_\alpha \rightarrow -iH^{\dot{\alpha}}$, $H^{\dot{\alpha}} \rightarrow -i\Xi_\alpha$, i.e.~the rule is the same as for $\xi_\alpha$, $\eta^{\dot{\alpha}}$. According to the definition (19.4), however, we should obtain $\Xi_\alpha \rightarrow H^{\dot{\alpha}}$, $H^{\dot{\alpha}} \rightarrow \Xi_\alpha$, which is opposite in sign to the transformation of the spinors $\xi_\alpha$, $\eta^{\dot{\alpha}}$. We shall return in \S{}27 to some possible physical consequences of this difference.
+There is a certain difference between the two definitions of inversion in that with the second definition complex-conjugate spinors are transformed in the same manner: if $\Xi_\alpha = \eta_{\dot\alpha}^*$, $H^{\dot{\alpha}} = \xi^{\alpha*}$, then by (19.5) $\Xi_\alpha \rightarrow -\ii H^{\dot{\alpha}}$, $H^{\dot{\alpha}} \rightarrow -\ii \Xi_\alpha$, i.e.~the rule is the same as for $\xi_\alpha$, $\eta^{\dot{\alpha}}$. According to the definition (19.4), however, we should obtain $\Xi_\alpha \rightarrow H^{\dot{\alpha}}$, $H^{\dot{\alpha}} \rightarrow \Xi_\alpha$, which is opposite in sign to the transformation of the spinors $\xi_\alpha$, $\eta^{\dot{\alpha}}$. We shall return in \S{}27 to some possible physical consequences of this difference.
 
 In the following, the definition (19.5) will be used.
 
 The spinors $\xi^\alpha$ and $\eta_{\dot{\alpha}}$ are, as we know, transformed in the same way by the rotation subgroup. On taking the combinations
 \[\xi^\alpha \pm \eta_{\dot{\alpha}}\tag{19.6}\]
-we obtain quantities which are transformed under inversion according to (19.1) with $P = \pm i$. These combinations, however, do not behave as spinors under all the transformations of the Lorentz group.
+we obtain quantities which are transformed under inversion according to (19.1) with $P = \pm \ii$. These combinations, however, do not behave as spinors under all the transformations of the Lorentz group.
 
 Thus the inclusion of inversion in the symmetry group makes necessary the simultaneous treatment of a pair of spinors $(\xi^\alpha, \eta_{\dot{\alpha}})$; this is called a \emph{bispinor} (of rank one). The four components of a bispinor form a realization of one of the irreducible representations of the extended Lorentz group.
 
@@ -241,7 +241,7 @@ larger numbers (threes, fours, etc.) of indices do not appear in this classifica
 
 A particle with spin $\frac{1}{2}$ is described, in its rest frame, by a two-component wave function, i.e.~a three-dimensional spinor. The ``four-dimensional origin'' of this may be either an undotted or a dotted 4-spinor. Both these 4-spinors appear in the description of the particle in an arbitrary frame of reference; we shall denote them by $\xi^\alpha$ and $\eta_{\dot\alpha}$.\fn{A three-dimensional spinor of rank one may also ``originate'' from 4-spinors of higher odd rank which, in the rest frame, become antisymmetric in one or more pairs of indices. These would, however, lead to higher-order equations (cf.~the third footnote to \S{}10).}
 
-For a free particle, the only operator which can appear in the wave equation is (as shown in \S{}10) the 4-momentum operator $\hat{p}_\mu = i\partial_\mu$. In the spinor notation, this 4-vector corresponds to the operator spinor $\hat{p}_{\alpha\dot\beta}$, with
+For a free particle, the only operator which can appear in the wave equation is (as shown in \S{}10) the 4-momentum operator $\hat{p}_\mu = \ii \partial_\mu$. In the spinor notation, this 4-vector corresponds to the operator spinor $\hat{p}_{\alpha\dot\beta}$, with
 \[\left. \begin{aligned} \hat{p}^{1\dot1} &= \hat{p}_{2\dot2} = \hat{p}_z + \hat{p}_0, & \hat{p}^{2\dot2} &= \hat{p}_{1\dot1} = \hat{p}_0 - \hat{p}_z, \\ \hat{p}^{1\dot2} &= -\hat{p}_{2\dot1} = \hat{p}_x - \ii \hat{p}_y, & \hat{p}^{2\dot1} &= -\hat{p}_{1\dot2} = \hat{p}_x + \ii \hat{p}_y. \end{aligned} \right\}\tag{20.1}\]
 The wave equation is a linear differential relation between the components of spinors, expressed by the operator $\hat{p}_{\alpha\dot\beta}$. The requirement of relativistic invariance leads to the equations
 \[\left. \begin{aligned} \hat{p}^{\alpha\dot\beta} \eta_{\dot\beta} &= m\xi^\alpha, \\ \hat{p}_{\dot\beta\alpha} \xi^\alpha &= m\eta_{\dot\beta}, \end{aligned} \right\}\tag{20.2}\]
@@ -257,7 +257,7 @@ It should be noticed that the need to use the mass in the wave equation implies 
 % Source PDF 88
 \origpage{74}%
 a dimensional parameter. The wave equation is necessarily invariant under spatial inversion if the transformation of the wave function is defined by
-\[P: \xi^\alpha \rightarrow i\eta_{\dot\alpha}, \quad \eta_{\dot\alpha} \rightarrow \ii \xi^\alpha.\tag{20.4}\]
+\[P: \xi^\alpha \rightarrow \ii \eta_{\dot\alpha}, \quad \eta_{\dot\alpha} \rightarrow \ii \xi^\alpha.\tag{20.4}\]
 It is easily seen that the two equations (20.2) are interchanged by this substitution (together with $\hat{p}^{\dot\alpha\beta} \rightarrow \hat{p}_{\alpha\dot\beta}$, which is evident from (20.1)). Two spinors which are interchanged by inversion form a four-component quantity, a bispinor.
 
 The relativistic wave equation given by (20.2) is called \emph{Dirac's equation}, having been first derived by Dirac in 1928. In order to analyse and apply this equation further, let us consider various ways in which it may be written.
@@ -278,7 +278,7 @@ see \emph{QM}, \S{}55.
 
 We shall also give the wave equation satisfied by the complex-conjugate wave function formed from the spinors
 \[\xi^* = (\xi^{1*}, \xi^{2*}), \quad \eta^* = (\eta_{\dot1}^*, \eta_{\dot2}^*).\tag{20.10}\]
-Since all the operators $\hat{p}_\mu$ contain the factor $i$, $\hat{p}_\mu^* = -\hat{p}_\mu$. In taking the complex
+Since all the operators $\hat{p}_\mu$ contain the factor $\ii$, $\hat{p}_\mu^* = -\hat{p}_\mu$. In taking the complex
 % Source PDF 89
 \origpage{75}%
 conjugate of both sides of equation (20.5), we must also use the fact that, since the matrices $\sigma$ are Hermitian ($\sigma^* = \tilde{\sigma}$),
@@ -288,7 +288,7 @@ the resulting equations are
 Here it is conventionally implied that the operators $\hat{p}^\mu$ act on the function to the left of them. The writing of $\xi^*$ and $\eta^*$ as horizontal rows is in accordance with the matrix multiplication in these equations: the row $f$ is multiplied by the columns of the matrix $\sigma$,
 \[(f^* \sigma)_\alpha = f_\beta^* \sigma_{\beta\alpha}.\tag{20.12}\]
 The inversion transformation for $\xi^*$, $\eta^*$ is defined as the complex conjugate of the transformation (20.4):
-\[P: \quad \xi^{\alpha*} \rightarrow -i\eta_{\dot\alpha}^*, \quad \eta_{\dot\alpha}^* \rightarrow -\ii \xi^{\alpha*}.\tag{20.13}\]
+\[P: \quad \xi^{\alpha*} \rightarrow -\ii \eta_{\dot\alpha}^*, \quad \eta_{\dot\alpha}^* \rightarrow -\ii \xi^{\alpha*}.\tag{20.13}\]
 \section{The symmetrical form of Dirac's equation}
 
 The spinor form of Dirac's equation is the most natural one, in the sense that its relativistic invariance is immediately apparent. In applications of the equation, however, other forms of the wave equation may be more convenient, which are obtained by a different choice of the four independent components of the wave function.
@@ -338,7 +338,7 @@ the result
 As in (20.11), the operator $\hat{p}$ is here taken to act on the function to its left. The function $\bar{\psi}$ is called the \emph{Dirac conjugate} (or relativistically conjugate) function to $\psi$. The factor $\gamma^0$ in its definition signifies that (in the spinor representation) it interchanges the spinors $\xi^*$ and $\eta^*$; thus, in $\bar{\psi} = (\eta^*, \xi^*)$ the first spinor is undotted (as in $\psi$) and the second is dotted. For this reason $\bar{\psi}$ is a more natural ``partner'' of $\psi$ than $\psi^*$ is; they appear together, for instance, in various bilinear combinations (see \S{}28).
 
 The inversion transformation for the wave function may be written as
-\[P: \quad \psi \rightarrow \ii \gamma^0\psi, \quad \bar{\psi} = -i\bar{\psi}\gamma^0.\tag{21.10}\]
+\[P: \quad \psi \rightarrow \ii \gamma^0\psi, \quad \bar{\psi} = -\ii \bar{\psi}\gamma^0.\tag{21.10}\]
 In the spinor representation of $\psi$, the matrix $\gamma^0$ interchanges the components $\xi$ and $\eta$, as should happen on inversion. The invariance of Dirac's equation under the transformation (21.10) in the general case is immediately obvious: changing $\hat{\mathbf p}$ into $-\hat{\mathbf p}$ and $\psi$ into $\ii \gamma^0\psi$ in equation (21.2), we have
 \[(\hat{p}_0\gamma^0 + \hat{\mathbf p} \cdot \bm{\gamma} - m)\gamma^0\psi = 0.\]
 Multiplying this equation on the left by $\gamma^0$ and taking into account the fact that $\gamma^0$ and $\bm{\gamma}$ anticommute, we return to the original equation.
@@ -405,11 +405,11 @@ and formulae (1) and (2) above may be combined as
 \problem Write Dirac's equation in a representation such that it contains no imaginary coefficients (E. Majorana, 1937).
 
 \solution In the standard representation, the only imaginary quantities in the equation
-\[\left(\frac{\partial}{\partial t} + \alpha_x \frac{\partial}{\partial x} + \alpha_y \frac{\partial}{\partial y} + \alpha_z \frac{\partial}{\partial z} + im\beta\right)\psi = 0\]
+\[\left(\frac{\partial}{\partial t} + \alpha_x \frac{\partial}{\partial x} + \alpha_y \frac{\partial}{\partial y} + \alpha_z \frac{\partial}{\partial z} + \ii m\beta\right)\psi = 0\]
 are the matrices $\alpha_y$ and $\ii \beta$. These may be eliminated by a transformation $\psi' = U\psi$ such that the imaginary matrix $\alpha_y$ and the real matrix $\beta$ are interchanged. This is achieved by putting
 \[U = \frac{1}{\sqrt{2}}(\alpha_y + \beta) = U^{-1};\]
 then $\alpha'_x = U\alpha_x U = -\alpha_x$, $\alpha'_y = \beta$, $\alpha'_z = -\alpha_z$, $\beta' = \alpha_y$, and Dirac's equation becomes
-\[\left(\frac{\partial}{\partial t} - \alpha_x \frac{\partial}{\partial x} + \beta \frac{\partial}{\partial y} - \alpha_z \frac{\partial}{\partial z} + im\alpha_y\right)\psi' = 0,\]
+\[\left(\frac{\partial}{\partial t} - \alpha_x \frac{\partial}{\partial x} + \beta \frac{\partial}{\partial y} - \alpha_z \frac{\partial}{\partial z} + \ii m\alpha_y\right)\psi' = 0,\]
 in which all the coefficients are real.
 
 \section{Algebra of Dirac matrices}
@@ -526,7 +526,7 @@ In the rest frame ($\varepsilon = m$), we have
 \[u_p = \sqrt{2m} \begin{pmatrix} w \\ 0 \end{pmatrix}, \quad u_{-p} = \sqrt{2m} \begin{pmatrix} 0 \\ w' \end{pmatrix},\tag{23.12}\]
 i.e.~$w$ is the three-dimensional spinor to which the amplitude of each wave reduces in the non-relativistic limit. In the bispinor $u_{-p}$, the first two components, not the second two, vanish in the rest frame. This property of solutions of Dirac's equation having ``negative frequencies'' is evident, since by putting $\mathbf{p} = 0$ and replacing $\varepsilon$ by $-m$ in (23.7), we find $\phi = 0$.\fn{In the spinor representation $\xi = -\eta$, instead of $\xi = \eta$ as in the rest frame for solutions having ``positive frequencies''.}
 
-The amplitude of the plane wave contains one arbitrary two-component quantity. Thus, for a given momentum, there are two different independent states, corresponding to the two possible values of the spin component. But the spin component along an arbitrary $z$-axis cannot have a definite value. This is evident because the Hamiltonian of a particle with definite $\mathbf{p}$ (i.e.~the matrix $H = \bm{\alpha} \cdot \mathbf{p} + \beta m$) does not commute with the matrix $\Sigma_z = -i\alpha_x \alpha_y$. In accordance with the general conclusions of \S{}16, however, the helicity $\lambda$ (the component of the spin in the direction of $\mathbf{p}$) is conserved: the Hamiltonian commutes with the matrix $\mathbf{n} \cdot \bm{\Sigma}$.
+The amplitude of the plane wave contains one arbitrary two-component quantity. Thus, for a given momentum, there are two different independent states, corresponding to the two possible values of the spin component. But the spin component along an arbitrary $z$-axis cannot have a definite value. This is evident because the Hamiltonian of a particle with definite $\mathbf{p}$ (i.e.~the matrix $H = \bm{\alpha} \cdot \mathbf{p} + \beta m$) does not commute with the matrix $\Sigma_z = -\ii \alpha_x \alpha_y$. In accordance with the general conclusions of \S{}16, however, the helicity $\lambda$ (the component of the spin in the direction of $\mathbf{p}$) is conserved: the Hamiltonian commutes with the matrix $\mathbf{n} \cdot \bm{\Sigma}$.
 
 Helicity states correspond to plane waves in which the three-dimensional spinor $w = w^{(\lambda)}(\mathbf{n})$ is an eigenfunction of the operator $\mathbf{n} \cdot \bm{\sigma}$:
 \[\frac{1}{2}(\mathbf{n} \cdot \bm{\sigma})w^{(\lambda)} = \lambda w^{(\lambda)}.\tag{23.13}\]
@@ -635,7 +635,7 @@ Applying this result to the bispinor wave function (24.10), we obtain the moment
 \sqrt{\varepsilon+m}\,\ii^{-l}\Omega_{jlm}(\mathbf p'/p')\\
 \sqrt{\varepsilon-m}\,\ii^{-l'}\Omega_{jl'm}(\mathbf p'/p')
 \end{pmatrix}.\tag{24.13}\]
-The states $|pjlm\rangle$ are the same as the states $|pjm|\lambda|\rangle$ (with $|\lambda| = \frac{1}{2}$) discussed in \S{}16: both have definite values of $pjm$ and the parity. The spherical harmonic spinors $\Omega_{jlm}$ are therefore related in a certain way to the functions $D_{\lambda m}^{(j)}$ (both with argument $\mathbf{p}/p$). When $p \rightarrow 0$, the wave functions (24.13) reduce to the three-dimensional spinors $\Omega_{jlm}$, the parity of which is $P = \eta(-1)^l$ (where $\eta = i$ is the ``internal parity'' of the spinor). A comparison with the results of \S{}16 gives the formula
+The states $|pjlm\rangle$ are the same as the states $|pjm|\lambda|\rangle$ (with $|\lambda| = \frac{1}{2}$) discussed in \S{}16: both have definite values of $pjm$ and the parity. The spherical harmonic spinors $\Omega_{jlm}$ are therefore related in a certain way to the functions $D_{\lambda m}^{(j)}$ (both with argument $\mathbf{p}/p$). When $p \rightarrow 0$, the wave functions (24.13) reduce to the three-dimensional spinors $\Omega_{jlm}$, the parity of which is $P = \eta(-1)^l$ (where $\eta = \ii$ is the ``internal parity'' of the spinor). A comparison with the results of \S{}16 gives the formula
 \[\Omega_{jlm} = \ii ^l \sqrt{\frac{2j+1}{8\pi}} (w^{(-\frac{1}{2})} D_{-\frac{1}{2},m}^{(j)} \pm w^{(\frac{1}{2})} D_{\frac{1}{2},m}^{(j)})\tag{24.14}\]
 where $l = j \mp \frac{1}{2}$, and the $w^{(\lambda)}$ are the three-dimensional spinors (23.14).
 
@@ -651,7 +651,7 @@ the summation is over all values of the momentum $\mathbf{p}$ and over $\sigma =
 corresponds to a state having momentum $\mathbf{p}$.\fn{The two functions also correspond to the same value $\sigma$ of the spin component in the rest frame; for the functions $\bar{\psi}_{-p, -\sigma}$ this will be proved in \S{}26 (see (26.10)).}
 
 To calculate the Hamiltonian of the spinor field, it is not necessary to determine the energy--momentum tensor (as we did for the scalar field), since in this case there exists a particle Hamiltonian which can be used to derive the wave equation (Dirac's equation) (21.12). The mean energy of the particle in a state with wave function $\psi$ is the integral
-\[\begin{aligned} \int \psi^* \hat{H} \psi \dd^3x &= i \int \psi^* \frac{\partial \psi}{\partial t} \dd^3x \\ &= i \int \bar{\psi} \gamma^0 \frac{\partial \psi}{\partial t} \dd^3x. \end{aligned}\tag{25.2}\]
+\[\begin{aligned} \int \psi^* \hat{H} \psi \dd^3x &= \ii \int \psi^* \frac{\partial \psi}{\partial t} \dd^3x \\ &= \ii \int \bar{\psi} \gamma^0 \frac{\partial \psi}{\partial t} \dd^3x. \end{aligned}\tag{25.2}\]
 It should be noticed that the ``energy density'' (the integrand) is here not a positive--definite quantity.
 
 Replacing the functions $\psi$ and $\bar{\psi}$ in (25.2) by $\psi$-operators, using the orthogonality of the wave functions with different $\mathbf{p}$ or $\sigma$, and also using the relation $\bar{u}_{\pm p\sigma} \gamma^0 u_{\pm p\sigma} = 2\varepsilon$ for the wave amplitudes, we obtain the field Hamiltonian in the form
@@ -695,7 +695,7 @@ If a system consists of particles of various kinds, then creation and annihilati
 Find the Lagrangian of the spinor field.
 
 \solution The Lagrangian corresponding to Dirac's equation is given by the real scalar expression
-\[L = \frac{1}{2}i(\bar{\psi}\gamma^\mu\partial_\mu\psi - \partial_\mu\bar{\psi} \cdot \gamma^\mu\psi) - m\bar{\psi}\psi.\tag{1}\]
+\[L = \frac{1}{2}\ii (\bar{\psi}\gamma^\mu\partial_\mu\psi - \partial_\mu\bar{\psi} \cdot \gamma^\mu\psi) - m\bar{\psi}\psi.\tag{1}\]
 Taking the components of $\psi$ and $\bar{\psi}$ as the ``generalized coordinates'' $q$, we easily see that the corresponding Lagrange's equations (10.10) are the same as Dirac's equations for $\bar{\psi}$ and $\psi$. The overall sign of the Lagrangian (like the common factor in it) is arbitrary. Since $L$ involves the derivatives of $\psi$ and $\bar{\psi}$ linearly, the action $S = \int L \dd^4x$ can in any case have no minimum or maximum. The condition $\delta S = 0$ here gives only a stationary point of the integral, not an extremum.
 
 The Lagrangian of the spinor field is obtained by replacing $\psi$ in (1) by the operator $\hat{\psi}$. Applying formula (12.12) to this Lagrangian, we find the current operator (25.7).
@@ -757,9 +757,9 @@ where $U_T$ is a unitary matrix.
 Dirac's equation satisfied by $\psi$ is
 \[\left(\ii \gamma^0 \frac{\partial}{\partial t} + \ii \bm{\gamma} \cdot \nabla - m\right)\psi(t, \mathbf{r}) = 0,\]
 and the equation for $\bar{\psi}$ is
-\[\left(i\tilde{\gamma}^0 \frac{\partial}{\partial t} + i\tilde{\bm{\gamma}} \cdot \nabla + m\right)\bar{\psi}(t, \mathbf{r}) = 0.\]
+\[\left(\ii \tilde{\gamma}^0 \frac{\partial}{\partial t} + \ii \tilde{\bm{\gamma}} \cdot \nabla + m\right)\bar{\psi}(t, \mathbf{r}) = 0.\]
 In the latter equation we change $t$ into $-t$ and multiply on the left by $-U_T$:
-\[\left(iU_T \tilde{\gamma}^0 \frac{\partial}{\partial t} - iU_T \tilde{\bm{\gamma}} \cdot \nabla\right)\bar{\psi}(-t, \mathbf{r}) - mU_T \bar{\psi}(-t, \mathbf{r}) = 0.\]
+\[\left(\ii U_T \tilde{\gamma}^0 \frac{\partial}{\partial t} - \ii U_T \tilde{\bm{\gamma}} \cdot \nabla\right)\bar{\psi}(-t, \mathbf{r}) - mU_T \bar{\psi}(-t, \mathbf{r}) = 0.\]
 We want the function $U_T \bar{\psi}(-t, \mathbf{r})$ to satisfy the same equation as $\psi(t, \mathbf{r})$:
 \[\left(\ii \gamma^0 \frac{\partial}{\partial t} + \ii \bm{\gamma} \cdot \nabla\right)U_T \bar{\psi}(-t, \mathbf{r}) - mU_T \bar{\psi}(-t, \mathbf{r}) = 0.\]
 Comparing the two equations, we find that the matrix $U_T$ must satisfy the conditions
@@ -781,7 +781,7 @@ To find the effect on $\psi$ of all three operations $P$, $T$ and $C$, we write 
 or
 \[\hat{C}\hat{P}\hat{T}\psi(t, \mathbf{r}) = \ii \gamma^5\psi(-t, -\mathbf{r}).\tag{26.17}\]
 In the spinor representation,
-\[CPT: \quad \xi^\alpha \rightarrow -\ii \xi^\alpha, \quad \eta_{\dot\alpha} \rightarrow i\eta_{\dot\alpha},\tag{26.18}\]
+\[CPT: \quad \xi^\alpha \rightarrow -\ii \xi^\alpha, \quad \eta_{\dot\alpha} \rightarrow \ii \eta_{\dot\alpha},\tag{26.18}\]
 as is also easily seen directly from the transformation rules (20.4), (26.7) and (26.15).\fn{The notation $\hat{C}\hat{P}\hat{T}$ implies that the operators act in the sequence from right to left. The sign of (26.17) and (26.18) depends on this sequence, since $\hat{T}$ does not commute with $\hat{C}$ and $\hat{P}$ (as regards their action on a bispinor).}
 
 The expressions given above for the matrices $U_C$ and $U_T$ assume the spinor or standard representation of $\psi$. Let us finally see which properties of these expressions are retained for any representation of $\psi$.
@@ -814,7 +814,7 @@ i.e.~charge conjugation is the same as complex conjugation.
 
 \section{Internal symmetry of particles and antiparticles}
 
-The wave function of a particle with spin $\frac{1}{2}$, in its rest frame, is a single three-dimensional spinor, which will be denoted by $\Phi^\alpha$. The behaviour of this spinor under inversion is related to the concept of the internal parity of the particle. However, as mentioned in \S{}19, although the two possible laws of transformation of three-dimensional spinors ($\Phi^\alpha \rightarrow \pm i\Phi^\alpha$) are not equivalent, there is no absolute significance in assigning a particular parity to a spinor. We therefore cannot speak of the internal parity of any one particle with spin $\frac{1}{2}$, but we can refer to the relative internal parity of two such particles.
+The wave function of a particle with spin $\frac{1}{2}$, in its rest frame, is a single three-dimensional spinor, which will be denoted by $\Phi^\alpha$. The behaviour of this spinor under inversion is related to the concept of the internal parity of the particle. However, as mentioned in \S{}19, although the two possible laws of transformation of three-dimensional spinors ($\Phi^\alpha \rightarrow \pm \ii \Phi^\alpha$) are not equivalent, there is no absolute significance in assigning a particular parity to a spinor. We therefore cannot speak of the internal parity of any one particle with spin $\frac{1}{2}$, but we can refer to the relative internal parity of two such particles.
 
 From two (three-dimensional) spinors $\Phi^{(1)}$ and $\Phi^{(2)}$, a scalar $\Phi_\alpha^{(1)}\Phi^{(2)\alpha}$ can be formed. If this is a true scalar, the particles described by the spinors are said to have the same internal parity; if it is a pseudoscalar, they are said to have opposite internal parities.
 
@@ -824,19 +824,19 @@ Firstly, if the operation $C$ (26.7) is applied to both sides of the $P$ transfo
 % Source PDF 114
 \origpage{100}%
 (19.5) (in the spinor representation)
-\[P: \xi^\alpha \rightarrow i\eta_{\dot\alpha}, \quad \eta_{\dot\alpha} \rightarrow \ii \xi^\alpha,\tag{27.1}\]
+\[P: \xi^\alpha \rightarrow \ii \eta_{\dot\alpha}, \quad \eta_{\dot\alpha} \rightarrow \ii \xi^\alpha,\tag{27.1}\]
 we obtain
 \[\eta^{c\dot\alpha*} \rightarrow \ii \xi_\alpha^{c*}, \quad \xi_\alpha^{c*} \rightarrow \ii \eta^{c\dot\alpha*},\]
 where the index $c$ marks the components of the bispinor
 \[\psi^c = \begin{pmatrix} \xi^c \\ \eta^c \end{pmatrix} \text{ charge-conjugate to } \psi = \begin{pmatrix} \xi \\ \eta \end{pmatrix}.\]
 Taking the complex conjugate and interchanging the indices, we find
-\[P: \eta_{\dot\alpha}^c \rightarrow \ii \xi^{c\alpha}, \quad \xi^{c\alpha} \rightarrow i\eta_{\dot\alpha}^c.\tag{27.2}\]
+\[P: \eta_{\dot\alpha}^c \rightarrow \ii \xi^{c\alpha}, \quad \xi^{c\alpha} \rightarrow \ii \eta_{\dot\alpha}^c.\tag{27.2}\]
 Thus charge-conjugate bispinors are transformed in the same manner by inversion.
 
 Let $\psi^{(e)}$ be the wave function of a particle (say an electron) and $\psi^{(p)}$ that of the antiparticle (a positron). The latter is a bispinor which is the charge conjugate of a ``negative-frequency'' solution of Dirac's equation. In the rest frame, each function becomes a three-dimensional spinor:
 \[\xi^{(e)\alpha} = \eta_{\dot\alpha}^{(e)} = \Phi^{(e)\alpha}, \quad \xi^{(p)\alpha} = \eta_{\dot\alpha}^{(p)} = \Phi^{(p)\alpha}.\]
 According to (27.1), (27.2), these spinors are transformed as follows by inversion:
-\[\Phi^\alpha \rightarrow i\Phi^\alpha,\tag{27.3}\]
+\[\Phi^\alpha \rightarrow \ii \Phi^\alpha,\tag{27.3}\]
 the same for both $\Phi^{(e)}$ and $\Phi^{(p)}$. The product $\Phi^{(e)}\Phi^{(p)}$, however, changes sign, and this proves the result stated above.
 
 A strictly neutral particle is one which coincides with its antiparticle (\S{}12). The $\psi$-operator of a field of such particles satisfies the condition
@@ -877,13 +877,13 @@ Let us consider the transformation properties of various bilinear forms which ca
 Since $\psi$ and $\psi^*$ have four components each, a total of $4 \times 4 = 16$ independent bilinear combinations can be formed from them. The classification of the transformation properties of these is evident from the ways listed in \S{}19 of multiplying any two bispinors (in this case $\psi$ and $\psi^*$). We can form a scalar (denoted by $S$), a pseudoscalar ($P$), a mixed spinor of rank two equivalent to a true 4-vector $V^\mu$ (four independent quantities), a mixed spinor of rank two equivalent to a 4-pseudovector $A^\mu$ (four quantities), and a bispinor of rank two equivalent to an antisymmetric 4-tensor $T^{\mu\nu}$ (six quantities).
 
 In a symmetrical form (for any representation of $\psi$), these combinations may be written
-\[\left. \begin{aligned} S &= \bar{\psi}\psi, & P &= i\bar{\psi}\gamma^5\psi, \\ V^\mu &= \bar{\psi}\gamma^\mu\psi, & A^\mu &= \bar{\psi}\gamma^\mu\gamma^5\psi, & T^{\mu\nu} &= i\bar{\psi}\sigma^{\mu\nu}\psi, \end{aligned} \right\}\tag{28.1}\]
+\[\left. \begin{aligned} S &= \bar{\psi}\psi, & P &= \ii \bar{\psi}\gamma^5\psi, \\ V^\mu &= \bar{\psi}\gamma^\mu\psi, & A^\mu &= \bar{\psi}\gamma^\mu\gamma^5\psi, & T^{\mu\nu} &= \ii \bar{\psi}\sigma^{\mu\nu}\psi, \end{aligned} \right\}\tag{28.1}\]
 where
 \[\sigma^{\mu\nu} = \frac{1}{2}(\gamma^\mu\gamma^\nu - \gamma^\nu\gamma^\mu) = (\bm{\alpha},\ii\bm{\Sigma});\tag{28.2}\]
 the components in (28.2) are stated as in (19.15).\fn{For a unitary transformation of $\psi$ (change of representation), we have $\psi \rightarrow U\psi$, $\gamma \rightarrow U\gamma U^{-1}$, $\bar{\psi} \rightarrow \bar{\psi} U^{-1}$, and the invariance of the bilinear forms under such transformations is obvious.} All the expressions given above are real.
 
 The fact that $S$ is a scalar and $P$ a pseudoscalar is evident from their spinor representations:
-\[S = \xi^*\eta + \eta^*\xi, \quad P = i(\xi^*\eta - \eta^*\xi),\]
+\[S = \xi^*\eta + \eta^*\xi, \quad P = \ii (\xi^*\eta - \eta^*\xi),\]
 which agree with (19.7) and (19.8). The fact that the $V^\mu$ form a vector is then evident from Dirac's equation: multiplying the equation $\hat{p}_\mu\gamma^\mu\psi = m\psi$ on the left by $\bar{\psi}$, we obtain
 \[\bar{\psi}\hat{p}_\mu\gamma^\mu\psi = m\bar{\psi}\psi.\]
 Since the right-hand side is a scalar, so is the left-hand side.
@@ -959,7 +959,7 @@ The completeness condition is
 
 Derive formulae analogous to (28.12) for products of pairs of bilinear forms, $P, V, A, T$. 
 \solution We use the notation
-\[\begin{aligned}J_S &= (\bar{\psi}^a \psi^b) (\bar{\psi}^c \psi^d), & J_P &= (\bar{\psi}^a \gamma^5 \psi^b) (\bar{\psi}^c \gamma^5 \psi^d), \\ J_V &= (\bar{\psi}^a \gamma^\mu \psi^b) (\bar{\psi}^c \gamma_\mu \psi^d), & J_A &= (\bar{\psi}^a \ii  \gamma^\mu \gamma^5 \psi^b) (\bar{\psi}^c i \gamma_\mu \gamma^5 \psi^d), \\ J_T &= (\bar{\psi}^a i \sigma^{\mu\nu} \psi^b) (\bar{\psi}^c i \bm{\sigma}_{\mu\nu} \psi^d),\end{aligned}\]
+\[\begin{aligned}J_S &= (\bar{\psi}^a \psi^b) (\bar{\psi}^c \psi^d), & J_P &= (\bar{\psi}^a \gamma^5 \psi^b) (\bar{\psi}^c \gamma^5 \psi^d), \\ J_V &= (\bar{\psi}^a \gamma^\mu \psi^b) (\bar{\psi}^c \gamma_\mu \psi^d), & J_A &= (\bar{\psi}^a \ii  \gamma^\mu \gamma^5 \psi^b) (\bar{\psi}^c \ii \gamma_\mu \gamma^5 \psi^d), \\ J_T &= (\bar{\psi}^a \ii \sigma^{\mu\nu} \psi^b) (\bar{\psi}^c \ii \bm{\sigma}_{\mu\nu} \psi^d),\end{aligned}\]
 and the same symbols with primes to denote the products with $\psi^b$ and $\psi^d$ interchanged. The method used above gives
 \[\begin{aligned}4J'_S &= J_S + J_V + J_T + J_A + J_P, \\ 4J'_V &= 4J_S - 2J_V + 2J_A - 4J_P, \\ 4J'_T &= 6J_S - 2J_T + 6J_P, \\ 4J'_A &= 4J_S + 2J_V - 2J_A - 4J_P, \\ 4J'_P &= J_S - J_V + J_T - J_A + J_P,\end{aligned}\]
 the first of these equations being the same as (28.12).

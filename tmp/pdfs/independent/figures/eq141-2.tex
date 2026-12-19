@@ -1,0 +1,25 @@
+\begin{tikzpicture}[qed,scale=.86]
+\foreach \x/\panel/\p in {0/a/{p+k},5/b/{p-k'}}{
+ \begin{scope}[shift={(\x,0)}]
+ \draw[fermion] (.92,0)--node[below=2pt] {$\p$} (-.92,0);
+ \draw[fermion] (1.64,-1.22) node[right] {$p$}--(.92,0);
+ \draw[fermion] (-.92,0)--(-1.64,-1.22) node[left] {$p'$};
+ \ifnum\x=0
+ \draw[photon] (1.64,1.22) node[right] {$k$}--(.92,0);
+ \draw[photon] (-.92,0)--(-1.64,1.22) node[left] {$k'$};
+ \else
+ \draw[photon] (-1.64,1.22) node[left] {$k$}--(-.92,0);
+ \draw[photon] (.92,0)--(1.64,1.22) node[right] {$k'$};
+ \fi
+ \foreach \s in {-.92,.92}\node[vertex,inner sep=2pt] at (\s,0) {};
+ \node at (0,-1.55) {(\panel)};
+ \end{scope}}
+\begin{scope}[shift={(9.64,0)}]
+\draw[electron,flow=.39] (1.19,-1.22) node[right] {$p$}--(0,0);
+\draw[electron,flow=.74] (0,0)--(-1.19,-1.22) node[left] {$p'$};
+\draw[virtual,flow=.39] (1.19,1.22) node[right] {$k$}--(0,0);
+\draw[virtual,flow=.74] (0,0)--(-1.19,1.22) node[left] {$k'$};
+\node[proper,preaction={fill=white}] at (0,0) {};
+\node at (0,-1.55) {(c)};
+\end{scope}
+\end{tikzpicture}

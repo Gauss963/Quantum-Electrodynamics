@@ -1,0 +1,21 @@
+\begin{tikzpicture}[mechanics,x=1.25cm]
+\node[left=9pt] at (0,2.1) {$\Sigma_u^+$};
+\node[left=9pt] at (0,0) {$\Sigma_g^+$};
+\foreach \j in {0,...,5}{
+ \ifodd\j\def\toptype{s}\def\bottomtype{a}\def\sign{-}
+ \else\def\toptype{a}\def\bottomtype{s}\def\sign{+}\fi
+ \node at (\j,3.05) {$\ifnum\j=0 J=\fi\j$};
+ \node at (\j,-.95) {$\ifnum\j=0 J'=\fi\j$};
+ \node at (\j,2.59) {$\toptype$};
+ \node at (\j,-.49) {$\bottomtype$};
+ \foreach \y in {0,2.1}
+  \node[draw=Guide,circle,inner sep=0pt,minimum size=10pt,font=\scriptsize] (p\j-\ifdim\y pt>1pt t\else b\fi) at (\j,\y) {$\sign$};
+}
+\foreach \j in {0,...,5}{
+ \ifodd\j\tikzset{jump/.style={BodyBlue,thick,->}}\else\tikzset{jump/.style={FieldTeal,thick,dashed,->}}\fi
+ \foreach \delta in {-1,1}{
+  \pgfmathtruncatemacro{\m}{\j+\delta}
+  \ifnum\m>-1 \ifnum\m<6 \draw[jump] (p\j-t)--(p\m-b);\fi\fi
+ }
+}
+\end{tikzpicture}

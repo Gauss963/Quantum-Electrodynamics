@@ -61,7 +61,7 @@ the summation being over all $q$. Substitution of (10.9) gives
 \[T_{\mu\nu} = \partial_\mu \psi^* \cdot \partial_\nu \psi + \partial_\nu \psi^* \cdot \partial_\mu \psi - L g_{\mu\nu};\tag{10.12}\]
 these quantities are real (as they should be), since $L$ is real. In particular,
 \[\begin{aligned} T_{00} &= 2 \frac{\partial \psi^*}{\partial t} \frac{\partial \psi}{\partial t} - L \\ &= \frac{\partial \psi^*}{\partial t} \frac{\partial \psi}{\partial t} + \nabla \psi^* \cdot \nabla \psi + m^2 \psi^* \psi, \end{aligned}\tag{10.13}\]
-\[T_{\ii 0} = \frac{\partial \psi^*}{\partial t} \frac{\partial \psi}{\partial x^i} + \frac{\partial \psi^*}{\partial x^i} \frac{\partial \psi}{\partial t}.\tag{10.14}\]
+\[T_{i0} = \frac{\partial \psi^*}{\partial t} \frac{\partial \psi}{\partial x^i} + \frac{\partial \psi^*}{\partial x^i} \frac{\partial \psi}{\partial t}.\tag{10.14}\]
 The 4-momentum of the field is given by the integral
 \[P_\mu = \int T_{\mu 0} \dd^3 x,\tag{10.15}\]
 i.e.~$T_{00}$ and $T_{0i}$ act as the energy and momentum densities. The quantity $T_{00}$ is essentially positive.
@@ -328,7 +328,7 @@ The spatial parity $P$ of the system is the product of the orbital parity and th
 A particle with spin one is described in its rest frame by a three-component wave function, a three-dimensional vector; such a particle is often called a \emph{vector particle}. The four-dimensional origin of this vector may be as the three spatial components of the space-like 4-vector $\psi^\mu$ or the mixed components of the antisymmetric 4-tensor $\psi^{\mu\nu}$ of rank two; the time component $\psi^0$ and the space components $\psi^{ik}$ are zero in the rest frame.\fn{Anticipating, we may mention that the ensemble of the 4-vector $\psi_\mu$ and the 4-tensor $\psi^{\mu\nu}$ corresponds to that of the 4-dimensional spinors of rank two $\xi^{\alpha\beta}$, $\eta_{\dot\alpha\dot\beta}$, $\zeta^{\alpha\dot\beta}$, where $\xi^{\alpha\beta}$ and $\eta_{\dot\alpha\dot\beta}$ are symmetrical spinors changed into each other on inversion (\S{}19).}
 
 The wave equation is a differential relation between the quantities $\psi^\mu$ and $\psi^{\mu\nu}$, and will be written as the equations
-\[i\psi_{\mu\nu} = \hat{p}_\mu\psi_\nu - \hat{p}_\nu\psi_\mu,\tag{14.1}\]
+\[\ii \psi_{\mu\nu} = \hat{p}_\mu\psi_\nu - \hat{p}_\nu\psi_\mu,\tag{14.1}\]
 \[\ii m^2\psi_\mu = \hat{p}^\nu\psi_{\mu\nu},\tag{14.2}\]
 with $\hat{p} = \ii \partial$ (A. Proca, 1936). Applying the operator $\hat{p}^\mu$ to both sides of equation (14.2), we have
 \[\hat{p}^\mu\psi_\mu = 0,\tag{14.3}\]
@@ -517,7 +517,7 @@ where $s - \lambda$ is an integer. The inversion operation applied to $w^{(\lamb
 \[\hat{P}w^{(\lambda)}(\bm{\nu}) = \eta w^{(\lambda)}(-\bm{\nu}) = \eta(-1)^{s-\lambda} w^{(-\lambda)}(\bm{\nu}).\tag{16.13}\]
 For the relativistic amplitude $u^{(\lambda)}(\mathbf{k})$, this transformation becomes
 \[\begin{aligned} \hat{P}u^{(\lambda)}(\mathbf{k}) &= \eta \beta u^{(\lambda)}(-\mathbf{k}) \\ &= \eta(-1)^{s-\lambda} u^{(-\lambda)}(\mathbf{k}), \end{aligned}\tag{16.14}\]
-where $\beta$ is a certain matrix which is a unit matrix with respect to the components of $u^{(\lambda)}$ which remain in the limit $|\mathbf{p}| \rightarrow 0$. It is important to note that this matrix does not depend on the quantum numbers of the state, and in this sense the difference between (16.13) and (16.14) is unimportant.\fn{For example, when $s=1$ the amplitudes $u^{(\lambda)}$ are the 4-vectors (16.22); $\beta$ is then entirely a unit matrix with respect to the 4-vector indices, $\beta_{\mu\nu} = \delta_{\mu\nu}$. When $s=\frac{1}{2}$, as we shall see in Chapter III, $u^{(\lambda)}$ is a bispinor, the phase factor $\eta = i$, and $\beta$ is the Dirac matrix $\gamma^\nu$ (see (21.10)).}
+where $\beta$ is a certain matrix which is a unit matrix with respect to the components of $u^{(\lambda)}$ which remain in the limit $|\mathbf{p}| \rightarrow 0$. It is important to note that this matrix does not depend on the quantum numbers of the state, and in this sense the difference between (16.13) and (16.14) is unimportant.\fn{For example, when $s=1$ the amplitudes $u^{(\lambda)}$ are the 4-vectors (16.22); $\beta$ is then entirely a unit matrix with respect to the 4-vector indices, $\beta_{\mu\nu} = \delta_{\mu\nu}$. When $s=\frac{1}{2}$, as we shall see in Chapter III, $u^{(\lambda)}$ is a bispinor, the phase factor $\eta = \ii$, and $\beta$ is the Dirac matrix $\gamma^\nu$ (see (21.10)).}
 
 On applying (16.14) to (16.2), we obtain the law of transformation of the wave functions of the states $|\mathbf{n}\lambda\rangle$:
 \[\hat{P}\psi_{\mathbf{n}\lambda}(\bm{\nu}) = \eta(-1)^{s-\lambda} \psi_{-\mathbf{n},-\lambda}(\bm{\nu}).\tag{16.15}\]

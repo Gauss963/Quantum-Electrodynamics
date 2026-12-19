@@ -3,93 +3,95 @@
 \origpage{597}%
 \section{Asymptotic form of the photon propagator for large momenta}
 
-\lead{The} first-order term (with respect to $\alpha$) in the expansion of the polarization operator $\mathcal{P}(k^2)$ has been calculated in \S{}113, and it was found that for $|k| \gg m^2$ this term is, with logarithmic accuracy,
-\[\mathcal{P}(k^2) = \frac{\alpha}{3\pi} k^2 \log \frac{|k^2|}{m^2}.\tag{132.1}\]
+\lead{The} first-order term (with respect to $\alpha$) in the expansion of the polarization operator $\mathscr{P}(k^2)$ has been calculated in \S{}113, and it was found that for $|k^2| \gg m^2$ this term is, with logarithmic accuracy,
+\[\mathscr{P}(k^2) = \frac{\alpha}{3\pi} k^2 \log \frac{|k^2|}{m^2}.\tag{132.1}\]
 It was also mentioned that the derivation of this formula (as a first-approximation correction to the propagator $4\pi D^{-1} = k^2$) assumed the condition
 \[\frac{\alpha}{3\pi} \log \frac{|k^2|}{m^2} \ll 1,\tag{132.2}\]
 which placed an upper limit on the permissible values of $|k^2|$. We shall now show that the expression (132.1) is in fact valid also with the much weaker condition
-\[\frac{\alpha}{3\pi} \log \frac{|k^2|}{m^2} \ll 1.\tag{132.3}\]
-The proof is as follows.\fn{This formulation and conclusions are due to L. D. Landau, A. A. Abrikosov and I. M. Khalatnikov (1954).} We first note that, although in principle the condition (132.3) allows contributions to $\mathcal{P}(k^2)$ from the terms of all orders (in $\alpha$) in the perturbation-theory series, in every order $n$ only the terms $\sim \alpha^n \log^n(|k|^2/m^2)$ need be considered, which contain the large logarithm in the same power as $\alpha$; the terms containing lower powers of the logarithm are certainly small, since $\alpha \ll 1$.
+\[\frac{\alpha}{3\pi} \log \frac{|k^2|}{m^2} \lesssim 1.\tag{132.3}\]
+The proof is as follows.\fn{This formulation and conclusions are due to L. D. Landau, A. A. Abrikosov and I. M. Khalatnikov (1954).} We first note that, although in principle the condition (132.3) allows contributions to $\mathscr{P}(k^2)$ from the terms of all orders (in $\alpha$) in the perturbation-theory series, in every order $n$ only the terms $\sim \alpha^n \log^n(|k|^2/m^2)$ need be considered, which contain the large logarithm in the same power as $\alpha$; the terms containing lower powers of the logarithm are certainly small, since $\alpha \ll 1$.
 
-The analysis of the perturbation-theory series for $\mathcal{P}$ can be reduced to that of the series $\mathcal{G}$ and $\Gamma^\mu$, using Dyson's equation
-\[\mathcal{P}(k^2) = i \cdot \frac{4\pi\alpha}{3} \tr  \int \gamma_\mu \mathcal{G}(p + k) \Gamma^\mu(p + k, p; k) \mathcal{G}(p) \frac{\dd^4p}{(2\pi)^4};\tag{132.4}\]
-see (107.4). Since the function $\mathcal{P}(k^2)$ is gauge-invariant, it can be calculated with any gauge for $\mathcal{G}$ and $\Gamma$. The most convenient here is the Landau gauge, in which the
+The analysis of the perturbation-theory series for $\mathscr{P}$ can be reduced to that of the series $\mathscr{G}$ and $\Gamma^\mu$, using Dyson's equation
+\[\mathscr{P}(k^2) = \ii \cdot \frac{4\pi\alpha}{3} \tr  \int \gamma_\mu \mathscr{G}(p + k) \Gamma^\mu(p + k, p; k) \mathscr{G}(p) \frac{\dd^4p}{(2\pi)^4};\tag{132.4}\]
+see (107.4). Since the function $\mathscr{P}(k^2)$ is gauge-invariant, it can be calculated with any gauge for $\mathscr{G}$ and $\Gamma$. The most convenient here is the Landau gauge, in which the
 % Source PDF 612
 \origpage{598}%
 free-photon propagator has the form (76.11):
 \[D_{\mu\nu}(k) = \frac{4\pi}{k^2} \left( g_{\mu\nu} - \frac{k_\mu k_\nu}{k^2} \right)\tag{132.5}\]
-($D^{(1)} = 0$ in (103.17)). It is found that in this gauge the perturbation-theory series for $\mathcal{G}$ and $\Gamma^\mu$ do not contain any terms with zero power of the logarithms. In (132.4) it is therefore sufficient to substitute the zero-order approximations $\mathcal{G} = G$, $\Gamma^\mu = \gamma^\mu$, obtaining
-\[\mathcal{P}(k^2) = i \cdot \frac{4\pi\alpha}{3} \tr  \int \gamma_\mu G(p+k) \gamma^\mu G(p) \frac{\dd^4p}{(2\pi)^4}.\tag{132.6}\]
+($D^{(l)} = 0$ in (103.17)). It is found that in this gauge the perturbation-theory series for $\mathscr{G}$ and $\Gamma^\mu$ do not contain any terms with zero power of the logarithms. In (132.4) it is therefore sufficient to substitute the zero-order approximations $\mathscr{G} = G$, $\Gamma^\mu = \gamma^\mu$, obtaining
+\[\mathscr{P}(k^2) = \ii \cdot \frac{4\pi\alpha}{3} \tr  \int \gamma_\mu G(p+k) \gamma^\mu G(p) \frac{\dd^4p}{(2\pi)^4}.\tag{132.6}\]
 This is the Feynman integral corresponding to the diagram (113.1) of the first approximation (with respect to $\alpha$), and leads (after appropriate renormalization) to (132.1).
 
 In order to prove the foregoing statements, let us first examine the origin of the logarithm in the integral (132.6). It is easily seen that the logarithmic term comes from the range of integration
 \[p^2 \gg |k^2| \quad \text{when} \quad |k^2| \gg m^2;\tag{132.7}\]
-formally expanding $G$ in powers of $1/\gamma p$, we, have
-\[\begin{aligned} G(p) &\approx 1/\gamma p = \gamma p/p^2, \\ G(p-k) &\approx 1/(\gamma p - \gamma k) \\ &\approx \frac{1}{\gamma p} + \frac{1}{\gamma p} \gamma k \frac{1}{\gamma p} + \frac{1}{\gamma p} \gamma k \frac{1}{\gamma p} \gamma k \frac{1}{\gamma p} \\ &= \frac{\gamma p}{p^2} + \frac{(\gamma p)(\gamma k)(\gamma p)}{(p^2)^2} + \\ &\quad + \frac{(\gamma p)(\gamma k)(\gamma p)(\gamma k)(\gamma p)}{(p^2)^3}. \end{aligned}\]
-On substitution in (132.6) the first term, which is independent of $k$, is removed by regularization (in accordance with the condition $\mathcal{P}/k^2 \rightarrow 0$ when $k^2 \rightarrow 0$); the second term gives zero on integration over the directions of $p$; the third integral is logarithmically divergent with respect to $p^2$, and on taking it from $p^2 \sim |k^2|$ (the lower limit of the range (132.7)) to some ``cut-off parameter'' $\Lambda^2$ we get
+formally expanding $G$ in powers of $1/\gamma p$, we have
+\[\begin{aligned} G(p) &\approx 1/\gamma p = \gamma p/p^2, \\ G(p-k) &\approx 1/(\gamma p - \gamma k) \\ &\approx \frac{1}{\gamma p} + \frac{1}{\gamma p} \gamma k \frac{1}{\gamma p} + \frac{1}{\gamma p} \gamma k \frac{1}{\gamma p} \gamma k \frac{1}{\gamma p} \\ &= \frac{\gamma p}{p^2} + \frac{(\gamma p)(\gamma k)(\gamma p)}{(p^2)^2} \\ &\quad + \frac{(\gamma p)(\gamma k)(\gamma p)(\gamma k)(\gamma p)}{(p^2)^3}. \end{aligned}\]
+On substitution in (132.6) the first term, which is independent of $k$, is removed by regularization (in accordance with the condition $\mathscr{P}/k^2 \rightarrow 0$ when $k^2 \rightarrow 0$); the second term gives zero on integration over the directions of $p$; the third integral is logarithmically divergent with respect to $p^2$, and on taking it from $p^2 \sim |k^2|$ (the lower limit of the range (132.7)) to some ``cut-off parameter'' $\Lambda^2$ we get
 \[-\frac{\alpha}{3\pi} k^2 \log \frac{\Lambda^2}{|k^2|}.\tag{132.8}\]
-In regularizing, we have to subtract from $\mathcal{P}/k^2$ its value for $k^2 = 0$. But, since logarithmic accuracy presupposes the condition $|k^2| \gg m^2$, in calculation to this accuracy the regularization is achieved by subtracting the value for $|k^2| \sim m^2$, and $\Lambda^2$ in the argument of the logarithm is replaced by $m^2$, giving (132.1).
+In regularizing, we have to subtract from $\mathscr{P}/k^2$ its value for $k^2 = 0$. But, since logarithmic accuracy presupposes the condition $|k^2| \gg m^2$, in calculation to this accuracy the regularization is achieved by subtracting the value for $|k^2| \sim m^2$, and $\Lambda^2$ in the argument of the logarithm is replaced by $m^2$, giving (132.1).
 
 % Source PDF 613
 \origpage{599}%
-Since the desired corrections to $\mathcal{G}$ and $\Gamma^\mu$ are logarithmic, their inclusion makes these quantities differ from $G$ and $\gamma^\mu$ by slowly varying logarithmic factors. In the exact integral (132.4), therefore, the important range will be the same one (132.7) as in the approximate integral (132.6). However, we cannot simply put $k = 0$ in $\Gamma^\mu(p + k, p; k)$: since the integral is quadratically divergent, its regularization involves also the next two terms in the expansion of $\Gamma^\mu(p + k, p; k)$ in powers of $k$. Here we shall consider only the corrections to $\Gamma^\mu(p, p; 0)$, which show sufficiently clearly the importance of the choice of gauge and the difference in the nature of the integrals arising from diagrams of different types. It may also be noted that a similar analysis of $\mathcal{G}$ is not needed, since the corrections to $\Gamma$ and $\mathcal{G}$ are related by Ward's identity (108.8).
+Since the desired corrections to $\mathscr{G}$ and $\Gamma^\mu$ are logarithmic, their inclusion makes these quantities differ from $G$ and $\gamma^\mu$ by slowly varying logarithmic factors. In the exact integral (132.4), therefore, the important range will be the same one (132.7) as in the approximate integral (132.6). However, we cannot simply put $k = 0$ in $\Gamma^\mu(p + k, p; k)$: since the integral is quadratically divergent, its regularization involves also the next two terms in the expansion of $\Gamma^\mu(p + k, p; k)$ in powers of $k$. Here we shall consider only the corrections to $\Gamma^\mu(p, p; 0)$, which show sufficiently clearly the importance of the choice of gauge and the difference in the nature of the integrals arising from diagrams of different types. It may also be noted that a similar analysis of $\mathscr{G}$ is not needed, since the corrections to $\Gamma$ and $\mathscr{G}$ are related by Ward's identity (108.8).
 
 The first-order correction (with respect to $\alpha$) to $\Gamma(p, p; 0)$ corresponds to the diagram
+\[\qedgraph{vertex132a}\]
 
 and hence to the integral\fn{To avoid misunderstandings in a comparison with the results of \S{}117, we may note that in \S{}117 the two electron ends of the diagram were assumed to be physical, whereas here we assume that $p^2 \gg |k^2| \gg m^2$, and these two lines are therefore certainly non-physical.}
 \[\Gamma^{\mu(1)} = -\ii \alpha \int \gamma^\lambda G(p_1) \gamma^\mu G(p_1) \gamma^\nu D_{\lambda\nu}(p - p_1) \dd^4 p_1 / (2\pi)^4.\tag{132.9}\]
 In the ordinary gauge,
 \[D_{\lambda\nu}(p - p_1) = g_{\lambda\nu} \cdot 4\pi/(p - p_1)^2,\]
 and the important range in the integral is $p_1^2 \gg p^2$, where it is logarithmically divergent. On calculating the integral
-\[\Gamma^{\mu(1)} \approx -4\pi\alpha i \int \frac{\gamma^\lambda (\gamma p_1) \gamma^\mu (\gamma p_1) \gamma_\lambda}{(p_1^2)^3} \frac{\dd^4 p_1}{(2\pi)^4}\tag{132.10}\]
+\[\Gamma^{\mu(1)} \approx -4\pi\alpha \ii \int \frac{\gamma^\lambda (\gamma p_1) \gamma^\mu (\gamma p_1) \gamma_\lambda}{(p_1^2)^3} \frac{\dd^4 p_1}{(2\pi)^4}\tag{132.10}\]
 and regularizing the logarithm, we get
 \[\Gamma^{\mu(1)} \approx -\frac{\alpha}{4\pi} \gamma^\mu \log \frac{p^2}{m^2}.\]
 In the Landau gauge, (132.10) is replaced by
-\[\Gamma^{\mu(1)} \approx -4\pi\alpha i \int \{\gamma^\lambda (\gamma p_1) \gamma^\mu (\gamma p_1) \gamma_\lambda - p_1^2 \gamma^\mu\} \dd^4 p_1 / (p_1^2)^3 (2\pi)^4.\]
+\[\Gamma^{\mu(1)} \approx -4\pi\alpha \ii \int \{\gamma^\lambda (\gamma p_1) \gamma^\mu (\gamma p_1) \gamma_\lambda - p_1^2 \gamma^\mu\} \dd^4 p_1 / (p_1^2)^3 (2\pi)^4.\]
 
 % Source PDF 614
 \origpage{600}%
 Averaging over the directions of $p_1$ and reducing the matrices $\gamma$, we find that this integral is zero and the logarithmic term in $\Gamma^{\mu(1)}$ disappears.\fn{The corrections to $G^{-1}$ in both gauges, as derived from the correction $\Gamma^{(1)}$ by means of the identity (108.8), are of course in agreement with the results of \S{}119.}
 
 In the second-order corrections (with respect to $\alpha$) we take the diagram
+\[\qedgraph{vertex132b}\]
 
 The corresponding integral is
-\[\Gamma^{\mu(2)} = -\alpha^2 \int \gamma^\lambda G(p_2) \gamma^\nu G(p_1) \gamma^\mu G(p_1) \gamma^\rho G(p_2) \gamma^\sigma \times D_{\nu\rho}(p_2 - p_1) D_{\lambda\sigma}(p - p_2) \dd^4 p_1 \dd^4 p_2 / (2\pi)^8.\]
+\[\begin{aligned}\Gamma^{\mu(2)} &= -\alpha^2 \int \gamma^\lambda G(p_2) \gamma^\nu G(p_1) \gamma^\mu G(p_1) \gamma^\rho G(p_2) \gamma^\sigma \\ &\quad {}\times D_{\nu\rho}(p_2 - p_1) D_{\lambda\sigma}(p - p_2) \dd^4 p_1 \dd^4 p_2 / (2\pi)^8.\end{aligned}\]
 In the ordinary gauge of the $D$ functions, this integral includes a term in which the logarithm is squared, arising from the range of integration
 \[p_1^2 \gg p_2^2 \gg p^2;\tag{132.11}\]
 when $p_2$ is neglected in the argument of $D_{\nu\rho}(p_2 - p_1)$, the integration over $\dd^4 p_1$ becomes the same as in (132.9) and gives $\log p_2^2$, and the subsequent integration over $\dd^4 p_2$ is likewise logarithmic, giving $\log^2(p_2^2/m^2)$. When the Landau gauge is used for the $D$ functions, however, the logarithmic terms disappear from both integrations.
 
 A similar situation occurs for all the other diagrams in the skeleton diagram
 
-(132.12)
+\[\qedgraph{eq132-12}\tag{132.12}\]
 
 Diagrams of other types, with intersecting photon lines, for example those in the skeleton diagram
 
-(132.13)
+\[\qedgraph{eq132-13}\tag{132.13}\]
 % Source PDF 615
 \origpage{601}%
 (cf.~(106.11)), do not in any gauge contain terms involving the necessary power of the logarithm; there is no range of the variables in which the integral reduces to several successive logarithmic integrations.
 
-These arguments, and similar ones for the subsequent terms in the expansion of $\Gamma$ in powers of $k$, confirm that in the Landau gauge there are no corrections to $\mathcal{G}$ and $\Gamma$ involving the necessary powers of the logarithm; thus the expression (132.1) is in fact valid even if the condition (132.3) applies.
+These arguments, and similar ones for the subsequent terms in the expansion of $\Gamma$ in powers of $k$, confirm that in the Landau gauge there are no corrections to $\mathscr{G}$ and $\Gamma$ involving the necessary powers of the logarithm; thus the expression (132.1) is in fact valid even if the condition (132.3) applies.
 
-The function $\mathcal{D}(k^2)$ which corresponds to the polarization operator (132.1) is
-\[\mathcal{D}(k^2) = \frac{4\pi}{k^2} \frac{1}{1 - (\alpha/3\pi) \log(|k^2|/m^2)}.\tag{132.14}\]
+The function $\mathscr{D}(k^2)$ which corresponds to the polarization operator (132.1) is
+\[\mathscr{D}(k^2) = \frac{4\pi}{k^2} \frac{1}{1 - (\alpha/3\pi) \log(|k^2|/m^2)}.\tag{132.14}\]
 Because of the condition (132.3), there is no need to expand this expression in powers of $\alpha$.
 
 \section{The relation between unrenormalized and actual charges}
 
-The applicability of (132.14) is, however, limited on the side of large $|k^2|$, because the denominator decreases. The derivation of that formula was based on neglecting the diagram (132.13), and others with even more intersecting thick photon lines, in comparison with (132.12). But each such added line brings into the diagram a factor $e^2 \mathcal{D}$, with $\mathcal{D}$ the exact propagator. The small parameter is then not $\alpha = e^2$ but
+The applicability of (132.14) is, however, limited on the side of large $|k^2|$, because the denominator decreases. The derivation of that formula was based on neglecting the diagram (132.13), and others with even more intersecting thick photon lines, in comparison with (132.12). But each such added line brings into the diagram a factor $e^2 \mathscr{D}$, with $\mathscr{D}$ the exact propagator. The small parameter is then not $\alpha = e^2$ but
 \[\frac{\alpha}{1 - (\alpha/3\pi) \log(|k^2|/m^2)} \ll 1.\tag{133.1}\]
 When $|k^2|$ increases and this quantity becomes comparable with unity, the small parameter essentially disappears from the theory.
 
 The resulting situation can be more clearly understood if the renormalization in the derivation of (132.14) is made not ``en route'' but through the use of an ``intrinsic'' electron charge $e_c$, which will here be chosen so as to give the correct value of the observed physical charge $e$ (\S{}110). If the integral is ``cut off'', as was done previously, at some upper limit $\Lambda^2$, the intrinsic charge is a function $e_c(\Lambda^2)$ and the limit $\Lambda \rightarrow \infty$ must finally be taken.
 
 With this treatment, the polarization operator is
-\[\mathcal{P}(k^2) = \frac{e_c^2}{3\pi} k^2 \log \frac{\Lambda^2}{|k^2|}\]
+\[\mathscr{P}(k^2) = \frac{e_c^2}{3\pi} k^2 \log \frac{\Lambda^2}{|k^2|}\]
 (the expression (132.8) with $e_c$ in place of $e$), and therefore
-\[\mathcal{D}(k^2) = \frac{4\pi}{k^2} \frac{1}{1 + (e_c^2/3\pi) \log(\Lambda^2/|k^2|)}.\tag{133.2}\]
+\[\mathscr{D}(k^2) = \frac{4\pi}{k^2} \frac{1}{1 + (e_c^2/3\pi) \log(\Lambda^2/|k^2|)}.\tag{133.2}\]
 Now determining the physical charge $e$ from the condition
-\[e_c^2 \mathcal{D}(k^2) \rightarrow 4\pi e^2/k^2 \quad \text{when} \quad k^2 \rightarrow \sim m^2,\]
+\[e_c^2 \mathscr{D}(k^2) \rightarrow 4\pi e^2/k^2 \quad \text{when} \quad k^2 \rightarrow \sim m^2,\]
 % Source PDF 616
 \origpage{602}%
 we have
@@ -100,7 +102,7 @@ If we formally take the limit $\Lambda \rightarrow \infty$ in (133.3), then $e^2
 \[e_c^2 \ll 1\tag{133.5}\]
 as the condition for perturbation theory to be applicable to the ``intrinsic'' interaction. The failure of the inequality (133.5) to be satisfied as $\Lambda$ increases is of fundamental significance. It shows that quantum electrodynamics is logically incomplete as a theory that is based on weak interaction. This essentially implies that the existing theory as a whole is logically incomplete, since its entire formalism is based on the possibility of treating the electromagnetic interaction as a weak perturbation. All the quantities calculated by the theory are found as series in powers of $e_c^2$, which are in fact asymptotic series. In order for them to have a definite meaning when $e_c^2$ is not small, further arguments would be needed which do not follow from the general principles of the existing theory.
 
-It must also be emphasized, however, that in quantum electrodynamics these difficulties cannot be more than theoretical ones. They arise at enormous energies that are of no practical significance.\fn{For example, the equation $(\alpha/\pi) \log(e^2/m^2) = 1$ is satisfied when $e \sim 10^{93}m$.} We may expect that in reality the electromagnetic interactions will very much sooner be ``merged'' with the weak and strong interactions, so that pure electrodynamics is no longer meaningful.\fn{The opposite situation occurs in theories where the interaction between particles is mediated not by the electromagnetic field but by Yang-Mills fields. The relation between the renormalized and unrenormalized charges in such theories is given by an expression of the type (133.4), but with the opposite sign in the denominator, so that, for a given value of $e^2$, the unrenormalized charge $e_c^2$ decreases with increasing $\Lambda$. This is called \emph{asymptotic freedom} of the theory. Such a theory is, of course, fundamentally different from the theory with zeroized charge.}
+It must also be emphasized, however, that in quantum electrodynamics these difficulties cannot be more than theoretical ones. They arise at enormous energies that are of no practical significance.\fn{For example, the equation $(\alpha/\pi) \log(\varepsilon^2/m^2) = 1$ is satisfied when $\varepsilon \sim 10^{93}m$.} We may expect that in reality the electromagnetic interactions will very much sooner be ``merged'' with the weak and strong interactions, so that pure electrodynamics is no longer meaningful.\fn{The opposite situation occurs in theories where the interaction between particles is mediated not by the electromagnetic field but by Yang-Mills fields. The relation between the renormalized and unrenormalized charges in such theories is given by an expression of the type (133.4), but with the opposite sign in the denominator, so that, for a given value of $e^2$, the unrenormalized charge $e_c^2$ decreases with increasing $\Lambda$. This is called \emph{asymptotic freedom} of the theory. Such a theory is, of course, fundamentally different from the theory with zeroized charge.}
 
 To conclude this section, we shall show how formulae (133.3) and (133.4) can be derived by simple arguments based on the significance of renormalization and on dimensional reasoning (M. Gell-Mann and F. E. Low, 1954).
 
@@ -112,11 +114,11 @@ dimensionless quantities $e_c^2(\Lambda_1^2)$ and $\Lambda_2^2/\Lambda_1^2$:
 From this functional relation, we can derive a differential equation, by writing it for infinitesimally close values of $\Lambda_1^2$ and $\Lambda_2^2$. Denoting $\Lambda_1^2$ by $\xi$ and putting $\Lambda_2^2 = \xi + \dd \xi$, we obtain for $\alpha_c(\xi) \equiv e_c^2(\Lambda_1^2)$ the differential equation
 \[\dd \alpha_c = \phi(\alpha_c)\dd \xi/\xi,\tag{133.7}\]
 with
-\[\phi(\alpha_c) = \alpha_c[\partial \dd (\alpha_c, x)/\partial x]_{x=1};\tag{133.8}\]
-we have used the fact that $\dd (\alpha_c, 1) \equiv 1$, from the definition (133.6). Integration of (133.7) from $\xi = \Lambda_1^2$ to $\xi = \Lambda_2^2$ gives
+\[\phi(\alpha_c) = \alpha_c[\partial d(\alpha_c, x)/\partial x]_{x=1};\tag{133.8}\]
+we have used the fact that $d(\alpha_c, 1) \equiv 1$, from the definition (133.6). Integration of (133.7) from $\xi = \Lambda_1^2$ to $\xi = \Lambda_2^2$ gives
 \[\log(\Lambda_2^2/\Lambda_1^2) = \int_{e_c^2(\Lambda_1^2)}^{e_c^2(\Lambda_2^2)} \dd \alpha/\phi(\alpha).\tag{133.9}\]
-Throughout the range of integration, $e_c^2$ is small. We can therefore use for $\phi(\alpha)$ the expression corresponding to the first approximation of perturbation theory. The correction to the unrenormalized charge $e_c^2$ is $e_c^2 k^2 \mathcal{P}(k^2)$. Taking the first approximation (132.1) for the polarization operator, we find
-\[\dd (\alpha_c, \Lambda_2^2/\Lambda_1^2) = 1 + (\alpha_c/3\pi) \log(\Lambda_2^2/\Lambda_1^2), \quad \phi(\alpha_c) = \alpha_c^2/3\pi,\]
+Throughout the range of integration, $e_c^2$ is small. We can therefore use for $\phi(\alpha)$ the expression corresponding to the first approximation of perturbation theory. The correction to the unrenormalized charge $e_c^2$ is $e_c^2 k^2 \mathscr{P}(k^2)$. Taking the first approximation (132.1) for the polarization operator, we find
+\[d(\alpha_c, \Lambda_2^2/\Lambda_1^2) = 1 + (\alpha_c/3\pi) \log(\Lambda_2^2/\Lambda_1^2), \quad \phi(\alpha_c) = \alpha_c^2/3\pi,\]
 and the integration in (133.9) then gives
 \[\frac{1}{3\pi} \log \frac{\Lambda_2^2}{\Lambda_1^2} = \frac{1}{e_c^2(\Lambda_1^2)} - \frac{1}{e_c^2(\Lambda_2^2)}.\tag{133.10}\]
 As $\Lambda_1^2 \rightarrow \sim m^2$, the unrenormalized charge $e_c(\Lambda_1^2)$ tends to the actual charge $e$, and (133.10) then agrees with (133.3) and (133.4).\fn{The \emph{renormalization group method} based on the functional properties of propagators and vertex parts is systematically developed in the book by Bogoliubov and Shirkov cited at the end of \S{}112.}
@@ -165,6 +167,7 @@ It has already been shown that the diagrams which are corrections to the interna
 % Source PDF 620
 \origpage{606}%
 internal photon lines:
+\[\qedgraph{eq134-9}\tag{134.9}\]
 
 The scattering amplitude corresponding to this diagram differs from that corresponding to (73.13), in that the factor $1/t$ is replaced by
 \[\frac{(\gamma(p_1+q))(\gamma(p_2-q))}{(p_1+q)^2(p_2-q)^2q^2(p_3-p_1-q)^2} \dd^4q,\]
@@ -175,13 +178,15 @@ The denominator does not contain $s$ if $q_0$ and $q_x$ (with the $x$-axis along
 This is a general result: any diagram which can be cut in the $t$ or $u$ channel into two parts across any number of internal photon lines corresponds to an amplitude contribution which has the asymptotic form $M_{fi} \propto s/t$ with $t$ constant or $s/u$ with $u$ constant (V. G. Gorshkov, V. N. Gribov, L. N. Lipatov and G. V. Frolov, 1967; H. Cheng and T. T. Wu, 1969).
 
 As a second example, let us consider Compton scattering described by the two diagrams (74.12). These do not allow cutting in the $t$ channel, but the second diagram can be cut in the $u$ channel at an internal electron line. In the notation of the present section, it is
+\[\qedgraph{eq134-10}\tag{134.10}\]
 
 This means that the scattering is largely concentrated near the backward direction, as
 % Source PDF 621
 \origpage{607}%
-already noted at the end of \S{}86; see (86.20). To find the asymptotic behaviour in this range, we note that the factor $G$ corresponding to the internal line in (134.10) is in order of magnitude $1/\gamma(p_1 - p_4) \propto 1/\sqrt{|u|}$. Hence the scattering amplitude $M_{fi} \propto \alpha(s/|u|)^{\frac{1}{2}}$; this includes a factor $\alpha$ because the diagram (134.10) is of the second order. The differential cross-section is therefore $\dd \sigma/\dd u \propto \alpha^2/|u|s$. The integral of this expression with respect to $|u|$ is governed by the range $|u| \ll s$. The total cross-section then decreases with increasing energy as $\sigma \propto \alpha^2/s$, or more exactly $\sigma \propto (\alpha^2/s) \log(s/m^2)$; cf.~(86.20).\fn{The exact form of the dependence of the cross-section on $|u|$ or $|t|$ when these are $\ll m^2$ cannot, of course, be ascertained from the arguments given here. It is assumed that the integral with respect to $|u|$ or $|t|$ converges at values $\sim m^2$. This is in fact so for all processes except elastic scattering of charged particles.}
+already noted at the end of \S{}86; see (86.20). To find the asymptotic behaviour in this range, we note that the factor $G$ corresponding to the internal line in (134.10) is in order of magnitude $1/\gamma(p_1 - p_4) \propto 1/\sqrt{|u|}$. Hence the scattering amplitude $M_{fi} \propto \alpha(s/|u|)^{\frac{1}{2}}$; this includes a factor $\alpha$ because the diagram (134.10) is of the second order. The differential cross-section is therefore $\dd \sigma/\dd u \propto \alpha^2/|u|s$. The integral of this expression with respect to $|u|$ is governed by the range $|u| \ll s$. The total cross-section then decreases with increasing energy as $\sigma \propto \alpha^2/s$, or more exactly $\sigma \propto (\alpha^2/s) \log(s/m^2)$; cf.~(86.20).\fn{The exact form of the dependence of the cross-section on $|u|$ or $|t|$ when these are $\lesssim m^2$ cannot, of course, be ascertained from the arguments given here. It is assumed that the integral with respect to $|u|$ or $|t|$ converges at values $\sim m^2$. This is in fact so for all processes except elastic scattering of charged particles.}
 
 For this process, however, radiative corrections alter the asymptotic behaviour. The change is due to sixth-order diagrams of the type
+\[\qedgraph{eq134-11}\tag{134.11}\]
 
 In the $t$ channel, these allow a cut across two internal photon lines, and therefore contribute to the amplitude, with asymptotic form $M_{fi} \propto \alpha^3 s/t$; the factor $\alpha^3$ corresponds to a sixth-order diagram. When $s$ is sufficiently large, this part of the amplitude becomes the principal one, and the differential cross-section is then
 \[\dd \sigma/\dd t \propto \alpha^6/t^2.\]
@@ -194,7 +199,7 @@ A similar situation occurs for photon-photon scattering. In the first non-vanish
 \origpage{608}%
 photon lines, for example
 
-(134.13)
+\[\qedgraph{eq134-13}\tag{134.13}\]
 
 These diagrams give an asymptotically constant cross-section: $\sigma \propto \alpha^8/m^2$ when $\sqrt{s} \gg m/\alpha^2$.\fn{The cross-section for coherent scattering of a photon in the field of a nucleus is asymptotically constant even in the first non-vanishing approximation, described by ``square'' diagrams in which two ends are external-field lines; see (128.7). In reality, however, these diagrams would have to be represented in the form (134.11), the upper continuous line being the nucleus line. The external-field lines then become internal lines in the diagram, and the reason for the asymptotically constant form becomes evident.}
 
@@ -219,14 +224,15 @@ cross-sections always decrease in the asymptotic high-energy range. In such case
 
 The other class of cases includes reaction cross-sections which decrease with increasing energy for a given square of the momentum transfer, i.e.~for scattering angles which asymptotically approach zero or $\pi$; as shown in \S{}134, this occurs for processes whose diagrams cannot be cut across internal photon lines in the $t$ or $u$ channel. Here, the double-logarithmic corrections are not connected with the infra-red divergence. As an example of this, we shall discuss in \S{}137 the problem of backward ($u = \text{constant}$) electron-muon scattering.
 
-First of all, with the condition (135.3) the single-logarithmic corrections are $\sim(\alpha/\pi)\log(\varepsilon^2/m^2) \lesssim \sqrt{(\alpha/\pi)} \ll 1$ and can therefore be omitted. Since the double-logarithmic corrections do not appear in $\mathcal{G}$ and $\mathcal{D}$, the latter functions can now be taken as simply equal to their unperturbed values $G$ and $D$.
+First of all, with the condition (135.3) the single-logarithmic corrections are\[\sim(\alpha/\pi)\log(\varepsilon^2/m^2) \lesssim \sqrt{(\alpha/\pi)} \ll 1\]and can therefore be omitted. Since the double-logarithmic corrections do not appear in $\mathscr{G}$ and $\mathscr{D}$, the latter functions can now be taken as simply equal to their unperturbed values $G$ and $D$.
 
 The calculation of the vertex operator $\Gamma$ involves the summation of the double-logarithmic terms which arise from an infinite sequence of diagrams. This problem will be analysed in \S{}136, but first a method will be described for separating the double-logarithmic terms in the various Feynman integrals before actually performing the integrations over all the variables in them (V. V. Sudakov, 1956).
 
 Let us consider the first-order correction (with respect to $\alpha$) to the vertex operator, represented by the diagram (117.1), which is here conveniently taken (with a renaming of the variables) in the form
+\[\qedgraph{eq135-4}\tag{135.4}\]
 
 or, analytically,
-\[\Gamma^{\mu(1)}(p_2, p_1; q) = -\frac{ie^2}{4\pi^3} \int \frac{\gamma^\nu(\gamma p_2 - \gamma f + m)\gamma^\mu(\gamma p_1 - \gamma f + m)\gamma_\nu \dd^4f}{[(p_2 - f)^2 - m^2 + \ii 0][(p_1 - f)^2 - m^2 + \ii 0][f^2 + \ii 0]}\tag{135.5}\]
+\[\Gamma^{\mu(1)}(p_2, p_1; q) = -\frac{\ii e^2}{4\pi^3} \int \frac{\gamma^\nu(\gamma p_2 - \gamma f + m)\gamma^\mu(\gamma p_1 - \gamma f + m)\gamma_\nu \dd^4f}{[(p_2 - f)^2 - m^2 + \ii 0][(p_1 - f)^2 - m^2 + \ii 0][f^2 + \ii 0]}\tag{135.5}\]
 We shall assume that
 \[|q^2| \gg p_1^2, p_2^2, m^2,\tag{135.6}\]
 and that the ends $p_1, p_2$ may be either physical or virtual. From (135.6) it follows that
@@ -236,7 +242,7 @@ and that the ends $p_1, p_2$ may be either physical or virtual. From (135.6) it 
 i.e.~the 4-vectors $p_1$ and $p_2$ have large components but small squares; this is possible because the four-dimensional metric is pseudo-Euclidean. The double-logarithmic terms in fact occur when the conditions (135.6) are satisfied.
 
 We shall see below that relatively small values of $f$ are important in the integration over $\dd^4f$. We can therefore neglect $f$ in the numerator of the integrand, and $\Gamma^{(1)}$ becomes
-\[\Gamma^{\mu(1)} = -\frac{ie^2}{4\pi^3} \gamma^\nu (\gamma p_2 + m) \gamma^\mu (\gamma p_1 + m) \gamma_\nu I_1,\tag{135.8}\]
+\[\Gamma^{\mu(1)} = -\frac{\ii e^2}{4\pi^3} \gamma^\nu (\gamma p_2 + m) \gamma^\mu (\gamma p_1 + m) \gamma_\nu I_1,\tag{135.8}\]
 where
 \[I_1 = \int \frac{\dd^4f}{[(p_2 - f)^2 - m^2 + \ii 0][(p_1 - f)^2 - m^2 + \ii 0][f^2 + \ii 0]}\tag{135.9}\]
 The matrix factor in (135.8) can be simplified by using the fact that when $\Gamma$ appears in diagrams it is always, in effect, multiplied by the matrices $(\gamma p_2 + m)$ and $(\gamma p_1 + m)$:
@@ -244,9 +250,9 @@ The matrix factor in (135.8) can be simplified by using the fact that when $\Gam
 For, if the lines $p_1$ and $p_2$ are virtual, these factors come from $G(p_1)$ and $G(p_2)$; if the lines correspond to real electrons, $\Gamma$ is multiplied by $\bar{u}_2$ and $u_1$, and Dirac's equations show that
 \[\bar{u}_2 = \bar{u}_2 \frac{\gamma p_2 + m}{2m}, \quad u_1 = \frac{\gamma p_1 + m}{2m} u_1.\]
 Interchanging the order of the matrix factors and neglecting at each stage, in accordance with (135.7), the squares $p_1^2$, $p_2^2$ and $m^2$ in comparison with $p_1 p_2$, we get
-\[(\gamma p_2 + m)\Gamma^{\mu(1)}(\gamma p_1 + m) \approx -\frac{ie^2}{\pi^3} (p_1 p_2)(\gamma p_2 + m) \gamma^\mu (\gamma p_1 + m) I_1.\]
+\[(\gamma p_2 + m)\Gamma^{\mu(1)}(\gamma p_1 + m) \approx -\frac{\ii e^2}{\pi^3} (p_1 p_2)(\gamma p_2 + m) \gamma^\mu (\gamma p_1 + m) I_1.\]
 We can therefore put $\Gamma^{(1)}$ in the final form
-\[\Gamma^{\mu(1)} = (ie^2/2\pi^3) \gamma^\mu t I_1,\tag{135.11}\]
+\[\Gamma^{\mu(1)} = (\ii e^2/2\pi^3) \gamma^\mu t I_1,\tag{135.11}\]
 where
 \[t = q^2 \approx -2(p_1 p_2).\tag{135.12}\]
 The integral $I_1$ converges when $f$ is large, and therefore need not be regularized.
@@ -289,7 +295,7 @@ Then
 \[I_1 = -\frac{\pi}{2|t|} \int \frac{\dd \rho}{\rho + tuv - \ii 0} \frac{\dd u}{u} \frac{\dd v}{v}.\tag{135.20}\]
 In accordance with the conditions (135.18), the integration over $\dd \rho$ is taken from 0 to the smaller of $|tv|$ and $|tu|$; the result is
 \[\int_0^{\min(|tu|, |tv|)} \frac{\dd \rho}{\rho + tuv - \ii 0} = \log \min \left\{ \frac{1}{|u|}, \frac{1}{|v|} \right\} + \begin{cases} \ii \pi & \text{when } tuv < 0, \\ 0 & \text{when } tuv > 0. \end{cases}\tag{135.21}\]
-The logarithmic integration over $\dd v$ is taken from -1 to $-|p_1^2/t|$ and from $|p_1^2/t|$ to 1 (and similarly over $\dd u$). When (135.21) is substituted in (135.20), the integral of the first term over $\dd u \dd v$ is zero, because the integrand is an odd function. The integration of the second term is carried over ranges of $u$ and $v$ having the same sign when $t < 0$ and opposite signs when $t > 0$. In either case the ranges $v > 0$ and $v < 0$ give the same contribution after integration over $\dd u$, and the result is
+The logarithmic integration over $\dd v$ is taken from $-1$ to $-|p_1^2/t|$ and from $|p_1^2/t|$ to 1 (and similarly over $\dd u$). When (135.21) is substituted in (135.20), the integral of the first term over $\dd u \dd v$ is zero, because the integrand is an odd function. The integration of the second term is carried over ranges of $u$ and $v$ having the same sign when $t < 0$ and opposite signs when $t > 0$. In either case the ranges $v > 0$ and $v < 0$ give the same contribution after integration over $\dd u$, and the result is
 \[I_1 = \frac{\ii \pi^2}{2t} \cdot 2 \int_{|p_1^2/t|}^1 \frac{\dd u}{u} \int_{|p_2^2/t|}^1 \frac{\dd v}{v} = \frac{\ii \pi^2}{t} \log \left| \frac{t}{p_1^2} \right| \log \left| \frac{t}{p_2^2} \right|,\tag{135.22}\]
 the sign being the same as that of $t$.
 
@@ -324,7 +330,7 @@ $v < 0$ again make equal contributions, and the result of the integration over $
 \[\begin{aligned} I_1 &= \frac{\ii \pi^2}{t} \int_0^1 \dd v \int_{\delta/v}^1 \frac{\dd u}{(u - \tau v)(v - \tau u)} \\ &= \frac{\ii \pi^2}{t} \int_0^1 \log \frac{\tau \delta - v^2}{(\delta - \tau v^2)(\tau - v)} \frac{\dd v}{v}, \end{aligned}\tag{135.28}\]
 where $\delta = \lambda^2 t$, $|\delta| \ll |\tau|$, and we have used the inequality $|\tau| \ll 1$.
 
-In the integral (135.28), three ranges of $v$ lead to double-logarithmic expressions: (I) $|\tau| \ll v \ll 1$, (II) $\forall(\delta/\tau) \ll v \ll |\tau|$, (III) $\forall(\tau\delta) \ll v \ll \forall(\delta/\tau)$. (We take the specific case $\forall(\delta/\tau) \ll |\tau|$; the result does not depend on this assumption.) With the appropriate approximations in each range, we find
+In the integral (135.28), three ranges of $v$ lead to double-logarithmic expressions: (I) $|\tau| \ll v \ll 1$, (II) $\sqrt{\delta/\tau} \ll v \ll |\tau|$, (III) $\sqrt{\tau\delta} \ll v \ll \sqrt{\delta/\tau}$. (We take the specific case $\sqrt{\delta/\tau} \ll |\tau|$; the result does not depend on this assumption.) With the appropriate approximations in each range, we find
 \[I_1 = \frac{\ii \pi^2}{2t} \left( \log^2 \frac{|t|}{m^2} + 4 \log \frac{|t|}{m^2} \log \frac{m}{\lambda} \right).\tag{135.29}\]
 Finally, substituting in (135.11), we have
 \[\begin{aligned} \Gamma^{\mu(1)}(p_2, p_1; q) &= -\frac{\alpha}{4\pi} \gamma^\mu \left( \log^2 \frac{|q^2|}{m^2} + 4 \log \frac{|q^2|}{m^2} \log \frac{m}{\lambda} \right), \\ |q^2| \gg p_1^2 &= p_2^2 = m^2, \end{aligned}\tag{135.30}\]
@@ -333,23 +339,24 @@ in agreement with (117.21).
 \section{Double-logarithmic asymptotic form of the vertex operator}
 
 When the corrections $\Gamma^{(1)}$ calculated in \S{}135 become of the order of unity, the vertex operator has to be found by summation of the infinite sequence of double-logarithmic terms of all orders in $\alpha$. This problem can be solved because such terms arise only from diagrams of a particular type, and the contributions from diagrams of different orders are related in a simple manner. As we shall see below, the double-logarithmic terms arise from all the diagrams that have the form
+\[\qedgraph{eq136-1}\tag{136.1}\]
 % Source PDF 629
 \origpage{615}%
 etc., in which each photon line joins the two electron lines, and the photon lines themselves may intersect in any manner.
 
 Let the photon momenta $f_1, f_2, \dots$ be numbered in the sequence of, say, the right-hand ends of their lines. Then the various diagrams of a given order will differ in the sequence of the left-hand ends of the photon lines. In each Feynman integral, we neglect terms in the numerator and denominator as in (135.5), and then treat the numerator in the same way as in the derivation of (135.11). Then the sum of all the diagrams having $n$ photon lines, giving the term $\propto \alpha^n$ in $\Gamma$, is
 \[\Gamma^{\mu(n)} = \gamma^\mu (\ii \alpha t/2\pi^3)^n I_n,\tag{136.2}\]
-\[I_n = \sum_{int2} \int \frac{\dd^4 f_1 \dots \dd^4 f_n}{2(p_1 f_1) \cdot 2(p_1 f_1 + p_1 f_2) \dots 2(p_1 f_1 + \dots + p_1 f_n) \cdot 2(p_2 f_1) \dots 2(p_2 f_1 + \dots + p_2 f_n) f_1^2 f_2^2 \dots f_n^2},\tag{136.3}\]
+\[I_n = \sum_{\mathrm{int}\,2} \int \frac{\dd^4 f_1 \dots \dd^4 f_n}{\begin{gathered}2(p_1 f_1) \cdot 2(p_1 f_1 + p_1 f_2) \dots 2(p_1 f_1 + \dots + p_1 f_n) \\ {}\cdot 2(p_2 f_1) \dots 2(p_2 f_1 + \dots + p_2 f_n) f_1^2 f_2^2 \dots f_n^2\end{gathered}},\tag{136.3}\]
 where the sum is taken over all interchanges (permutations) of the subscripts $k$ in the products $p_2 f_k$; the terms $\ii 0$ and $\lambda^2$ in the denominators are omitted for brevity.
 
 It is clear that, if the subscripts $k$ in the products $p_1 f_k$ in the sum (136.3) are interchanged in any manner, this is simply equivalent to renaming the momenta and so does not affect the value of $I_n$. We can therefore extend the summation in (136.3) to all interchanges of the factors $f_k$ in both $p_2 f_k$ and $p_1 f_k$, and divide the result by $n!$.
 
 We now make use of the important formula
-\[\sum_{int} \frac{1}{a_1(a_1 + a_2) \dots (a_1 + a_2 + \dots + a_n)} = \frac{1}{a_1} \cdot \frac{1}{a_2} \dots \frac{1}{a_n},\tag{136.4}\]
+\[\sum_{\mathrm{int}} \frac{1}{a_1(a_1 + a_2) \dots (a_1 + a_2 + \dots + a_n)} = \frac{1}{a_1} \cdot \frac{1}{a_2} \dots \frac{1}{a_n},\tag{136.4}\]
 where the sum is taken over interchanges of the subscripts $1, 2, \dots, n$.\fn{The formula is obviously true for $n = 2$, and can easily be proved by induction.} When this formula is twice applied to the sum of integrals, we obtain a product of $n$ identical integrals of the form (135.19) (or (135.26)), so that
 \[I_n = \frac{1}{n!} I_1^n.\tag{136.5}\]
 Substitution in (136.2) and summation of $\Gamma^{(n)}$ over all $n = 0, 1, 2, \dots$ gives finally
-\[\Gamma^\mu(p_2, p_1; q) = \gamma^\mu \exp(ie^2 t I_1/2\pi^3).\tag{136.6}\]
+\[\Gamma^\mu(p_2, p_1; q) = \gamma^\mu \exp(\ii e^2 t I_1/2\pi^3).\tag{136.6}\]
 In particular, substitution of $I_1$ from (135.22) gives the double-logarithmic asymptotic form of the vertex operator with virtual external electron lines:
 \[\Gamma^\mu(p_2, p_1; q) = \gamma^\mu \exp \left\{ -\frac{\alpha}{2\pi} \log \left| \frac{q^2}{p_1^2} \right| \log \left| \frac{q^2}{p_2^2} \right| \right\},\tag{136.7}\]
 \[|q^2| \gg |p_1^2|, |p_2^2| \gg m^2\]
@@ -364,7 +371,7 @@ The factor which distinguishes this $\Gamma^\mu$ from its unperturbed value $\ga
 \[\dd \sigma = \dd \sigma_B \exp\left\{-\frac{\alpha}{2\pi} \left(\log^2 \frac{|q^2|}{m^2} + 4 \log \frac{|q^2|}{m^2} \log \frac{m}{\lambda}\right)\right\}.\tag{136.9}\]
 To eliminate the infra-red divergence, we still have to multiply this expression by the sum of the probabilities for the emission of various numbers of soft photons with energy not exceeding some small value $\omega_{\max}$, i.e.~by the quantity (see (122.2))
 \[1 + \int_0^{\omega_{\max}} \dd w_\omega + \frac{1}{2!} \int_0^{\omega_{\max}} \dd w_{\omega_1} \int_0^{\omega_{\max}} \dd w_{\omega_2} + \cdots = \exp\left\{\int_0^{\omega_{\max}} \dd w_\omega\right\}.\tag{136.10}\]
-The integral in the exponential is given by (120.14) (as the expression which there multiplies $\dd \sigma_{\varepsilon l}$), and the final result is the following asymptotic formula for the cross-section for scattering of an electron with energy $\varepsilon$ at a high momentum transfer:
+The integral in the exponential is given by (120.14) (as the expression which there multiplies $\dd \sigma_{\mathrm{el}}$), and the final result is the following asymptotic formula for the cross-section for scattering of an electron with energy $\varepsilon$ at a high momentum transfer:
 \[\dd \sigma = \dd \sigma_B \exp\left\{-\frac{2\alpha}{\pi} \log \frac{|q^2|}{m^2} \log \frac{\varepsilon}{\omega_{\max}}\right\},\tag{136.11}\]
 \[|q^2| \gg m^2, \quad (\alpha/2\pi) \log^2(\varepsilon/m) \sim 1\]
 (A. A. Abrikosov, 1956). The first-order term (with respect to $\alpha$) in the expansion of this expression is, of course, (122.12).
@@ -377,7 +384,7 @@ As an example of the second kind, let us consider the scattering of an electron 
 % Source PDF 631
 \origpage{617}%
 angle $\theta = \pi$ (V. G. Gorshkov, V. N. Gribov, L. N. Lipatov and G. V. Frolov, 1967). This is a simple process in two respects. Firstly, exchange diagrams do not appear, because the two particles are not identical. Secondly, in back-scattering there is very little emission of soft photons, and therefore no infra-red divergence: according to (98.8) the soft-photon emission cross-section is
-\[\dd \sigma = \alpha \left[ \left( \frac{\mathbf{v}'_e}{1 - \mathbf{v}'_e \cdot \mathbf{n}} + \frac{\mathbf{v}'_\mu}{1 - \mathbf{v}'_\mu \cdot \mathbf{n}} - \frac{\mathbf{v}_e}{1 - \mathbf{v}_e \cdot \mathbf{n}} - \frac{\mathbf{v}_\mu}{1 - \mathbf{v}_\mu \cdot \mathbf{n}} \right) \times \mathbf{n} \right]^2 \cdot \frac{\dd \omega \dd o_n}{4\pi^2\omega} \dd \sigma_{e1},\tag{137.1}\]
+\[\dd \sigma = \alpha \left[ \left( \frac{\mathbf{v}'_e}{1 - \mathbf{v}'_e \cdot \mathbf{n}} + \frac{\mathbf{v}'_\mu}{1 - \mathbf{v}'_\mu \cdot \mathbf{n}} - \frac{\mathbf{v}_e}{1 - \mathbf{v}_e \cdot \mathbf{n}} - \frac{\mathbf{v}_\mu}{1 - \mathbf{v}_\mu \cdot \mathbf{n}} \right) \times \mathbf{n} \right]^2 \cdot \frac{\dd \omega \dd o_{\mathbf n}}{4\pi^2\omega} \dd \sigma_{\mathrm{el}},\tag{137.1}\]
 where $\mathbf{v}_e$, $\mathbf{v}_\mu$ and $\mathbf{v}'_e$, $\mathbf{v}'_\mu$ are the particle velocities before and after the collision; in the ultra-relativistic case equality of momenta implies equality of velocities, and to this accuracy, in the centre-of-mass system, for back-scattering, $\mathbf{v}_e = -\mathbf{v}_\mu = -\mathbf{v}'_e = \mathbf{v}'_\mu$, so that (137.1) is zero.
 
 If the scattering process considered corresponds to the $s$ channel of the reaction, in the $t$ channel it becomes the conversion of an electron--positron pair into a $\mu^+\mu^-$ pair. In this channel the condition $\theta = \pi$ signifies that the directions of motion of $e^-$ and $\mu^-$ (and of $e^+$ and $\mu^+$) coincide. The elimination of the bremsstrahlung in this channel is particularly clear, since the direction of motion of the charge of each sign is unchanged.
@@ -389,6 +396,7 @@ If the process is described by means of the invariants
 the values corresponding to back-scattering in the ultra-relativistic case are
 \[s = -t \gg m_\mu^2, \quad u = 0.\tag{137.2}\]
 In the first approximation (with respect to $\alpha$) of perturbation theory, electron--muon scattering is represented by the diagram
+\[\qedgraph{eq137-3}\tag{137.3}\]
 
 The corresponding amplitude is
 \[M_{fi}^{(1)} = \frac{4\pi\alpha}{t} (\bar{u}^{(\mu)'} \gamma^\nu u^{(\mu)}) (u^{(e)'} \gamma_\nu u^{(e)}).\tag{137.4}\]
@@ -402,8 +410,10 @@ The value of this expression in the limit (137.2) is obtained by replacing the m
 so that these terms may be omitted.
 
 In the next approximation we add the diagram
+\[\qedgraph{eq137-5}\tag{137.5}\]
 
 and a diagram with the photon lines ``crossed'', which is conveniently taken in a form which differs from (137.5) only as regards the direction of one of the continuous lines:
+\[\qedgraph{eq137-6}\tag{137.6}\]
 
 An analysis of the corresponding integrals shows that in both diagrams we have double-logarithmic contributions from the regions of ``soft'' virtual photons: $|(f - p_e)^2| \ll m_e^2$ or $|(f - p'_e)^2| \ll m_e^2$. These contributions arise from the infra-red divergences of the integrals and, according to the foregoing discussion, must certainly cancel here. In the diagram (137.6), however, there is a double-logarithmic contribution also from large momenta: $|f^2| \gg m_\mu^2$, and this contribution must be calculated.
 
@@ -415,8 +425,8 @@ where we have already used the fact that $p_e \approx p'_\mu$. We again put
 % Source PDF 633
 \origpage{619}%
 the inequalities
-\[\left. \begin{aligned} |su|, |sv| &\geq \rho \geq m_\mu^2, \\ m_\mu^2/s &\ll |u|, |v| \ll 1, \end{aligned} \right\}\tag{137.9}\]
-where $\rho = -f_\perp^2$. The 4-vector $f_\perp$ is defined so that $f_\perp p_e = f_\perp p'_e = 0$; in the present case of back-scattering, it follows that $f_\perp^0 = 0$ in the centre-of-mass system, and so $\rho = f_\perp^2$.
+\[\left. \begin{aligned} |su|, |sv| &\gg \rho \gg m_\mu^2, \\ m_\mu^2/s &\ll |u|, |v| \ll 1, \end{aligned} \right\}\tag{137.9}\]
+where $\rho = -f_\perp^2$. The 4-vector $f_\perp$ is defined so that $f_\perp p_e = f_\perp p'_e = 0$; in the present case of back-scattering, it follows that $f_\perp^0 = 0$ in the centre-of-mass system, and so $\rho = \mathbf{f}_\perp^2$.
 
 In the numerator in (137.7) we can neglect $m_e$ and $m_\mu$, as well as all terms containing $u$ or $v$; the factors $u$ and $v$ there would cancel the corresponding poles in the denominator (see below), and so the required squares of logarithms would not occur. Since
 \[(p'_e - f)^2 \approx tu \approx -su, \quad (p_e - f)^2 \approx -sv, \quad f^2 \approx suv - \rho,\]
@@ -426,19 +436,20 @@ The numerator in the integrand is further transformed by averaging over the dire
 \[\left. \begin{aligned} M_{fi}^{(2)} &= M_{fi}^{(1)} J^{(1)}, \\ J^{(1)} &= -\frac{\ii \alpha}{4\pi^2} \int \frac{\rho \dd u \dd v \dd \rho}{uv(suv - \rho + \ii 0)^2}. \end{aligned} \right\}\tag{137.10}\]
 Finally, using in the numerator the identity $\rho \equiv (\rho - suv) + suv$, we can omit the second term, which would cancel simple poles and therefore give no double-logarithmic contribution. Thus
 \[J^{(1)} = -\frac{\ii \alpha}{4\pi^2} \int \frac{\dd u \dd v \dd \rho}{uv(\rho - suv - \ii 0)}.\tag{137.11}\]
-This integral has the same form as (135.20), and the integration over $\dd \rho$ can therefore be performed in the same manner, but since now $\rho \geq m_\mu^2$ we have the condition $suv \geq m_\mu^2$ instead of $suv > 0$. The result is
+This integral has the same form as (135.20), and the integration over $\dd \rho$ can therefore be performed in the same manner, but since now $\rho \gg m_\mu^2$ we have the condition $suv \gg m_\mu^2$ instead of $suv > 0$. The result is
 \[J^{(1)} = \frac{\alpha}{2\pi} \int \frac{\dd u \dd v}{uv},\tag{137.12}\]
 the range of integration being defined by the inequalities
 \[m_\mu^2/s < u, v < 1, \quad suv > m_\mu^2;\]
-in the calculation with logarithmic accuracy, the strong inequalities $\geq$ are replaced
+in the calculation with logarithmic accuracy, the strong inequalities $\gg$ are replaced
 % Source PDF 634
 \origpage{620}%
-by > simply. A straightforward calculation gives
+by $>$ simply. A straightforward calculation gives
 \[J^{(1)} = \frac{\alpha}{4\pi} \log^2 \frac{s}{m_\mu^2}.\tag{137.13}\]
 In the higher approximations of perturbation theory, the desired terms $\sim \alpha^n \log^{2n} s$ arise from ``ladder'' diagrams similar to (137.6) but with a larger number of ``rungs''. The complete double-logarithmic asymptotic form of the scattering amplitude is therefore given by the infinite sum
+\[\ii M_n=\qedgraph{eq137-14}+\dots\tag{137.14}\]
 
 To determine the general form of the terms in this sum, let us consider the diagram for the third approximation (the third term in the series (137.14)). The corresponding integral may be written
-\[M_{fi}^{(3)} = M_{fi}^{(1)} J^{(2)}, \quad J^{(2)} = \left. \left( \frac{\alpha}{2\pi} \right)^2 \int \frac{\dd u_1 \dd v_1 \dd u_2 \dd v_2}{u_1 v_1 (u_1 + u_2) (v_1 + v_2)} \right\}\tag{137.15}\]
+\[\left.\begin{gathered} M_{fi}^{(3)} = M_{fi}^{(1)} J^{(2)}, \\ J^{(2)} = \left( \frac{\alpha}{2\pi} \right)^2 \int \frac{\dd u_1 \dd v_1 \dd u_2 \dd v_2}{u_1 v_1 (u_1 + u_2) (v_1 + v_2)} \end{gathered}\right\}\tag{137.15}\]
 with the range of integration
 \[m_\mu^2 s < u_{1,2}, v_{1,2} < 1, \quad s u_1 v_1, s u_2 v_2 > m_\mu^2.\]
 The double-logarithmic term in this integral can be separated by applying to the variables of integration the further conditions
@@ -476,22 +487,22 @@ This has to be solved with the boundary conditions
 which follow immediately from (137.23) and (137.24).
 
 The solution can be found by means of a Laplace transformation with respect to $\xi$:
-\[A(\xi, \eta) = \frac{1}{2\pi i} \int_C e^{p\xi} Q(p, \eta) \dd p,\tag{137.27}\]
+\[A(\xi, \eta) = \frac{1}{2\pi \ii} \int_C \e^{p\xi} Q(p, \eta) \dd p,\tag{137.27}\]
 where the contour $C$ in the complex $p$-plane is a closed curve around the point $p = 0$. Substituting (137.27) in (137.25) and equating the integrand to zero, we have
-\[p \frac{\partial Q}{\partial \eta} = \frac{\alpha}{2\pi} Q, \quad Q = \phi(p) e^{\alpha\eta/2\pi p},\]
+\[p \frac{\partial Q}{\partial \eta} = \frac{\alpha}{2\pi} Q, \quad Q = \phi(p) \e^{\alpha\eta/2\pi p},\]
 with $\phi(p)$ an arbitrary function. The first boundary condition (137.26) now gives
 \[\phi(p) = \frac{1}{p} + \psi(p),\]
 with $\psi(p)$ an analytic function, having no singularity within $C$. The second condition (137.26) can be satisfied by putting $\psi(p) = -2\pi p/\alpha$: then
-\[\left[ \frac{\partial A}{\partial \eta} \right]_{\xi=\eta} = -\frac{1}{2\pi i \xi} \int_C \frac{\dd }{\dd p} e^{\xi(p+\alpha/2\pi p)} \dd p = 0.\]
+\[\left[ \frac{\partial A}{\partial \eta} \right]_{\xi=\eta} = -\frac{1}{2\pi \ii \xi} \int_C \frac{\dd }{\dd p} \e^{\xi(p+\alpha/2\pi p)} \dd p = 0.\]
 Combination of these expressions with $\xi = \eta = \sigma$ gives
-\[A(\sigma, \sigma) = -\frac{1}{2\pi i} \frac{2\pi}{\alpha \sigma} \int_C p \frac{\dd }{\dd p} e^{\sigma(p+\alpha/2\pi p)} \dd p.\]
+\[A(\sigma, \sigma) = -\frac{1}{2\pi \ii} \frac{2\pi}{\alpha \sigma} \int_C p \frac{\dd }{\dd p} \e^{\sigma(p+\alpha/2\pi p)} \dd p.\]
 Finally, integrating by parts and using the familiar formula
-\[I_1(z) = \frac{1}{2\pi i} \int_C e^{\frac{1}{2}z(p+1/p)} \dd p\]
-(where $I_1(z) = -iJ_1(iz)$ is the Bessel function with imaginary argument), we find the
+\[I_1(z) = \frac{1}{2\pi \ii} \int_C \e^{\frac{1}{2}z(p+1/p)} \dd p\]
+(where $I_1(z) = -\ii J_1(\ii z)$ is the Bessel function with imaginary argument), we find the
 % Source PDF 637
 \origpage{623}%
 scattering amplitude
 \[M_{fi} = M_{fi}^{(1)} \sqrt{\frac{2\pi}{\alpha\sigma^2}} I_1\left(\sqrt{\frac{2\alpha}{\pi}} \sigma\right).\tag{137.28}\]
 The cross-section for scattering through $\theta = \pi$ is correspondingly
-\[\dd \sigma = \dd \sigma^{(1)} \frac{2\pi}{\alpha \log^2(s/m_\mu^2)} I_1^2\left(\sqrt{\frac{2\alpha}{\pi}} \log \frac{s}{m_\mu^2}\right), \quad \left. \begin{aligned} \dd \sigma^{(1)} &= (2\pi\alpha^2/s^2) \dd t \end{aligned} \right\}\tag{137.29}\]
+\[\left.\begin{aligned} \dd \sigma &= \dd \sigma^{(1)} \frac{2\pi}{\alpha \log^2(s/m_\mu^2)} I_1^2\left(\sqrt{\frac{2\alpha}{\pi}} \log \frac{s}{m_\mu^2}\right), \\ \dd \sigma^{(1)} &= (2\pi\alpha^2/s^2) \dd t \end{aligned} \right\}\tag{137.29}\]
 being the cross-section in the Born approximation in the ultra-relativistic case (see \S{}81, Problem 6).\fn{References to further literature on double-logarithmic asymptotic forms are given in the review article by V. G. Gorshkov, \emph{Soviet Physics Uspekhi} 16, 322. 1973.}

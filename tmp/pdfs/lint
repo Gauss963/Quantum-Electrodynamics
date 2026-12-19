@@ -93,42 +93,42 @@ P84 360:596 \problem Determine the fine structure of the levels of par
 P84 360:598 \solution The required level splitting energy is given by 
 P84 361:621 \problem Determine the difference between the energies of 
 P84 361:623 \solution The dependence of the energy on the total spin $
-P88 385:321 \par\Needspace{7\baselineskip}\medskip\centerline{\scshape
-P88 385:325 \solution This is the process inverse to the two-photon an
-P92 410:824 \problem In the Born approximation, find the bremsstrahlun
-P92 410:826 \solution The dipole moment of two particles with charges 
-P92 411:849 \problem In the Born approximation, find the bremsstrahlun
-P92 411:851 \solution In this case there is no dipole radiation, and w
-P92 412:879 \problem Determine the energy of the radiation resulting f
-P92 412:881 \solution The wave function of the emitted electron is an 
-P92 413:895 \problem Determine the energy of the radiation resulting f
-P92 413:897 \solution Let the electron be moving perpendicularly to th
-P92 413:907 \problem Determine the bremsstrahlung energy in the scatte
-P92 413:909 \solution With the condition $pa \ll 1$ (where $a$ denotes
-P92 413:913 the integrals are calculated as in Problem 3. Substituting
-P93 417:985 in accordance with the Born-approximation formula derived 
-P98 451:1598 \problem Find the spectral distribution of soft quanta emi
-P98 451:1600 \solution Integration of (98.8) over $\dd \omega_k$ gives
-P98 452:1618 \problem For a collision between two ultra-relativistic el
-P98 452:1620 \solution Photons moving in opposite directions are emitte
-P99 456:1696 \problem From the photon-electron scattering cross-section
-P99 456:1698 \solution In the frame of reference $K_1$ in which the ele
-P99 457:1717 \problem The same as Problem 1, but for electron--electron
-P99 457:1719 \solution In this case, the virtual photon can be scattere
-P99 457:1731 \problem Determine the total pair production cross-section
-P99 457:1733 \solution The energy of the photon in the rest frame $K$ o
-P129 598:1568 \problem Determine the correction to the field of a small 
-P129 598:1570 \solution For $\mathbf{H} = 0$, (129.21) gives
-P129 598:1580 \problem Estimate directly the probability of pair product
-P129 598:1582 \solution The motion is quasi-classical in a weak field $\
-P139 646:143 \par\medskip\centerline{\scshape Problem}\par\nobreak\smal
-P139 646:147 \solution Using (138.5), we have instead of (139.3)
-P142 655:340 \problem Find the probability of ionization of an atom fro
-P142 656:345 \solution The process is described by the diagram
-P142 656:363 \problem The same as Problem 1, but for an $El$ nuclear tr
-P142 656:365 \solution By the same method, with the transition current 
-P142 657:370 \problem The same as Problem 1, but for a monopole nuclear
-P142 657:372 \solution With the transition current given by (142.14), t
+P88 385:323 \par\Needspace{7\baselineskip}\medskip\centerline{\scshape
+P88 385:327 \solution This is the process inverse to the two-photon an
+P92 410:827 \problem In the Born approximation, find the bremsstrahlun
+P92 410:829 \solution The dipole moment of two particles with charges 
+P92 411:852 \problem In the Born approximation, find the bremsstrahlun
+P92 411:854 \solution In this case there is no dipole radiation, and w
+P92 412:882 \problem Determine the energy of the radiation resulting f
+P92 412:884 \solution The wave function of the emitted electron is an 
+P92 413:898 \problem Determine the energy of the radiation resulting f
+P92 413:900 \solution Let the electron be moving perpendicularly to th
+P92 413:910 \problem Determine the bremsstrahlung energy in the scatte
+P92 413:912 \solution With the condition $pa \ll 1$ (where $a$ denotes
+P92 413:916 the integrals are calculated as in Problem 3. Substituting
+P93 417:989 in accordance with the Born-approximation formula derived 
+P98 451:1610 \problem Find the spectral distribution of soft quanta emi
+P98 451:1612 \solution Integration of (98.8) over $\dd o_{\mathbf{k}}$ 
+P98 452:1630 \problem For a collision between two ultra-relativistic el
+P98 452:1632 \solution Photons moving in opposite directions are emitte
+P99 456:1709 \problem From the photon-electron scattering cross-section
+P99 456:1711 \solution In the frame of reference $K_1$ in which the ele
+P99 457:1730 \problem The same as Problem 1, but for electron--electron
+P99 457:1732 \solution In this case, the virtual photon can be scattere
+P99 457:1744 \problem Determine the total pair production cross-section
+P99 457:1746 \solution The energy of the photon in the rest frame $K$ o
+P129 598:1588 \problem Determine the correction to the field of a small 
+P129 598:1590 \solution For $\mathbf{H} = 0$, (129.21) gives
+P129 598:1600 \problem Estimate directly the probability of pair product
+P129 598:1602 \solution The motion is quasi-classical in a weak field $\
+P139 646:145 \par\Needspace{7\baselineskip}\medskip\centerline{\scshape
+P139 646:149 \solution Using (138.5), we have instead of (139.3)
+P142 655:346 \problem Find the probability of ionization of an atom fro
+P142 656:351 \solution The process is described by the diagram
+P142 656:369 \problem The same as Problem 1, but for an $El$ nuclear tr
+P142 656:371 \solution By the same method, with the transition current 
+P142 657:376 \problem The same as Problem 1, but for a monopole nuclear
+P142 657:378 \solution With the transition current given by (142.14), t
 B 1 20:28 \{  \begin{aligned} \mathbf{Q}_{\mathbf{k}} &= \frac{1}{\sqrt{4\pi}} (\mathbf{a}_{\mathbf{k}} + \mathbf{a}_{\mathbf{k}}^*), \\ \mathbf{P}_{\mathbf{k}} &= \frac{-\ii \omega}{\sqrt{4\pi}} (\mathbf{a}_{\mathbf{k}} - \mathbf{a}_{\mathbf{k}}^*) = \dot{\mathbf{Q}}_{\mathbf{k}}, \end{aligned} \right\}\tag{2.6}
 B 1 22:63 \{  \begin{aligned} \hat{c}_{\mathbf{k}\alpha} &= \frac{1}{\sqrt{2\omega}} (\omega \hat{Q}_{\mathbf{k}\alpha} + \ii \hat{P}_{\mathbf{k}\alpha}), \\ \hat{c}_{\mathbf{k}\alpha}^+ &= \frac{1}{\sqrt{2\omega}} (\omega \hat{Q}_{\mathbf{k}\alpha} - \ii \hat{P}_{\mathbf{k}\alpha}); \end{aligned} \right\}\tag{2.14}
 B 1 22:75 \{  \begin{aligned} \hat{\mathbf{E}} &= \sum_{\mathbf{k}, \alpha} (\hat{c}_{\mathbf{k}\alpha} \mathbf{E}_{\mathbf{k}\alpha} + \hat{c}_{\mathbf{k}\alpha}^+ \mathbf{E}_{\mathbf{k}\alpha}^*), \\ \hat{\mathbf{H}} &= \sum_{\mathbf{k}, \alpha} (\hat{c}_{\mathbf{k}\alpha} \mathbf{H}_{\mathbf{k}\alpha} + \hat{c}_{\mathbf{k}\alpha}^+ \mathbf{H}_{\mathbf{k}\alpha}^*), \end{aligned} \right\}\tag{2.19}
@@ -258,83 +258,86 @@ B 9 357:552 \{  \begin{aligned} \hat{H} &= \frac{\hat{\mathbf{p}}^2}{m} - \frac{
 B 9 359:581 \{  \begin{aligned} \chi_{11} &= \alpha_+ \alpha_-, & \chi_{1,-1} &= \beta_+ \beta_-, \\ \chi_{10} &= \frac{1}{\sqrt{2}}(\alpha_+ \beta_- + \alpha_- \beta_+), \\ \chi_{00} &= \frac{1}{\sqrt{2}}(\alpha_+ \beta_- - \alpha_- \beta_+), \end{aligned} \right\}\tag{84.4}
 B 10 368:9 \{  \begin{aligned} s &= (p + k)^2 = (p' + k')^2 = m^2 + 2pk = m^2 + 2p'k', \\ t &= (p - p')^2 = (k' - k)^2 = 2(m^2 - pp') = -2kk', \\ u &= (p - k')^2 = (p' - k)^2 = m^2 - 2pk' = m^2 - 2p'k, \\ &s + t + u = 2m^2. \end{aligned} \right\}\tag{86.2}
 B 10 371:78 \{  \begin{aligned} s &= (\varepsilon + \omega)^2 = m^2 + 2\omega(\omega + \varepsilon), \\ u &= m^2 - 2\omega(\varepsilon + \omega \cos \theta), \\ t &= -2\omega^2(1 - \cos \theta), \end{aligned} \right\}\tag{86.14}
-B 10 373:128 \{  \begin{aligned} P^\lambda &= (p^\lambda + p^{\prime \lambda}) - K^\lambda (pK + p'K)/K^2, \\ N^\lambda &= e^{\lambda\mu\nu\rho} P_\mu q_\nu K_\rho, \\ K^\lambda &= k^\lambda + k^{\prime \lambda}, \\ q^\lambda &= k^{\prime \lambda} - k^\lambda = p^\lambda - p^{\prime \lambda}. \end{aligned} \right\}\tag{87.2}
-B 10 374:145 \{  \begin{array}{l} Q_0 = -ma_+, \quad Q_1 = \frac{1}{2}ia_+\gamma^5(\gamma K), \\ Q_2 = -ma_+\gamma^5, \quad Q_3 = ma_+ + \frac{1}{2}a_-(\gamma K), \end{array} \right\}\tag{87.5}
-B 10 375:157 \{  \begin{aligned} \rho^{(\gamma)} &= \frac{1}{2}(1 + \xi \cdot \bm{\sigma}), & \xi &= (\xi_1, \xi_2, \xi_3); \\ \rho^{(\gamma)'} &= \frac{1}{2}(1 + \xi' \cdot \bm{\sigma}), & \xi' &= (-\xi'_1, -\xi'_2, \xi'_3). \end{aligned} \right\}\tag{87.9}
-B 10 377:180 \{  \begin{aligned} F_0 &= \frac{\omega}{\omega'} + \frac{\omega'}{\omega} - \sin^2 \vartheta, & F_3 &= \sin^2 \vartheta, \\ F_{11} &= 2 \cos \vartheta, & F_{22} &= \left(\frac{\omega}{\omega'} + \frac{\omega'}{\omega}\right) \cos \vartheta, & F_{33} &= 1 + \cos^2 \vartheta \end{aligned} \right\}\tag{87.13}
-B 10 378:209 \{  \begin{aligned} \dd \sigma_{\perp} = \dd \sigma_{\parallel} &= \frac{1}{4}r_e^2 \frac{\omega'}{\omega} \dd o' = \frac{1}{4}r_e^2 \frac{m \dd o'}{\omega(1 - \cos \vartheta)} & \text{for } \vartheta^2 \gg m/\omega; \\ \dd \sigma_{\perp} = 0, & \dd \sigma_{\parallel} = r_e^2 \cos^2 \Theta \dd o' & \text{for } \vartheta^2 \ll m/\omega. \end{aligned} \right\}\tag{87.21}
-B 10 379:221 \{  \begin{aligned} \mathbf{f} &= -\frac{1}{m} (1 - \cos \vartheta)(\mathbf{k} \cos \vartheta + \mathbf{k}'), \\ \mathbf{f}' &= -\frac{1}{m} (1 - \cos \vartheta)(\mathbf{k} + \mathbf{k}' \cos \vartheta), \\ \mathbf{g} &= -\frac{1}{m} (1 - \cos \vartheta) \left[ (\mathbf{k} \cos \vartheta + \mathbf{k}') - (1 + \cos \vartheta) \frac{\omega + \omega'}{\omega - \omega' + 2m} (\mathbf{k} - \mathbf{k}') \right], \\ \mathbf{g}' &= -\frac{1}{m} (1 - \cos \vartheta) \left[ (\mathbf{k} + \mathbf{k}' \cos \vartheta) - (1 + \cos \vartheta) \frac{\omega + \omega'}{\omega - \omega' + 2m} (\mathbf{k} - \mathbf{k}') \right]. \end{aligned} \right\}\tag{87.23}
-B 10 381:257 \{  \begin{array}{l} \omega \leftrightarrow -\omega', \quad \mathbf{k} \leftrightarrow -\mathbf{k}', \\ \xi_1 \leftrightarrow \xi'_1, \quad \xi_2 \leftrightarrow -\xi'_2, \quad \xi_3 \leftrightarrow \xi'_3, \end{array} \right\}\tag{87.27}
-B 10 382:270 \{  \begin{aligned} s &= (p_- - k_1)^2, \\ t &= (p_- + p_+)^2 = (k_1 + k_2)^2, \\ u &= (p_- - k_2)^2. \end{aligned} \right\}\tag{88.3}
-B 10 383:297 \{  \begin{aligned} m^2 - s &= 2\varepsilon(\varepsilon - |\mathbf{p}| \cos \theta), \\ m^2 - u &= 2\varepsilon(\varepsilon + |\mathbf{p}| \cos \theta), \\ t &= 4\varepsilon^2, \end{aligned} \right\}\tag{88.12}
-B 10 393:483 \{  \begin{aligned} \hat{\mathbf{p}} \e^{-\ii \mathbf{k} \cdot \hat{r}} &= \e^{-\ii \mathbf{k} \cdot \hat{r}}(\hat{\mathbf{p}} - \hbar\mathbf{k}), \\ H(\hat{\mathbf{p}}) \e^{-\ii \mathbf{k} \cdot \hat{r}} &= \e^{-\ii \mathbf{k} \cdot \hat{r}}H(\hat{\mathbf{p}} - \hbar\mathbf{k}). \end{aligned} \right\}\tag{90.11}
-B 10 395:524 \{  \begin{aligned} R(t) &= w_f^* e^* \cdot (A + iB \times \sigma) w_b, \\ A &= \frac{1}{2} p \left( \frac{1}{\varepsilon} + \frac{1}{\varepsilon'} \right) = \frac{\varepsilon + \varepsilon'}{2\varepsilon'} v, \\ B &= \frac{1}{2} \left( \frac{p}{\varepsilon + m} - \frac{p'}{\varepsilon' + m} \right) \approx \frac{\hbar\omega}{2\varepsilon'} (n - v + vm/\varepsilon), \end{aligned} \right\}\tag{90.20}
-B 10 395:526 \{  \begin{aligned} \e^{-\ii \omega\tau} \langle i|Q_2^+ Q_1|i \rangle &= R_1^* R_1 L(\tau), \\ R_1^* R_1 &= \tr  \frac{1}{2} (1 + \xi_i \cdot \sigma) (A_2 - iB_2 \times \sigma) \cdot e \cdot \frac{1}{2} (1 + \xi_f \cdot \sigma) (A_1 + iB_1 \times \sigma) \cdot e^*. \end{aligned} \right\}\tag{90.21}
-L 10 395:536 \begin{aligned} v_1 \cdot v_2 &= v^2 - \frac{1}{4} \tau^2 \dot{v}^2 + \frac{1}{4} \tau^2 v \cdot \ddot{v} \\ &= 1 - \frac{m^2}{\varepsilon^2} - \frac{1}{2} \omega_0^2 \tau^2. \end{aligned}
-L 10 399:604 \mathbf{r}_2 - \mathbf{r}_1 = \tau\mathbf{v} + \frac{\tau^3}{24}\ddot{\mathbf{v}},
-B 10 402:658 \{  \begin{aligned} x &= (m^3 \omega / |e| H \varepsilon_+ \varepsilon_-)^{\frac{2}{3}}, \\ \kappa &= |e| H \omega / m^3 (= \hbar^2 |e| H \omega / m^3 c^5). \end{aligned} \right\}\tag{91.9}
-B 10 403:692 \{  \begin{aligned} \psi_i &= A_i \e^{\ii \mathbf{p} \cdot \mathbf{r}} F(i\nu, 1, i(p\mathbf{r} - \mathbf{p} \cdot \mathbf{r})), & \nu &= Ze^2 m/p; \\ \psi_f &= A_f \e^{\ii \mathbf{p}' \cdot \mathbf{r}} F(-i\nu', 1, -i(p'\mathbf{r} + \mathbf{p}' \cdot \mathbf{r})), & \nu' &= Ze^2 m/p', \end{aligned} \right\}\tag{92.4}
-B 10 404:704 \{  \begin{aligned} J &= \int \frac{\e^{-\ii \mathbf{q} \cdot \mathbf{r}}}{r} F(i\nu', 1, i(p'r + \mathbf{p}' \cdot \mathbf{r})) F(i\nu, 1, i(pr - \mathbf{p} \cdot \mathbf{r})) \dd^3x, \\ \mathbf{q} &= \mathbf{p}' - \mathbf{p}. \end{aligned} \right\}\tag{92.7}
-B 10 404:708 \{  \begin{aligned} J &= BF(i\nu', i\nu, 1, z) \\ B &= 4\pi e^{-\pi\nu} (-\mathbf{q}^2 - 2\mathbf{q} \cdot \mathbf{p})^{-i\nu} (\mathbf{q}^2 - 2\mathbf{q} \cdot \mathbf{p}')^{-i\nu'} (\mathbf{q}^2)^{i\nu + i\nu' - 1}, \\ z &= 2 \frac{\mathbf{q}^2 (pp' + \mathbf{p} \cdot \mathbf{p}') - 2(\mathbf{q} \cdot \mathbf{p})(\mathbf{q} \cdot \mathbf{p}')}{(\mathbf{q}^2 - 2\mathbf{q} \cdot \mathbf{p}')(\mathbf{q}^2 + 2\mathbf{q} \cdot \mathbf{p})}. \end{aligned} \right\}\tag{92.8}
-B 10 407:759 \{  \begin{aligned} \dd \sigma_\omega &= \frac{16}{3} Z^2 \alpha r_e^2 \frac{c^2}{v^2} \log \frac{v + v'}{v - v'} \frac{\dd \omega}{\omega}, \\ Ze^2/\hbar v &\ll 1, \quad Ze^2/\hbar v' &\ll 1. \end{aligned} \right\}\tag{92.16}
-B 10 407:765 \{  \begin{aligned} \dd \sigma_\omega &= \frac{64\pi}{3} Z^3 \alpha^2 r_e^2 \left(\frac{c}{v}\right)^3 \frac{1}{1 - \exp[-2\pi Ze^2/\hbar v']} \frac{\dd \omega}{\omega}, \\ Ze^2/\hbar v &\ll 1, \quad Ze^2/\hbar v' > 1. \end{aligned} \right\}\tag{92.17}
-L 10 410:829 \mathbf{d} = \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right) \mu \ddot{\mathbf{r}} = - \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right) \nabla \frac{e_1 e_2}{r}.
-L 10 410:831 \mathbf{d}_{\mathbf{p}'\mathbf{p}} = -\frac{1}{\omega^2} (\ddot{\mathbf{d}})_{\mathbf{p}'\mathbf{p}}, \quad \omega = (p^2 - p^{\prime 2})/2\mu,
-L 10 411:852 I_\omega = \frac{1}{90} |(\ddot{D}_{ik})_\omega|^2,
-L 10 411:856 \dd \sigma_{\mathbf{p}'} = \frac{1}{90\omega} |(\ddot{D}_{ik})_{\mathbf{p}'|\mathbf{p}}|^2 \frac{\dd^3p'}{v(2\pi)^3},
-L 10 411:862 \ddot{D}_{ik} = \frac{4e^3}{m^2} \left[ 6 \frac{x_i}{r^3} p_k + 6 \frac{x_k}{r^3} p_i - 9 \frac{x_i x_k}{r^5} \mathbf{p} \cdot \mathbf{r} - \frac{1}{r^3} \delta_{ik} \mathbf{p} \cdot \mathbf{r} \right],
-L 10 411:864 \frac{1}{2} m \ddot{\mathbf{r}} = e^2 \mathbf{r} / r^3.
-B 10 428:1181 \{  \begin{aligned} \psi_{\varepsilon_-, \mathbf{p}_-}^{(-)} &= \frac{C^{(-)}}{\sqrt{(2\varepsilon_-)}} \e^{\ii \mathbf{p}_- \cdot \mathbf{r}} \left( 1 - \frac{\ii \bm{\alpha} \cdot \nabla}{2\varepsilon_-} \right) F(-i\nu, 1, -i(p_- \mathbf{r} + \mathbf{p}_- \cdot \mathbf{r})) u(p_-), \\ C^{(-)} &= e^{\pi\nu/2} \Gamma(1 + i\nu), \quad \nu = Z\alpha. \end{aligned} \right\}\tag{95.3}
-B 10 428:1183 \{  \begin{aligned} \psi_{-\varepsilon_+, -\mathbf{p}_+}^{(+)} &= \frac{C^{(+)}}{\sqrt{(2\varepsilon_+)}} \e^{-\ii \mathbf{p}_+ \cdot \mathbf{r}} \left( 1 + \frac{\ii \bm{\alpha} \cdot \nabla}{2\varepsilon_+} \right) F(-i\nu, 1, i(p_+ \mathbf{r} + \mathbf{p}_+ \cdot \mathbf{r})) u(-p_+), \\ C^{(+)} &= e^{-\pi\nu/2} \Gamma(1 + i\nu). \end{aligned} \right\}\tag{95.4}
-B 10 428:1190 \{  \begin{aligned} I &= \int \e^{-\ii \mathbf{q} \cdot \mathbf{r}} F_-^* F_+ \dd^3x, \\ \mathbf{I}_+ &= \frac{\ii}{2\varepsilon_+} \int \e^{-\ii \mathbf{q} \cdot \mathbf{r}} F_-^* \nabla F_+ \dd^3x, \\ \mathbf{I}_- &= \frac{\ii}{2\varepsilon_-} \int \e^{-\ii \mathbf{q} \cdot \mathbf{r}} (\nabla F_-)^* F_+ \dd^3x, \\ \mathbf{q} &= \mathbf{p}_+ + \mathbf{p}_- - \mathbf{k}; \end{aligned} \right\}\tag{95.7}
-B 10 430:1216 \{  \begin{aligned} J &= \frac{4\pi}{q^2} \left( \frac{q^2 - 2\mathbf{p}_+ \cdot \mathbf{q}}{q^2 - 2\mathbf{p}_- \cdot \mathbf{q}} \right)^{iv} F(-i\nu, i\nu, 1, z), \\ z &= 2 \frac{q^2(p_+ p_- - \mathbf{p}_+ \cdot \mathbf{p}_-) + 2(\mathbf{p}_+ \cdot \mathbf{q})(\mathbf{p}_- \cdot \mathbf{q})}{(q^2 - 2\mathbf{p}_+ \cdot \mathbf{q})(q^2 - 2\mathbf{p}_- \cdot \mathbf{q})}. \end{aligned} \right\}\tag{95.13}
-B 10 430:1220 \{  \begin{aligned} \xi_\pm &= \frac{1}{1 + \delta_\pm^2}, & z &= 1 - \frac{q^2}{m^2} \xi_+ \xi_-, \\ F(z) &= F(-i\nu, i\nu, 1, z), \end{aligned} \right\}\tag{95.15}
-B 10 435:1320 \{  \begin{aligned} \mathbf{p}(t) &= \mathbf{p} + \frac{1}{2}\Delta \left[ \frac{t}{\sqrt{(t^2 + \rho^2)}} + 1 \right], \\ \mathbf{r}(t) &= \left( \mathbf{p} + \frac{1}{2}\Delta \right) \frac{t}{\varepsilon} + \frac{\Delta}{2\varepsilon} \sqrt{(t^2 + \rho^2)}. \end{aligned} \right\}\tag{96.8}
-B 10 442:1429 \{  \begin{aligned} \dd \sigma^{(1)} &= \frac{16}{3} \alpha r_e^2 \frac{\dd \omega}{\omega} \log \frac{2\varepsilon^2}{m\omega}, \\ \dd \sigma^{(2)} &= \frac{16}{3} \alpha r_e^2 \frac{\dd \omega}{\omega} \log \frac{\varepsilon}{\omega}, \end{aligned} \right\} \omega \ll m.\tag{97.5}
-B 10 448:1552 \{  \begin{aligned} M_{fi} &= M_{fi}^{(el)} \frac{\sqrt{4\pi}}{\omega} \left( \frac{Z_1 e}{m_1} - \frac{Z_2 e}{m_2} \right) \mathbf{q} \cdot \mathbf{e}^*, \\ \mathbf{q} &= m(\mathbf{v}' - \mathbf{v}), \quad m = m_1 m_2 / (m_1 + m_2), \end{aligned} \right\}\tag{98.13}
-L 10 449:1565 \left( \frac{p'e^+}{p'k_1} - \frac{pe^+}{pk_1} \right) \left( \frac{p'e^\ddagger}{p'k_2} - \frac{pe^\ddagger}{pk_2} \right).
-B 10 451:1603 \{ F(\xi) = \frac{2}{\pi} \left[ \frac{2\xi^2 + 1}{\xi \sqrt{(\xi^2 + 1)}} \log(\xi + \sqrt{(\xi^2 + 1)}) - 1 \right], \quad  \begin{aligned} \xi &= \frac{|\mathbf{p}|}{m} \sin \frac{1}{2}\theta, \end{aligned} \right\}\tag{2}
-B 10 452:1621 \{  \begin{aligned} \dd \sigma &= \dd \sigma_{el} \cdot \alpha F(\xi) \frac{\dd \omega_1}{\omega_1} \cdot \alpha F(\xi) \frac{\dd \omega_2}{\omega_2}, \\ \xi &= (\varepsilon/m) \sin \frac{1}{2}\theta, \end{aligned} \right\}\tag{6}
-B 10 465:1865 \{  \begin{aligned} B_s &= J_s(z) \e^{is\phi_0}, \\ B_{1s} &= \frac{1}{2} [J_{s+1}(z) \e^{\ii (s+1)\phi_0} + J_{s-1}(z) \e^{\ii (s-1)\phi_0}], \\ B_{2s} &= \frac{1}{2i} [J_{s+1}(z) \e^{\ii (s+1)\phi_0} - J_{s-1}(z) \e^{\ii (s-1)\phi_0}], \end{aligned} \right\}\tag{101.7}
-B 10 467:1911 \{ \begin{gathered} u = (kk')/(kp'), \quad u_s = 2s(kp)/m_*^2, \quad  \right\} \\ z = 2sm^2 \frac{\xi}{\sqrt{(1+\xi^2)}} \sqrt{\left[ \frac{u}{u_s} \left( 1 - \frac{u}{u_s} \right) \right]}. \end{gathered}\tag{101.16}
-B 11 471:35 \{  \begin{aligned}\hat{A}_\mu(x) &\rightarrow \hat{A}_\mu(x) - \partial_\mu \hat{\chi}(x), \\ \hat{\psi}(x) &\rightarrow \hat{\psi}(x) \e^{ie\hat{\chi}}, \\ \hat{\psi}(x) &\rightarrow \e^{-ie\hat{\chi}} \hat{\psi}(x),\end{aligned} \right\}\tag{102.8}
+B 10 373:129 \{  \begin{aligned} P^\lambda &= (p^\lambda + p^{\prime \lambda}) - K^\lambda (pK + p'K)/K^2, \\ N^\lambda &= e^{\lambda\mu\nu\rho} P_\mu q_\nu K_\rho, \\ K^\lambda &= k^\lambda + k^{\prime \lambda}, \\ q^\lambda &= k^{\prime \lambda} - k^\lambda = p^\lambda - p^{\prime \lambda}. \end{aligned} \right\}\tag{87.2}
+B 10 374:146 \{  \begin{array}{l} Q_0 = -ma_+, \quad Q_1 = \frac{1}{2}\ii a_+\gamma^5(\gamma K), \\ Q_2 = -ma_+\gamma^5, \quad Q_3 = ma_+ + \frac{1}{2}a_-(\gamma K), \end{array} \right\}\tag{87.5}
+B 10 375:158 \{  \begin{aligned} \rho^{(\gamma)} &= \frac{1}{2}(1 + \bm{\xi} \cdot \bm{\sigma}), & \bm{\xi} &= (\xi_1, \xi_2, \xi_3); \\ \rho^{(\gamma)'} &= \frac{1}{2}(1 + \bm{\xi}' \cdot \bm{\sigma}), & \bm{\xi}' &= (-\xi'_1, -\xi'_2, \xi'_3). \end{aligned} \right\}\tag{87.9}
+B 10 377:181 \{  \begin{aligned} F_0 &= \frac{\omega}{\omega'} + \frac{\omega'}{\omega} - \sin^2 \vartheta, & F_3 &= \sin^2 \vartheta, \\ F_{11} &= 2 \cos \vartheta, & F_{22} &= \left(\frac{\omega}{\omega'} + \frac{\omega'}{\omega}\right) \cos \vartheta, & F_{33} &= 1 + \cos^2 \vartheta \end{aligned} \right\}\tag{87.13}
+B 10 378:210 \{  \begin{aligned} \dd \sigma_{\perp} = \dd \sigma_{\parallel} &= \frac{1}{4}r_e^2 \frac{\omega'}{\omega} \dd o' = \frac{1}{4}r_e^2 \frac{m \dd o'}{\omega(1 - \cos \vartheta)} & \text{for } \vartheta^2 \gg m/\omega; \\ \dd \sigma_{\perp} = 0, & \dd \sigma_{\parallel} = r_e^2 \cos^2 \Theta \dd o' & \text{for } \vartheta^2 \ll m/\omega. \end{aligned} \right\}\tag{87.21}
+B 10 379:222 \{  \begin{aligned} \mathbf{f} &= -\frac{1}{m} (1 - \cos \vartheta)(\mathbf{k} \cos \vartheta + \mathbf{k}'), \\ \mathbf{f}' &= -\frac{1}{m} (1 - \cos \vartheta)(\mathbf{k} + \mathbf{k}' \cos \vartheta), \\ \mathbf{g} &= -\frac{1}{m} (1 - \cos \vartheta) \left[ (\mathbf{k} \cos \vartheta + \mathbf{k}') - (1 + \cos \vartheta) \frac{\omega + \omega'}{\omega - \omega' + 2m} (\mathbf{k} - \mathbf{k}') \right], \\ \mathbf{g}' &= -\frac{1}{m} (1 - \cos \vartheta) \left[ (\mathbf{k} + \mathbf{k}' \cos \vartheta) - (1 + \cos \vartheta) \frac{\omega + \omega'}{\omega - \omega' + 2m} (\mathbf{k} - \mathbf{k}') \right]. \end{aligned} \right\}\tag{87.23}
+B 10 381:258 \{  \begin{array}{l} \omega \leftrightarrow -\omega', \quad \mathbf{k} \leftrightarrow -\mathbf{k}', \\ \xi_1 \leftrightarrow \bm{\xi}'_1, \quad \xi_2 \leftrightarrow -\bm{\xi}'_2, \quad \xi_3 \leftrightarrow \bm{\xi}'_3, \end{array} \right\}\tag{87.27}
+B 10 382:272 \{  \begin{aligned} s &= (p_- - k_1)^2, \\ t &= (p_- + p_+)^2 = (k_1 + k_2)^2, \\ u &= (p_- - k_2)^2. \end{aligned} \right\}\tag{88.3}
+B 10 383:299 \{  \begin{aligned} m^2 - s &= 2\varepsilon(\varepsilon - |\mathbf{p}| \cos \theta), \\ m^2 - u &= 2\varepsilon(\varepsilon + |\mathbf{p}| \cos \theta), \\ t &= 4\varepsilon^2, \end{aligned} \right\}\tag{88.12}
+B 10 393:487 \{  \begin{aligned} \hat{\mathbf{p}} \e^{-\ii \mathbf{k} \cdot \hat{\mathbf{r}}} &= \e^{-\ii \mathbf{k} \cdot \hat{\mathbf{r}}}(\hat{\mathbf{p}} - \hbar\mathbf{k}), \\ H(\hat{\mathbf{p}}) \e^{-\ii \mathbf{k} \cdot \hat{\mathbf{r}}} &= \e^{-\ii \mathbf{k} \cdot \hat{\mathbf{r}}}H(\hat{\mathbf{p}} - \hbar\mathbf{k}). \end{aligned} \right\}\tag{90.11}
+B 10 395:528 \{  \begin{aligned} R(t) &= w_f^* \mathbf{e}^* \cdot (\mathbf{A} + \ii \mathbf{B} \times \bm{\sigma}) w_i, \\ \mathbf{A} &= \frac{1}{2} \mathbf{p} \left( \frac{1}{\varepsilon} + \frac{1}{\varepsilon'} \right) = \frac{\varepsilon + \varepsilon'}{2\varepsilon'} \mathbf{v}, \\ \mathbf{B} &= \frac{1}{2} \left( \frac{\mathbf{p}}{\varepsilon + m} - \frac{\mathbf{p}'}{\varepsilon' + m} \right) \approx \frac{\hbar\omega}{2\varepsilon'} (\mathbf{n} - \mathbf{v} + \mathbf{v} m/\varepsilon), \end{aligned} \right\}\tag{90.20}
+B 10 395:530 \{  \begin{gathered} \e^{-\ii \omega\tau} \langle i|Q_2^+ Q_1|i \rangle = R_2^* R_1 L(\tau), \\ R_2^* R_1 = \tr  \tfrac12 (1 + \bm{\zeta}_i \cdot \bm{\sigma}) (\mathbf{A}_2 - \ii \mathbf{B}_2 \times \bm{\sigma}) \cdot \mathbf{e} \cdot \tfrac12 (1 + \bm{\zeta}_f \cdot \bm{\sigma}) (\mathbf{A}_1 + \ii \mathbf{B}_1 \times \bm{\sigma}) \cdot \mathbf{e}^*. \end{gathered} \right\}\tag{90.21}
+L 10 395:540 \begin{aligned} \mathbf{v}_1 \cdot \mathbf{v}_2 &= v^2 - \frac{1}{4} \tau^2 \dot{\mathbf{v}}^2 + \frac{1}{4} \tau^2 \mathbf{v} \cdot \ddot{\mathbf{v}} \\ &= 1 - \frac{m^2}{\varepsilon^2} - \frac{1}{2} \omega_0^2 \tau^2. \end{aligned}
+L 10 399:608 \mathbf{r}_2 - \mathbf{r}_1 = \tau\mathbf{v} + \frac{\tau^3}{24}\ddot{\mathbf{v}},
+B 10 402:661 \{  \begin{aligned} x &= (m^3 \omega / |e| H \varepsilon_+ \varepsilon_-)^{\frac{2}{3}}, \\ \kappa &= |e| H \omega / m^3 (= \hbar^2 |e| H \omega / m^3 c^5). \end{aligned} \right\}\tag{91.9}
+B 10 403:695 \{  \begin{aligned} \psi_i &= A_i \e^{\ii \mathbf{p} \cdot \mathbf{r}} F(\ii\nu, 1, \ii(pr - \mathbf{p} \cdot \mathbf{r})), & \nu &= Ze^2 m/p; \\ \psi_f &= A_f \e^{\ii \mathbf{p}' \cdot \mathbf{r}} F(-\ii\nu', 1, -\ii(p'r + \mathbf{p}' \cdot \mathbf{r})), & \nu' &= Ze^2 m/p', \end{aligned} \right\}\tag{92.4}
+B 10 404:707 \{  \begin{aligned} J &= \int \frac{\e^{-\ii \mathbf{q} \cdot \mathbf{r}}}{r} F(\ii \nu', 1, \ii (p'r + \mathbf{p}' \cdot \mathbf{r})) F(\ii \nu, 1, \ii (pr - \mathbf{p} \cdot \mathbf{r})) \dd^3x, \\ \mathbf{q} &= \mathbf{p}' - \mathbf{p}. \end{aligned} \right\}\tag{92.7}
+B 10 404:711 \{  \begin{aligned} J &= BF(\ii \nu', \ii \nu, 1, z) \\ B &= 4\pi \e^{-\pi\nu} (-\mathbf{q}^2 - 2\mathbf{q} \cdot \mathbf{p})^{-\ii \nu} (\mathbf{q}^2 - 2\mathbf{q} \cdot \mathbf{p}')^{-\ii \nu'} (\mathbf{q}^2)^{\ii \nu + \ii \nu' - 1}, \\ z &= 2 \frac{\mathbf{q}^2 (pp' + \mathbf{p} \cdot \mathbf{p}') - 2(\mathbf{q} \cdot \mathbf{p})(\mathbf{q} \cdot \mathbf{p}')}{(\mathbf{q}^2 - 2\mathbf{q} \cdot \mathbf{p}')(\mathbf{q}^2 + 2\mathbf{q} \cdot \mathbf{p})}. \end{aligned} \right\}\tag{92.8}
+B 10 407:762 \{  \begin{gathered} \dd \sigma_\omega = \frac{16}{3} Z^2 \alpha r_e^2 \frac{c^2}{v^2} \log \frac{v + v'}{v - v'} \frac{\dd \omega}{\omega}, \\ Ze^2/\hbar v \ll 1, \quad Ze^2/\hbar v' \ll 1. \end{gathered} \right\}\tag{92.16}
+B 10 407:768 \{  \begin{gathered} \dd \sigma_\omega = \frac{64\pi}{3} Z^3 \alpha^2 r_e^2 \left(\frac{c}{v}\right)^3 \frac{1}{1 - \exp[-2\pi Ze^2/\hbar v']} \frac{\dd \omega}{\omega}, \\ Ze^2/\hbar v \ll 1, \quad Ze^2/\hbar v' \gtrsim 1. \end{gathered} \right\}\tag{92.17}
+L 10 410:832 \ddot{\mathbf{d}} = \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right) \mu \ddot{\mathbf{r}} = - \left( \frac{e_1}{m_1} - \frac{e_2}{m_2} \right) \nabla \frac{e_1 e_2}{r}.
+L 10 410:834 \mathbf{d}_{\mathbf{p}'\mathbf{p}} = -\frac{1}{\omega^2} (\ddot{\mathbf{d}})_{\mathbf{p}'\mathbf{p}}, \quad \omega = (p^2 - p^{\prime 2})/2\mu,
+L 10 411:855 I_\omega = \frac{1}{90} |(\dddot{D}_{ik})_\omega|^2,
+L 10 411:859 \dd \sigma_{\mathbf{p}'} = \frac{1}{90\omega} |(\dddot{D}_{ik})_{\mathbf{p}'\mathbf{p}}|^2 \frac{\dd^3\mathbf{p}'}{v(2\pi)^3},
+L 10 411:862 \dddot{\hat{D}}_{ik}
+L 10 411:865 \dddot{D}_{ik} = \frac{4e^3}{m^2} \left[ 6 \frac{x_i}{r^3} p_k + 6 \frac{x_k}{r^3} p_i - 9 \frac{x_i x_k}{r^5} \mathbf{p} \cdot \mathbf{r} - \frac{1}{r^3} \delta_{ik} \mathbf{p} \cdot \mathbf{r} \right],
+L 10 411:867 \frac{1}{2} m \ddot{\mathbf{r}} = e^2 \mathbf{r} / r^3.
+L 10 411:868 \begin{gathered}\dddot{\hat{D}}_{ik} = \frac{2e^3}{m} \Biggl[ 6 \left( \frac{x_i}{r^3} \hat{p}_k + \hat{p}_k \frac{x_i}{r^3} \right) + 6 \left( \frac{x_k}{r^3} \hat{p}_i + \hat{p}_\ii  \frac{x_k}{r^3} \right) \\ {}- 9 \left( \frac{x_i x_k x_l}{r^5} \hat{p}_l + \hat{p}_l \frac{x_i x_k x_l}{r^5} \right) - \delta_{ik} \left( \frac{x_l}{r^3} \hat{p}_l + \hat{p}_l \frac{x_l}{r^3} \right) \Biggr].\end{gathered}
+B 10 428:1185 \{  \begin{aligned} \psi_{\varepsilon_-, \mathbf{p}_-}^{(-)} &= \frac{C^{(-)}}{\sqrt{(2\varepsilon_-)}} \e^{\ii \mathbf{p}_- \cdot \mathbf{r}} \left( 1 - \frac{\ii \bm{\alpha} \cdot \nabla}{2\varepsilon_-} \right) F(-\ii \nu, 1, -\ii (p_- r + \mathbf{p}_- \cdot \mathbf{r})) u(p_-), \\ C^{(-)} &= \e^{\pi\nu/2} \Gamma(1 + \ii \nu), \quad \nu = Z\alpha. \end{aligned} \right\}\tag{95.3}
+B 10 428:1187 \{  \begin{aligned} \psi_{-\varepsilon_+, -\mathbf{p}_+}^{(+)} &= \frac{C^{(+)}}{\sqrt{(2\varepsilon_+)}} \e^{-\ii \mathbf{p}_+ \cdot \mathbf{r}} \left( 1 + \frac{\ii \bm{\alpha} \cdot \nabla}{2\varepsilon_+} \right) F(-\ii \nu, 1, \ii (p_+ r + \mathbf{p}_+ \cdot \mathbf{r})) u(-p_+), \\ C^{(+)} &= \e^{-\pi\nu/2} \Gamma(1 + \ii \nu). \end{aligned} \right\}\tag{95.4}
+B 10 428:1194 \{  \begin{aligned} I &= \int \e^{-\ii \mathbf{q} \cdot \mathbf{r}} F_-^* F_+ \dd^3x, \\ \mathbf{I}_+ &= \frac{\ii}{2\varepsilon_+} \int \e^{-\ii \mathbf{q} \cdot \mathbf{r}} F_-^* \nabla F_+ \dd^3x, \\ \mathbf{I}_- &= \frac{\ii}{2\varepsilon_-} \int \e^{-\ii \mathbf{q} \cdot \mathbf{r}} (\nabla F_-)^* F_+ \dd^3x, \\ \mathbf{q} &= \mathbf{p}_+ + \mathbf{p}_- - \mathbf{k}; \end{aligned} \right\}\tag{95.7}
+B 10 430:1220 \{  \begin{aligned} J &= \frac{4\pi}{q^2} \left( \frac{q^2 - 2\mathbf{p}_+ \cdot \mathbf{q}}{q^2 - 2\mathbf{p}_- \cdot \mathbf{q}} \right)^{\ii\nu} F(-\ii \nu, \ii \nu, 1, z), \\ z &= 2 \frac{q^2(p_+ p_- - \mathbf{p}_+ \cdot \mathbf{p}_-) + 2(\mathbf{p}_+ \cdot \mathbf{q})(\mathbf{p}_- \cdot \mathbf{q})}{(q^2 - 2\mathbf{p}_+ \cdot \mathbf{q})(q^2 - 2\mathbf{p}_- \cdot \mathbf{q})}. \end{aligned} \right\}\tag{95.13}
+B 10 430:1224 \{  \begin{aligned} \xi_\pm &= \frac{1}{1 + \delta_\pm^2}, & z &= 1 - \frac{q^2}{m^2} \xi_+ \xi_-, \\ F(z) &= F(-\ii \nu, \ii \nu, 1, z), \end{aligned} \right\}\tag{95.15}
+B 10 435:1324 \{  \begin{aligned} \mathbf{p}(t) &= \mathbf{p} + \frac{1}{2}\bm{\Delta} \left[ \frac{t}{\sqrt{(t^2 + \rho^2)}} + 1 \right], \\ \mathbf{r}(t) &= \left( \mathbf{p} + \frac{1}{2}\bm{\Delta} \right) \frac{t}{\varepsilon} + \frac{\bm{\Delta}}{2\varepsilon} \sqrt{(t^2 + \rho^2)}. \end{aligned} \right\}\tag{96.8}
+B 10 442:1436 \{  \begin{aligned} \dd \sigma^{(1)} &= \frac{16}{3} \alpha r_e^2 \frac{\dd \omega}{\omega} \log \frac{2\varepsilon^2}{m\omega}, \\ \dd \sigma^{(2)} &= \frac{16}{3} \alpha r_e^2 \frac{\dd \omega}{\omega} \log \frac{\varepsilon}{\omega}, \end{aligned} \right\} \omega \ll m.\tag{97.5}
+B 10 448:1563 \{  \begin{aligned} M_{fi} &= M_{fi}^{(\mathrm{el})} \frac{\sqrt{4\pi}}{\omega} \left( \frac{Z_1 e}{m_1} - \frac{Z_2 e}{m_2} \right) \mathbf{q} \cdot \mathbf{e}^*, \\ \mathbf{q} &= m(\mathbf{v}' - \mathbf{v}), \quad m = m_1 m_2 / (m_1 + m_2), \end{aligned} \right\}\tag{98.13}
+B 10 451:1615 \{  \begin{aligned} F(\xi) &= \frac{2}{\pi} \left[ \frac{2\xi^2 + 1}{\xi \sqrt{(\xi^2 + 1)}} \log(\xi + \sqrt{(\xi^2 + 1)}) - 1 \right], \\ \xi &= \frac{|\mathbf{p}|}{m} \sin \frac{1}{2}\theta, \end{aligned} \right\}\tag{2}
+B 10 452:1633 \{  \begin{aligned} \dd \sigma &= \dd \sigma_{\mathrm{el}} \cdot \alpha F(\xi) \frac{\dd \omega_1}{\omega_1} \cdot \alpha F(\xi) \frac{\dd \omega_2}{\omega_2}, \\ \xi &= (\varepsilon/m) \sin \frac{1}{2}\theta, \end{aligned} \right\}\tag{6}
+B 10 465:1881 \{  \begin{aligned} B_s &= J_s(z) \e^{\ii s\phi_0}, \\ B_{1s} &= \frac{1}{2} [J_{s+1}(z) \e^{\ii (s+1)\phi_0} + J_{s-1}(z) \e^{\ii (s-1)\phi_0}], \\ B_{2s} &= \frac{1}{2\ii} [J_{s+1}(z) \e^{\ii (s+1)\phi_0} - J_{s-1}(z) \e^{\ii (s-1)\phi_0}], \end{aligned} \right\}\tag{101.7}
+B 10 467:1927 \{ \begin{gathered} u = (kk')/(kp'), \quad u_s = 2s(kp)/m_*^2, \\ z = 2sm^2 \frac{\xi}{\sqrt{(1+\xi^2)}} \sqrt{\left[ \frac{u}{u_s} \left( 1 - \frac{u}{u_s} \right) \right]}. \end{gathered}\right\}\tag{101.16}
+B 11 471:35 \{  \begin{aligned}\hat{A}_\mu(x) &\rightarrow \hat{A}_\mu(x) - \partial_\mu \hat{\chi}(x), \\ \hat{\psi}(x) &\rightarrow \hat{\psi}(x) \e^{ie\hat{\chi}}, \\ \hat{\bar{\psi}}(x) &\rightarrow \e^{-ie\hat{\chi}} \hat{\bar{\psi}}(x),\end{aligned} \right\}\tag{102.8}
 B 11 472:47 \{  \begin{aligned} \hat{S}(t, t_1)\hat{S}(t_1, t_0) &= \hat{S}(t, t_0), \\ \hat{S}^{-1}(t, t_1) &= \hat{S}(t_1, t). \end{aligned} \right\}\tag{102.12}
-B 11 478:161 \{  \begin{aligned} \mathcal{D}^{-1}_{\mu\nu} &= \frac{1}{\mathcal{D}} \left( g_{\mu\nu} - \frac{k_\mu k_\nu}{k^2} \right) + \frac{1}{D^{(0)}} \frac{k_\mu k_\nu}{k^2}, \\ D^{-1}_{\mu\nu} &= \frac{1}{D} \left( g_{\mu\nu} - \frac{k_\mu k_\nu}{k^2} \right) + \frac{1}{D^{(0)}} \frac{k_\mu k_\nu}{k^2}. \end{aligned} \right\}\tag{103.19}
-B 11 480:196 \langle |n\rangle
-B 11 480:196 \langle |n\rangle
-B 11 480:200 \langle |n\rangle
-B 11 480:200 \langle |m\rangle
-B 11 481:214 \langle |n\rangle
-B 11 482:225 \{  \begin{aligned} \rho(k^2) = 0 & \text{ for } k^2 < 0, \\ \rho(k^2) > 0 & \text{ for } k^2 > 0, \end{aligned} \right\}\tag{104.12}
-B 11 484:260 \{  \begin{aligned} \mathcal{D}_{\mu\nu} &\rightarrow i\langle 0 | T[A_\mu(x) - \partial_\mu \chi(x)][A_\nu(x') - \partial'_\nu \chi(x')] | 0 \rangle, \\ \mathcal{G}_{ik} &\rightarrow -i\langle 0 | T\psi_i(x) \e^{ie\chi(x)} \e^{-ie\chi(x')} \bar{\psi}_k(x') | 0 \rangle. \end{aligned} \right\}\tag{105.8}
-B 11 496:468 \{  \begin{aligned} \hat{\psi}^{(e)}(t, \mathbf{r}) &= \sum_n \{\hat{a}_n \psi_n^{(+)}(\mathbf{r}) \e^{-i\varepsilon_n^{(+)}t} + \hat{b}_n^+ \psi_n^{(-)}(\mathbf{r}) \e^{i\varepsilon_n^{(-)}t}\}, \\ \hat{\psi}^{(e)}(t, \mathbf{r}) &= \sum_n \{\hat{a}_n^+ \bar{\psi}_n^{(+)}(\mathbf{r}) \e^{i\varepsilon_n^{(+)}t} + \hat{b}_n \bar{\psi}_n^{(-)}(\mathbf{r}) \e^{-i\varepsilon_n^{(-)}t}\}, \end{aligned} \right\}\tag{109.2}
-B 11 496:470 \{  \begin{aligned} \hat{\psi}^{(e)}(t, \mathbf{r}) &= \e^{\ii \hat{H}_1 t} \hat{\psi}(\mathbf{r}) \e^{-\ii \hat{H}_1 t}, \\ \hat{\bar{\psi}}^{(e)}(t, \mathbf{r}) &= \e^{\ii \hat{H}_1 t} \hat{\bar{\psi}}(\mathbf{r}) \e^{-\ii \hat{H}_1 t}, \end{aligned} \right\}\tag{109.3}
-B 11 500:533 \langle |n\rangle
-B 11 500:533 \langle |n\rangle
-B 12 518:70 \{  \begin{aligned} \mathcal{P}(t) &= -\frac{\alpha}{3\pi} |t| \log \frac{|t|}{m^2}, & -t > 4m^2, \\ \mathcal{P}(t) &= \frac{\alpha}{3\pi} t \left( \log \frac{t}{m^2} - \ii \pi \right), & t > 4m^2. \end{aligned} \right\}\tag{113.15}
-B 12 549:643 \{  \begin{aligned} \dd \sigma^{(2)} &= 2 \operatorname{re} M_{fi}^{(1)} M_{fi}^{(2)*} \dd o'/16\pi^2, \\ \dd \sigma_{\text{rad}} &= 2 \operatorname{re} M_{fi}^{(1)} M_{fi}^{(3)*} \dd o'/16\pi^2. \end{aligned} \right\}\tag{121.5}
-B 12 550:672 \{  \begin{aligned} J_1 &= \int \frac{\dd^3 f}{[(\mathbf{p}' - \mathbf{f})^2 + \delta^2] [(\mathbf{f} - \mathbf{p})^2 + \delta^2] [\mathbf{p}^2 - \mathbf{f}^2 + \ii 0]}, \\ \mathbf{J} &= \int \frac{\mathbf{f} \dd^3 f}{[(\mathbf{p}' - \mathbf{f})^2 + \delta^2] [(\mathbf{f} - \mathbf{p})^2 + \delta^2] [\mathbf{p}^2 - \mathbf{f}^2 + \ii 0]} \equiv \frac{1}{2} (\mathbf{p} + \mathbf{p}') J_2; \end{aligned} \right\}\tag{121.10}
-B 12 551:683 \{  \begin{aligned} M_{fi}^{(2)} &= 4\pi w^{\prime *} (A^{(2)} + B^{(2)} \bm{\nu} \cdot \bm{\sigma}) w, \\ A^{(2)} &= -\frac{1}{2\pi^2} Z^2 \alpha^2 \{[(\varepsilon + m) + (\varepsilon - m) \cos \theta] \varepsilon (J_1 + J_2) + \\ &\quad + [(\varepsilon + m) - (\varepsilon - m) \cos \theta] m(J_1 - J_2)\}, \\ B^{(2)} &= \frac{\ii}{2\pi^2} Z^2 \alpha^2 (\varepsilon - m) \sin \theta [\varepsilon (J_1 + J_2) - m(J_1 - J_2)]. \end{aligned} \right\}\tag{121.12}
-B 12 551:685 \{  \begin{aligned} M_{fi}^{(1)} &= 4\pi w^{\prime *} (A^{(1)} + B^{(1)} \bm{\nu} \cdot \bm{\sigma}) w, \\ A^{(1)} &= \frac{Z\alpha}{\mathbf{q}^2} [(\varepsilon + m) + (\varepsilon - m) \cos \theta], \\ B^{(1)} &= -\ii  \frac{Z\alpha}{\mathbf{q}^2} (\varepsilon - m) \sin \theta, \end{aligned} \right\}\tag{121.13}
-B 12 555:745 \{  \begin{aligned} M_{fi}^{(3)} &= -(\bar{u}' \gamma^0 Q_{\text{rad}} u) e \Phi(\mathbf{q}), \\ Q_{\text{rad}}(\mathbf{q}) &= f(-\mathbf{q}^2) - 1 - \frac{1}{\mathbf{q}^2} \mathcal{P}(-\mathbf{q}^2) + \frac{1}{2m} g(-\mathbf{q}^2) \mathbf{q} \cdot \bm{\gamma}. \end{aligned} \right\}\tag{122.1}
-B 12 568:997 \{  \begin{aligned} p_- &= (\varepsilon_-, \mathbf{p}), & p_+ &= (\varepsilon_+, -\mathbf{p}), \\ p'_- &= (\varepsilon'_-, \mathbf{p}') & p'_+ &= (\varepsilon'_+, -\mathbf{p}'), \\ & \varepsilon_- + \varepsilon_+ &= \varepsilon'_- + \varepsilon'_+. \end{aligned} \right\}\tag{125.5}
-B 12 569:1006 \{  \begin{aligned} G(q) &= \frac{\gamma^0 q_0 - \gamma \cdot \mathbf{q} + m}{(q_0 + m)(q_0 - m) - \mathbf{q}^2 + \ii 0} \approx \frac{1}{2}(\gamma^0 + 1) \frac{1}{q_0 - m - (\mathbf{q}^2/2m) + \ii 0}, \\ G(q - p_- - p_+) &\approx \frac{1}{2}(\gamma^0 - 1) \frac{1}{q_0 - \varepsilon_- - \varepsilon_+ + m + (\mathbf{q}^2/2m) - \ii 0}. \end{aligned} \right\}\tag{125.8}
-B 12 574:1099 \{ M = \int \frac{iB \dd^4q}{[q^2 - m^2][(q - k_4)^2 - m^2][(q - k_1 - k_2)^2 - m^2][(q - k_2)^2 - m^2]}  \right\} m^2 \rightarrow m^2 - \ii 0,\tag{126.4}
-B 12 576:1137 \{  \begin{aligned} s &= 4\omega^2, & t &= -(\mathbf{k} - \mathbf{k}')^2 = -4\omega^2 \sin^2 \frac{1}{2}\theta, \\ u &= -(\mathbf{k} + \mathbf{k}')^2 = -4\omega^2 \cos^2 \frac{1}{2}\theta, \end{aligned} \right\}\tag{126.12}
-B 12 578:1174 \{  \begin{aligned} st - 4m^2(s+t) &\geq 0, \\ s > 0, \quad t > 0. \end{aligned} \right\}\tag{126.19}
-B 12 582:1266 \{  \begin{aligned} M_{+---}(s, t, u) &= M_{++++}(u, t, s), \\ M_{+---}(s, t, u) &= M_{++++}(t, s, u), \\ M_{++++}(s, t, u) &= M_{++++}(s, u, t); \end{aligned} \right\}\tag{127.14}
-B 12 585:1312 \{  \begin{aligned} M_{++++} &\approx 11e^4 s^2/45m^4, & M_{+---+} &\approx 11e^4 t^2/45m^4, \\ M_{+---} &\approx 11e^4 u^2/45m^4, & M_{++--} &\approx -e^4(s^2 + t^2 + u^2)/15m^4, \\ & & M_{+++-} &\approx 0. \end{aligned} \right\}\tag{127.20}
-B 12 588:1374 \{  \begin{aligned} \dd \sigma_{++} &= \dd \sigma_{--} = 1.004 \times 10^{-3} (Z\alpha)^4 r_e^2(\omega/m)^4 \cos^4 \frac{1}{2} \theta \dd o, \\ \dd \sigma_{+-} &= \dd \sigma_{-+} = 3.81 \times 10^{-4} (Z\alpha)^4 r_e^2(\omega/m)^4 \sin^4 \frac{1}{2} \theta \dd o. \end{aligned} \right\}\tag{128.2}
-B 12 599:1603 \{  \begin{aligned} \nabla\cdot \mathbf{B} &= 0, & \nabla\times  \mathbf{E} &= -\partial \mathbf{B}/\partial t, \\ \nabla\cdot \mathbf{D} &= 0, & \nabla\times  \mathbf{H} &= \partial \mathbf{D}/\partial t. \end{aligned} \right\}\tag{130.1}
-B 12 599:1605 \{  \begin{aligned} \mathbf{k} \times \mathbf{H}' &= -\omega \mathbf{D}', & \mathbf{k} \times \mathbf{E}' &= \omega \mathbf{B}', \\ \mathbf{k} \cdot \mathbf{B}' &= 0, & \mathbf{k} \cdot \mathbf{D}' &= 0, \end{aligned} \right\}\tag{130.2}
-B 12 599:1609 \{  \begin{aligned} \varepsilon_{ik} &= \delta_{ik} + \frac{2e^4}{45m^4} B_0^2 (-\delta_{ik} + \frac{7}{2} b_i b_k), \\ \mu_{ik} &= \delta_{ik} + \frac{2e^4}{45m^4} B_0^2 (\delta_{ik} + 2b_i b_k), \end{aligned} \right\}\tag{130.4}
-B 13 633:418 \{  \begin{aligned} |su|, |sv| &\geq \rho \geq m_\mu^2, \\ m_\mu^2/s &\ll |u|, |v| \ll 1, \end{aligned} \right\}\tag{137.9}
-B 13 633:426 \{  \begin{aligned} M_{fi}^{(2)} &= M_{fi}^{(1)} J^{(1)}, \\ J^{(1)} &= -\frac{\ii \alpha}{4\pi^2} \int \frac{\rho \dd u \dd v \dd \rho}{uv(suv - \rho + \ii 0)^2}. \end{aligned} \right\}\tag{137.10}
-B 13 634:441 \{ M_{fi}^{(3)} = M_{fi}^{(1)} J^{(2)}, \quad J^{(2)} =  \left( \frac{\alpha}{2\pi} \right)^2 \int \frac{\dd u_1 \dd v_1 \dd u_2 \dd v_2}{u_1 v_1 (u_1 + u_2) (v_1 + v_2)} \right\}\tag{137.15}
-B 13 635:465 \{  \begin{aligned} A(\xi, \eta) &= 1 + \frac{\alpha}{2\pi} \int A(\xi_1, \eta_1) \dd \xi_1 \dd \eta_1, \\ \xi_1 > \eta_1, \quad \xi > \xi_1 > 0, \quad \eta > \eta_1 > 0. \end{aligned} \right\}\tag{137.22}
-B 13 637:496 \{ \dd \sigma = \dd \sigma^{(1)} \frac{2\pi}{\alpha \log^2(s/m_\mu^2)} I_1^2\left(\sqrt{\frac{2\alpha}{\pi}} \log \frac{s}{m_\mu^2}\right), \quad  \begin{aligned} \dd \sigma^{(1)} &= (2\pi\alpha^2/s^2) \dd t \end{aligned} \right\}\tag{137.29}
-B 14 647:179 \{  \begin{aligned} s &= (p_1 + p_2)^2 = (p_1' + p_2')^2, \\ t &= (p_2' - p_2)^2. \end{aligned} \right\}\tag{140.6}
-B 14 650:233 \{  \begin{aligned} Q^{\mu\nu} &= (\gamma^\mu + S^{\prime \prime \mu}) \frac{\gamma p + \gamma k + M}{s - M^2} (\gamma^\nu - S^{\prime \prime \nu}) + (\gamma^\nu - S^{\prime \prime \nu}) \frac{\gamma p - \gamma k' + M}{u - M^2} (\gamma^\mu + S^{\prime \prime \mu}), \\ s &= (p + k)^2 = (p' + k')^2, \quad u = (p - k')^2 = (p' - k')^2, \end{aligned} \right\}\tag{141.4}
-B 14 654:304 \{  \begin{aligned} \mathbf{J}_{fi} &= \ii ^l \frac{\sqrt{4\pi}}{(2l-1)!!} \sqrt{\frac{l+1}{l(2l+1)}} |\mathbf{k}|^l \sum_m (-1)^{l-m} Q_{l,-m}^{(m)} \mathbf{Y}_{lm}^{(m)}(\mathbf{n}), \\ \rho_{fi} &= 0. \end{aligned} \right\}\tag{142.9}
-B 14 660:436 \langle |n\rangle
-B 14 660:440 \langle |n\rangle
+B 11 478:170 \{  \begin{aligned} \mathscr{D}^{-1}_{\mu\nu} &= \frac{1}{\mathscr{D}} \left( g_{\mu\nu} - \frac{k_\mu k_\nu}{k^2} \right) + \frac{1}{D^{(l)}} \frac{k_\mu k_\nu}{k^2}, \\ D^{-1}_{\mu\nu} &= \frac{1}{D} \left( g_{\mu\nu} - \frac{k_\mu k_\nu}{k^2} \right) + \frac{1}{D^{(l)}} \frac{k_\mu k_\nu}{k^2}. \end{aligned} \right\}\tag{103.19}
+B 11 480:205 \langle |n\rangle
+B 11 480:205 \langle |n\rangle
+B 11 480:209 \langle |n\rangle
+B 11 480:209 \langle |m\rangle
+B 11 481:223 \langle |n\rangle
+B 11 482:234 \{  \begin{aligned} \rho(k^2) = 0 & \text{ for } k^2 < 0, \\ \rho(k^2) > 0 & \text{ for } k^2 > 0, \end{aligned} \right\}\tag{104.12}
+B 11 484:271 \{  \begin{aligned} \mathscr{D}_{\mu\nu} &\rightarrow \ii \langle 0 | \mathrm{T}[A_\mu(x) - \partial_\mu \chi(x)][A_\nu(x') - \partial'_\nu \chi(x')] | 0 \rangle, \\ \mathscr{G}_{ik} &\rightarrow -\ii \langle 0 | \mathrm{T}\psi_i(x) \e^{ie\chi(x)} \e^{-ie\chi(x')} \bar{\psi}_k(x') | 0 \rangle. \end{aligned} \right\}\tag{105.8}
+B 11 496:495 \{  \begin{aligned} \hat{\psi}^{(e)}(t, \mathbf{r}) &= \sum_n \{\hat{a}_n \psi_n^{(+)}(\mathbf{r}) \e^{-\ii \varepsilon_n^{(+)}t} + \hat{b}_n^+ \psi_n^{(-)}(\mathbf{r}) \e^{\ii \varepsilon_n^{(-)}t}\}, \\ \hat{\bar{\psi}}^{(e)}(t, \mathbf{r}) &= \sum_n \{\hat{a}_n^+ \bar{\psi}_n^{(+)}(\mathbf{r}) \e^{\ii \varepsilon_n^{(+)}t} + \hat{b}_n \bar{\psi}_n^{(-)}(\mathbf{r}) \e^{-\ii \varepsilon_n^{(-)}t}\}, \end{aligned} \right\}\tag{109.2}
+B 11 496:497 \{  \begin{aligned} \hat{\psi}^{(e)}(t, \mathbf{r}) &= \e^{\ii \hat{H}_1 t} \hat{\psi}(\mathbf{r}) \e^{-\ii \hat{H}_1 t}, \\ \hat{\bar{\psi}}^{(e)}(t, \mathbf{r}) &= \e^{\ii \hat{H}_1 t} \hat{\bar{\psi}}(\mathbf{r}) \e^{-\ii \hat{H}_1 t}, \end{aligned} \right\}\tag{109.3}
+B 11 500:568 \langle |n\rangle
+B 11 500:568 \langle |n\rangle
+B 12 518:72 \{  \begin{aligned} \mathscr{P}(t) &= -\frac{\alpha}{3\pi} |t| \log \frac{|t|}{m^2}, & -t \gg 4m^2, \\ \mathscr{P}(t) &= \frac{\alpha}{3\pi} t \left( \log \frac{t}{m^2} - \ii \pi \right), & t \gg 4m^2. \end{aligned} \right\}\tag{113.15}
+B 12 549:653 \{  \begin{aligned} \dd \sigma^{(2)} &= 2 \operatorname{re} M_{fi}^{(1)} M_{fi}^{(2)*} \dd o'/16\pi^2, \\ \dd \sigma_{\text{rad}} &= 2 \operatorname{re} M_{fi}^{(1)} M_{fi}^{(3)*} \dd o'/16\pi^2. \end{aligned} \right\}\tag{121.5}
+B 12 550:682 \{  \begin{aligned} J_1 &= \int \frac{\dd^3 f}{[(\mathbf{p}' - \mathbf{f})^2 + \delta^2] [(\mathbf{f} - \mathbf{p})^2 + \delta^2] [\mathbf{p}^2 - \mathbf{f}^2 + \ii 0]}, \\ \mathbf{J} &= \int \frac{\mathbf{f} \dd^3 f}{[(\mathbf{p}' - \mathbf{f})^2 + \delta^2] [(\mathbf{f} - \mathbf{p})^2 + \delta^2] [\mathbf{p}^2 - \mathbf{f}^2 + \ii 0]} \equiv \frac{1}{2} (\mathbf{p} + \mathbf{p}') J_2; \end{aligned} \right\}\tag{121.10}
+B 12 551:693 \{  \begin{aligned} M_{fi}^{(2)} &= 4\pi w^{\prime *} (A^{(2)} + B^{(2)} \bm{\nu} \cdot \bm{\sigma}) w, \\ A^{(2)} &= -\frac{1}{2\pi^2} Z^2 \alpha^2 \{[(\varepsilon + m) + (\varepsilon - m) \cos \theta] \varepsilon (J_1 + J_2) \\ &\quad {}+ [(\varepsilon + m) - (\varepsilon - m) \cos \theta] m(J_1 - J_2)\}, \\ B^{(2)} &= \frac{\ii}{2\pi^2} Z^2 \alpha^2 (\varepsilon - m) \sin \theta [\varepsilon (J_1 + J_2) - m(J_1 - J_2)]. \end{aligned} \right\}\tag{121.12}
+B 12 551:695 \{  \begin{aligned} M_{fi}^{(1)} &= 4\pi w^{\prime *} (A^{(1)} + B^{(1)} \bm{\nu} \cdot \bm{\sigma}) w, \\ A^{(1)} &= \frac{Z\alpha}{\mathbf{q}^2} [(\varepsilon + m) + (\varepsilon - m) \cos \theta], \\ B^{(1)} &= -\ii  \frac{Z\alpha}{\mathbf{q}^2} (\varepsilon - m) \sin \theta, \end{aligned} \right\}\tag{121.13}
+B 12 555:762 \{  \begin{aligned} M_{fi}^{(3)} &= -(\bar{u}' \gamma^0 Q_{\text{rad}} u) e \Phi(\mathbf{q}), \\ Q_{\text{rad}}(\mathbf{q}) &= f(-\mathbf{q}^2) - 1 - \frac{1}{\mathbf{q}^2} \mathscr{P}(-\mathbf{q}^2) + \frac{1}{2m} g(-\mathbf{q}^2) \mathbf{q} \cdot \bm{\gamma}. \end{aligned} \right\}\tag{122.1}
+B 12 568:1011 \{  \begin{aligned} p_- &= (\varepsilon_-, \mathbf{p}), & p_+ &= (\varepsilon_+, -\mathbf{p}), \\ p'_- &= (\varepsilon'_-, \mathbf{p}') & p'_+ &= (\varepsilon'_+, -\mathbf{p}'), \\ & \varepsilon_- + \varepsilon_+ &= \varepsilon'_- + \varepsilon'_+. \end{aligned} \right\}\tag{125.5}
+B 12 569:1020 \{  \begin{aligned} G(q) &= \frac{\gamma^0 q_0 - \bm{\gamma} \cdot \mathbf{q} + m}{(q_0 + m)(q_0 - m) - \mathbf{q}^2 + \ii 0} \approx \frac{1}{2}(\gamma^0 + 1) \frac{1}{q_0 - m - (\mathbf{q}^2/2m) + \ii 0}, \\ G(q - p_- - p_+) &\approx \frac{1}{2}(\gamma^0 - 1) \frac{1}{q_0 - \varepsilon_- - \varepsilon_+ + m + (\mathbf{q}^2/2m) - \ii 0}. \end{aligned} \right\}\tag{125.8}
+B 12 574:1118 \{ \begin{gathered} M = \int \frac{iB \dd^4q}{[q^2 - m^2][(q - k_4)^2 - m^2][(q - k_1 - k_2)^2 - m^2][(q - k_2)^2 - m^2]} \\ m^2 \rightarrow m^2 - \ii 0,\end{gathered}\right\}\tag{126.4}
+B 12 576:1158 \{  \begin{gathered} s = 4\omega^2,\qquad t = -(\mathbf{k} - \mathbf{k}')^2 = -4\omega^2 \sin^2 \frac{1}{2}\theta, \\ u = -(\mathbf{k} + \mathbf{k}')^2 = -4\omega^2 \cos^2 \frac{1}{2}\theta, \end{gathered} \right\}\tag{126.12}
+B 12 578:1195 \{  \begin{aligned} st - 4m^2(s+t) &\geq 0, \\ s > 0, \quad t > 0. \end{aligned} \right\}\tag{126.19}
+B 12 582:1288 \{  \begin{aligned} M_{+-+-}(s, t, u) &= M_{++++}(u, t, s), \\ M_{+--+}(s, t, u) &= M_{++++}(t, s, u), \\ M_{++++}(s, t, u) &= M_{++++}(s, u, t); \end{aligned} \right\}\tag{127.14}
+B 12 585:1334 \{  \begin{aligned} M_{++++} &\approx 11e^4 s^2/45m^4, & M_{+--+} &\approx 11e^4 t^2/45m^4, \\ M_{+-+-} &\approx 11e^4 u^2/45m^4, & M_{++--} &\approx -e^4(s^2 + t^2 + u^2)/15m^4, \\ & & M_{+++-} &\approx 0. \end{aligned} \right\}\tag{127.20}
+B 12 588:1396 \{  \begin{aligned} \dd \sigma_{++} &= \dd \sigma_{--} = 1.004 \times 10^{-3} (Z\alpha)^4 r_e^2(\omega/m)^4 \cos^4 \frac{1}{2} \theta \dd o, \\ \dd \sigma_{+-} &= \dd \sigma_{-+} = 3.81 \times 10^{-4} (Z\alpha)^4 r_e^2(\omega/m)^4 \sin^4 \frac{1}{2} \theta \dd o. \end{aligned} \right\}\tag{128.2}
+B 12 595:1528 \{ \begin{gathered} L' = \frac{m^4}{8\pi^2} \int_0^\infty \frac{\e^{-\eta}}{\eta^3} \left\{ -(\eta a \cot \eta a)(\eta b \coth \eta b) + 1 - \frac{1}{3} \eta^2 (a^2 - b^2) \right\} \dd \eta,\\ a = |e|E/m^2 (= |e|\hbar E/m^2 c^3), \quad b = |e|H/m^2 (= |e|\hbar H/m^2 c^3).\end{gathered}\right\}\tag{129.17}
+B 12 595:1530 \{ \begin{gathered} a = -\frac{\ii |e|}{\sqrt{2}m^2} \left\{ (\mathscr{F} + \ii \mathscr{G})^{1/2} - (\mathscr{F} - \ii \mathscr{G})^{1/2} \right\},\\ b = \frac{|e|}{\sqrt{2}m^2} \left\{ (\mathscr{F} + \ii \mathscr{G})^{1/2} + (\mathscr{F} - \ii \mathscr{G})^{1/2} \right\},\end{gathered}\right\}\tag{129.18}
+B 12 599:1623 \{  \begin{aligned} \nabla\cdot \mathbf{B} &= 0, & \nabla\times  \mathbf{E} &= -\partial \mathbf{B}/\partial t, \\ \nabla\cdot \mathbf{D} &= 0, & \nabla\times  \mathbf{H} &= \partial \mathbf{D}/\partial t. \end{aligned} \right\}\tag{130.1}
+B 12 599:1625 \{  \begin{aligned} \mathbf{k} \times \mathbf{H}' &= -\omega \mathbf{D}', & \mathbf{k} \times \mathbf{E}' &= \omega \mathbf{B}', \\ \mathbf{k} \cdot \mathbf{B}' &= 0, & \mathbf{k} \cdot \mathbf{D}' &= 0, \end{aligned} \right\}\tag{130.2}
+B 12 599:1629 \{  \begin{aligned} \varepsilon_{ik} &= \delta_{ik} + \frac{2e^4}{45m^4} B_0^2 (-\delta_{ik} + \frac{7}{2} b_i b_k), \\ \mu_{ik} &= \delta_{ik} + \frac{2e^4}{45m^4} B_0^2 (\delta_{ik} + 2b_i b_k), \end{aligned} \right\}\tag{130.4}
+B 13 633:428 \{  \begin{aligned} |su|, |sv| &\gg \rho \gg m_\mu^2, \\ m_\mu^2/s &\ll |u|, |v| \ll 1, \end{aligned} \right\}\tag{137.9}
+B 13 633:436 \{  \begin{aligned} M_{fi}^{(2)} &= M_{fi}^{(1)} J^{(1)}, \\ J^{(1)} &= -\frac{\ii \alpha}{4\pi^2} \int \frac{\rho \dd u \dd v \dd \rho}{uv(suv - \rho + \ii 0)^2}. \end{aligned} \right\}\tag{137.10}
+B 13 634:452 \{ \begin{gathered} M_{fi}^{(3)} = M_{fi}^{(1)} J^{(2)}, \\ J^{(2)} = \left( \frac{\alpha}{2\pi} \right)^2 \int \frac{\dd u_1 \dd v_1 \dd u_2 \dd v_2}{u_1 v_1 (u_1 + u_2) (v_1 + v_2)} \end{gathered}\right\}\tag{137.15}
+B 13 635:476 \{  \begin{aligned} A(\xi, \eta) &= 1 + \frac{\alpha}{2\pi} \int A(\xi_1, \eta_1) \dd \xi_1 \dd \eta_1, \\ \xi_1 > \eta_1, \quad \xi > \xi_1 > 0, \quad \eta > \eta_1 > 0. \end{aligned} \right\}\tag{137.22}
+B 13 637:507 \{ \begin{aligned} \dd \sigma &= \dd \sigma^{(1)} \frac{2\pi}{\alpha \log^2(s/m_\mu^2)} I_1^2\left(\sqrt{\frac{2\alpha}{\pi}} \log \frac{s}{m_\mu^2}\right), \\ \dd \sigma^{(1)} &= (2\pi\alpha^2/s^2) \dd t \end{aligned} \right\}\tag{137.29}
+B 14 647:183 \{  \begin{aligned} s &= (p_1 + p_2)^2 = (p_1' + p_2')^2, \\ t &= (p_2' - p_2)^2. \end{aligned} \right\}\tag{140.6}
+B 14 650:238 \{  \begin{aligned} Q^{\mu\nu} &= (\gamma^\mu + S^{\prime \mu}) \frac{\gamma p + \gamma k + M}{s - M^2} (\gamma^\nu - S^\nu) + (\gamma^\nu - S^\nu) \frac{\gamma p - \gamma k' + M}{u - M^2} (\gamma^\mu + S^{\prime \mu}), \\ s &= (p + k)^2 = (p' + k')^2, \quad u = (p - k')^2 = (p' - k)^2, \end{aligned} \right\}\tag{141.4}
+B 14 654:310 \{  \begin{aligned} \mathbf{J}_{fi} &= \ii ^l \frac{\sqrt{4\pi}}{(2l-1)!!} \sqrt{\frac{l+1}{l(2l+1)}} |\mathbf{k}|^l \sum_m (-1)^{l-m} Q_{l,-m}^{(m)} \mathbf{Y}_{lm}^{(m)}(\mathbf{n}), \\ \rho_{fi} &= 0. \end{aligned} \right\}\tag{142.9}
+B 14 660:442 \langle |n\rangle
+B 14 660:446 \langle |n\rangle

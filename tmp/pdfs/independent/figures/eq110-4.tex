@@ -1,0 +1,6 @@
+\begin{tikzpicture}[qed]
+\foreach \s/\a/\b in {1/a/c,-1/b/d}{
+ \draw[fermion] (.8,\s*1.5) node[right] {(\a)} -- (0,\s*.7);
+ \draw[fermion] (0,\s*.7) -- (-.8,\s*1.5) node[left] {(\b)};}
+\draw[fullphoton] (0,.7)--node[right=2pt] {$\mathbf k$} (0,-.7);
+\end{tikzpicture}

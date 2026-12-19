@@ -1,0 +1,12 @@
+\begin{tikzpicture}[qed]
+\draw[photon] (1.53,0)--(.52,0) (-.52,0)--(-1.53,0);
+\node[blob,minimum size=10.4mm] at (0,0) {$\frac{\ii\mathscr P}{4\pi}$};
+\node at (2.06,0) {$=$};
+\begin{scope}[shift={(4.22,0)}]
+\draw[photon] (1.55,0)--node[below] {$k$} (.66,0);
+\draw[photon] (-1.55,0)--node[below] {$k$} (-.66,0);
+\draw[fermion,line width=1.6pt] (.66,0) to[bend right=57] node[above] {$p+k$} (-.66,0);
+\draw[fermion,line width=1.6pt] (-.66,0) to[bend right=57] node[below] {$p$} (.66,0);
+\node[vertex,inner sep=2.3pt] at (.66,0) {};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,30 @@
+\begin{tikzpicture}[qed,scale=.92,font=\footnotesize]
+\begin{scope}[shift={(0,0)}]
+\draw[electron,line width=1.42pt] (0.0,0) to[bend left=60] (1.62,0);
+\draw[electron,line width=1.42pt] (0.0,0) to[bend right=60] (1.62,0);
+\node[above] at (.81,.47) {$q$};
+\node[below] at (.81,-.47) {$q-p'_+-p'_-$};
+\draw[electron,flow=.41] (2.4000000000000004,0.8) node[right] {$p_-$}--(1.62,0);
+\draw[electron,flow=.82] (0,0)--(-0.78,0.8) node[left] {$p'_-$};
+\draw[electron,flow=.82] (1.62,0)--(2.4000000000000004,-0.8) node[right] {$-p_+$};
+\draw[electron,flow=.41] (-0.78,-0.8) node[left] {$p'_+$}--(0,0);
+\node[blob,minimum size=7.8mm] at (0.0,0) {};
+\node[proper,preaction={fill=white},minimum size=7.8mm] at (1.62,0) {};
+\end{scope}
+\node at (3.78,0) {$=$};
+\begin{scope}[shift={(6,0)}]
+\draw[electron,flow=.41] (0.78,0.8) node[right] {$p_-$}--(0.0,0);
+\draw[electron,flow=.82] (0,0)--(-0.78,0.8) node[left] {$p'_-$};
+\draw[electron,flow=.82] (0.0,0)--(0.78,-0.8) node[right] {$-p_+$};
+\draw[electron,flow=.41] (-0.78,-0.8) node[left] {$-p'_+$}--(0,0);
+\node[proper,preaction={fill=white},minimum size=7.8mm] at (0.0,0) {};
+\end{scope}
+\node at (8.31,0) {$-$};
+\begin{scope}[shift={(10.55,0)}]
+\draw[electron,flow=.41] (0.78,0.8) node[right] {$p_-$}--(0.0,0);
+\draw[electron,flow=.82] (0,0)--(-0.78,0.8) node[left] {$p'_-$};
+\draw[electron,flow=.82] (0.0,0)--(0.78,-0.8) node[right] {$-p_+$};
+\draw[electron,flow=.41] (-0.78,-0.8) node[left] {$-p'_+$}--(0,0);
+\node[blob,minimum size=7.8mm] at (0.0,0) {};
+\end{scope}
+\end{tikzpicture}

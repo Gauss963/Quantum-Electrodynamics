@@ -1,0 +1,742 @@
+% Source PDF 261
+\chapter{The Scattering Matrix}
+\origpage{247}%
+\section{The scattering amplitude}
+
+\lead{The} general problem concerning collisions is to find, for a given initial state of the system (an assembly of free particles), the probabilities of various possible final states (other assemblies of free particles). If $|i\rangle$ denotes the initial state, the result of the collision can be represented as the superposition
+\[\sum_f |f\rangle\langle f|S|i\rangle,\tag{64.1}\]
+in which the summation is taken over the various possible final states $|f\rangle$. The coefficients in this expansion $\langle f|S|i\rangle$ (or, more concisely, $S_{fi}$), form the \emph{scattering matrix} or \emph{S-matrix}. The squares $|S_{fi}|^2$ give the probabilities of transitions to particular states $|f\rangle$.
+
+If there were no interaction between the particles, the state of the system would be unchanged, corresponding to a unit S-matrix (absence of scattering). It is convenient to separate this unit matrix in all cases, writing the scattering matrix in the form
+\[S_{fi} = \delta_{fi} + \ii(2\pi)^4 \delta^{(4)}(P_f - P_i) T_{fi},\tag{64.2}\]
+where $T_{fi}$ is another matrix. In the second term we have written separately the four-dimensional delta function which expresses the law of conservation of the 4-momentum ($P_i$ and $P_f$ being the sums of the 4-momenta of all the particles in the initial and final states); the other factors are included for subsequent convenience. In the non-diagonal matrix elements, the first term in (64.2) does not appear, and so, for the transition $i \rightarrow f$, the elements of the matrices $S$ and $T$ are related by
+\[S_{fi} = \ii(2\pi)^4 \delta^{(4)}(P_f - P_i) T_{fi}.\tag{64.3}\]
+The matrix elements $T_{fi}$ which remain after separation of the delta function will be called the \emph{scattering amplitudes}.
+
+When the moduli $|S_{fi}|$ are squared, the square of the delta function appears, and is to be interpreted as follows. The delta function comes from the integral
+\[\delta^{(4)}(P_f - P_i) = \frac{1}{(2\pi)^4} \int \e^{\ii (P_f - P_i)x} \dd^4x.\tag{64.4}\]
+If another such integral is calculated with $P_f = P_i$ (since one delta function is
+% Source PDF 262
+\origpage{248}%
+already present), and if the integration is taken over some large but finite volume $V$ and a time interval $t$, the result is $Vt/(2\pi)^4$.\fn{This can be shown in a different way by first calculating the integral over each coordinate in (64.4) for a finite range and then making the limits tend to infinity by means of \emph{QM}, (42.4):
+\[\lim_{\xi \rightarrow \infty} \frac{\sin^2 \alpha \xi}{\xi \alpha^2} = \pi \delta(\alpha).\]} Thus we can write
+\[|S_{fi}|^2 = (2\pi)^4 \delta^{(4)}(P_f - P_i) |T_{fi}|^2 V t.\]
+Dividing by $t$, we obtain the transition probability per unit time:
+\[w_{f \leftarrow i} = (2\pi)^4 \delta^{(4)}(P_f - P_i) |T_{fi}|^2 V.\tag{64.5}\]
+Each of the free particles, initial and final, is described by its own wave function---a plane wave having some amplitude $u$ (a bispinor for an electron, a 4-vector for a photon, and so on). The structure of the scattering amplitude $T_{fi}$ is of the form
+\[T_{fi} = u_1^* u_2^* \dots Q u_1 u_2 \dots,\tag{64.6}\]
+where on the left we have the amplitudes of wave functions of final particles, and on the right those of initial particles; $Q$ is some matrix relating to the indices of the wave amplitude components of all the particles.
+
+The most important cases are those where the initial state comprises only one or two particles. Then we have respectively the decay of one particle or the collision of two particles.
+
+Let us first consider the decay of a particle into any number of other particles having momenta $\mathbf{p}'_a$ in an element $\prod_a \dd^3p'_a$ of momentum space; the suffix $a$ labels the particles in the final state, so that $\sum_a \mathbf{p}'_a = \mathbf{P}_f$. The number of states in this element and in the normalization volume $V$\fn{For greater clarity, in the calculations in this section, we shall not take $V$ to be unity.} is
+\[\prod_a V \dd^3p'_a / (2\pi)^3.\]
+The expression (64.5) must be multiplied by this quantity:
+\[\dd w = (2\pi)^4 \delta^{(4)}(P_f - P_i) |T_{fi}|^2 V \prod_a \frac{V \dd^3p'_a}{(2\pi)^3}.\tag{64.7}\]
+The wave functions used in calculating the matrix element must be normalized to ``one particle in the volume $V$''. For an electron, e.g., the wave function is the plane wave (23.1); for a particle with spin one it is (14.12); for a photon it is (4.3). All these functions include the factor $1/\sqrt{(2\varepsilon V)}$, where $\varepsilon$ is the energy of the particle. Henceforth, however, it will be convenient to omit such factors in the wave functions, and include them in the expression for the probability. Thus the
+
+% Source PDF 263
+\origpage{249}%
+electron plane wave will be
+\[\psi = u\e^{-\ii px}, \quad \bar{u}u = 2m,\tag{64.8}\]
+and the photon wave
+\[A = \sqrt{4\pi} e\e^{-\ii kx}, \quad ee^* = -1, \quad ek = 0.\tag{64.9}\]
+The scattering amplitude calculated with these functions will be denoted by $M_{fi}$ to distinguish it from $T_{fi}$. Evidently
+\[T_{fi} = \frac{M_{fi}}{(2\varepsilon V \dots 2\varepsilon'_1 V \dots)^{1/2}};\tag{64.10}\]
+the denominator contains one factor $\sqrt{2\varepsilon V}$ for each initial or final particle.
+
+In particular, the decay probability is, instead of (64.7),
+\[\dd w = (2\pi)^4 \delta^{(4)}(P_f - P_i) |M_{fi}|^2 \frac{1}{2\varepsilon} \prod_a \frac{\dd^3 p'_a}{(2\pi)^3 2\varepsilon'_a},\tag{64.11}\]
+where $\varepsilon$ is the energy of the decaying particle; as we should expect, the normalization volume does not appear in this formula.\fn{If the final particles include $N$ which are identical, a factor $1/N!$ must be inserted when integrating over their momenta to obtain the total probability; this factor takes into account the identity of states which differ only by an interchange of the particles.}
+
+Formula (64.11) can be given a more definite form by eliminating the delta functions, if the decay produces two particles (with momenta $\mathbf{p}'_1$, $\mathbf{p}'_2$ and energies $\varepsilon'_1$, $\varepsilon'_2$). In the rest frame of the decaying particle $\mathbf{p}'_1 = -\mathbf{p}'_2 \equiv \mathbf{p}'$, $\varepsilon'_1 + \varepsilon'_2 = m$. We have
+\[\dd w = \frac{1}{(2\pi)^2} |M_{fi}|^2 \frac{1}{2m} \frac{1}{4\varepsilon'_1 \varepsilon'_2} \delta(\mathbf{p}'_1 + \mathbf{p}'_2) \delta(\varepsilon'_1 + \varepsilon'_2 - m) \dd^3 p'_1 \dd^3 p'_2.\]
+The first delta function is eliminated by integration over $\dd^3 p'_2$; the differential $\dd^3 p'_1$ is written as
+\[\begin{aligned} \dd^3 p' &= \mathbf{p}^{\prime 2} \dd |\mathbf{p}'| \dd o \\ &= |\mathbf{p}'| \dd o \frac{\varepsilon'_1 \varepsilon'_2 \dd (\varepsilon'_1 + \varepsilon'_2)}{\varepsilon'_1 + \varepsilon'_2}. \end{aligned}\tag{64.12}\]
+The validity of this is easily seen by noting that $\varepsilon_1^{\prime 2} - m_1^{\prime 2} = \varepsilon_2^{\prime 2} - m_2^{\prime 2} = \mathbf{p}^{\prime 2}$. The integration over $\varepsilon'_1 + \varepsilon'_2$ eliminates the second delta function, and the result is
+\[\dd w = \frac{1}{32\pi^2 m^2} |M_{fi}|^2 |\mathbf{p}'| \dd o'.\tag{64.13}\]
+Let us now consider a collision of two particles (having momenta $\mathbf{p}_1$ and $\mathbf{p}_2$ and
+% Source PDF 264
+\origpage{250}%
+energies $\varepsilon_1$ and $\varepsilon_2$), in which they are transformed into any number of particles having momenta $\mathbf{p}'_a$. Instead of (64.11) we now have
+\[\dd w = (2\pi)^4 \delta^{(4)}(P_f - P_i) |M_{fi}|^2 \frac{1}{4\varepsilon_1 \varepsilon_2 V} \prod_a \frac{\dd^3 p'_a}{(2\pi)^3 2\varepsilon_a'}.\]
+The quantity that is of interest in this case is, however, not the probability but the cross-section $\dd \sigma$. The cross-section invariant under the Lorentz transformations is obtained from $\dd w$ on dividing by
+\[j = I / V \varepsilon_1 \varepsilon_2,\tag{64.14}\]
+where $I$ denotes the 4-scalar
+\[I = \sqrt{[(p_1 p_2)^2 - m_1^2 m_2^2]};\tag{64.15}\]
+see \emph{Fields}, \S{}12.\fn{For future reference, another form of $I$ is
+\[I^2 = \frac{1}{4} [s - (m_1 + m_2)^2] [s - (m_1 - m_2)^2],\tag{64.15a}\]
+where $s = (p_i + p_2)^2$.} In the centre-of-mass system ($\mathbf{p}_1 = -\mathbf{p}_2 \equiv \mathbf{p}$)
+\[I = |\mathbf{p}|(\varepsilon_1 + \varepsilon_2),\tag{64.16}\]
+so that
+\[j = \frac{|\mathbf{p}|}{V} \left( \frac{1}{\varepsilon_1} + \frac{1}{\varepsilon_2} \right) = \frac{v_1 + v_2}{V},\tag{64.17}\]
+which is the same as the usual definition of the flux density of colliding particles, $v_1$ and $v_2$ being their velocities.\fn{In an arbitrary frame of reference,
+\[j = \frac{1}{V} \sqrt{[(\mathbf{v}_1 - \mathbf{v}_2)^2 - (\mathbf{v}_1 \times \mathbf{v}_2)^2]}.\]
+This expression is the same as the ordinary flux density whenever $\mathbf{v}_1$ is parallel to $\mathbf{v}_2$; then $j = |\mathbf{v}_1 - \mathbf{v}_2|/V$.} Thus the cross-section is
+\[\dd \sigma = (2\pi)^4 \delta^{(4)}(P_f - P_i) |M_{fi}|^2 \frac{1}{4I} \prod_a \frac{\dd^3 p'_a}{(2\pi)^3 2\varepsilon_a'}.\tag{64.18}\]
+This formula can be put into its final form by eliminating the delta function for the case where in the final state also there are only two particles. Let us consider the process in the centre-of-mass system, and let $\varepsilon = \varepsilon_1 + \varepsilon_2 = \varepsilon'_1 + \varepsilon'_2$ be the total energy; $\mathbf{p}_1 = -\mathbf{p}_2 \equiv \mathbf{p}$ and $\mathbf{p}'_1 = -\mathbf{p}'_2 \equiv \mathbf{p}'$ be the initial and final momenta. The delta function is eliminated in the same way as in the derivation of (64.13), and the result
+% Source PDF 265
+\origpage{251}%
+is
+\[\dd \sigma = \frac{1}{64\pi^2} |M_{fi}|^2 \frac{|\mathbf{p}'|}{|\mathbf{p}|\varepsilon^2} \dd o';\tag{64.19}\]
+in the particular case of elastic scattering, where the nature of the particles is unchanged in the collision, $|\mathbf{p}'| = |\mathbf{p}|$.
+
+This formula can be written in yet another form by using the invariant quantity
+\[\begin{aligned} t \equiv (p_1 - p_1')^2 &= m_1^2 + m_1^{\prime 2} - 2(p_1 p_1') \\ &= m_1^2 + m_1^{\prime 2} - 2\varepsilon_1 \varepsilon_1' + 2|\mathbf{p}_1||\mathbf{p}_1'| \cos \theta, \end{aligned}\tag{64.20}\]
+where $\theta$ is the angle between $\mathbf{p}_1$ and $\mathbf{p}_1'$. In the centre-of-mass system the momenta $|\mathbf{p}_1| \equiv |\mathbf{p}|$ and $|\mathbf{p}_1'| \equiv |\mathbf{p}'|$ are determined only by the total energy $\varepsilon$, and when $\varepsilon$ is given we have
+\[\dd t = 2|\mathbf{p}||\mathbf{p}'| \dd \cos \theta.\tag{64.21}\]
+Hence, in (64.19),
+\[\dd o' = -\dd \phi \dd \cos \theta = \frac{\dd \phi \dd (-t)}{2|\mathbf{p}||\mathbf{p}'|},\]
+where $\phi$ is the azimuth of $\mathbf{p}_1'$ relative to $\mathbf{p}_1$.\fn{Since the correct sign of the differential in such cases is obvious, we shall henceforward write simply $\dd t$ for $\dd (-t)$, and so on.} Thus
+\[\dd \sigma = \frac{1}{64\pi} |M_{fi}|^2 \frac{\dd t}{I^2} \frac{\dd \phi}{2\pi},\tag{64.22}\]
+where $I$ is again the invariant (64.16). The azimuth $\phi$, and therefore the cross-section in the form (64.22), are invariant under those Lorentz transformations which do not change the direction of relative motion of the particles. If the cross-section is independent of the azimuth, formula (64.22) takes the particularly simple form
+\[\dd \sigma = \frac{1}{64\pi} |M_{fi}|^2 \frac{\dd t}{I^2}.\tag{64.23}\]
+If one of the colliding particles is sufficiently heavy (and its state is unaltered by the collision), it acts only as a fixed source of a constant field in which the other particle is scattered. Since the energy (though not the momentum) of the system is conserved in a constant field, in this treatment of the collision process we can write the S-matrix elements in the form
+\[S_{fi} = \ii \cdot 2\pi \delta(E_f - E_i) T_{fi}.\tag{64.24}\]
+% Source PDF 266
+\origpage{252}%
+In the expression $|S_{fi}|^2$, the square of the one-dimensional delta function must be interpreted as
+\[[\delta(E_f - E_i)]^2 \rightarrow \frac{1}{2\pi} \delta(E_f - E_i) t.\]
+Now, as in the derivation of (64.11), we change to the amplitude $M_{fi}$ instead of $T_{fi}$, and obtain the following expression for the probability of a process in which one particle is scattered in a constant field and produces in the final state a certain number of other particles:
+\[\dd w = 2\pi\delta(E_f - \varepsilon)|M_{fi}|^2 \frac{1}{2\varepsilon V} \prod_a \frac{\dd^3 p'_a}{(2\pi)^3 2\varepsilon'_a}.\]
+Here $\varepsilon$ ($= E_i$) is again the energy of the initial particle, $p'_a$ and $\varepsilon'_a$ the momenta and energies of the final particles. The scattering cross-section is found by dividing $\dd w$ by the flux density $j = v/V$, where $v = |\mathbf{p}|/\varepsilon$ is the velocity of the particle that undergoes scattering. The normalization volume again disappears, and the result is
+\[\dd \sigma = 2\pi\delta(E_f - \varepsilon)|M_{fi}|^2 \frac{1}{2|\mathbf{p}|} \prod_a \frac{\dd^3 p'_a}{(2\pi)^3 2\varepsilon'_a}.\tag{64.25}\]
+In the particular case of elastic scattering, there is only one particle in the final state, with the same energy and the same momentum (in absolute value). Writing
+\[\dd^3 p' \rightarrow \mathbf{p}^{\prime 2} \dd |\mathbf{p}'| \dd o' = |\mathbf{p}'| \varepsilon' \dd \varepsilon' \dd o'\]
+and eliminating $\delta(\varepsilon' - \varepsilon)$ by integrating with respect to $\varepsilon'$, we find the cross-section in the form
+\[\dd \sigma = \frac{1}{16\pi^2} |M_{fi}|^2 \dd o'.\tag{64.26}\]
+Finally, if the external field is time-dependent, such as the field of a system of particles executing a given motion, the S-matrix also lacks the delta function of energy. Then $S_{fi} = \ii T_{fi}$ and, after the change from $T_{fi}$ to $M_{fi}$ by (64.10), the probability of (e.g.) a process in which the field creates a given set of particles is
+\[\dd w = |M_{fi}|^2 \prod_a \frac{\dd^3 p'_a}{(2\pi)^3 2\varepsilon'_a}.\tag{64.27}\]
+\section{Reactions involving polarized particles}
+
+In this section we shall show by means of simple examples how the state of polarization of the particles concerned in the reaction is taken into account when calculating the scattering cross-section.
+
+% Source PDF 267
+\origpage{253}%
+Let there be one electron in the initial state and one in the final state. Then the form of the scattering amplitude is
+\[M_{fi} = \bar{u}' A u \quad (\equiv \bar{u}'_i A_{ik} u_k),\tag{65.1}\]
+where $u$ and $u'$ are the bispinor amplitudes of the initial and final electrons, and $A$ is some matrix, which depends on the momenta and polarizations of the other particles (if any) which take part in the reaction.
+
+The scattering cross-section is proportional to $|M_{fi}|^2$, and
+\[\begin{aligned} (\bar{u}' A u)^* &= u' \gamma^{0*} A^* u^* \\ &= u^* A^+ \gamma^{0+} u' \\ &= \bar{u} \bar{A} u', \end{aligned}\tag{65.2}\]
+where\fn{Since the matrix $\bar{A}$ has to be constructed, we shall note here, for future reference, the following easily verified equations:
+\[\begin{aligned} \overline{\gamma^\mu} &= \gamma^\mu, \quad \overline{\gamma^\mu \gamma^\nu \dots \gamma^\rho} = \gamma^\rho \dots \gamma^\nu \gamma^\mu, \\ \overline{\gamma^5} &= -\gamma^5, \quad \overline{\gamma^5 \gamma^\mu} = \gamma^5 \gamma^\mu. \end{aligned}\tag{65.2a}\]}
+\[\bar{A} = \gamma^0 A^+ \gamma^0.\]
+Thus
+\[\begin{aligned} |M_{fi}|^2 &= (\bar{u}' A u) (\bar{u} \bar{A} u') \\ &\equiv u'_i \bar{u}'_k A_{kl} u_l \bar{u}_m \bar{A}_{mi}. \end{aligned}\tag{65.3}\]
+If the initial electron is in a mixed (partially polarized) state with density matrix $\rho$, and if we wish to find the cross-section for a process in which the final electron is in a specified polarization state $\rho'$, the products of the bispinor amplitude components must be changed as follows: $u'_i \bar{u}'_k \rightarrow \rho'_{ik}$, $u_l \bar{u}_m \rightarrow \rho_{lm}$. Then
+\[|M_{fi}|^2 = \tr  (\rho' A \rho \bar{A}).\tag{65.4}\]
+The density matrices are given by formula (29.13):
+\[\rho = \frac{1}{2}(\gamma p + m)(1 - \gamma^5(\gamma a))\tag{65.5}\]
+and similarly for $\rho'$.
+
+If the initial electron is unpolarized, then
+\[\rho = \frac{1}{2}(\gamma p + m).\tag{65.6}\]
+Substituting this expression is equivalent to averaging over the polarizations of the electron. If it is desired to determine the cross-section for scattering with any
+% Source PDF 268
+\origpage{254}%
+polarization of the final electron, we must also put $\rho' = \frac{1}{2}(\gamma p' + m)$, and double the result; this operation is equivalent to summation over the polarizations of the electron. Thus we have
+\[\frac{1}{2} \sum_{\text{polar.}} |M_{fi}|^2 = \frac{1}{2} \tr  \{(\gamma p' + m) A(\gamma p + m) \bar{A}\},\tag{65.7}\]
+where the sum is taken over initial and final polarizations, and the factor $\frac{1}{2}$ converts one summation into an averaging.
+
+The density matrix $\rho'$ in (65.4) is a secondary quantity which essentially represents the properties of the detector as selecting one or the other polarization of the final electron, not the properties of the scattering process as such. There is the question of the polarization state of the electron resulting from the scattering process itself. If $\rho^{(f)}$ is the density matrix of this state, then the probability of detecting an electron in the state $\rho'$ is obtained by projecting $\rho^{(f)}$ on $\rho'$, i.e.~by taking the trace $\tr (\rho^{(f)} \rho')$. This will be proportional to the corresponding cross-section, i.e.~to $|M_{fi}|^2$. A comparison with (65.4) shows that
+\[\rho^{(f)} \sim A \rho \bar{A}.\tag{65.8}\]
+Since we know that $\rho^{(f)}$ must have the form (65.5) with some 4-vector $a^{(f)}$, we need only determine the latter. This could be done by means of formula (29.14), but it is even simpler to proceed as follows.
+
+We have seen in \S{}29 that the components of the 4-vector $a$ can be expressed in terms of those of the 3-vector $\bm{\zeta}$ which is (twice) the mean value of the electron spin in its rest frame. The polarization states of the electrons are entirely determined by these vectors, and it is convenient to express the scattering cross-section also in terms of them. The square $|M_{fi}|^2$ will clearly be linear in each of the vectors $\bm{\zeta}$ and $\bm{\zeta}'$ which relate to the initial and final electrons, and its form as a function of $\bm{\zeta}'$ will be
+\[|M_{fi}|^2 = \alpha + \bm{\beta} \cdot \bm{\zeta}',\tag{65.9}\]
+where $\alpha$ and $\bm{\beta}$ are themselves linear functions of $\bm{\zeta}$.
+
+The vector $\bm{\zeta}'$ in (65.9) is the particular polarization of the final electron that is selected by the detector. The vector $\bm{\zeta}^{(f)}$, corresponding to the density matrix $\rho^{(f)}$, is easily found as follows. According to the above argument,
+\[|M_{fi}|^2 \sim \tr (\rho' \rho^{(f)}).\]
+Since this quantity is relativistically invariant, it may be calculated in any frame of reference. In the rest frame of the final electron we have, by (29.20),
+\[\rho' \rho^{(f)} \sim (1 + \bm{\sigma} \cdot \bm{\zeta}')(1 + \bm{\sigma} \cdot \bm{\zeta}^{(f)}).\]
+Hence
+\[|M_{fi}|^2 \sim 1 + \bm{\zeta}' \cdot \bm{\zeta}^{(f)},\]
+% Source PDF 269
+\origpage{255}%
+and from a comparison with (65.9)
+\[\bm{\zeta}^{(f)} = \bm{\beta}/\alpha.\tag{65.10}\]
+Thus the calculation of the cross-section as a function of the parameter $\bm{\zeta}'$ also gives the polarization $\bm{\zeta}^{(f)}$.
+
+In more complex cases, when there is more than one initial or final electron, the calculations are similar to the foregoing.
+
+For instance, if there are two electrons both initially and finally, the form of the scattering amplitude is
+\[M_{fi} = (\bar{u}'_1 A u_1)(\bar{u}'_2 B u_2) + (\bar{u}'_2 C u_1)(\bar{u}'_1 D u_2),\]
+where $u_1, u_2$ are the bispinor amplitudes of the initial electrons, and $u'_1, u'_2$ those of the final electrons. The square $|M_{fi}|^2$ includes terms of the forms
+\[|\bar{u}'_1 A u_1|^2 |\bar{u}'_2 B u_2|^2 \quad \text{and} \quad (\bar{u}'_1 A u_1)(\bar{u}'_2 B u_2)(\bar{u}'_2 C u_1)^* (\bar{u}'_1 D u_2)^*.\]
+The former reduce to products of two traces like (65.4); the latter reduce to traces having the form
+\[\tr (\rho'_1 A \rho_1 \bar{C} \rho'_2 B \rho_2 \bar{D}).\]
+Positrons are described by amplitudes with ``negative frequency'' $u(-p)$. For reactions involving positrons, the only difference from the preceding analysis is that the expressions to be used for the density matrices differ from (65.5), (65.6) as regards the sign of $m$; cf.~(29.16), (29.17).
+
+Let us now consider the polarization states of photons participating in the reaction.
+
+The polarization of each initial photon appears linearly in the scattering amplitude in the form of a 4-vector $e$, and that of each final photon as $e^*$. In each case the 4-tensor $e_\mu e_\nu^*$ occurs in the cross-section (i.e.~in the square $|M_{fi}|^2$). To obtain an arbitrary partially polarized state, this tensor must be replaced by the four-dimensional density matrix, the 4-tensor $\rho_{\mu\nu}$:
+\[e_\mu e^*_\nu \rightarrow \rho_{\mu\nu}.\tag{65.11}\]
+In particular, for an unpolarized photon, according to (8.15),
+\[\rho_{\mu\nu} = -\frac{1}{2} g_{\mu\nu}.\tag{65.12}\]
+Thus averaging over polarizations of the photon is equivalent to contracting in $|M_{fi}|^2$ with respect to the corresponding two tensor indices $\mu, \nu$.\fn{The expression (65.12) as it were reduces the averaging over the two actually possible polarizations of the photon to one over the four independent directions of the four-vector $e$.}
+
+If summation over the photon polarizations is desired, not averaging, then we
+% Source PDF 270
+\origpage{256}%
+must replace $e_\mu e_\nu^*$ by a quantity twice as large:
+\[e_\mu e_\nu^* \rightarrow - g_{\mu\nu},\tag{65.13}\]
+The density matrix of the polarized photon is given by formula (8.17). The choice of the 4-vectors $e^{(1)}$, $e^{(2)}$ which appear in this expression is usually governed by the particular conditions of the problem. In some cases they may be related to certain spatial directions in a given frame of reference; in other cases, it is more convenient to relate them to the 4-vectors which characterize the problem, namely the 4-momenta of the particles.
+
+In (8.17) the polarization of the photon is described by the Stokes parameters, which form the ``vector'' $\bm{\xi} = (\xi_1, \xi_2, \xi_3)$. As with the electron, it is necessary to distinguish the polarization $\bm{\xi}^{(f)}$ of the final photon as such from the polarization $\bm{\xi}'$ that is selected by the detector. If the square of the scattering amplitude is known as a function of the parameter $\bm{\xi}'$:
+\[|M_{fi}|^2 = \alpha + \bm{\beta} \cdot \bm{\xi}',\]
+then the polarization $\bm{\xi}^{(f)} = \bm{\beta}/\alpha$, exactly as in (65.10).
+
+\section{Kinematic invariants}
+
+Let us consider some kinematic relations for scattering processes in which there are only two particles, both in the initial state and in the final state. The relations in question are deduced from the general conservation laws alone, and are therefore valid for all particles and all laws of interaction.
+
+The law of conservation of 4-momentum, in a general form that does not specify which are the initial and which the final particles, is
+\[q_1 + q_2 + q_3 + q_4 = 0.\tag{66.1}\]
+Here $\pm q_a$ are the momentum 4-vectors; two of them pertain to the incident particles and two to the scattered particles, the momenta for the latter being $-q_a$. Thus for two of the $q_a$ the time component $q_a^0 > 0$, and for two $q_a^0 < 0$.
+
+The law of charge conservation must be satisfied as well as that of 4-momentum conservation. Here the charge may be interpreted not only as the electric charge but as any other conserved quantity whose sign is opposite for particles and antiparticles.
+
+For given types of particles concerned in the process, the squares of the 4-vectors $q_a$ are the squares of the particle masses, which are fixed ($q_a^2 = m_a^2$). Three different reactions occur, according to the values taken by the time components $q_a^0$ and the values of the charges. These reactions may be written
+\[\left. \begin{array}{l} (\mathrm{I}) \quad 1 + 2 \rightarrow 3 + 4, \\ (\mathrm{II}) \quad 1 + \bar{3} \rightarrow \bar{2} + 4, \\ (\mathrm{III}) \quad 1 + \bar{4} \rightarrow \bar{2} + 3. \end{array} \right\}\tag{66.2}\]
+% Source PDF 271
+\origpage{257}%
+Here the numbers refer to the particles, and the bar over a number denotes the corresponding antiparticle. The change from one reaction to another, i.e.~the transfer of a particle to the opposite side of the formula, corresponds to a change in sign of the corresponding time component $q_a^0$ and in the sign of the charge (i.e.~a replacement of the particle by its antiparticle). The reactions inverse to (66.2) are also possible, of course.
+
+The three processes (66.2) are referred to as three \emph{cross-channels} of a single general reaction.
+
+The following are some examples. If particles 1 and 3 are electrons, and 2 and 4 are photons, then channel I represents the scattering of a photon by an electron; channel III is the same as channel I, since the photon is strictly neutral. Channel II is the conversion of an electron--positron pair into two photons. If all four particles are electrons, then channel I is the scattering of an electron by an electron, and channels II and III the scattering of a positron by an electron. If particles 1 and 3 are electrons, and 2 and 4 are muons, then channel I is the scattering of $e$ by $\mu$, channel III the scattering of $e$ by $\bar{\mu}$, and channel II the conversion of a pair $e\bar{e}$ into a pair $\mu\bar{\mu}$.
+
+In the discussion of scattering processes, the invariant quantities which can be constructed from the 4-momenta are particularly important. The invariant scattering amplitudes are functions of these quantities (\S{}70).
+
+Two independent invariants can be constructed from four 4-momenta, since, according to (66.1), only three of the 4-vectors $q_a$ are independent. Let these be $q_1$, $q_2$, $q_3$. From them, six invariants can be constructed: the three squares $q_1^2$, $q_2^2$, $q_3^2$ and the three products $q_1q_2$, $q_1q_3$, $q_2q_3$. But the first three are the given squares of the masses, and the second three satisfy one relation which follows from the equation\fn{In the general case of a reaction involving $n$ ($\geq 4$) particles, the number of functionally independent invariant quantities is $3n - 10$. There are altogether $4n$ quantities, the components of the $n$ 4-momenta $q_a$, between which there are $n$ functional relations $q_a^2 = m_a^2$ and four given by the conservation law $\Sigma q_a = 0$. Arbitrary values can be assigned to six quantities, in accordance with the number of parameters which define the general Lorentz transformation (a general four-dimensional rotation). The number of independent invariants is therefore $4n - n - 4 - 6 = 3n - 10$.}
+\[(q_1 + q_2 + q_3)^2 = q_4^2 = m_4^2.\]
+In order to increase the symmetry it is, however, convenient to consider not two but three invariants, which may be taken as
+\[\left. \begin{aligned} s &= (q_1 + q_2)^2 = (q_3 + q_4)^2, \\ t &= (q_1 + q_3)^2 = (q_2 + q_4)^2, \\ u &= (q_1 + q_4)^2 = (q_2 + q_3)^2. \end{aligned} \right\}\tag{66.3}\]
+These are easily seen to be related by
+\[s + t + u = h,\tag{66.4}\]
+where
+\[h = m_1^2 + m_2^2 + m_3^2 + m_4^2.\tag{66.5}\]
+% Source PDF 272
+\origpage{258}%
+In the principal channel (I), the invariant $s$ has a simple physical significance. It is the square of the total energy of the colliding particles (1 and 2) in their centre-of-mass system (for $\mathbf{p}_1 + \mathbf{p}_2 = 0$, $s = (\varepsilon_1 + \varepsilon_2)^2$). In channel II, the invariant $t$ has a similar significance, and in channel III the invariant $u$. The three channels are therefore often called $s$, $t$ and $u$ channels.
+
+It is easy to express each of the invariants $s$, $t$ and $u$ in terms of the energies and momenta of the colliding particles in each channel. Let us consider the $s$ channel. In the centre-of-mass system of particles 1 and 2, the time and space components of the 4-vectors $q_a$ are
+\[\left. \begin{aligned} q_1 = p_1 = (\varepsilon_1, \mathbf{p}_s), & \quad q_2 = p_2 = (\varepsilon_2, -\mathbf{p}_s), \\ q_3 = -p_3 = (-\varepsilon_3, -\mathbf{p}'_s), & \quad q_4 = -p_4 = (-\varepsilon_4, \mathbf{p}'_s); \end{aligned} \right\}\tag{66.6}\]
+the suffix $s$ in $\mathbf{p}_s$ and $\mathbf{p}'_s$ indicates that these momenta refer to the reaction in the $s$ channel. Then
+\[s = \varepsilon_s^2, \quad \varepsilon_s = \varepsilon_1 + \varepsilon_2 = \varepsilon_3 + \varepsilon_4;\tag{66.7}\]
+\[\left. \begin{aligned} 4s\mathbf{p}_s^2 &= [s - (m_1 + m_2)^2][s - (m_1 - m_2)^2], \\ 4s\mathbf{p}_s^{\prime 2} &= [s - (m_3 + m_4)^2][s - (m_3 - m_4)^2]; \end{aligned} \right\}\tag{66.8}\]
+\[\left. \begin{aligned} 2t &= h - s + 4\mathbf{p}_s \cdot \mathbf{p}'_s - \frac{1}{s}(m_1^2 - m_2^2)(m_3^2 - m_4^2), \\ 2u &= h - s - 4\mathbf{p}_s \cdot \mathbf{p}'_s + \frac{1}{s}(m_1^2 - m_2^2)(m_3^2 - m_4^2). \end{aligned} \right\}\tag{66.9}\]
+For elastic scattering ($m_1 = m_3$, $m_2 = m_4$), we have $|\mathbf{p}_s| = |\mathbf{p}'_s|$, and hence $\varepsilon_1 = \varepsilon_3$, $\varepsilon_2 = \varepsilon_4$. Instead of (66.9), the simpler formulae
+\[\left. \begin{aligned} t &= -(\mathbf{p}_s - \mathbf{p}'_s)^2 = -2\mathbf{p}_s^2(1 - \cos \theta_s), \\ u &= -2\mathbf{p}_s^2(1 + \cos \theta_s) + (\varepsilon_1 - \varepsilon_2)^2 \end{aligned} \right\}\tag{66.10}\]
+are then obtained, where $\theta_s$ is the angle between $\mathbf{p}_s$ and $\mathbf{p}'_s$. The invariant $-t$ is here the square of the (three-dimensional) momentum transfer in the collision.
+
+Similar formulae for the other channels are found by a straightforward change of notation. For the $t$ channel we must interchange $s$ and $t$, and 2 and 3, in (66.6)--(66.10); for the $u$ channel, we interchange $s$ and $u$, and 2 and 4.
+
+\section{Physical regions}
+
+When considering the scattering amplitudes as functions of the independent variables $s$, $t$, $u$ (which are related only by $s + t + u = h$), we encounter the need to distinguish regions in which their values are physically permissible from those in which they are not. Values which can correspond to a physical process of scattering must satisfy certain conditions which follow from the law of con%
+% Source PDF 273
+\origpage{259}%
+servation of 4-momentum and the fact that the square of each of the 4-vectors $q_a$ is a given quantity $m_a^2$.
+
+The product of two 4-momenta
+\[p_a p_b \geq m_a m_b. \tag{67.1}\]
+Hence
+\[(q_a + q_b)^2 = (p_a + p_b)^2 \geq (m_a + m_b)^2,\]
+if $q_a = p_a$, $q_b = p_b$ (or $q_a = -p_a$, $q_b = -p_b$); or
+\[(q_a + q_b)^2 = (p_a - p_b)^2 \leq (m_a - m_b)^2,\]
+if $q_a = p_a$, $q_b = -p_b$. Hence, for a reaction in the $s$ channel,
+\[\left. \begin{aligned} (m_1 + m_2)^2 \leq s \geq (m_3 + m_4)^2, \\ (m_1 - m_3) \geq t \leq (m_2 - m_4)^2, \\ (m_1 - m_4)^2 \geq u \leq (m_2 - m_3)^2, \end{aligned} \right\} \tag{67.2}\]
+and similarly in the $t$ and $u$ channels.
+
+To determine the remaining conditions, we form a 4-vector $L$ which is dual to the product of any three of the 4-vectors $q_a$, say
+\[L_\lambda = e_{\lambda\mu\nu\rho} q_1^\mu q_2^\nu q_3^\rho. \tag{67.3}\]
+In the rest frame of particle 1, say, we have $q_1 = (q_1^0, 0)$. Then $L$ has only the spatial components $L_i = e_{i0kl} q_1^0 q_2^k q_3^l$. Thus $L$ is a space-like vector, and $L^2 \leq 0$ in every frame of reference. Expanding $L^2$, we obtain the condition
+\[\left| \begin{array}{ccc} q_1^2 & q_1 q_2 & q_1 q_3 \\ q_2 q_1 & q_2^2 & q_2 q_3 \\ q_3 q_1 & q_3 q_2 & q_3^2 \end{array} \right| \geq 0. \tag{67.4}\]
+This can be expressed in terms of the invariants $s$, $t$, $u$ in a form which is the same for all channels:
+\[stu \geq as + bt + cu, \tag{67.5}\]
+where
+\[\left. \begin{aligned} ah &= (m_1^2 m_2^2 - m_3^2 m_4^2)(m_1^2 + m_2^2 - m_3^2 - m_4^2), \\ bh &= (m_1^2 m_3^2 - m_2^2 m_4^2)(m_1^2 + m_3^2 - m_2^2 - m_4^2), \\ ch &= (m_1^2 m_4^2 - m_2^2 m_3^2)(m_1^2 + m_4^2 - m_2^2 - m_3^2) \end{aligned} \right\} \tag{67.6}\]
+(T. W. B. Kibble, 1960).
+
+% Source PDF 274
+\origpage{260}%
+For a graphical representation of the regions of variation of $s$, $t$ and $u$, it is convenient to use triangular coordinates in a plane, called the \emph{Mandelstam plane} (S. Mandelstam, 1958). The coordinate axes are three straight lines which intersect to form an equilateral triangle. The coordinates $s$, $t$, $u$ are measured along directions perpendicular to these three lines; the directions towards the interior of the triangle are reckoned positive, as shown by the arrows in Fig.~5. Thus each point in the plane has corresponding values of $s$, $t$ and $u$ which are represented (with the appropriate signs) by the lengths of the perpendiculars to the three axes. The condition $s + t + u = h$ is satisfied on account of a known theorem of geometry, $h$ being equal to the altitude of the triangle.\fn{For example, if the point $P$ in Fig.~5 is joined to the three vertices $A$, $B$, $C$ of the triangle, the latter is divided into three triangles with altitudes $s$, $t$ and $u$; equating the sum of their areas to that of the triangle $ABC$, we obtain the required relation. The proof is similar when $P$ lies outside the triangle $ABC$.}
+
+Let us consider the important case where the principal channel ($s$) corresponds to elastic scattering. Then the masses of the particles are equal in pairs:
+\[m_1 = m_3 \equiv m, \quad m_2 = m_4 \equiv \mu.\tag{67.7}\]
+Let $m > \mu$. The condition (67.5) has
+\[h = 2(m^2 + \mu^2), \quad a = c = 0, \quad b = (m^2 - \mu^2)^2,\]
+so that
+\[sut \geq (m^2 - \mu^2)^2 t.\tag{67.8}\]
+The boundary of the region defined by this inequality comprises the straight line $t = 0$ and the hyperbola
+\[su = (m^2 - \mu^2)^2,\tag{67.9}\]
+whose two branches lie in the sectors $u < 0$, $s < 0$ and $s > 0$, $u > 0$; the axes $s = 0$
+\begin{figure}[htbp]
+  \centering\input{figures/fig005}
+  \caption{}\label{fig:5}
+\end{figure}
+
+% Source PDF 275
+\origpage{261}%
+and $u = 0$ are the asymptotes of the hyperbola. Instead of (67.8) we can write
+\[t > 0, \quad su > (m^2 - \mu^2)^2\]
+or
+\[t < 0, \quad su < (m^2 - \mu^2)^2.\]
+Moreover, according to the conditions (67.2) we must apply the inequality $s > (m + \mu)^2$ in the $s$ channel and $u > (m + \mu)^2$ in the $u$ channel; the remaining inequalities are then necessarily satisfied. We thus find that channels I, II, III ($s, t, u$) correspond to the shaded regions in Fig.~6, which are called \emph{physical regions}.
+
+If $\mu = 0$ (particles 2 and 4 are photons), the lower branch of the hyperbola touches the axis $t = 0$, and the physical regions are as shown in Fig.~7.
+
+If $m = \mu$, the boundaries of the region (67.8) degenerate to the coordinate axes, and the physical regions are the three sectors shown in Fig.~8.
+
+In the general case of four different masses, the equation
+\[stu = as + bt + cu\tag{67.10}\]
+defines a third-order curve whose branches are the boundaries of the physical regions
+\begin{figure}[htbp]
+  \centering\input{figures/fig006}
+  \caption{}\label{fig:6}
+\end{figure}
+\begin{figure}[htbp]
+  \centering\input{figures/fig007}
+  \caption{}\label{fig:7}
+\end{figure}
+
+% Source PDF 276
+\origpage{262}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig008}
+  \caption{}\label{fig:8}
+\end{figure}
+\begin{figure}[htbp]
+  \centering\input{figures/fig009}
+  \caption{}\label{fig:9}
+\end{figure}
+of the three channels, as shown in Fig.~9. Let $m_1 \geq m_2 \geq m_3 \geq m_4$. Then $a \geq b \geq c$, $a > 0$, $b > 0$. The curve (67.10) meets the coordinate axes at points on the line $as + bt + cu = 0$ (see the broken lines in Fig.~9). This line is as shown in Fig.~9a and 9b, depending on the sign of $c$. If $c < 0$, the physical region of the $u$ channel includes part of the area of the coordinate triangle. In this case, therefore, the quantities $s$, $t$ and $u$ may all be positive at the same time. All three branches of the boundary curve have the appropriate coordinate axes as asymptotes; this may be seen by eliminating one of the variables from (67.10) by means of the relation $s + t + u = h$, and then making one of the other variables tend to infinity. In general, the conditions (67.2) yield nothing in addition to the limits defined by equation (67.10). The straight lines which correspond to the equality signs in (67.2) do not intersect the physical regions shown by the shaded areas in Fig.~9; some of them touch the boundaries of these regions, corresponding to extreme values of the variable $s$, $t$ or $u$ in the corresponding channel.
+
+When the mass of one of the particles exceeds the sum of the masses of the other three ($m_1 > m_2 + m_3 + m_4$), a fourth reaction channel is possible, corresponding to the disintegration
+\[(\mathrm{IV})\quad 1 \rightarrow \bar{2} + 3 + 4.\tag{67.11}\]
+% Source PDF 277
+\origpage{263}%
+For this channel, in the rest frame of the disintegrating particle,
+\[\begin{aligned} q_1 &= (m_1, 0), & q_2 &= (-\varepsilon_2, -\mathbf{p}_2), & q_3 &= (-\varepsilon_3, -\mathbf{p}_3), \\ q_4 &= (-\varepsilon_4, -\mathbf{p}_4), & \varepsilon_2 + \varepsilon_3 + \varepsilon_4 &= m_1, & \mathbf{p}_2 + \mathbf{p}_3 + \mathbf{p}_4 &= 0. \end{aligned}\]
+The invariants are
+\[\left. \begin{aligned} s &= m_1^2 + m_2^2 - 2m_1\varepsilon_2, \\ t &= m_1^2 + m_3^2 - 2m_1\varepsilon_3, \\ u &= m_1^2 + m_4^2 - 2m_1\varepsilon_4. \end{aligned} \right\}\tag{67.12}\]
+We then have from (67.1)
+\[\left. \begin{aligned} (m_3 + m_4)^2 &\leq s \leq (m_1 - m_2)^2, \\ (m_2 + m_4)^2 &\leq t \leq (m_1 - m_3)^2, \\ (m_2 + m_3)^2 &\leq u \leq (m_1 - m_4)^2. \end{aligned} \right\}\tag{67.13}\]
+Thus all three invariants are positive, and the physical region of the disintegration channel is within the coordinate triangle.
+
+\problems
+
+\problem Find the physical regions for the case of three equal masses: $m_1 \equiv m, m_2 = m_3 = m_4 \equiv \mu$ (for example, the reaction $K + \pi \rightarrow \pi + \pi$).
+
+\solution Equation (67.10) becomes
+\[stu = \mu^2(m^2 - \mu^2)^2,\tag{1}\]
+with
+\[s + t + u = 3\mu^2 + m^2.\]
+Regions I, II and III are bounded by curves of the same shape, with $s > 0, t < 0, u < 0$ for region I, and so on. If $m > 3\mu$, equation (1) also has a branch in the form of a closed curve with $s > 0, t > 0, u > 0$, which bounds the region of channel IV (Fig.~10).
+\begin{figure}[htbp]
+  \centering\input{figures/fig010}
+  \caption{}\label{fig:10}
+\end{figure}
+
+% Source PDF 278
+\origpage{264}%
+\problem The same as Problem 1, but for the case $m_1 \equiv m, m_2 \equiv \mu, m_3 = m_4 = 0, m > \mu$ (for example, the reaction $\mu + \nu \rightarrow e + \nu$).
+
+\solution The condition (67.5) becomes
+\[stu \geq m^2\mu^2s,\]
+with $s + t + u = m^2 + \mu^2$. The physical regions are bounded by the axis $s = 0$ and the two branches of the hyperbola $tu = m^2\mu^2$ (Fig.~11).
+
+\problem The same as Problem 1, but for the case $m_1 = m_3 \equiv m, m_2 = 0, m_4 \equiv \mu$, with $m > 2\mu$ (for example, the reaction $p + \gamma \rightarrow p + \pi^0$).
+
+\solution The boundary equation (67.10) becomes
+\[\begin{aligned} stu &= a(s + u) + bt, \\ ah &= m^2\mu^4, \quad bh = m^4(2m^2 - \mu^2), \quad h = 2m^2 + \mu^2. \end{aligned}\]
+Elimination of $u$ gives
+\[t^2 + \left(\frac{b-a}{s} + s - h\right)t + \frac{ah}{s} = 0.\]
+For a given value of $s$, this is a quadratic in $t$. If $s > (m + \mu)^2$ (the region of the $s$ channel), there are two negative values of $t$ for each value of $s$. If $s = (m + \mu)^2$, these two roots of the quadratic coincide at $t = -m\mu^2/(m + \mu)$. The boundary of the $s$ channel region is then as shown in Fig.~12. The lower branch of the boundary tends asymptotically to the axis $u = 0$, and the upper branch crosses this axis at the point $t = \mu^4/(\mu^2 - m^2)$.
+
+The $u$ channel region is symmetrical with the $s$ channel region; the $t$ channel region is situated as shown in Fig.~12.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig011}
+  \caption{}\label{fig:11}
+\end{figure}
+\begin{figure}[htbp]
+  \centering\input{figures/fig012}
+  \caption{}\label{fig:12}
+\end{figure}
+\clearpage
+\section{Expansion in partial amplitudes}
+
+An important step in the analysis of a reaction of the form
+\[a + b \rightarrow c + d\tag{68.1}\]
+is the expansion of the scattering amplitude in partial amplitudes, each of which
+
+% Source PDF 279
+\origpage{265}%
+corresponds (for a given total energy $\varepsilon$) to a definite value of the total angular momentum of the particles $J$ in their centre-of-mass system.\fn{Most of the results in \S{}\S{}68 and 69 are due to M. Jacob and G. C. Wick (1959).}
+
+These partial amplitudes are, therefore, elements of the $S$-matrix in the angular momentum representation:
+\[\langle \varepsilon J' M' | S | \varepsilon J M \rangle.\]
+Since the angular momentum $J$ and its component $M$ along a specified $z$-axis are conserved, the $S$-matrix is diagonal with respect to these numbers (and also with respect to the energy $\varepsilon$). Because of the isotropy of space, the diagonal elements are independent of the value of $M$. For given $J$, $M$ and $\varepsilon$, the scattering matrix is still a matrix with respect to the spin quantum numbers; the elements of this matrix will be written in a more concise form:
+\[\langle \varepsilon J M \lambda' | S | \varepsilon J M \lambda \rangle \equiv \langle \lambda' | S^J (\varepsilon) | \lambda \rangle,\tag{68.2}\]
+where $\lambda$ and $\lambda'$ are the sets of spin quantum numbers. These can most naturally be taken to be the helicities of the particles. The helicity, unlike the spin component along an arbitrary axis in space, is conserved for a free particle, and it commutes with both the momentum and the angular momentum of the particle (\S{}16). The helicities may therefore be used in both the momentum and the angular momentum representation of the scattering matrix.
+
+The elements of the $S$-matrix with respect to the helicity indices will be called the \emph{helicity scattering amplitudes}, and $\lambda$, $\lambda'$ will be taken to include the helicities of the initial and final particles respectively:
+\[\lambda = (\lambda_a, \lambda_b), \quad \lambda' = (\lambda_c, \lambda_d).\]
+In the momentum representation, the scattering matrix elements are defined with respect to the states $|\varepsilon \mathbf{n} \lambda\rangle$ (where $\mathbf{n} = \mathbf{p}/|\mathbf{p}|$ is the direction of the momentum of relative motion in the centre-of-mass system); in the angular momentum representation, they
+% Source PDF 280
+\origpage{266}%
+are defined with respect to the states $|\varepsilon JM\lambda\rangle$. They can be related by means of the expansions
+\[|JM\lambda\rangle = \int |\mathbf{n}\lambda\rangle\langle\mathbf{n}\lambda| JM\lambda\rangle \dd o_{\mathbf{n}},\tag{68.3}\]
+where the integration is over the directions $\mathbf{n}$; the energy $\varepsilon$ is, for brevity, omitted from the state symbols. Since this transformation is unitary (see \emph{QM}, \S{}12), the coefficients of the inverse transformation are
+\[\langle JM\lambda|\mathbf{n}\lambda\rangle = \langle \mathbf{n}\lambda|JM\lambda\rangle^*.\tag{68.4}\]
+By the general rule of matrix transformation, the same coefficients give the relation between the S-matrix elements in the two representations:
+\[\langle \mathbf{n}'\lambda'|S|\mathbf{n}\lambda\rangle = \sum_{J,M} \langle \mathbf{n}'\lambda'|JM\lambda'\rangle\langle JM\lambda'|S|JM\lambda\rangle\langle JM\lambda|\mathbf{n}\lambda\rangle.\tag{68.5}\]
+The coefficients in the expansion (68.3) are easily found by means of the results of \S{}16. Let the wave functions of all states be expressed in the momentum representation, i.e.~as functions of the direction of the momentum (for a given energy); this direction, as an independent variable, will be denoted by $\bm{\nu}$ to distinguish it from the direction $\mathbf{n}$ as a quantum number of the state. In this representation, the wave function has the form (16.2):
+\[\psi_{\mathbf{n}\lambda}(\bm{\nu}) = u^{(\lambda)}\delta^{(2)}(\bm{\nu} - \mathbf{n}).\tag{68.6}\]
+When (68.6) is substituted in the expansion (68.3), the latter reduces to a single term:
+\[\psi_{JM\lambda} = \langle \bm{\nu}\lambda|JM\lambda\rangle u^{(\lambda)}.\tag{68.7}\]
+The helicities $\lambda_a$ and $\lambda_b$ of the two particles are defined as the components of their spins in the directions of their respective momenta. If the momenta are $\mathbf{p}_a \equiv \mathbf{p}$, $\mathbf{p}_b = -\mathbf{p}$, then these directions are $\mathbf{n}$ for the first particle and $-\mathbf{n}$ for the second particle. If now the system is regarded as a single particle with helicity $\Lambda$ in the direction $\mathbf{n}$, then $\Lambda = \lambda_a - \lambda_b$. Its wave function (in the momentum representation) can be written, according to (16.4), in the form
+\[\psi_{JM\lambda}(\bm{\nu}) = u^{(\lambda)}D_{\Lambda M}^{(J)}(\bm{\nu}) \sqrt{\frac{2J+1}{4\pi}}.\tag{68.8}\]
+Comparison of (68.7) and (68.8), with the variable $\bm{\nu}$ replaced by $\mathbf{n}$, gives the required coefficients:
+\[\langle \mathbf{n}\lambda|JM\lambda\rangle = \sqrt{\frac{2J+1}{4\pi}} D_{\Lambda M}^{(J)}(\mathbf{n}).\tag{68.9}\]
+% Source PDF 281
+\origpage{267}%
+Substituting these coefficients in (68.5), we have
+\[\left. \begin{aligned} \langle \mathbf{n}' \lambda' | S | \mathbf{n} \lambda \rangle &= \sum_{J,M} \frac{2J+1}{4\pi} D_{\Lambda'M}^{(J)}(\mathbf{n}') D_{\Lambda M}^{(J)*}(\mathbf{n}) \langle \lambda' | S^J | \lambda \rangle, \\ \Lambda &= \lambda_a - \lambda_b, \quad \Lambda' = \lambda_c - \lambda_d, \end{aligned} \right\}\tag{68.10}\]
+with the abbreviated notation (68.2). If the direction $\mathbf{n}$ is taken as that of the $z$-axis, then
+\[D_{\Lambda M}^{(J)}(\mathbf{n}) = \delta_{\Lambda M},\]
+and (68.10) becomes
+\[\langle \mathbf{n}' \lambda' | S | \mathbf{n} \lambda \rangle = \sum_J \frac{2J+1}{4\pi} D_{\Lambda'\Lambda}^{(J)}(\mathbf{n}') \langle \lambda' | S^J | \lambda \rangle.\tag{68.11}\]
+We see that the expansion in partial amplitudes has the functions $D_{\Lambda'\Lambda}^{(J)}$ as coefficients. For a reaction of the form (68.1), it is convenient to define the scattering amplitude $f$ in such a way that the cross-section (in the centre-of-mass system) is
+\[\dd \sigma = |\langle \mathbf{n}' \lambda' | f | \mathbf{n} \lambda \rangle|^2 \dd o';\tag{68.12}\]
+by comparison with (64.19), we can relate this amplitude to the matrix element $M_{fi}$. The expansion of the amplitude in partial amplitudes may be written
+\[\langle \mathbf{n}' \lambda' | f | \mathbf{n} \lambda \rangle = \sum_{J,M} (2J+1) D_{\Lambda'M}^{(J)}(\mathbf{n}') D_{\Lambda M}^{(J)*}(\mathbf{n}) \langle \lambda' | f^J | \lambda \rangle,\tag{68.13}\]
+or, taking the $z$-axis in the direction $\mathbf{n}$,
+\[\langle \mathbf{n}' \lambda' | f | \mathbf{n} \lambda \rangle = \sum_J (2J+1) D_{\Lambda'\Lambda}^{(J)}(\mathbf{n}') \langle \lambda' | f^J | \lambda \rangle.\tag{68.14}\]
+This is a generalization of the usual expansion in partial amplitudes for the scattering of spinless particles; see \emph{QM}, (123.14). Since $D_{00}^{(L)} = P_L(\cos \theta)$, (68.14) reduces in the case of zero spins to an expansion in Legendre polynomials
+\[f(\theta) = \sum_L (2L+1) f_L P_L(\cos \theta).\]
+The cross-section (68.12) is valid when all the particles have definite helicities. If they are in mixed polarization states, the cross-section is found by averaging the product
+\[\langle \lambda_c \lambda_d  | f | \lambda_a \lambda_b \rangle \langle \lambda_c' \lambda_d' | f | \lambda_a' \lambda_b' \rangle^*\]
+over the polarization density matrices of the particles,
+\[\langle \lambda_a | \rho^{(a)} | \lambda_a' \rangle \langle \lambda_b | \rho^{(b)} | \lambda_b' \rangle \langle \lambda_c' | \rho^{(c)} | \lambda_c \rangle \langle \lambda_d' | \rho^{(d)} | \lambda_d \rangle;\]
+% Source PDF 282
+\origpage{268}%
+see the first footnote to \S{}48. For example, in a reaction between unpolarized particles $a, b$ to form unpolarized particles $c, d$, we have
+\[\begin{gathered} \dd \sigma = \frac{\dd o}{(2s_a + 1)(2s_b + 1)} \sum_{(\lambda)} \sum_{J, J'} (2J + 1)(2J' + 1) \\ {}\times \langle \lambda_c \lambda_d  | f^J | \lambda_a \lambda_b \rangle \langle \lambda_c \lambda_d  | f^{J'} | \lambda_a \lambda_b \rangle^* D_{\Lambda'\Lambda}^{(J)}(\mathbf{n}') D_{\Lambda'\Lambda}^{(J')*}(\mathbf{n}'); \end{gathered}\tag{68.15}\]
+the $z$-axis is along $\mathbf{n}$, and the first summation is over $\lambda_a, \lambda_b, \lambda_c, \lambda_d$. Using \emph{QM}, (58.19) for the function $D_{\Lambda'\Lambda}^{(J')*}$ and then the expansion \emph{QM}, (110.2), we have finally
+\[\begin{gathered}\dd \sigma = \frac{\dd o}{(2s_a + 1)(2s_b + 1)} \sum_{(\lambda)J, J'} (-1)^{\Lambda-\Lambda'} (2J + 1)(2J' + 1) \\ {}\times \langle \lambda_c \lambda_d  | f^J | \lambda_a \lambda_b \rangle \langle \lambda_c \lambda_d  | f^{J'} | \lambda_a \lambda_b \rangle^* \\ {}\times \sum_L (2L + 1) \begin{pmatrix} J & J' & L \\ \Lambda & -\Lambda & 0 \end{pmatrix} \begin{pmatrix} J & J' & L \\ \Lambda' & -\Lambda' & 0 \end{pmatrix} P_L(\cos \theta),\end{gathered}\tag{68.16}\]
+where $\theta$ is the angle between $\mathbf{n}'$ and the $z$-axis; the summation with respect to $L$ is over all integers which can occur when $\mathbf{J}$ and $\mathbf{J}'$ are added vectorially. The expansion of the scattering amplitude in partial amplitudes gives a full expression of all properties of the angular distribution of scattering that are due to the symmetry with respect to spatial rotations. But it does not explicitly reveal the properties that are due to the symmetry with respect to spatial inversion. The $P$ invariance (if possessed by the interaction) leads to certain relations between the various helicity amplitudes (see \S{}69).
+
+\section{Symmetry of helicity scattering amplitudes}
+
+The conditions imposed by the symmetry with respect to the transformations $P, T, C$ (if, of course, the particle interaction process in question in fact possesses such symmetry) lead to certain relations between the helicity scattering amplitudes, and therefore reduce the number of independent amplitudes.\fn{This number does not, of course, depend on the specific representation of the matrix $S^J$, and is the same for any choice of the spin variables.}
+
+To establish these relations, we shall first determine the symmetry properties of the helicity states of a system of two particles.
+
+Let us consider the particles in their centre-of-mass system. One particle has momentum $\mathbf{p}_1 \equiv \mathbf{p}$ and helicity $\lambda_1$ with respect to the direction of $\mathbf{p}$; the other has momentum $\mathbf{p}_2 = -\mathbf{p}$ and helicity $\lambda_2$ with respect to the direction of $-\mathbf{p}$. If the helicity is defined with respect to the same direction, that of $\mathbf{p}$, its values are $\lambda_1$ and $-\lambda_2$, and the particles will thus be described by plane waves with amplitudes $u_{\mathbf{p}}^{(\lambda_1)}$ and $u_{\mathbf{p}}^{(-\lambda_2)}$. The two-particle system is described by a (multi-component) function $u_{\mathbf{p}}^{(\lambda_1 \lambda_2)}$ formed from the products of the amplitudes $u_{\mathbf{p}}^{(\lambda_1)}$ and $u_{\mathbf{p}}^{(-\lambda_2)}$.
+
+Let us next regard the system as a single particle with helicity $\Lambda = \lambda_1 - \lambda_2$ in the direction $\mathbf{n} = \mathbf{p}/|\mathbf{p}|$; we can then write the wave function (in the momentum
+% Source PDF 283
+\origpage{269}%
+representation, i.e.~as a function of $\mathbf{n}$) for a state with definite values of $J$, $M$, $\lambda_1$, $\lambda_2$ (and of the total energy $\varepsilon$):
+\[\psi_{JM\lambda_1\lambda_2} = u_{\mathbf{p}}^{(\lambda_1\lambda_2)} D_{\Lambda M}^{(J)}(\mathbf{n}) \sqrt{\frac{2J+1}{4\pi}}, \quad \Lambda = \lambda_1 - \lambda_2;\tag{69.1}\]
+cf.~(68.8). Since $\Lambda$ is the component of the total angular momentum in the direction of $\mathbf{p}$, we must have
+\[|\Lambda| \leq J.\tag{69.2}\]
+According to (16.14), under inversion
+\[\begin{aligned} \hat{P}u^{(\lambda_1\lambda_2)}(\mathbf{n}) &= \eta_1\eta_2u^{(\lambda_1\lambda_2)}(-\mathbf{n}) \\ &= \eta_1\eta_2(-1)^{s_1+s_2-\lambda_1+\lambda_2}u^{(-\lambda_1-\lambda_2)}(\mathbf{n}), \end{aligned}\tag{69.3}\]
+where $\eta_1$ and $\eta_2$ are the internal parities of the particles. Using also (16.10), we find the transformation law for the functions (69.1):
+\[\hat{P}\psi_{JM\lambda_1\lambda_2} = \eta_1\eta_2(-1)^{s_1+s_2-J}\psi_{JM,-\lambda_1,-\lambda_2}.\tag{69.4}\]
+If the two particles are identical, the question arises of the symmetry with respect to their interchange. This interchange implies interchanging their momenta and their spins. To show the significance of this operation as applied to the function (69.1), we note that its definition contains an asymmetry, in that the angular momenta of the two particles are projected on the direction of the same vector $\mathbf{p}_1 \equiv \mathbf{p}$, the momentum of the first particle. After the interchange, this vector is replaced by $\mathbf{p}_2 \equiv -\mathbf{p}$, and the components of the angular momenta $\mathbf{j}_1$ and $\mathbf{j}_2$ along this vector are $-\lambda_1$ and $\lambda_2$ (instead of $\lambda_1$ and $-\lambda_2$ along $\mathbf{p}$). The result of applying the particle interchange operator $\hat{P}_{12}$ to the function (69.1) may therefore be written
+\[\hat{P}_{12}\psi_{JM\lambda_1\lambda_2} = u^{(-\lambda_2-\lambda_1)}(-\mathbf{n})D_{\Lambda M}^{(J)}(-\mathbf{n}) \sqrt{\frac{2J+1}{4\pi}},\]
+where again $\Lambda = \lambda_1 - \lambda_2$. Then, using (69.3) and (16.10), we find that
+\[\hat{P}_{12}\psi_{JM\lambda_1\lambda_2} = (-1)^{2s-J}\psi_{JM\lambda_2\lambda_1},\tag{69.5}\]
+where $s_1 = s_2 \equiv s$.
+
+For identical particles, the permissible states must be either symmetric (for bosons) or antisymmetric (for fermions) with respect to interchange. Since the former case occurs when the particle spin $s$ is integral and the latter case when it is half-integral, in either case the permissible helicity states of the two-particle system can be written as linear combinations
+\[[1 + (-1)^{2s}\hat{P}_{12}]\psi_{JM\lambda_1\lambda_2},\]
+% Source PDF 284
+\origpage{270}%
+or, according to (69.5),
+\[\psi_{JM\lambda_1\lambda_2} + (-1)^J \psi_{JM\lambda_2\lambda_1}\tag{69.6}\]
+It is noteworthy that this combination is the same for both bosons and fermions.
+
+For a particle--antiparticle system, the result of the interchange is expressed by the same formula (69.5), but, unlike the case of identical particles, states of either symmetry under interchange are here permissible, i.e.~both combinations
+\[\psi^\pm = \psi_{JM\lambda_1\lambda_2} \pm (-1)^J \psi_{JM\lambda_2\lambda_1}\tag{69.7}\]
+can occur. These states have certain charge parities $C$. The operation of charge conjugation may be regarded as the result of a total interchange of all variables (spin and charge) of the two particles, followed by reverse interchange of the spin variables (helicities). The result of the first operation must be the same as that of interchange in a system of two identical particles. Hence it is clear that, with the upper sign in (69.7) (which is the same as the sign in the state (69.6) permissible for identical particles), the system will be charge-even, and with the lower sign charge-odd:
+\[\hat{C}\psi^\pm = \pm\psi^\pm.\]
+Finally, let us consider the operation of time reversal. The wave function of a particle at rest with spin $s$ and component thereof $\sigma$ is transformed according to
+\[\hat{T}\psi_{s\sigma} = (-1)^{s-\sigma}\psi_{s,-\sigma};\]
+see \emph{QM}, (60.2). The wave function of two particles in their centre-of-mass system may also be regarded (in respect of its transformation properties) as that of a ``particle'' at rest, with angular momentum $J$ and component thereof $M$. The helicities $\lambda_1, \lambda_2$ are unchanged: time reversal changes the sign of the momentum and angular momentum vectors, and the products $\mathbf{j} \cdot \mathbf{p}$ are therefore unaffected. Hence
+\[\hat{T}\psi_{JM\lambda_1\lambda_2} = (-1)^{J-M}\psi_{JM\lambda_1\lambda_2}.\tag{69.8}\]
+We can now write down immediately the symmetry relations for the helicity amplitudes.
+
+If the interaction is $P$-invariant, then for the reaction $a + b \rightarrow c + d$ the amplitudes of the transitions
+\[|\lambda_a\lambda_b\rangle \rightarrow |\lambda_c\lambda_d\rangle \quad \text{and} \quad \hat{P}|\lambda_a\lambda_b\rangle \rightarrow \hat{P}|\lambda_c\lambda_d\rangle\]
+must be the same (for given $J$ and $\varepsilon$). Hence, using (69.4), we find
+\[\langle\lambda_c\lambda_d |S^J|\lambda_a\lambda_b\rangle = \frac{\eta_c\eta_d}{\eta_a\eta_b} (-1)^{s_c+s_d-s_a-s_b} \langle -\lambda_c, -\lambda_d  | S^J | -\lambda_a, -\lambda_b \rangle.\tag{69.9}\]
+% Source PDF 285
+\origpage{271}%
+If states with definite parities, i.e.~the combinations
+\[\frac{1}{\sqrt{2}} (\psi_{JM\lambda_1\lambda_2} \pm \hat{P}\psi_{JM\lambda_1\lambda_2}),\]
+where $\lambda_1, \lambda_2 = \lambda_a, \lambda_b$ or $\lambda_c, \lambda_d$, are chosen instead of those with definite helicities, then the amplitudes of transitions in which parity is not conserved are zero.
+
+Time reversal transforms each state in accordance with (69.8), and also interchanges initial and final states. Thus $T$ invariance leads to the relations
+\[\langle \lambda_c \lambda_d  | S^J(\varepsilon) | \lambda_a \lambda_b \rangle = \langle \lambda_a \lambda_b | S^J(\varepsilon) | \lambda_c \lambda_d \rangle.\tag{69.10}\]
+These two amplitudes, however, pertain to different processes, the direct and reverse reactions. These two processes are essentially equivalent only in the case of elastic scattering, and (69.10) is then a relation between helicity amplitudes for the same reaction.
+
+In elastic scattering of two identical particles, the number of different amplitudes is further reduced because of the symmetry with respect to interchange. We have seen that, for a given $J$, the states which occur are either all symmetric or all antisymmetric in $\lambda_1, \lambda_2$. The conservation of angular momentum therefore implies that of the symmetry with respect to interchange of helicities.
+
+A similar situation occurs in the elastic scattering of a particle by its antiparticle, or the conversion of one particle--antiparticle pair into another, i.e.~a reaction $a + \bar{a} \rightarrow b + \bar{b}$. For given $J$, there are both symmetric and antisymmetric states with regard to $\lambda_1, \lambda_2$, but they correspond to different values of the charge parity of the system. Hence it follows that, if the interaction of the particles is $C$-invariant, so that the charge parity is conserved, transitions between states of different symmetry with regard to $\lambda_1, \lambda_2$ are forbidden.\fn{A similar prohibition can also arise from isotopic invariance of the interaction of non-identical particles. For instance, transitions between states of different symmetry with regard to $\lambda_1, \lambda_2$ are forbidden, to the extent that this invariance holds, in the scattering of a neutron by a proton.} It must be emphasized, however, that there is a difference from the case of identical particles, in which states of one symmetry are entirely absent for any given $J$. In the ``particle--antiparticle'' case, only transitions between states of different symmetry are forbidden; the states themselves exist for every $J$.
+
+Because of the universal $CPT$ invariance, the existence of $T$ invariance implies that of $CP$ invariance. The latter brings about the equality of amplitudes for two reactions, one obtained from the other by replacing all particles by antiparticles (and changing the sign of the helicities):
+\[\langle \lambda_c \lambda_d  | S^J | \lambda_a \lambda_b \rangle = \langle \lambda_{\bar{c}} \lambda_{\bar{d}} | S^J | \lambda_{\bar{a}} \lambda_{\bar{b}} \rangle,\tag{69.11}\]
+where $\lambda_{\bar{a}} = -\lambda_a$ and so on.\fn{Since these two amplitudes relate to different reactions, interference between which is not possible, the phase factor in (69.11) would have no significance, and can be taken as unity. Only the equality of cross-sections which follows from (69.11) is actually meaningful.}
+
+The number of independent amplitudes is the same for all the cross-channels of
+% Source PDF 286
+\origpage{272}%
+one generalized reaction, and therefore this number can be determined from any channel. For example, the elastic scattering $a + b \rightarrow a + b$ and the annihilation $a + \bar{a} \rightarrow b + \bar{b}$ are described by the same number of independent amplitudes. The restrictions imposed by $T$ invariance in the first case are equivalent to those imposed by $C$ invariance in the second case.
+
+Let us also consider a reaction in which one particle disintegrates into two: $a \rightarrow b + c$. In the centre-of-mass system (the rest frame for particle $a$), we have $\mathbf{p}_b = -\mathbf{p}_c$. Scalar multiplication of the equation $\mathbf{j}_a = \mathbf{j}_b + \mathbf{j}_c$ by $\mathbf{p}_b$ gives
+\[\lambda_a = \lambda_b - \lambda_c\tag{69.12}\]
+(the helicity $\lambda_a$ of particle $a$ is defined as the component of its spin in the direction of the momentum of one of the secondary particles). This relation can be regarded as a consequence of the additional symmetry present in the process considered, namely the axial symmetry about the directions of $\mathbf{p}_b$ and $\mathbf{p}_c$. If the spin $s_a$ of particle $a$ is less than $s_b + s_c$, the relation (69.12) reduces the number of possible sets of values of $\lambda_a$, $\lambda_b$, $\lambda_c$ and therefore the number of independent helicity amplitudes of the disintegration. The total angular momentum $J$ is then equal to the spin $s_a$ of the primary particle, and is consequently fixed.
+
+The $P$ invariance in the disintegration is expressed by the relation
+\[\langle \lambda_b \lambda_c | S^J | \lambda_a \rangle = \frac{\eta_b \eta_c}{\eta_a} (-1)^{s_a - s_b - s_c} \langle -\lambda_b, -\lambda_c | S^J | -\lambda_a \rangle,\tag{69.13}\]
+where we have used (69.4) and also the transformation (16.16) for the wave function of a single particle.
+
+If the primary particle is strictly neutral, further limitations arise if $C$ parity is conserved. Three cases are to be distinguished here. If the disintegration products are also strictly neutral, we must have $C_a = C_b C_c$; this condition either prohibits the disintegration altogether, or is satisfied and causes no further restriction. If the particles $b$ and $c$ are different, then $C$ invariance implies a relation between the amplitudes of the different processes $a \rightarrow \bar{b} + \bar{c}$ and $a \rightarrow b + c$. Finally, for the disintegration $a \rightarrow b + \bar{b}$, there is a restriction because, for a given charge parity $C$ and a given total angular momentum $J = s_a$, the system may be in states either symmetric or antisymmetric with respect to the helicities, depending on the parity of the number $J$ and on the sign of $C$.
+
+$CP$ invariance implies the equality of amplitudes for the disintegrations $a \rightarrow b + c$ and $\bar{a} \rightarrow \bar{b} + \bar{c}$:
+\[\langle \lambda_b \lambda_c | S^J | \lambda_a \rangle = \langle \lambda_{\bar{b}} \lambda_{\bar{c}} | S^J | \lambda_{\bar{a}} \rangle,\tag{69.14}\]
+where $\lambda_{\bar{a}} = -\lambda_a$ and so on; i.e.~it implies equal probabilities of disintegration for the particle and the antiparticle. If the particle can disintegrate in more than one way (through various channels), this equality applies to each channel. This conclusion, it must be emphasized, is based on the existence of $CP$ invariance, which is not a universal property of Nature. Only $CPT$ invariance is universal, and this by itself
+% Source PDF 287
+\origpage{273}%
+would lead only to the equation
+\[\langle \lambda_b \lambda_c | S^J | \lambda_a \rangle = \langle \lambda_{\bar{a}} | S^J | \lambda_{\bar{b}} \lambda_{\bar{c}} \rangle,\]
+in which the right-hand side refers to the process inverse to disintegration. We shall see later (\S{}71) that the condition of \emph{CPT} invariance, together with unitarity requirements, does lead to a relation, although a more restricted one, between the disintegration probabilities for the particle and the antiparticle.
+
+\problems
+
+\problem Using (69.6), obtain a classification of the possible states of a two-photon system.
+
+\solution In this case $\lambda_1, \lambda_2 = \pm 1$. For even $J (>0)$, according to (69.6), three states symmetric in $\lambda_1, \lambda_2$ are allowed:
+
+(a) $\psi_{JM11}$, (b) $\psi_{JM,-1,-1}$, (c) $\psi_{JM1,-1} + \psi_{JM,-1,1}$.
+
+For odd $J (>1)$, one antisymmetric state is allowed:
+
+(d) $\psi_{JM1,-1} - \psi_{JM,-1,1}$.
+
+States (c) and (d) also have a definite parity (+1): according to (69.4),
+\[\hat{P}(\psi_{JM1,-1} \pm \psi_{JM,-1,1}) = \pm (-1)^J (\psi_{JM1,-1} \pm \psi_{JM,-1,1});\]
+the factor $\pm (-1)^J = 1$, since the upper sign refers to even values of $J$ and the lower sign to odd values. States (a) and (b) themselves have no definite parity, but even and odd states are obtained by taking the combinations
+
+(a') $\psi_{JM11} + \psi_{JM,-1,-1}$, (b') $\psi_{JM11} - \psi_{JM,-1,-1}$.
+
+When $J = 0$, only $\lambda_1 = \lambda_2$ is allowed by the condition $|\lambda_1 - \lambda_2| \leq J$, so that state (c) does not occur, leaving one even and one odd state, (a') and (b'). Finally, if $J = 1$, state (d), which is the only possible state for odd $J$, is forbidden because it has $\Lambda = 2 > J$. Thus we arrive at the table (9.5) for the permissible states.
+
+\problem In the non-relativistic approximation, the total angular momentum $J$ of the system is found by adding the spin $S$ and the orbital angular momentum $L$. For a system of two particles, find the relation between the states $|JLSM\rangle$ and $|JM\lambda_1\lambda_2\rangle$.
+
+\solution According to the rule for constructing wave functions when adding angular momenta, we have
+\[\psi_{JLSM} = \sum \{ \psi_{s_1\sigma_1} \psi_{s_2\sigma_2} \langle \sigma_1\sigma_2 | SM_S \rangle \} \psi_{LM_L} \langle M_L M_S | JM \rangle,\tag{1}\]
+where $\psi_{s\sigma}$ are the eigenfunctions of the spin $s$ with component $\sigma$ along a fixed $z$-axis, $\psi_{LM_L}$ those of the orbital angular momentum $L$ with component $M_L$; the expression in the braces corresponds to the addition of $s_1$ and $s_2$ to give $S$, after which $S$ is added to $L$ to give $J$; the summation is over all $m$-type indices. Let all functions be expressed in the momentum representation, as functions of the direction $\mathbf{n}$ of the momentum $\mathbf{p} \equiv \mathbf{p}_1$, and let the functions $\psi_{s\sigma}$ be expressed in terms of the functions $\psi_{\mathbf{n}\lambda}$ of the helicity states by means of \emph{QM}, (58.7):
+\[\begin{aligned} \psi_{s_1\sigma_1} &= \sum_{\lambda_1} D_{\lambda_1\sigma_1}^{(s_1)}(\mathbf{n}) \psi_{\mathbf{n}\lambda_1}, \\ \psi_{s_2\sigma_2} &= \sum_{\lambda_2} D_{-\lambda_2\sigma_2}^{(s_2)}(\mathbf{n}) \psi_{\mathbf{n},-\lambda_2}. \end{aligned}\]
+For the function $\psi_{LM_L}$, we have
+\[\begin{aligned} \psi_{LM_L} &= Y_{LM_L}(\mathbf{n}) \\ &= \ii^L \sqrt{\frac{2L+1}{4\pi}} D_{0M_L}^{(L)}(\mathbf{n}), \end{aligned}\]
+% Source PDF 288
+\origpage{274}%
+using \emph{QM} (58.25) and the definition (16.5). Substituting these functions in equation (1), and twice using the expansion \emph{QM}, (110.1), together with the orthogonality of the Clebsch--Gordan coefficients (\emph{QM}, (106.13)), we obtain the expansion
+\[\psi_{JLSM} = \sum_{\lambda_1, \lambda_2} \psi_{JM\lambda_1\lambda_2} \langle JM\lambda_1\lambda_2 | JLSM \rangle,\tag{2}\]
+where
+\[\psi_{JM\lambda_1\lambda_2} = \psi_{\mathbf{n}\lambda_1} \psi_{\mathbf{n}-\lambda_2} D_{\Lambda M}^{(J)}(\mathbf{n}) \sqrt{\frac{2J+1}{4\pi}}, \quad \Lambda = \lambda_1 - \lambda_2,\]
+and the coefficients are
+\[\langle JM\lambda_1\lambda_2 | JLSM \rangle = (-\ii)^L (-1)^{s_1-s_2+S} \sqrt{[(2L+1)(2S+1)]} \begin{pmatrix} s_1 & s_2 & S \\ \lambda_1 & -\lambda_2 & -\Lambda \end{pmatrix} \begin{pmatrix} L & S & J \\ 0 & \Lambda & -\Lambda \end{pmatrix}.\tag{3}\]
+Since the transformation (2) is unitary, we have
+\[\langle JLSM | JM\lambda_1\lambda_2 \rangle = \langle JM\lambda_1\lambda_2 | JLSM \rangle^*.\]
+\section{Invariant amplitudes}
+
+In the helicity amplitudes, a particular frame of reference is used, namely the centre-of-mass system. But, in order to calculate the scattering amplitudes by means of invariant perturbation theory (and also to examine their general analytical properties), it is convenient to write them in an explicitly invariant form.
+
+If the particles concerned in the reaction have no spin, the scattering amplitude depends only on the invariant products of the 4-momenta of the particles. For a reaction of the form
+\[a + b \rightarrow c + d,\tag{70.1}\]
+these invariants may be taken as any two of the quantities $s, t, u$ defined in \S{}66. Then the scattering amplitude reduces to a single function $M_{fi} = f(s, t)$.
+
+If the particles have spins, then, besides the kinematic invariants $s, t, u$, there are also invariants which can be constructed from the wave amplitudes of the particles (bispinors, 4-tensors, etc.). The scattering amplitudes must then have the form
+\[M_{fi} = \sum_n f_n(s, t) F_n,\tag{70.2}\]
+where the $F_n$ are invariants which depend linearly on the wave amplitudes of all the particles concerned (and also on their 4-momenta). The coefficients $f_n(s, t)$ are called \emph{invariant amplitudes}.
+
+By choosing the wave amplitudes in such a way as to correspond to particles with definite helicities, we obtain definite values of the invariants $F_n = F_n(\lambda_i, \lambda_f)$. Then the helicity scattering amplitudes are linear homogeneous combinations of the invariant amplitudes $f_n$. Hence we see that the number of independent functions $f_n(s, t)$ is equal to the number of independent helicity amplitudes. Since the latter number is easily determined, as shown in \S{}69, this makes easier the construction of the invariants $F_n$, their number being known in advance.
+
+Let us consider some examples, assuming in every case that the interaction is $T$-invariant and $P$-invariant. The latter property implies that the invariants $F_n$ must be true scalars, not pseudoscalars.
+
+% Source PDF 289
+\origpage{275}%
+\subsection*{Scattering of a particle with spin 0 by one with spin $\frac{1}{2}$}
+
+To find the number of invariants (that is, the number of independent helicity amplitudes), we note that the total number of elements of the matrix $S^J$ (i.e.~of different sets $\lambda_1, \lambda_2, \lambda'_1, \lambda'_2$) is in this case four: $\lambda_1 = \lambda'_1 = 0, \lambda_2, \lambda'_2 = \pm\frac{1}{2}$. When the $P$ invariance is taken into account, the number of independent elements is reduced to two, and this is unchanged by the inclusion of $T$ invariance.
+
+The two independent invariants may be taken as
+\[F_1 = \bar{u}'u, \quad F_2 = \bar{u}'(\gamma K)u,\tag{70.3}\]
+where $u = u(p), u' = u(p')$ are the bispinor amplitudes of the initial and final fermions; $K = k + k'$, where $k$ and $k'$ are the 4-momenta of the initial and final bosons.\fn{At first sight, there might appear to be another invariant of the form $\bar{u}'\sigma_{\mu\nu}k^\mu k^{\prime \nu} u$ (with the matrices $\sigma_{\mu\nu}$ defined by (28.2)), but this is easily seen to reduce to the invariants (70.3) by means of the conservation law $k' = p + k - p'$ and the equations $(\gamma p)u = mu$, $\bar{u}'(\gamma p') = m\bar{u}'$ satisfied by the bispinor amplitudes.}
+
+The $T$ invariance of the quantities (70.3) is evident if we note that under time reversal the products $\bar{u}'u$ and $\bar{u}'\gamma^\mu u$ are transformed according to the same rule (28.6) as the operators $\hat{\bar{\psi}}\hat{\psi}$ and $\hat{\bar{\psi}}\gamma^\mu\hat{\psi}$, whose matrix elements they are: $\bar{u}'u$ is invariant, and the 4-vector $\bar{u}'\bm{\gamma} u$ is transformed according to
+\[\bar{u}'\gamma^0u \rightarrow \bar{u}'\gamma^0u, \quad \bar{u}'\bm{\gamma} u \rightarrow -\bar{u}'\bm{\gamma} u.\]
+The 4-momenta are transformed similarly: $(K^0, \mathbf{K}) \rightarrow (K^0, -\mathbf{K})$, and the scalar product $F_2 = K_\mu(\bar{u}'\gamma^\mu u)$ is therefore invariant.
+
+\subsection*{Elastic scattering of two identical particles with spin $\frac{1}{2}$}
+
+To find the number of independent helicity amplitudes, it is convenient to start from linear combinations of the helicity states:
+\[\begin{aligned} \psi_{1g} &= \psi_{++} + \psi_{--}, & \psi_{2g} &= \psi_{++} - \psi_{--}, \\ \psi_{3g} &= \psi_{+-} + \psi_{-+}, & \psi_u &= \psi_{+-} - \psi_{-+}, \end{aligned}\]
+where the suffixes $\pm$ denote the values $\pm\frac{1}{2}$ of the helicities of the two particles. The states $1g, 2g, 3g$ are even, and $u$ is odd, with respect to interchange of the particles. The transitions $g \leftrightarrow u$ are forbidden, so that there remain $16 - 6 = 10$ matrix elements, when the interchange symmetry is taken into account. The functions $\psi_{1g}$ and $\psi_{3g}$, and $\psi_{2g}$ have opposite parities with respect to the inversion $P$; the prohibition of transitions between them reduces the number of independent amplitudes to six. Lastly, the $T$ invariance equalizes the amplitudes of the transitions $1g \rightarrow 3g$ and $3g \rightarrow 1g$, leaving only five independent amplitudes. The five independent invariants may be taken as
+\[\left. \begin{aligned} F_1 &= (\bar{u}'_1 u_1)(\bar{u}'_2 u_2), & F_2 &= (\bar{u}'_1 \gamma^5 u_1)(\bar{u}'_2 \gamma^5 u_2), \\ F_3 &= (\bar{u}'_1 \gamma^\mu u_1)(\bar{u}'_2 \gamma_\mu u_2), & F_4 &= (\bar{u}'_1 \gamma^\mu \gamma^5 u_1)(\bar{u}'_2 \gamma_\mu \gamma^5 u_2), \\ F_5 &= (\bar{u}'_1 \sigma^{\mu\nu} u_1)(\bar{u}'_2 \sigma_{\mu\nu} u_2), \end{aligned} \right\}\tag{70.4}\]
+% Source PDF 290
+\origpage{276}%
+where $u_1, u_2$ are the bispinor amplitudes of the initial particles and $u'_1, u'_2$ those of the final particles. Interchange of the initial (or of the final) particles gives no new invariants: the invariants obtained can be expressed in terms of the previous ones (\S{}28, Problem). But the expression (70.2), with the $F_n$ given by (70.4), does not explicitly take account of the requirement that interchange of two identical fermions must change the sign of the scattering amplitude. An expression which satisfies this condition may be written
+\[M_{fi} = [(\bar{u}'_1 u_1)(\bar{u}'_2 u_2) f_1(t, u) - (\bar{u}'_2 u_1)(\bar{u}'_1 u_2) f_1(u, t)] + \cdots.\tag{70.5}\]
+When $p'_1$ and $p'_2$ (or $p_1$ and $p_2$) are interchanged, the kinematic invariants $s \rightarrow s, t \rightarrow u, u \rightarrow t$, so that the condition is necessarily satisfied.
+
+\subsection*{Elastic scattering of a photon by particles with spin 0 or $\frac{1}{2}$}
+
+The amplitude of this process is conveniently expressed by means of the space-like unit 4-vectors $e^{(1)}, e^{(2)}$ which satisfy the conditions
+\[\left. \begin{aligned} e^{(1)2} = e^{(2)2} &= -1, & e^{(1)}e^{(2)} &= 0, \\ e^{(1)}k = e^{(2)}k &= 0, & e^{(1)}k' = e^{(2)}k' &= 0; \end{aligned} \right\}\tag{70.6}\]
+for each of the two photons, these 4-vectors can be the unit 4-vectors by means of which an invariant description of their polarization properties is obtained (\S{}8).
+
+Let $k$ and $k'$ be the initial and final 4-momenta of the photon; $p$ and $p'$ those of the scattering particle. The 4-vectors
+\[\left. \begin{aligned} P^\lambda &= p^\lambda + p^{\prime \lambda} - K^\lambda \frac{pK + p'K}{K^2}, \\ N^\lambda &= e^{\lambda\mu\nu\rho} P_\mu q_\nu K_\rho, \end{aligned} \right\}\tag{70.7}\]
+where
+\[K = k + k', \quad q = p - p' = k' - k,\]
+are evidently orthogonal to one another and also to the 4-vectors $K$ and $q$, and therefore to $k$ and $k'$. Being orthogonal to the time-like 4-vector $K$ ($K^2 = 2kk' > 0$), they must themselves be space-like: in a frame of reference for which $\mathbf{K} = 0$, it follows from $KP = 0$ that $P_0 = 0$ and hence $P^2 < 0$. Normalizing $P$ and $N$ by putting
+\[e^{(1)\lambda} = \frac{N^\lambda}{\sqrt{(-N^2)}}, \quad e^{(2)\lambda} = \frac{P^\lambda}{\sqrt{(-P^2)}},\tag{70.8}\]
+we obtain a pair of 4-vectors which have all the required properties. It may be noted that $e^{(2)}$ is a true vector and $e^{(1)}$ a pseudovector.
+
+% Source PDF 291
+\origpage{277}%
+The photon scattering amplitude may be written
+\[M_{fi} = F^{\lambda\mu} e_\lambda^{\prime*} e_\mu,\tag{70.9}\]
+in terms of the polarization 4-vectors $e$ and $e'$ of the initial and final photons.
+
+The photon helicity has only two values, $\pm 1$. Hence, for the scattering of a photon by a particle with spin zero, the number of independent helicity amplitudes is the same as for the mutual scattering of particles with spin 0 and $\frac{1}{2}$, namely two. The tensor $F^{\lambda\mu}$ in (70.9) has to be constructed from the particle 4-momenta only. It can be written
+\[F^{\lambda\mu} = f_1 e^{(1)\lambda} e^{(1)\mu} + f_2 e^{(2)\lambda} e^{(2)\mu},\tag{70.10}\]
+where $f_1$ and $f_2$ are invariant amplitudes. It should be noted that no term containing a product $e^{(1)\lambda} e^{(2)\mu}$ can appear in $F^{\lambda\mu}$, since this product is a pseudotensor and would give a pseudoscalar on substitution in (70.9).
+
+Lastly, let us consider the scattering of a photon by a particle with spin $\frac{1}{2}$. To find the number of independent helicity amplitudes, we note that the total number of elements of the matrix $S^J$ in this case is sixteen; the helicity of each of two initial and two final particles has two values. The condition of $P$ invariance reduces this number to eight, and that of $T$ invariance brings it down to six.
+
+Here, we write the tensor $F_{\lambda\mu}$ in the form
+\[\begin{aligned}F_{\lambda\mu} &= G_0(e_\lambda^{(1)} e_\mu^{(1)} + e_\lambda^{(2)} e_\mu^{(2)}) + G_1(e_\lambda^{(1)} e_\mu^{(2)} + e_\lambda^{(2)} e_\mu^{(1)}) \\ &\quad {}+ G_2(e_\lambda^{(1)} e_\mu^{(2)} - e_\lambda^{(2)} e_\mu^{(1)}) + G_3(e_\lambda^{(1)} e_\mu^{(1)} - e_\lambda^{(2)} e_\mu^{(2)}),\end{aligned}\tag{70.11}\]
+where $G_0$ and $G_3$ are true scalars, $G_1$ and $G_2$ are pseudoscalars, and all four are bilinear in the bispinor fermion amplitudes $\bar{u}(p')$ and $u(p)$, being of the form
+\[G_n = \bar{u}(p') Q_n u(p).\tag{70.12}\]
+The general form of the matrices (with respect to the bispinor indices) $Q_n$ is
+\[\left. \begin{aligned} Q_0 &= f_1 + f_2(\gamma K), & Q_1 &= \gamma^5(f_3 + f_4(\gamma K)), \\ Q_2 &= \gamma^5(f_5 + f_6(\gamma K)), & Q_3 &= f_7 + f_8(\gamma K), \end{aligned} \right\}\tag{70.13}\]
+where $K = k + k'$. The coefficients $f_1, \dots, f_8$ are invariant amplitudes, in this case eight in number (instead of the correct value of six), because the condition of $T$ invariance has not yet been imposed.
+
+Time reversal interchanges the initial and final 4-momenta of the particles, and also changes the sign of their space components:
+\[(k_0, \mathbf{k}) \leftrightarrow (k'_0, -\mathbf{k}'), \quad (p_0, \mathbf{p}) \leftrightarrow (p'_0, -\mathbf{p}').\tag{70.14}\]
+The photon polarization 4-vectors are transformed according to
+\[(e_0, \mathbf{e}) \leftrightarrow (e_0^{\prime *}, -\mathbf{e}^{\prime *})\tag{70.15}\]
+% Source PDF 292
+\origpage{278}%
+(cf.~(8.11a)); hence
+\[(e_0^{\prime *} e_0, e_i^{\prime *} e_0, e_i^{\prime *} e_k) \rightarrow (e_0^{\prime *} e_0, -e_0^{\prime *} e_i, e_k^{\prime *} e_i).\]
+By virtue of the last transformation, the condition of invariance of the scattering amplitude (70.9) is equivalent to
+\[(F_{00}, F_{i0}, F_{ik}) \rightarrow (F_{00}, -F_{0i}, F_{ki}).\]
+On the other hand, the changes (70.14) imply
+\[\begin{aligned} (K_0, \mathbf{K}) &\rightarrow (K_0, -\mathbf{K}), & (q_0, \mathbf{q}) &\rightarrow (-q_0, \mathbf{q}), \\ (P_0, \mathbf{P}) &\rightarrow (P_0, -\mathbf{P}), & (N_0, \mathbf{N}) &\rightarrow (N_0, -\mathbf{N}), \end{aligned}\]
+so that
+\[(e_0^{(1,2)}, \mathbf{e}^{(1,2)}) \rightarrow (e_0^{(1,2)}, -\mathbf{e}^{(1,2)}).\tag{70.16}\]
+Hence, from (70.11), we must have
+\[G_{0,1,3} \rightarrow G_{0,1,3}, \quad G_2 \rightarrow -G_2.\]
+Under time reversal,
+\[\bar{u}' \gamma^5 u \rightarrow -\bar{u}' \gamma^5 u, \quad \bar{u}' \gamma^5 (\gamma K) u \rightarrow \bar{u}' \gamma^5 (\gamma K) u,\]
+as is evident from the transformation laws for pseudoscalar and pseudovector bilinear forms (28.6). From (70.12), (70.13) it is now evident that, because of the \emph{T} invariance of the scattering amplitude,
+\[f_3 = f_6 = 0.\tag{70.17}\]
+\section{The unitarity condition}
+
+The scattering matrix must be unitary: $\hat{S}\hat{S}^+ = 1$, or in terms of matrix elements,
+\[(SS^+)_{fi} = \sum_n S_{fn} S_{in}^* = \delta_{fi},\tag{71.1}\]
+where the suffix \emph{n} labels the possible intermediate states.\fn{The actual meaning of $\delta_{fi}$ in (71.1) depends, of course, on the specific choice of quantum numbers and on the normalization of the wave functions of the system. It must be defined so that $\sum_f \delta_{if} = 1$.} This is the most general property of the \emph{S}-matrix, which ensures that the orthonormality of the states is preserved in the reaction; cf.~\emph{QM}, \S{}\S{}125 and 144. In particular, the diagonal elements of equation (71.1) simply express the fact that the sum of the transition
+% Source PDF 293
+\origpage{279}%
+probabilities from a given initial state to all final states is unity:
+\[\sum_n |S_{ni}|^2 = 1.\]
+Substituting in (71.1) the matrix elements in the form (64.2), we obtain
+\[\begin{aligned} T_{fi} - T_{if}^* &= \ii(2\pi)^4 \sum_n \delta^{(4)}(P_f - P_n) T_{fn} T_{in}^* \\ &= \ii(2\pi)^4 \sum_n \delta^{(4)}(P_f - P_n) T_{nf}^* T_{ni}. \end{aligned}\tag{71.2}\]
+The two equivalent forms on the right are obtained by writing the unitarity condition respectively as $\hat{S}\hat{S}^+ = 1$ and $\hat{S}^+\hat{S} = 1$, with opposite orders of the factors $\hat{S}$ and $\hat{S}^+$.
+
+It should be noticed that the left-hand side of the equation is linear in the matrix elements of $T$, but the right-hand side is quadratic. If the interaction contains a small parameter (e.g.~the electromagnetic interaction), the left-hand side is therefore of the first order of smallness and the right-hand side is of the second order. The latter may consequently be neglected in a first approximation; then
+\[T_{fi} = T_{if}^*,\tag{71.3}\]
+i.e.~the matrix $T$ is Hermitian.
+
+In order to make the unitary condition (71.2) more specific, we must understand precisely what is meant by the summation over $n$. Let us do this for a two-particle collision, assuming that the conservation laws allow only elastic scattering. Then all the intermediate states in (71.2) are likewise ``two-particle'' states. Summation over these signifies integration over the intermediate momenta $\mathbf{p}''_1$, $\mathbf{p}''_2$, and summation over the spin quantum numbers (for example, the helicities) of the two particles, which we denote by $\lambda''$:
+\[\sum_n = \int \frac{V^2 \dd^3 p''_1 \dd^3 p''_2}{(2\pi)^6} \sum_{\lambda''}.\]
+Eliminating the delta functions in the same way as in \S{}64, we obtain the ``two-particle'' unitarity condition in the form
+\[T_{fi} - T_{if}^* = \frac{\ii V^2}{(2\pi)^2} \sum_{\lambda''} \frac{|\mathbf{p}|}{\varepsilon} \int T_{fn} T_{in}^* \varepsilon''_1 \varepsilon''_2 \dd o'',\]
+where $\mathbf{p}$ is the momentum and $\varepsilon$ the total energy in the centre-of-mass system. The normalization volume does not appear after changing from the amplitudes $T_{fi}$ to $M_{fi}$ in accordance with (64.10):
+\[M_{fi} - M_{if}^* = \frac{\ii}{(4\pi)^2} \sum_{\lambda''} \frac{|\mathbf{p}|}{\varepsilon} \int M_{fn} M_{in}^* \dd o''.\tag{71.4}\]
+% Source PDF 294
+\origpage{280}%
+Let the elastic scattering amplitude be defined so that
+\[\dd \sigma = |\langle \mathbf{n}' \lambda' | f | \mathbf{n} \lambda \rangle|^2 \dd o',\tag{71.5}\]
+where $\mathbf{n}$ and $\mathbf{n}'$ are the directions of the initial and final momenta, $\lambda$ and $\lambda'$ the initial and final spin quantum numbers. Comparison with (64.19) shows that
+\[\langle \mathbf{n}' \lambda' | f | \mathbf{n} \lambda \rangle = \frac{1}{8\pi\varepsilon} M_{fi},\tag{71.6}\]
+and the unitarity condition (72.4) becomes
+\[\langle \mathbf{n}' \lambda' | f | \mathbf{n} \lambda \rangle - \langle \mathbf{n} \lambda | f | \mathbf{n}' \lambda' \rangle^* = \frac{\ii|\mathbf{p}|}{2\pi} \sum_{\lambda''} \int \langle \mathbf{n}' \lambda' | f | \mathbf{n}'' \lambda'' \rangle \langle \mathbf{n} \lambda | f | \mathbf{n}'' \lambda'' \rangle^* \dd o'',\tag{71.7}\]
+which generalizes the familiar formula of the non-relativistic theory, \emph{QM} (125.8).
+
+The ``amplitude of zero-angle elastic scattering'' is the diagonal matrix element $T_{ii}$, in which the final states of the particles are the same as their initial states.\fn{It must be stressed that the matrix elements of $T$ are concerned, not those of $S$; that is, the diagonal element is taken after subtracting the unit matrix from $S$.} For this amplitude the unitarity condition (71.2) becomes
+\[2 \operatorname{im} T_{ii} = (2\pi)^4 \sum_n |T_{in}|^2 \delta^{(4)}(P_i - P_n).\tag{71.8}\]
+The right-hand side of this equation differs only by a factor from the total cross-section for all possible processes of scattering from the given initial state $i$. For let this cross-section be denoted by $\sigma_i$; then summation of the probability (64.5) over states $f$ and division by the flux density $j$ gives
+\[\sigma_i = \frac{(2\pi)^4 V}{j} \sum_n |T_{in}|^2 \delta^{(4)}(P_i - P_n),\]
+whence
+\[(2V/j) \operatorname{im} T_{ii} = \sigma_i.\]
+The normalization volume is eliminated by putting $T_{ii} = M_{ii}/(2\varepsilon_1 V \cdot 2\varepsilon_2 V)$ (where $\varepsilon_1$ and $\varepsilon_2$ are the energies of the particles in the centre-of-mass system) and substituting $j$ from (64.17):
+\[\operatorname{im} M_{ii} = 2|\mathbf{p}|\varepsilon\sigma_i.\tag{71.9}\]
+This formula expresses the \emph{optical theorem}. If the elastic scattering amplitude (71.6) is used, the theorem takes the customary form
+\[\operatorname{im} \langle \mathbf{n} \lambda | f | \mathbf{n} \lambda \rangle = |\mathbf{p}|\sigma_i/4\pi;\tag{71.10}\]
+cf.~\emph{QM}, (142.10).
+
+% Source PDF 295
+\origpage{281}%
+If the $S$-matrix is given in the angular-momentum representation (partial amplitudes), it is diagonal with respect to $J$, and the unitarity condition can therefore be written separately for each value of $J$.
+
+For example, if only elastic scattering is possible, the unitarity condition is
+\[\sum_{\lambda''} \langle \lambda' | S^J | \lambda'' \rangle \langle \lambda | S^J | \lambda'' \rangle^* = \delta_{\lambda\lambda'}.\tag{71.11}\]
+Because of the $T$ invariance, the elastic scattering matrix is symmetric (cf.~(69.10)), and hence can be reduced to diagonal form. The unitarity condition then requires that the diagonal elements should be of unit modulus, and they are customarily written in the form
+\[S_n^J = \exp(2\ii\delta_{Jn}),\tag{71.12}\]
+where the $\delta_{Jn}$ are real constants, depending on the energy (the suffix $n$ labelling the diagonal elements for a given $J$). In the general case, when the number $N$ of independent amplitudes exceeds the order of the (square) matrix $S^J$, the coefficients of the transformation which diagonalizes $S^J$ depend on $J$ and $E$ (these coefficients then comprise not only the principal values of the matrix but also independent quantities equivalent to the original $N$ quantities). If, however, the number $N$ is equal to the order of the matrix $S^J$ (and therefore to the number of its principal values), the diagonalization coefficients are universal constants, and the diagonalizing states have definite parities (but not, of course, definite helicities).
+
+The condition (71.11), expressed in terms of the partial amplitudes $\langle \lambda' | f^J | \lambda \rangle$, is
+\[\langle \lambda' | f^J | \lambda \rangle - \langle \lambda | f^J | \lambda' \rangle^* = 2\ii|\mathbf{p}| \sum_{\lambda''} \langle \lambda' | f^J | \lambda'' \rangle \langle \lambda | f^J | \lambda'' \rangle^*,\tag{71.13}\]
+as is easily seen by substituting the expansion (68.13) in (71.7) and using the orthonormality of the $D$ functions. If there is $T$ invariance, the matrix $\langle \lambda' | f^J | \lambda \rangle$ is symmetric, and (71.13) becomes
+\[\text{im} \langle \lambda' | f^J | \lambda \rangle = |\mathbf{p}| \langle \lambda' | f^J f^{J+} | \lambda \rangle.\tag{71.14}\]
+If the matrix is diagonalized, the diagonal elements are
+\[f_n^J = \frac{1}{2\ii|\mathbf{p}|} (\e^{2\ii\delta_{Jn}} - 1) = \frac{1}{|\mathbf{p}|} \e^{\ii\delta_{Jn}} \sin \delta_{Jn}.\tag{71.15}\]
+Finally, we may mention some consequences which follow from the unitary condition together with the requirement of $CPT$ invariance. The latter shows that
+\[T_{fi} = T_{\bar{i}\bar{f}},\tag{71.16}\]
+where $\bar{i}$ and $\bar{f}$ are states which differ from $i$ and $f$ in that all the particles are replaced by antiparticles (and helicities are reversed, and also angular momentum
+% Source PDF 296
+\origpage{282}%
+components if spherical waves are used). In particular, for the diagonal elements,
+\[T_{ii} = T_{\bar{i}\bar{i}}.\]
+It therefore follows from (71.8) and (71.9) that the total cross-section for all possible processes (with a given initial state) is the same for reactions of particles and of antiparticles.
+
+In particular, the total disintegration probabilities (i.e.~the lifetimes) of the particle and the antiparticle are equal. These results, together with the equality of particle and anti-particle masses (\S{}11), are most important consequences of the \emph{CPT} invariance of the interactions. A similar statement for each possible disintegration channel separately would require \emph{CP} invariance also (see the end of \S{}69).
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+From the unitarity condition, find the relation between the phases of the partial amplitudes for photoproduction of pions from nucleons ($\gamma + N \rightarrow \pi + N$) and elastic scattering of pions by nucleons ($\pi + N \rightarrow \pi + N$), using the fact that $\pi N$ scattering depends on strong interactions but photoproduction and $\gamma N$ scattering depend on an electromagnetic interaction.
+
+\solution Let the partial amplitudes be denoted by
+\[\langle \pi N | S | \gamma N \rangle = S_{\pi\gamma}, \quad \langle \gamma N | S | \gamma N \rangle = S_{\gamma\gamma}, \quad \langle \pi N | S | \pi N \rangle = S_{\pi\pi},\]
+the suffix $J$ and the helicity suffixes being omitted. Photoproduction is a first-order process with respect to the charge $e$, and $\gamma N$ scattering a second-order process; hence $S_{\pi\gamma} \sim e$, $S_{\gamma\gamma} - 1 \sim e^2$. The amplitude $S_{\pi\pi}$ is not small. The conditions (71.1) give, as far as terms in $e$,
+\[S_{\pi\gamma} S_{\gamma\gamma}^* + S_{\pi\pi} S_{\gamma\pi}^* \approx S_{\pi\gamma} + S_{\pi\pi} S_{\gamma\pi}^* = 0,\tag{1}\]
+\[S_{\pi\gamma} S_{\pi\gamma}^* + S_{\pi\pi} S_{\pi\pi}^* \approx S_{\pi\pi} S_{\pi\pi}^* = 1;\tag{2}\]
+on the right-hand side of (2), 1 denotes a unit matrix in the spin variables. Because of $T$ invariance the matrix $S_{\pi\pi}$ is symmetric, and $S_{\gamma\pi} = S_{\pi\gamma}$. Let us take the matrix $S_{\pi\pi}$ in diagonal form, i.e.~with respect to pion states having definite parities; then it follows from (2) that the diagonal elements have the form $\e^{2\ii\delta_\pi}$ with various constants $\delta_\pi$. Then (1) gives for each element of the matrix $S_{\pi\gamma}$
+\[S_{\pi\gamma}/S_{\pi\gamma}^* = -\e^{2\ii\delta_\pi},\]
+whence
+\[S_{\pi\gamma} = \pm |S_{\pi\gamma}| \ii \e^{\ii\delta_\pi}.\]
+Thus the phase of the partial amplitude for photoproduction (in a state having a definite parity) is determined by the phase of elastic $\pi N$ scattering.

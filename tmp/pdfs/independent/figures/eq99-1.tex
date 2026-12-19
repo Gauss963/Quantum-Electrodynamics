@@ -1,0 +1,14 @@
+\begin{tikzpicture}[qed]
+\foreach \x/\lab in {0/a,4.5/b}{
+ \begin{scope}[xshift=\x cm]
+  \draw[fermion] (1.05,1.12) node[right] {$q$} -- (0,0);
+  \draw[external,fill=FieldTeal!15] (-.04,-.04)--(-.89,.8)--(-.97,.70)--(-1.07,1.1)--(-.68,1.01)--(-.78,.91)--(.05,.06)--cycle;
+  \node[left] at (-1.07,1.1) {$Q$};
+  \draw[photon] (0,-1.25)--node[right=2pt] {$k$} (0,0);
+  \draw[electron,fill=white] (0,0) circle (.26);
+  \node at (-1.42,-1) {(\lab)};
+ \end{scope}
+}
+\draw[fermion] (5.5,-2.09) node[right] {$p$} -- (4.5,-1.25);
+\draw[fermion] (4.5,-1.25) -- (3.50,-2.09) node[left] {$p'$};
+\end{tikzpicture}

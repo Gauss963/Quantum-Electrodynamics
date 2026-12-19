@@ -1,19 +1,12 @@
-numbering 138 [1, 3, 4, 5, 6, 7, 8, 9, 10, 11]
-numbering 139 [1, 3, 4, 5, 6, 7, 8, 9, 10]
-numbering 140 [1, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14]
-numbering 141 [1, 3, 4, 5, 6, 7, 8, 9, 10, 11]
-numbering 142 [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
-numbering 144 [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
 638 elec tromagnetic inter action | 
 639 piqjfl variant | 
 640 equivalents | aligned equivalent
 641  | aligned
 642 missible fmiqx | permissible aligned
 643 electromag netic pefph responds | electromagnetic
-math 643 \rho(r) \propto e^{-\kappa_0 r},
 math 643 M_{fi} = -4\pi e^2 \frac{1}{q^2} (\bar{u}'_e \gamma^\mu u_e) (\bar{u}'_h \Gamma_\mu u
-644 lcosec | gathered
-math 644 \dd \sigma = \frac{\pi\alpha^2 \dd t}{[s - (M + m)^2][s - (M - m)^2]t^2(1 - t/4M^2)} 
+644 lcosec | gathered cosec
+math 644 \begin{gathered}\dd \sigma = \frac{\pi\alpha^2 \dd t}{[s - (M + m)^2][s - (M - m)^2]t
 math 644 \begin{gathered} -t = \mathbf{q}^2 \ll M^2, \quad \pi|\dd t| = \mathbf{p}_e^2 \dd o'_
 math 644 \dd \sigma = \frac{\alpha^2 \dd o'_e}{\mathbf{q}^4} (4\varepsilon_e^2 - q^2) F_e^2(-\
 math 644 \begin{gathered} \dd \sigma = \alpha\mu^2 \left[ \frac{4(\varepsilon_e^2 - m^2)}{\mat
@@ -32,9 +25,9 @@ math 648 M_{fi}^{(-1)} = Z_1 e \sqrt{4\pi} \left( \frac{p'_1 e^*}{p'_1 k} - \fra
 math 648 e^* \rightarrow e^* + \text{constant} \times k
 math 648 -2Z_1 e \sqrt{4\pi} (p_2 e^*),
 649 rection lwmf | 
-math 649 M_{fi}^{(0)} = Z_1 e \sqrt{4\pi} e^*(\hat{d}'_1 + \hat{d}_1^{\prime (\mu)}) M_{fi}^{(
-650 jian comptoneffect fintr tmdvk | compton effect aligned
+650 jian comptoneffect correactions fintr tmdvk | compton effect aligned
 651 coco trim irizeix | pmatrix aligned
+math 651 p'e^{\prime *} \sim |\mathbf{p}'| \sim \omega
 652 berestetskii | berestetski
 653 bination klco vlyffi lvuai dylftn | combination pmatrix
 654 qffl lklf represen tation rlpf | aligned representation
@@ -46,6 +39,6 @@ math 656 \frac{1}{2} \sum_{\text{polar.}} |M_{fi}|^2 = e^4 \frac{16\pi^2}{(q^2)^
 math 657 M_{fi} = - \frac{4\pi e^2}{(p_e - p'_e)^2} (\bar{u}'_e \gamma_\mu u_e) J_{fi}^\mu;\ta
 658 polariza tions mece dtdv phpey petlqv jfijh | polarizations
 659 vqjt irmwtrtm deldach | 
-math 659 \dd \sigma_{el} = \frac{\alpha^2}{4\varepsilon_e^2} \frac{\cos^2 \frac{1}{2}\theta}{\
+math 659 \dd \sigma_{\mathrm{el}} = \frac{\alpha^2}{4\varepsilon_e^2} \frac{\cos^2 \frac{1}{2}
 661 irph electronpositron | positron
-14 661 79 tags 7 sections 3 problems 4 solutions
+14 661 87 tags 7 sections 3 problems 4 solutions

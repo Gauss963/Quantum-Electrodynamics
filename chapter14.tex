@@ -12,6 +12,7 @@ The electromagnetic interaction operator will again have the form
 where the current is now denoted by the capital letter $J$ to distinguish it from the electron current $j$. Since the order of magnitude of this interaction is specified by the same elementary charge $e$, we can again use the methods of perturbation theory.\fn{In this chapter, $e$ ($>0$) denotes the unit charge.}
 
 Let us first establish the form of the transition current between two states of a hadron in free motion (without any transformation of the hadron itself). This current occurs in the three-ended diagram
+\[\qedgraph{eq138-2}\tag{138.2}\]
 % Source PDF 639
 \origpage{625}%
 which itself may be part of a more complex diagram (for example, that for elastic electron scattering by a hadron). The broken line in the diagram (138.2) represents a virtual photon; it cannot correspond to a real photon, since a free particle cannot absorb (or emit) such a photon; and
@@ -48,8 +49,8 @@ These are related to $F_e$ and $F_m$ by
 
 % Source PDF 641
 \origpage{627}%
-The electromagnetic form factors are among the invariant amplitudes defined in \S{}70. They may be regarded as the amplitudes of a ``reaction'' which is (in its annihilation channel) the decay of a virtual photon into a hadron and an antihadron. The virtual photon is a ``particle'' with spin 1. The fact that its decay into two particles with spin $\frac{1}{2}$ must be described by two independent amplitudes is easily seen by calculating the corresponding helicity amplitudes $\langle \lambda_b \lambda_c | S^I | \lambda_a \rangle$ (see \S{}69): the $P$ invariance means that the four non-zero elements of the $S$-matrix must be equal in pairs:
-\[\begin{aligned} \langle \frac{1}{2} \frac{1}{2} | S^I | 1 \rangle &= \langle -\frac{1}{2} - \frac{1}{2} | S^I | - 1 \rangle, \\ \langle \frac{1}{2} - \frac{1}{2} | S^I | 0 \rangle &= \langle -\frac{1}{2} \frac{1}{2} | S^I | 0 \rangle. \end{aligned}\]
+The electromagnetic form factors are among the invariant amplitudes defined in \S{}70. They may be regarded as the amplitudes of a ``reaction'' which is (in its annihilation channel) the decay of a virtual photon into a hadron and an antihadron. The virtual photon is a ``particle'' with spin 1. The fact that its decay into two particles with spin $\frac{1}{2}$ must be described by two independent amplitudes is easily seen by calculating the corresponding helicity amplitudes $\langle \lambda_b \lambda_c | S^J | \lambda_a \rangle$ (see \S{}69): the $P$ invariance means that the four non-zero elements of the $S$-matrix must be equal in pairs:
+\[\begin{aligned} \langle \frac{1}{2}\,\frac{1}{2} | S^1 | 1 \rangle &= \langle -\frac{1}{2} - \frac{1}{2} | S^1 | - 1 \rangle, \\ \langle \frac{1}{2} - \frac{1}{2} | S^1 | 0 \rangle &= \langle -\frac{1}{2}\,\frac{1}{2} | S^1 | 0 \rangle. \end{aligned}\]
 The requirement of $T$ invariance (or $C$ invariance in the annihilation channel) imposes no further relations between these elements. This is connected with the fact that the interaction described by the vertex operator (138.7) is necessarily $T$-invariant also (but this does not apply for particles with higher spins).
 
 When $q \rightarrow 0$, the terms of zero and first order (in $q$) in (138.7) are
@@ -71,15 +72,15 @@ The Breit frame is the same as the rest frame of the particle, and independent o
 
 For a spin-$\frac{1}{2}$ particle, (138.7) gives in the Breit frame
 \[\begin{aligned} J_{fi}^0 &= (F_e - F_m) \frac{M}{\varepsilon} (\bar{u}_2 u_1) + F_m (\bar{u}_2 \gamma^0 u_1) \\ &= F_e (\bar{u}_2 \gamma^0 u_1), \end{aligned}\tag{138.10}\]
-\[\mathbf{J}_{fi} = \frac{1}{2M} F_m i \mathbf{q} \times (\bar{u}_2 \Sigma u_1),\tag{138.11}\]
-where $\Sigma$ is the three-dimensional spin operator (matrix) (21.21), and in (138.10) the equation
+\[\mathbf{J}_{fi} = \frac{1}{2M} F_m \ii \mathbf{q} \times (\bar{u}_2 \bm{\Sigma} u_1),\tag{138.11}\]
+where $\bm{\Sigma}$ is the three-dimensional spin operator (matrix) (21.21), and in (138.10) the equation
 \[\varepsilon (\bar{u}_2 \gamma^0 u_1) = M (\bar{u}_2 u_1)\]
 has been used; this is easily verified by means of Dirac's equations for $u_1$ and $\bar{u}_2$ with $\mathbf{p}_1 = -\mathbf{p}_2$.
 
 The time component of the transition current (138.10) differs from the expression for a ``point particle'' (an electron) by a factor $F_e(-\mathbf{q}^2)$. We can therefore say that the form factor $F_e$ (called the \emph{electric form factor}) describes the ``spatial distribution of charge'' in accordance with (138.9).
 
 Similarly, the three-dimensional vector (138.11) can be correlated with the ``spatial distribution'' of the current density $e \mathbf{j}(\mathbf{r}) = \nabla\times  \bm{\mu}(\mathbf{r})$, where
-\[\bm{\mu}(\mathbf{r}) = \frac{e}{2M} \Sigma \int F_m(-\mathbf{q}^2) \e^{\ii \mathbf{q} \cdot \mathbf{r}} \dd^3q\]
+\[\bm{\mu}(\mathbf{r}) = \frac{e}{2M} \bm{\Sigma} \int F_m(-\mathbf{q}^2) \e^{\ii \mathbf{q} \cdot \mathbf{r}} \dd^3q\]
 is the ``magnetic moment density''. Thus the \emph{magnetic form factor} $F_m$ may be interpreted as the magnetic moment spatial distribution density, of course with the same reservations as were expressed above with regard to the charge distribution.
 
 % Source PDF 643
@@ -87,7 +88,7 @@ is the ``magnetic moment density''. Thus the \emph{magnetic form factor} $F_m$ m
 $F_m$ includes both the ``normal'' Dirac magnetic moment and the ``anomalous'' magnetic moment specific to the hadron, the ``density'' of the latter corresponding to the difference $F_m - F_e$.
 
 It is reasonable to suppose that the singular points of the hadron electromagnetic form factors, like those of the electron form factors, occur at real positive values of the argument $t = q^2 = -q^2$. From this we can derive certain conclusions as to the asymptotic behaviour of the distribution $\rho(r)$ (and $\mu(r)$) as $r \rightarrow \infty$. The same transformation of the integral (138.9) as was applied in \S{}114 to derive (114.4) from (114.3) gives the following result for large $r$:
-\[\rho(r) \propto e^{-\kappa_0 r},\]
+\[\rho(r) \propto \e^{-\kappa_0 r},\]
 where $\kappa_0^2$ is the abscissa of the first singularity of the form factor $F(q^2)$; cf.~the footnote to \S{}114. If the nearest singularity is given by the threshold for the production of a pair of hadrons (each with mass $M_0$) by the virtual photon, then $\kappa_0 = 2M_0$.
 
 \section{Electron-hadron scattering}
@@ -95,6 +96,7 @@ where $\kappa_0^2$ is the abscissa of the first singularity of the form factor $
 The formulae derived in \S{}138 can be applied to the elastic scattering of an electron by a hadron. Let the initial and final 4-momenta of the hadron be $p_h$ and $p'_h$, and those of the electron $p_e$ and $p'_e$; then
 \[p_e + p_h = p'_e + p'_h.\tag{139.1}\]
 The process is represented by the diagram
+\[\qedgraph{eq139-2}\tag{139.2}\]
 
 The emission of a virtual photon by the electron corresponds to the ordinary vertex operator $\gamma$, and its absorption by the hadron corresponds to the operator $\Gamma$.
 
@@ -105,7 +107,7 @@ in this chapter, the electron charge is $-e$. The calculation of the cross-secti
 % Source PDF 644
 \origpage{630}%
 For the scattering of unpolarized particles, the result is
-\[\dd \sigma = \frac{\pi\alpha^2 \dd t}{[s - (M + m)^2][s - (M - m)^2]t^2(1 - t/4M^2)} \times \left\{ F_e^2[(s - u)^2 + (4M^2 - t)t] - \frac{t}{4M^2} F_m^2[(s - u)^2 - (4M^2 - t)(4m^2 + t)] \right\},\tag{139.4}\]
+\[\begin{gathered}\dd \sigma = \frac{\pi\alpha^2 \dd t}{[s - (M + m)^2][s - (M - m)^2]t^2(1 - t/4M^2)} \\ {}\times \left\{ F_e^2[(s - u)^2 + (4M^2 - t)t] - \frac{t}{4M^2} F_m^2[(s - u)^2 - (4M^2 - t)(4m^2 + t)] \right\},\end{gathered}\tag{139.4}\]
 where $M$ is the hadron mass and $m$ the electron mass,
 \[\begin{gathered} s = (p_e + p_h)^2, \quad t = q^2 = (p_e - p'_e)^2, \quad u = (p_e - p'_h)^2, \\ s + t + u = 2m^2 + 2M^2. \end{gathered}\]
 The following are some limiting cases.
@@ -117,7 +119,7 @@ and formula (139.4) becomes
 In this approximation, the cross-section has only the term containing the electric form factor, and (139.5) corresponds to formula (80.5), which applies to the scattering of an electron by a static charge distribution.
 
 In the scattering of an electron by a neutron at rest, in the same limiting case $\varepsilon_e \ll M$ (where $M$ is the mass of the neutron), the form factors can be replaced by their values for $\mathbf{q} = 0$, since, as already mentioned, for a single nucleon the characteristic ``radius'' of the charge distribution is comparable with $1/M$.\fn{The empirical value of the r.m.s. ``radius'' of the nucleon is about $3.5/M \approx 1/2m_\pi$ (where $m_\pi$ is the pion mass).} Since the neutron is electrically neutral, $F_e(0) = 0$, and the cross-section becomes
-\[\begin{gathered} \dd \sigma = \alpha\mu^2 \left[ \frac{4(\varepsilon_e^2 - m^2)}{\mathbf{q}^2} + 1 \right] \dd o'_e \\ = \alpha\mu^2 (\cos e^{2\frac{1}{2}\vartheta} + 1) \dd o'_e, \end{gathered}\tag{139.6}\]
+\[\begin{gathered} \dd \sigma = \alpha\mu^2 \left[ \frac{4(\varepsilon_e^2 - m^2)}{\mathbf{q}^2} + 1 \right] \dd o'_e \\ = \alpha\mu^2 (\operatorname{cosec}^2\tfrac12\vartheta + 1) \dd o'_e, \end{gathered}\tag{139.6}\]
 where $\mu = (e/2M)F_m(0)$ is the magnetic moment of the neutron and $\vartheta$ is the
 % Source PDF 645
 \origpage{631}%
@@ -131,16 +133,16 @@ Hence
 \[-t = \frac{4\varepsilon_e^2 \sin^2 \frac{1}{2}\vartheta}{1 + (2\varepsilon_e/M) \sin^2 \frac{1}{2}\vartheta},\tag{139.7}\]
 \[\pi \dd |t| = \frac{\varepsilon_e^2 \dd o_e'}{[1 + (2\varepsilon_e/M) \sin^2 \frac{1}{2}\vartheta]^2},\tag{139.8}\]
 where $\dd o_e' = 2\pi \sin \vartheta d\vartheta$. In formula (139.4), we can everywhere omit the electron mass $m$; expressing all quantities in terms of $t$ and $s - M^2 = 2M\varepsilon_e$, we have
-\[\begin{aligned} \dd \sigma &= \frac{\pi\alpha^2 \dd |t|}{\varepsilon_e^2 t^2} \left\{ F_e^2(t) \left[ \frac{(4M\varepsilon_e + t)^2}{4M^2 - t} + t \right] - \right. \\ &\quad \left. - \frac{t}{4M^2} F_m^2(t) \left[ \frac{(4M\varepsilon_e + t)^2}{4M^2 - t} - t \right] \right\}, \end{aligned}\tag{139.9}\]
+\[\begin{aligned} \dd \sigma &= \frac{\pi\alpha^2 \dd |t|}{\varepsilon_e^2 t^2} \left\{ F_e^2(t) \left[ \frac{(4M\varepsilon_e + t)^2}{4M^2 - t} + t \right] \right. \\ &\quad \left. - \frac{t}{4M^2} F_m^2(t) \left[ \frac{(4M\varepsilon_e + t)^2}{4M^2 - t} - t \right] \right\}, \end{aligned}\tag{139.9}\]
 or, using (139.7) and (139.8),
-\[\begin{aligned} \dd \sigma &= \dd o_e' \frac{\alpha^2 \cos^2 \frac{1}{2}\vartheta}{4\varepsilon_e^2 \sin^4 \frac{1}{2}\vartheta} \frac{1}{1 + (2\varepsilon_e/M) \sin^2 \frac{1}{2}\vartheta} \times \\ &\quad \times \left\{ \frac{F_e^2 - (t/4M^2)F_m^2}{1 - t/4M^2} - \frac{t}{2M^2} F_m^2 \tan^2 \frac{1}{2}\vartheta \right\} \end{aligned}\tag{139.10}\]
+\[\begin{aligned} \dd \sigma &= \dd o_e' \frac{\alpha^2 \cos^2 \frac{1}{2}\vartheta}{4\varepsilon_e^2 \sin^4 \frac{1}{2}\vartheta} \frac{1}{1 + (2\varepsilon_e/M) \sin^2 \frac{1}{2}\vartheta} \\ &\quad{}\times \left\{ \frac{F_e^2 - (t/4M^2)F_m^2}{1 - t/4M^2} - \frac{t}{2M^2} F_m^2 \tan^2 \frac{1}{2}\vartheta \right\} \end{aligned}\tag{139.10}\]
 (M. N. Rosenbluth, 1950).
 
 Note that the form factors $F_e$ and $F_m$ contribute independently to the cross-section, and there are no interference terms between them. This shows that the form factors have been appropriately chosen.
 
 % Source PDF 646
 \origpage{632}%
-\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
 
 Find the cross-section for scattering of an electron by a hadron with spin zero.
 
@@ -154,22 +156,24 @@ with the same notation as in (139.10).
 
 \section{The low-energy theorem for bremsstrahlung}
 
-In \S{}98 we have investigated the emission of a photon in a collision of particles, in the limit of zero photon frequency, and found that the amplitude of the process is inversely proportional to $\omega$ and can be simply expressed in terms of the amplitude for the same collision without emission of a soft photon; the latter will again be conventionally referred to below as the amplitude for ``elastic'' scattering and denoted by $M_{fi}^{(el)}$. In the next approximation with respect to $\omega$,
+In \S{}98 we have investigated the emission of a photon in a collision of particles, in the limit of zero photon frequency, and found that the amplitude of the process is inversely proportional to $\omega$ and can be simply expressed in terms of the amplitude for the same collision without emission of a soft photon; the latter will again be conventionally referred to below as the amplitude for ``elastic'' scattering and denoted by $M_{fi}^{(\mathrm{el})}$. In the next approximation with respect to $\omega$,
 \[M_{fi} = M_{fi}^{(-1)} + M_{fi}^{(0)}, \tag{140.1}\]
-where a correction term independent of $\omega$ ($\propto \omega^0$) has been added to the principal term ($\propto \omega^{-1}$). We shall see that this correction term also, like the principal term, can be expressed in terms of $M_{fi}^{(el)}$, and that this is true whatever the detailed electromagnetic structure of the hadron. This result is called the \emph{low-energy theorem} for bremsstrahlung (F. E. Low, 1958).
+where a correction term independent of $\omega$ ($\propto \omega^0$) has been added to the principal term ($\propto \omega^{-1}$). We shall see that this correction term also, like the principal term, can be expressed in terms of $M_{fi}^{(\mathrm{el})}$, and that this is true whatever the detailed electromagnetic structure of the hadron. This result is called the \emph{low-energy theorem} for bremsstrahlung (F. E. Low, 1958).
 
 We have seen in \S{}98 that the main contribution to the amplitude for emission of a soft photon (corresponding to the first term in (140.1)) arises from diagrams in which the photon is emitted by the initial or final particle. These are diagrams of the form
+\[\qedgraph{eq140-2}\tag{140.2}\]
 % Source PDF 647
 \origpage{633}%
 in contrast to those of the form
 
-(140.3)
+\[\qedgraph{eq140-3}\tag{140.3}\]
 
 where the photon line comes from the internal parts of the diagram. A characteristic feature of the diagrams (140.2) is that they can be divided into two parts by cutting only one (initial or final) virtual-hadron line. Thus they illustrate an important property: there exists a one-particle intermediate state with one hadron. We have seen in \S{}79 that, because of the unitarity conditions, this property necessarily causes a pole singularity of the amplitude.
 
 Let us assume for simplicity that only one (denoted by the subscript 1) of two colliding hadrons has an electric charge and therefore can radiate, and that neither hadron has any spin. The wave amplitudes $u$ of such hadrons are scalars, which will be taken as unity. Then the contribution of the pole part of the diagram (140.2a) to the amplitude is
-\[iM_{fi}^{(a)} = \sqrt{4\pi} e_\mu^* (2p_1^\mu - k^\mu) eF \frac{1}{(p_1 - k)^2 - M^2} i\Gamma.\tag{140.4}\]
-The first factor corresponds to the photon $k$ ($e_\mu$ being its polarization 4-vector). The second factor corresponds to the electromagnetic hadron vertex (the black dot in the diagram), and is written in the form (138.5), with $F$ the hadron form factor. The third factor is the propagator of the virtual hadron $p_1 - k$ ($M$ being its mass). Finally, the factor $i\Gamma$ denotes the whole remaining section. This differs from the amplitude of the elastic process
+\[\ii M_{fi}^{(a)} = \sqrt{4\pi} e_\mu^* (2p_1^\mu - k^\mu) eF \frac{1}{(p_1 - k)^2 - M^2} \ii \Gamma.\tag{140.4}\]
+The first factor corresponds to the photon $k$ ($e_\mu$ being its polarization 4-vector). The second factor corresponds to the electromagnetic hadron vertex (the black dot in the diagram), and is written in the form (138.5), with $F$ the hadron form factor. The third factor is the propagator of the virtual hadron $p_1 - k$ ($M$ being its mass). Finally, the factor $\ii \Gamma$ denotes the whole remaining section. This differs from the amplitude of the elastic process
+\[\ii M_{fi}^{(\mathrm{el})}=\qedgraph{eq140-5}\tag{140.5}\]
 
 in that the real hadron $p_1$ is replaced by the virtual hadron $p_1 - k$.
 
@@ -181,32 +185,32 @@ The amplitude of the elastic process (140.5) depends only on two invariants:
 \origpage{634}%
 The replacement of $p_1$ by $p_1 - k$ not only changes $s$ into $(p_1 - k + p_2)^2$ but also brings in a dependence on a further variable,
 \[(p_1 - k)^2 - M^2 = -2p_1k,\]
-which represents the ``non-physicalness'' of the momentum $p_1 - k$. But the first term in the expansion in powers of this new variable (a small quantity) already eliminates the singularity in the amplitude (140.4), and therefore can yield in this amplitude only terms independent of $k$, which according to the foregoing discussion are not yet relevant. Thus we reach the important conclusion that $\Gamma$ in (140.4) can be replaced by the physical amplitude $M_{fi}^{(el)}(s, t)$ with the change
+which represents the ``non-physicalness'' of the momentum $p_1 - k$. But the first term in the expansion in powers of this new variable (a small quantity) already eliminates the singularity in the amplitude (140.4), and therefore can yield in this amplitude only terms independent of $k$, which according to the foregoing discussion are not yet relevant. Thus we reach the important conclusion that $\Gamma$ in (140.4) can be replaced by the physical amplitude $M_{fi}^{(\mathrm{el})}(s, t)$ with the change
 \[s \rightarrow (p_1 + p_2 - k^2) = s - 2k(p_1 + p_2).\tag{140.7}\]
 The first terms in its expansion are given by
-\[\Gamma \rightarrow M_{fi}^{(el)}(s, t) - 2(kp_1 + kp_2)(\partial M_{fi}^{(el)}/\partial s)_t.\]
+\[\Gamma \rightarrow M_{fi}^{(\mathrm{el})}(s, t) - 2(kp_1 + kp_2)(\partial M_{fi}^{(\mathrm{el})}/\partial s)_t.\]
 For a similar reason, it is unimportant that the electromagnetic form factor $F$ here relates to a vertex at which only one of the two external hadron lines ($p_1$ and $p_1 - k$) is physical. The form factor can therefore be replaced by the one described in \S{}138, for a vertex with two physical external lines; since the photon $k$ is then a real photon, we have $F(k^2) = F(0) = Z_1$, where $eZ_1$ is the hadron charge.
 
 Thus (140.4) gives
-\[M_{fi}^{(a)} = Z_1 e \sqrt{4\pi} \frac{2(e^* p_1)}{-2(kp_1)} - Z_1 e \sqrt{4\pi} 2(e^* p_1) \frac{1}{-2(kp_1)} 2(p_2 k) \frac{\partial M_{fi}^{(el)}}{\partial s} + \dots,\tag{140.8}\]
+\[M_{fi}^{(a)} = Z_1 e \sqrt{4\pi} \frac{2(e^* p_1)}{-2(kp_1)} - Z_1 e \sqrt{4\pi} 2(e^* p_1) \frac{1}{-2(kp_1)} 2(p_2 k) \frac{\partial M_{fi}^{(\mathrm{el})}}{\partial s} + \dots,\tag{140.8}\]
 where the dots represent terms independent of $\mathbf{k}$ (whereas the second term in (140.8) depends on the direction of $\mathbf{k}$). Similarly, we find that the contribution to $M_{fi}$ from the diagram (140.2b) differs from (140.8) in that $p_1$, $p_2$ and $k$ are replaced by $p'_1$, $p'_2$ and $-k$. The leading term in the expansion is the already familiar expression (cf.~(98.5))
-\[M_{fi}^{(-1)} = Z_1 e \sqrt{4\pi} \left( \frac{p'_1 e^*}{p'_1 k} - \frac{p_1 e^*}{p_1 k} \right) M_{fi}^{(el)}.\tag{140.9}\]
+\[M_{fi}^{(-1)} = Z_1 e \sqrt{4\pi} \left( \frac{p'_1 e^*}{p'_1 k} - \frac{p_1 e^*}{p_1 k} \right) M_{fi}^{(\mathrm{el})}.\tag{140.9}\]
 The terms independent of $k$ can be found from the condition for the amplitude as a whole to be gauge-invariant: it must be unaffected by the change $e^* \rightarrow e^* + \text{constant} \times k$, i.e.~must have the form $M_{fi} = e_\mu^* J^\mu$, with $k_\mu J^\mu = 0$. It is easy to see that, for this to be so, we must add to (140.8) the term independent of $k$
 \[-2Z_1 e \sqrt{4\pi} (p_2 e^*),\]
 and similarly for the diagram (140.2b). The final result is
-\[M_{fi}^{(0)} = 2Z_1 e \sqrt{4\pi} e_\mu^* \left[ p_1^\mu \frac{(p_2 k)}{(p_1 k)} - p_2^\mu + p_1^{\prime \mu} \frac{(p'_2 k)}{(p'_1 k)} - p_2^{\prime \mu} \right] \frac{\partial M_{fi}^{(el)}}{\partial s}.\tag{140.10}\]
+\[M_{fi}^{(0)} = 2Z_1 e \sqrt{4\pi} e_\mu^* \left[ p_1^\mu \frac{(p_2 k)}{(p_1 k)} - p_2^\mu + p_1^{\prime \mu} \frac{(p'_2 k)}{(p'_1 k)} - p_2^{\prime \mu} \right] \frac{\partial M_{fi}^{(\mathrm{el})}}{\partial s}.\tag{140.10}\]
 % Source PDF 649
 \origpage{635}%
 The problem can be solved by means of this formula, which may be more compactly written by using the identity
-\[2p_{2\nu}\left(\frac{\partial}{\partial s}\right)_t \equiv \left(\frac{\partial}{\partial p'_1}\right)_{p'_1, p_2, p'_2}\]
+\[2p_{2\nu}\left(\frac{\partial}{\partial s}\right)_t \equiv \left(\frac{\partial}{\partial p_1^\nu}\right)_{p'_1, p_2, p'_2}\]
 and similarly for $\partial/\partial p'_1$, and the differential operators
-\[\hat{d}_{1\mu} = \frac{p_{1\mu}}{(p_1 k)} k^\nu - \frac{\partial}{\partial p'_1} - \frac{\partial}{\partial p'_1}\tag{140.11}\]
+\[\hat{d}_{1\mu} = \frac{p_{1\mu}}{(p_1 k)} k^\nu - \frac{\partial}{\partial p_1^\nu} - \frac{\partial}{\partial p_1^\mu}\tag{140.11}\]
 and similarly for $\hat{d}'_{1\mu}$. Then
-\[M_{fi}^{(0)} = Z_1 e \sqrt{4\pi} e^*(\hat{d}'_1 + \hat{d}_1^{\prime (\mu)}) M_{fi}^{(el)}.\tag{140.12}\]
+\[M_{fi}^{(0)} = Z_1 e\sqrt{4\pi}\, e_\mu^*(\hat d_1^\mu + \hat d_1^{\prime\mu})\,M_{fi}^{(\mathrm{el})}.\tag{140.12}\]
 The cross-section is given by $|M_{fi}|^2$; to the appropriate accuracy,
 \[|M_{fi}|^2 = |M_{fi}^{(-1)}|^2 + 2 \operatorname{re}(M_{fi}^{(-1)} M_{fi}^{(0)*}).\tag{140.13}\]
 The second term gives the required correction to the emission cross-section. Summation over the polarizations of the photon gives as the value of this correction
-\[-4\pi(Z_1 e)^2 \left( \frac{p'}{(p' k)} - \frac{p}{(p k)} \right)^\mu (\hat{d}'_1 + \hat{d}_1)_\mu |M_{fi}^{(el)}|^2.\tag{140.14}\]
+\[-4\pi(Z_1 e)^2 \left( \frac{p'}{(p' k)} - \frac{p}{(p k)} \right)^\mu (\hat{d}'_1 + \hat{d}_1)_\mu |M_{fi}^{(\mathrm{el})}|^2.\tag{140.14}\]
 Thus the correction to the emission cross-section is expressed in terms of the cross-section for the elastic process and its derivative with respect to $s$.
 
 If the charged hadron has spin $\frac{1}{2}$, the calculations are unchanged in principle; only the specific form of the vertices and propagators is altered. It is found that formula (140.14) remains valid after averaging over the polarizations of the hadrons and the photon (T. H. Burnett and N. M. Kroll, 1968).
@@ -220,21 +224,22 @@ but also the next term ($M^{(1)} \sim \omega$), are independent of the specific 
 % Source PDF 650
 \origpage{636}%
 This process is represented by diagrams of three types:
+\[\qedgraph{eq141-2}\tag{141.2}\]
 
 of which the first two again have a one-particle intermediate state, and therefore a pole singularity.
 
 The analysis and the principle of the calculations are the same as in \S{}140. In practice, we need only determine the contribution from the pole parts of the diagrams (141.2a) and (141.2b), expressing their electromagnetic vertices in terms of the static form factors (the charge $Ze$ and the anomalous magnetic moment $\mu_{\text{an}}$), as in (140.15).
 
-Unlike the bremsstrahlung case, however, the corrections to the Compton-effect cross-section are important only for particles that have spin. This is because, for bremsstrahlung, as well as the spin-dependent corrections, there are corrections arising from the energy dependence of the amplitude of the ``elastic'' process. In photon scattering, this amplitude is replaced by form factors which, for ``physical external lines'', are constants independent of the energy, and therefore the correactions arise only from the magnetic moment, which is zero for spinless particles. We shall discuss the scattering of a photon by a spin-$\frac{1}{2}$ hadron.
+Unlike the bremsstrahlung case, however, the corrections to the Compton-effect cross-section are important only for particles that have spin. This is because, for bremsstrahlung, as well as the spin-dependent corrections, there are corrections arising from the energy dependence of the amplitude of the ``elastic'' process. In photon scattering, this amplitude is replaced by form factors which, for ``physical external lines'', are constants independent of the energy, and therefore the corrections arise only from the magnetic moment, which is zero for spinless particles. We shall discuss the scattering of a photon by a spin-$\frac{1}{2}$ hadron.
 
 If $M_{fi}$ denotes the contribution of the pole diagrams to the scattering amplitude, then (cf.~(86.3), (86.4))
 \[M_{fi} = -4\pi(Ze)^2 e_\mu^{\prime *} e_\nu(\bar{u}Q^{\mu\nu}u),\tag{141.3}\]
 where
-\[\left. \begin{aligned} Q^{\mu\nu} &= (\gamma^\mu + S^{\prime \prime \mu}) \frac{\gamma p + \gamma k + M}{s - M^2} (\gamma^\nu - S^{\prime \prime \nu}) + (\gamma^\nu - S^{\prime \prime \nu}) \frac{\gamma p - \gamma k' + M}{u - M^2} (\gamma^\mu + S^{\prime \prime \mu}), \\ s &= (p + k)^2 = (p' + k')^2, \quad u = (p - k')^2 = (p' - k')^2, \end{aligned} \right\}\tag{141.4}\]
+\[\left. \begin{aligned} Q^{\mu\nu} &= (\gamma^\mu + S^{\prime \mu}) \frac{\gamma p + \gamma k + M}{s - M^2} (\gamma^\nu - S^\nu) + (\gamma^\nu - S^\nu) \frac{\gamma p - \gamma k' + M}{u - M^2} (\gamma^\mu + S^{\prime \mu}), \\ s &= (p + k)^2 = (p' + k')^2, \quad u = (p - k')^2 = (p' - k)^2, \end{aligned} \right\}\tag{141.4}\]
 and for brevity we have put
 \[\mu_{\text{an}} \sigma^{\mu\lambda} k_\lambda = Ze S^\mu, \quad \mu_{\text{an}} \sigma^{\mu\lambda} k'_\lambda = Ze S^{\prime \mu}.\tag{141.5}\]
 By interchanging the operators $\gamma p + M$ and using the equations $\bar{u}'(\gamma p' - M) = (\gamma p - M)u = 0$, we can transform (141.4) to
-\[\begin{aligned} Q^{\mu\nu} &= \left[ (\gamma^\mu + S^{\prime \prime \mu}) \frac{(\gamma k) \gamma^\nu + 2p^{\prime \nu}}{2pk} + \frac{\gamma^\nu (\gamma k) - 2p^{\prime \nu}}{2p'k} (\gamma^\mu + S^{\prime \prime \mu}) \right] - \\ &\quad - \left[ \frac{\gamma^\mu (\gamma k') + 2p^{\prime \mu}}{2p'k'} S^{\prime \nu} + S^{\prime \nu} \frac{\gamma^\mu (\gamma k') - 2p^{\prime \nu}}{2pk'} \right] - \\ &\quad - \left[ S^{\prime \mu} \frac{\gamma p + \gamma k + M}{2pk} S^{\prime \nu} - S^{\prime \nu} \frac{\gamma p - \gamma k' + M}{2pk'} S^{\prime \mu} \right]. \end{aligned}\tag{141.6}\]
+\[\begin{aligned} Q^{\mu\nu} &= \left[ (\gamma^\mu + S^{\prime \mu}) \frac{(\gamma k) \gamma^\nu + 2p^\nu}{2pk} + \frac{\gamma^\nu (\gamma k) - 2p^{\prime \nu}}{2p'k} (\gamma^\mu + S^{\prime \mu}) \right] \\ &\quad - \left[ \frac{\gamma^\mu (\gamma k') + 2p^{\prime \mu}}{2p'k'} S^\nu + S^\nu \frac{\gamma^\mu (\gamma k') - 2p^\mu}{2pk'} \right] \\ &\quad - \left[ S^{\prime \mu} \frac{\gamma p + \gamma k + M}{2pk} S^\nu - S^\nu \frac{\gamma p - \gamma k' + M}{2pk'} S^{\prime \mu} \right]. \end{aligned}\tag{141.6}\]
 % Source PDF 651
 \origpage{637}%
 This form, and the corresponding one with $k$ and $k'$ interchanged, clearly show that (141.3) is gauge-invariant; the relevant condition is
@@ -243,7 +248,7 @@ in verifying which it must be remembered that $(\gamma k)(\gamma k) = 0$, $kS = 
 
 Since the pole part of the scattering amplitude is thus gauge-invariant by itself, so must be the regular part of the amplitude (which includes the contribution of the diagram (141.2c)). Hence in turn it follows that the expansion of this part in powers of $k$ and $k'$ must begin with quadratic terms; cf.~the similar comment relating to the condition (127.5). That is, the regular part of the amplitude includes only terms starting with those proportional to $\omega\omega' \sim \omega^2$, and makes no contribution to the terms concerned here, which are proportional to $\omega^0$ and $\omega^1$. These are therefore included in (141.3).
 
-To calculate the terms in question, we use the laboratory system, in which the initial hadron is at rest. For the photons, we take a three-dimensionally transverse gauge, in which $e_0 = e'_0 = 0$. Then $pe = 0$, $p'e'* \sim |\mathbf{p}'| \sim \omega$, and from (141.6) it is obvious that the leading terms in the expansion of $M_{fi}$ will be proportional to $\omega^0$, and that the terms in $\mu_{\text{an}}$ will contribute only to the $\omega^1$ terms.
+To calculate the terms in question, we use the laboratory system, in which the initial hadron is at rest. For the photons, we take a three-dimensionally transverse gauge, in which $e_0 = e'_0 = 0$. Then $pe = 0$, $p'e^{\prime *} \sim |\mathbf{p}'| \sim \omega$, and from (141.6) it is obvious that the leading terms in the expansion of $M_{fi}$ will be proportional to $\omega^0$, and that the terms in $\mu_{\text{an}}$ will contribute only to the $\omega^1$ terms.
 
 The wave amplitudes of the initial and final hadrons in the laboratory system are, with the necessary accuracy,
 \[u = \sqrt{(2M)} \begin{pmatrix} w \\ 0 \end{pmatrix}, \quad \bar{u}' = \sqrt{(2M)} \left[ w^{\prime *}, -\frac{w^{\prime *}}{2M} (\mathbf{k} - \mathbf{k}') \cdot \bm{\sigma} \right],\]
@@ -251,11 +256,11 @@ where $w$ and $w'$ are three-dimensional spinors.
 
 A straightforward calculation gives the result
 \[M_{fi}^{(0)} = -8\pi(Ze)^2(\mathbf{e}^{\prime *} \cdot \mathbf{e})(w^{\prime *} w),\tag{141.8}\]
-\[\begin{aligned} M_{fi}^{(1)} = & -16\pi i M_{\text{an}}^2 \omega (w^{\prime *} \bm{\sigma} w) \cdot (\mathbf{n}' \times \mathbf{e}^{\prime *}) \times (\mathbf{n} \times \mathbf{e}) \\ &{}-4\pi i Ze \mu_{\text{an}} \omega (w^{\prime *} \bm{\sigma} w) \cdot \{\mathbf{n}(\mathbf{n} \times \mathbf{e} \cdot \mathbf{e}^{\prime *}) \\ &{}+ (\mathbf{n} \times \mathbf{e})\mathbf{n} \cdot \mathbf{e}^{\prime *} - \mathbf{n}'(\mathbf{n}' \times \mathbf{e}^{\prime *} \cdot \mathbf{e}) \\ &{}- (\mathbf{n}' \times \mathbf{e}^{\prime *})\mathbf{n} \cdot \mathbf{e} - 2\mathbf{e}^{\prime *} \times \mathbf{e}\}, \end{aligned}\tag{141.9}\]
+\[\begin{aligned} M_{fi}^{(1)} = & -16\pi \ii M\mu_{\text{an}}^2 \omega (w^{\prime *} \bm{\sigma} w) \cdot (\mathbf{n}' \times \mathbf{e}^{\prime *}) \times (\mathbf{n} \times \mathbf{e}) \\ &{}-4\pi \ii Ze \mu_{\text{an}} \omega (w^{\prime *} \bm{\sigma} w) \cdot \{\mathbf{n}(\mathbf{n} \times \mathbf{e} \cdot \mathbf{e}^{\prime *}) \\ &{}+ (\mathbf{n} \times \mathbf{e})\mathbf{n} \cdot \mathbf{e}^{\prime *} - \mathbf{n}'(\mathbf{n}' \times \mathbf{e}^{\prime *} \cdot \mathbf{e}) \\ &{}- (\mathbf{n}' \times \mathbf{e}^{\prime *})\mathbf{n} \cdot \mathbf{e} - 2\mathbf{e}^{\prime *} \times \mathbf{e}\}, \end{aligned}\tag{141.9}\]
 where $\mathbf{n} = \mathbf{k}/\omega$, $\mathbf{n}' = \mathbf{k}'/\omega'$.
 
 The scattering cross-section is
-\[\dd \sigma = \frac{1}{64\pi^2} |M_{fi}|^2 \frac{\omega^{\prime 2}}{M^2\omega^2} \dd \omega';\tag{141.10}\]
+\[\dd \sigma = \frac{1}{64\pi^2} |M_{fi}|^2 \frac{\omega^{\prime 2}}{M^2\omega^2} \dd o';\tag{141.10}\]
 see (64.19). For scattering by a charged particle, both $M_{fi}^{(1)}$ and $M_{fi}^{(0)}$ are non-zero. The accuracy used allows us to retain in $|M_{fi}|^2$ the terms $|M_{fi}^{(0)}|^2$ and $\text{re}(M_{fi}^{(0)} M_{fi}^{(1)*})$. The first of these gives the Thomson scattering. The second becomes zero on averaging over the polarizations of the photons and hadrons. In scattering by a
 % Source PDF 652
 \origpage{638}%
@@ -268,6 +273,7 @@ where $\vartheta$ is the photon scattering angle and the anomalous magnetic mome
 \section{Multipole moments of hadrons}
 
 Let us now consider the transition current corresponding to a diagram of the same kind as (138.2):
+\[\qedgraph{eq142-1}\tag{142.1}\]
 
 but with the lines $p_1$ and $p_2$ pertaining to different particles (masses $M_1$ and $M_2$); the photon line $k = p_1 - p_2$ will be more conveniently represented here as leaving the vertex. The photon may be either virtual or real, the only necessary condition being $k^2 < (M_1 - M_2)^2$, so that the value $k^2 = 0$ is permissible. Thus the applications of this diagram include, in particular, processes of photon emission in transformations of nuclei as well as other particles (for nuclei, the initial and final particles are the same nucleus in different states).
 
@@ -290,12 +296,12 @@ Here $\mathbf{v}$ is a polar vector and $\mathbf{a}$ an axial vector. The curren
 Let the photon energy $\omega \ll M_1$. Then the recoil may be neglected, and the final particle $M_2$ also may be regarded as being at rest (in the rest frame of $M_1$); $\omega = M_1 - M_2$ is given quantity. The states of the particles $M_1$ and $M_2$ at rest are specified by three-dimensional spinors $w_1$ and $w_2$ of ranks $2s_1$ and $2s_2$, where $s_1$ and $s_2$ are the spins of the particles. The transition current must be a bilinear combination of $w_1$ and $w_2^*$. From the products of the components of these spinors, we can form irreducible tensors with ranks $l = s_1 + s_2, \dots, |s_1 - s_2|$; for a given $l$, they are true tensors or pseudotensors according to the internal parities of the particles $M_1$ and $M_2$. Apart from these tensors, we have available only the vector $\mathbf{k}$. In order to obtain the first term in the expansion of the current in powers of $\mathbf{k}$, we must form from these quantities a vector of the lowest possible power of $\mathbf{k}$. This is done by taking the tensor of lowest rank and contracting it $l - 1$ times with the vector $\mathbf{k}$. This will give the polar vector $\mathbf{v}$ or the axial vector $\mathbf{a}$.
 
 Let $Q_m$ be the spherical components of the tensor formed from the wave amplitudes of the particles. The spherical components of the tensor of rank $l - 1$ formed from the components of $\mathbf{k}$ are $|\mathbf{k}|^{l-1} Y_{l-1,m}(\mathbf{n})$, where $\mathbf{n} = \mathbf{k}/\omega$. From the general rule for the addition of spherical tensors (see \emph{QM}, (107.3)), the spherical components of the vector $\mathbf{v}$ may be written
-\[\mathbf{v}_\lambda = (-1)^{\lambda+1} \ii ^l \frac{\sqrt{4\pi}}{(2l-1)!!} \sqrt{\frac{2l+1}{l}} |\mathbf{k}|^{l-1} \sum_m \begin{pmatrix} l-1 & & 1 \\ \lambda + m & -\lambda & -m \end{pmatrix} Q_{l-m} Y_{l-1,\lambda+m}(\mathbf{n}),\]
+\[\mathbf{v}_\lambda = (-1)^{\lambda+1} \ii ^l \frac{\sqrt{4\pi}}{(2l-1)!!} \sqrt{\frac{2l+1}{l}} |\mathbf{k}|^{l-1} \sum_m \begin{pmatrix} l-1 & 1 & l \\ \lambda + m & -\lambda & -m \end{pmatrix} Q_{l,-m} Y_{l-1,\lambda+m}(\mathbf{n}),\]
 where $\lambda$ takes the values 0 and $\pm 1$; the choice of the common factor is explained below. Using formulae (7.16), we can express $\mathbf{v}$ in terms of spherical harmonic vectors:
-\[\mathbf{v} = \ii ^l \frac{\sqrt{4\pi} |\mathbf{k}|^{l-1}}{(2l-1)!! \sqrt{[l(2l+1)]}} \sum_m (-1)^{l-m} Q_{l-m} [\sqrt{(l+1)} \mathbf{Y}_{lm}^{(e)}(\mathbf{n}) + \sqrt{l} \mathbf{Y}_{lm}^{(l)}(\mathbf{n})].\tag{142.6}\]
+\[\mathbf{v} = \ii ^l \frac{\sqrt{4\pi} |\mathbf{k}|^{l-1}}{(2l-1)!! \sqrt{[l(2l+1)]}} \sum_m (-1)^{l-m} Q_{l,-m} [\sqrt{(l+1)} \mathbf{Y}_{lm}^{(e)}(\mathbf{n}) + \sqrt{l} \mathbf{Y}_{lm}^{(l)}(\mathbf{n})].\tag{142.6}\]
 Substitution in (142.4) gives the El transition current:
-\[\mathbf{J}_{fi} = \ii ^l \frac{\sqrt{4\pi} \omega |\mathbf{k}|^{l-1}}{(2l-1)!! \sqrt{[l(2l+1)]}} \sum_m (-1)^{l-m} Q_{l-m}^{(e)} [\sqrt{(l+1)} \mathbf{Y}_{lm}^{(e)}(\mathbf{n}) + \sqrt{l} \mathbf{Y}_{lm}^{(l)}(\mathbf{n})],\tag{142.7}\]
-\[\rho_{fi} = \ii ^l \frac{\sqrt{4\pi} |\mathbf{k}|^l}{(2l-1)!! \sqrt{(2l+1)}} \sum_m (-1)^{l-m} Q_{l-m}^{(e)} Y_{lm}(\mathbf{n});\tag{142.8}\]
+\[\mathbf{J}_{fi} = \ii ^l \frac{\sqrt{4\pi} \omega |\mathbf{k}|^{l-1}}{(2l-1)!! \sqrt{[l(2l+1)]}} \sum_m (-1)^{l-m} Q_{l,-m}^{(e)} [\sqrt{(l+1)} \mathbf{Y}_{lm}^{(e)}(\mathbf{n}) + \sqrt{l} \mathbf{Y}_{lm}^{(l)}(\mathbf{n})],\tag{142.7}\]
+\[\rho_{fi} = \ii ^l \frac{\sqrt{4\pi} |\mathbf{k}|^l}{(2l-1)!! \sqrt{(2l+1)}} \sum_m (-1)^{l-m} Q_{l,-m}^{(e)} Y_{lm}(\mathbf{n});\tag{142.8}\]
 % Source PDF 654
 \origpage{640}%
 $|\mathbf{k}|$ and $\omega$ are distinguished in each formula, with a view to possible applications to real photons and also virtual photons, for which the two quantities are not equal.
@@ -344,7 +350,7 @@ neglecting the binding energy of the electron in the atom and the influence of t
 
 \solution The process is described by the diagram
 
-(1)
+\[\qedgraph{conversion142}\tag{1}\]
 
 where $p_1$ and $p_2$ pertain to the nucleus at rest in different states, and $p = (m, 0)$ and $p' = (m + \omega, \mathbf{p}')$ are the 4-momenta of the initial and final electrons. This diagram corresponds to the amplitude
 \[M_{fi} = -e^2 \frac{4\pi}{q^2} \bar{u}(p')(\gamma J_{fi})u(p),\]
@@ -398,7 +404,7 @@ If the initial hadron is stable (for instance, a proton), the rest energy of the
 \[\nu \geq \frac{1}{2}|t|,\tag{143.6}\]
 the equality occurring for elastic scattering.
 
-The kinematic invariants can be expressed in terms of the electron energies $\varepsilon_e$ and $\varepsilon_e'$ in the initial and final states and the scattering angle $\theta$. We shall assume the electron to be ultra-relativistic ($\varepsilon_e \geq m$, $\varepsilon_e' \geq m$), and neglect its mass. Then, in the rest frame of the initial hadron (the laboratory system),
+The kinematic invariants can be expressed in terms of the electron energies $\varepsilon_e$ and $\varepsilon_e'$ in the initial and final states and the scattering angle $\theta$. We shall assume the electron to be ultra-relativistic ($\varepsilon_e \gg m$, $\varepsilon_e' \gg m$), and neglect its mass. Then, in the rest frame of the initial hadron (the laboratory system),
 \[t = -4\varepsilon_e\varepsilon_e' \sin^2 \frac{1}{2} \theta, \quad \nu = M(\varepsilon_e - \varepsilon_e'), \quad s - M^2 = 2M\varepsilon.\tag{143.7}\]
 Substituting (143.1) in (143.2) and summing as usual over the electron polarizations, we obtain the scattering cross-section for unpolarized electrons, which we write as
 \[\dd \sigma = \frac{\alpha^2}{(q^2)^2} \frac{\dd^3 p_e'}{(2\pi)^3 \cdot 8M\varepsilon_e\varepsilon_e'} w_{\mu\nu} W^{\mu\nu},\tag{143.8}\]
@@ -406,7 +412,7 @@ or
 \[\dd \sigma = \frac{\alpha^2}{(q^2)^2} \frac{\dd t \dd \nu}{4(p_h p_e)^2} w_{\mu\nu} W^{\mu\nu},\tag{143.9}\]
 where
 \[w_{\mu\nu} = 4p_{e\mu} p_{e\nu}' - 2(p_{e\mu} q_\nu + p_{e\nu} q_\mu) + q^2 g_{\mu\nu},\tag{143.10}\]
-\[W^{\mu\nu} = \sum_f (2\pi)^4 \delta^{(4)}(p_h' - p_h - q) J_{fi}^{\mu} J_{fi}^{\nu} *.\tag{143.11}\]
+\[W^{\mu\nu} = \sum_f (2\pi)^4 \delta^{(4)}(p_h' - p_h - q) J_{fi}^{\mu} J_{fi}^{\nu *}.\tag{143.11}\]
 The tensor $W^{\mu\nu}$ of course depends essentially on the properties of the hadron currents, and in general we can only pose the problem of its phenomenological structure, similarly to the problem of hadron form factors. We first use the fact that the tensor structure of $W^{\mu\nu}$ must be determined only by the 4-vectors relating to the lower vertex of the diagram (139.2), i.e.~$p_h$ and $q$. From these (and the metric tensor $g_{\mu\nu}$) five independent tensors can be constructed. The requirement of invariance under time reversal means that the tensor must be symmetrical, and
 % Source PDF 659
 \origpage{645}%
@@ -417,9 +423,9 @@ reduces the number of independent tensors to two. These may be taken as
 and $W_{\mu\nu}$ be written as
 \[W_{\mu\nu} = 4\pi M W_1 \tau_{\mu\nu}^{(1)} + (4\pi/M) W_2 \tau_{\mu\nu}^{(2)}.\tag{143.13}\]
 Substituting (143.10) and (143.13) in (143.8), we put the cross-section in the form
-\[\dd \sigma = (W_2 + 2W_1 \tan^2 \frac{1}{2}\theta) \dd \varepsilon'_e \dd \sigma_{el},\tag{143.14}\]
+\[\dd \sigma = (W_2 + 2W_1 \tan^2 \frac{1}{2}\theta) \dd \varepsilon'_e \dd \sigma_{\mathrm{el}},\tag{143.14}\]
 where
-\[\dd \sigma_{el} = \frac{\alpha^2}{4\varepsilon_e^2} \frac{\cos^2 \frac{1}{2}\theta}{\sin^4 \frac{1}{2}\theta} \dd o'\]
+\[\dd \sigma_{\mathrm{el}} = \frac{\alpha^2}{4\varepsilon_e^2} \frac{\cos^2 \frac{1}{2}\theta}{\sin^4 \frac{1}{2}\theta} \dd o'\]
 is the cross-section for scattering of an ultra-relativistic electron in a Coulomb field; cf.~(80.7).
 
 We see that the cross-section is determined by two structure functions which depend on the two invariants $t$ and $\nu$. If the physics of hadrons at high energies does not contain characteristic quantities having the dimensions of mass (the hypothesis of scale invariance), we may expect that the structure functions depend, at high energies, on the only dimensionless parameter, $t/\nu$. Then the functions $W_1$, $W_2$ must be functions of one variable:
@@ -430,7 +436,7 @@ the ratio $M/\nu$ is independent of $M$.
 
 Let us now consider the transformation of an electron--positron pair into hadrons. We denote the 4-momenta of the electron and positron by $p_-$ and $p_+$, and the (total) 4-momentum of the hadrons formed by $p_h$, with $p_- + p_+ = p_h$. The process is represented by the diagram
 
-(144.1)
+\[\qedgraph{eq144-1}\tag{144.1}\]
 % Source PDF 660
 \origpage{646}%
 The lower vertex here corresponds to the transition current from the vacuum to a hadron state $|n\rangle$, which we denote by $\langle n|J|0\rangle$ as in \S{}104.
@@ -444,7 +450,7 @@ where $q = p_- + p_+$. The mass of the electron will henceforward be neglected; 
 As in \S{}143, we write the cross-section in the form
 \[\sigma_h = (4\pi)^2 w^{\mu\nu} W_{\mu\nu} / 2t^3,\tag{144.4}\]
 where
-\[w^{\mu\nu} = \alpha(p^\mu q^\nu + p^\nu q^\mu - 2p^\mu p^\nu - \frac{1}{2}q^2 g^{\mu\nu}),\tag{144.5}\]
+\[w^{\mu\nu} = \alpha(p_-^\mu q^\nu + p_-^\nu q^\mu - 2p_-^\mu p_-^\nu - \frac{1}{2}q^2 g^{\mu\nu}),\tag{144.5}\]
 \[W_{\mu\nu} = \alpha \sum_n (2\pi)^4 \delta^{(4)}(p_h - q) \langle 0|J_\nu|n\rangle \langle n|J_\mu|0\rangle\tag{144.6}\]
 and $t = q^2 > 0$.
 
@@ -453,14 +459,14 @@ Note that $t$ is the only kinematic invariant in this problem, with the three-en
 where $\rho_h(t)$ is the only invariant function, depending on the properties of the hadron current and determining the annihilation cross-section. Substitution of (144.5)--(144.7) in (144.4) gives
 \[\sigma_h = (4\pi^2\alpha/t^2)\rho_h(t).\tag{144.8}\]
 Note that the function $\rho_h(t) = -\frac{2}{3}W_\mu^\mu$ is exactly the same as $\rho(t)$ defined in (104.9) if the currents in the latter equation are taken to be hadron currents. Moreover, $\rho(t)$ is the spectral density of the self-energy function $\Pi(t)$:
-\[\text{im } \Pi(t) = -\pi\rho(t).\]
-In the lowest approximation with respect to $\alpha$, which is being considered here, the function $\Pi$ is the same as the polarization operator $\mathcal{P}$. In this approximation,
+\[\operatorname{im}  \Pi(t) = -\pi\rho(t).\]
+In the lowest approximation with respect to $\alpha$, which is being considered here, the function $\Pi$ is the same as the polarization operator $\mathscr{P}$. In this approximation,
 % Source PDF 661
 \origpage{647}%
 therefore, $\rho_h(t)$ is also the spectral density of the hadron contribution to the polarization operator:
-\[\text{im } \mathcal{P}_h(t) = -\pi\rho_h(t).\tag{144.9}\]
+\[\operatorname{im}  \mathscr{P}_h(t) = -\pi\rho_h(t).\tag{144.9}\]
 Using the dispersion relation (111.13) and expressing $\rho_h$ in terms of $\sigma_h$ by (144.8), we get
-\[\mathcal{P}_h(t) = -\frac{t^2}{4\pi^2\alpha} \int_0^\infty \frac{\sigma_h(t')}{t' - t - \ii 0} \dd t'\tag{144.10}\]
+\[\mathscr{P}_h(t) = -\frac{t^2}{4\pi^2\alpha} \int_0^\infty \frac{\sigma_h(t')}{t' - t - \ii 0} \dd t'\tag{144.10}\]
 which expresses the hadron contribution to the polarization of the vacuum in terms of the measured cross-section for annihilation into hadrons.
 
 Note that we could, in exactly the same way, solve the problem of electron--positron pair annihilation to form a muon pair (in the first approximation with respect to $\alpha$, only one such pair is formed). Corresponding to the formula (144.8), the result is

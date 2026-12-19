@@ -1,0 +1,22 @@
+\begin{tikzpicture}[qed]
+\draw[photon] (0,.97)--(0,0);
+\draw[fermion] (.76,-.96)--(0,0);
+\draw[fermion] (0,0)--(-.76,-.96);
+\node[vertex,inner sep=2pt] at (0,0) {};
+\node at (1.16,0) {$=$};
+\draw[virtual] (2.3,.97)--(2.3,0);
+\draw[electron] (1.54,-.96)--(2.3,0)--(3.06,-.96);
+\foreach \x in {3.45,5.75,8.05}\node at (\x,0) {$+$};
+\foreach \x in {4.6,6.9}{
+ \begin{scope}[xshift=\x cm]
+ \draw[virtual] (0,.97)--(0,.53);
+ \draw[electron] (-.81,-.96)--(0,.53)--(.81,-.96);
+ \draw[electron,line width=1.85pt] (-.54,-.463)--(0,.53)--(.54,-.463);
+ \foreach \y in {-.54,.54}\node[vertex,inner sep=2pt] at (\y,-.463) {};
+ \node[vertex,inner sep=2pt] at (0,.53) {};
+ \end{scope}}
+\draw[fullphoton] (4.06,-.463)--(5.14,-.463);
+\draw[fullphoton] (6.63,.033)--(7.44,-.463) (7.17,.033)--(6.36,-.463);
+\foreach \x in {6.63,7.17}\node[vertex,inner sep=2pt] at (\x,.033) {};
+\node at (8.94,-.17) {$\cdots$};
+\end{tikzpicture}

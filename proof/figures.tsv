@@ -1,0 +1,146 @@
+label	scan	folio	pdf	file	parent	line	method
+Imprint	1		3	figures/imprint.tex	publication.tex	23	Publisher’s device
+Fig. 1	200	186	159	figures/fig001.tex	chapter5.tex	541	TikZ
+Fig. 2	216	202	172	figures/fig002.tex	chapter5.tex	850	TikZ
+Fig. 3	216	202	173	figures/fig003.tex	chapter5.tex	854	TikZ
+Fig. 4	217	203	173	figures/fig004.tex	chapter5.tex	863	TikZ
+Fig. 5	274	260	219	figures/fig005.tex	chapter7.tex	278	TikZ
+Fig. 6	275	261	220	figures/fig006.tex	chapter7.tex	298	TikZ
+Fig. 7	275	261	221	figures/fig007.tex	chapter7.tex	302	TikZ
+Fig. 8	276	262	221	figures/fig008.tex	chapter7.tex	309	TikZ
+Fig. 9	276	262	222	figures/fig009.tex	chapter7.tex	313	TikZ
+Fig. 10	277	263	223	figures/fig010.tex	chapter7.tex	340	TikZ
+Fig. 11	278	264	223	figures/fig011.tex	chapter7.tex	363	TikZ
+Fig. 12	279	265	224	figures/fig012.tex	chapter7.tex	367	TikZ
+eq73-8	302	288	244	figures/eq73-8.tex	chapter8.tex	102	TikZ
+eq73-13	303	289	244	figures/eq73-13.tex	chapter8.tex	121	TikZ
+eq73-14	304	290	245	figures/eq73-14.tex	chapter8.tex	126	TikZ
+eq73-16	305	291	246	figures/eq73-16.tex	chapter8.tex	142	TikZ
+eq73-17	305	291	246	figures/eq73-17.tex	chapter8.tex	151	TikZ
+eq73-19	306	292	247	figures/eq73-19.tex	chapter8.tex	163	TikZ
+eq74-2	307	293	247	figures/eq74-2.tex	chapter8.tex	181	TikZ
+eq74-4	307	293	247	figures/eq74-4.tex	chapter8.tex	187	TikZ
+eq74-14	309	295	249	figures/eq74-14.tex	chapter8.tex	218	TikZ
+eq75-14	312	298	251	figures/eq75-14.tex	chapter8.tex	277	TikZ
+eq75-16	313	299	252	figures/eq75-16.tex	chapter8.tex	288	TikZ
+eq77-4	321	307	258	figures/eq77-4.tex	chapter8.tex	455	TikZ
+eq77-5	321	307	258	figures/eq77-5.tex	chapter8.tex	459	TikZ
+loop77	322	308	259	figures/loop77.tex	chapter8.tex	469	TikZ
+chain77	322	308	259	figures/chain77.tex	chapter8.tex	474	TikZ
+eq79-1	326	312	262	figures/eq79-1.tex	chapter8.tex	553	TikZ
+eq79-6	329	315	265	figures/eq79-6.tex	chapter8.tex	604	TikZ
+eq80-1	331	317	266	figures/eq80-1.tex	chapter9.tex	7	TikZ
+breit83	351	337	282	figures/breit83.tex	chapter9.tex	417	TikZ
+exchange83	354	340	285	figures/exchange83.tex	chapter9.tex	490	TikZ
+eq85-6	363	349	292	figures/eq85-6.tex	chapter9.tex	657	TikZ
+Fig. 13	372	358	299	figures/fig013.tex	chapter10.tex	100	Printed curve, log axis
+eq88-1	382	368	307	figures/eq88-1.tex	chapter10.tex	267	TikZ
+annihilation89	387	373	311	figures/annihilation89.tex	chapter10.tex	373	TikZ
+Fig. 14	389	375	313	figures/fig014.tex	chapter10.tex	415	Calculated curve
+Fig. 15	397	383	319	figures/fig015.tex	chapter10.tex	567	Printed family of curves
+Fig. 16	398	384	319	figures/fig016.tex	chapter10.tex	584	Airy integral
+Fig. 17	408	394	327	figures/fig017.tex	chapter10.tex	797	TikZ
+eq93-2	414	400	333	figures/eq93-2.tex	chapter10.tex	936	TikZ
+Fig. 18	432	418	347	figures/fig018.tex	chapter10.tex	1261	Digamma function
+eq97-1a	440	426	353	figures/eq97-1a.tex	chapter10.tex	1414	TikZ
+eq97-1b	440	426	353	figures/eq97-1b.tex	chapter10.tex	1415	TikZ
+exchange97	444	430	356	figures/exchange97.tex	chapter10.tex	1486	TikZ
+eq97-18	445	431	356	figures/eq97-18.tex	chapter10.tex	1494	TikZ
+eq98-2	446	432	357	figures/eq98-2.tex	chapter10.tex	1512	TikZ
+emission98	446	432	357	figures/emission98.tex	chapter10.tex	1521	TikZ
+twophotons98	449	435	359	figures/twophotons98.tex	chapter10.tex	1570	TikZ
+eq99-1	452	438	362	figures/eq99-1.tex	chapter10.tex	1641	TikZ
+eq100-1	458	444	367	figures/eq100-1.tex	chapter10.tex	1763	TikZ
+eq100-2	458	444	367	figures/eq100-2.tex	chapter10.tex	1768	TikZ
+eq100-6	460	446	368	figures/eq100-6.tex	chapter10.tex	1802	TikZ
+eq103-8	475	461	379	figures/eq103-8.tex	chapter11.tex	101	TikZ
+numerator103	475	461	380	figures/numerator103.tex	chapter11.tex	104	TikZ
+denominator103	475	461	380	figures/denominator103.tex	chapter11.tex	107	TikZ
+quotient103	475	461	380	figures/quotient103.tex	chapter11.tex	110	TikZ
+eq103-9	476	462	380	figures/eq103-9.tex	chapter11.tex	120	TikZ
+eq103-11	476	462	381	figures/eq103-11.tex	chapter11.tex	128	TikZ
+tadpole103	476	462	381	figures/tadpole103.tex	chapter11.tex	131	TikZ
+compact103	477	463	381	figures/compact103.tex	chapter11.tex	138	TikZ
+series103	477	463	381	figures/series103.tex	chapter11.tex	143	TikZ
+selfenergy104	479	465	383	figures/selfenergy104.tex	chapter11.tex	182	TikZ
+tadpole105	483	469	386	figures/tadpole105.tex	chapter11.tex	253	TikZ
+eq105-4	483	469	386	figures/eq105-4.tex	chapter11.tex	254	TikZ
+eq105-5	483	469	386	figures/eq105-5.tex	chapter11.tex	259	TikZ
+eq106-4	486	472	389	figures/eq106-4.tex	chapter11.tex	313	TikZ
+eq106-7	487	473	389	figures/eq106-7.tex	chapter11.tex	323	TikZ
+eq106-8	487	473	389	figures/eq106-8.tex	chapter11.tex	326	TikZ
+eq106-10	488	474	390	figures/eq106-10.tex	chapter11.tex	335	TikZ
+eq106-11	488	474	390	figures/eq106-11.tex	chapter11.tex	344	TikZ
+eq106-12	489	475	390	figures/eq106-12.tex	chapter11.tex	355	TikZ
+disconnected106	489	475	391	figures/disconnected106.tex	chapter11.tex	364	TikZ
+irreducible107	490	476	391	figures/irreducible107.tex	chapter11.tex	385	TikZ
+assignment107	490	476	392	figures/assignment107.tex	chapter11.tex	388	TikZ
+eq107-1	490	476	392	figures/eq107-1.tex	chapter11.tex	392	TikZ
+eq107-3	491	477	392	figures/eq107-3.tex	chapter11.tex	398	TikZ
+external108	493	479	393	figures/external108.tex	chapter11.tex	435	TikZ
+eq108-5	493	479	394	figures/eq108-5.tex	chapter11.tex	440	TikZ
+eq108-10	494	480	394	figures/eq108-10.tex	chapter11.tex	460	TikZ
+eq108-11	494	480	394	figures/eq108-11.tex	chapter11.tex	463	TikZ
+derivative108	494	480	395	figures/derivative108.tex	chapter11.tex	468	TikZ
+eq108-15	495	481	395	figures/eq108-15.tex	chapter11.tex	480	TikZ
+eq109-8	497	483	397	figures/eq109-8.tex	chapter11.tex	519	TikZ
+eq109-9	497	483	397	figures/eq109-9.tex	chapter11.tex	521	TikZ
+eq109-10	498	484	397	figures/eq109-10.tex	chapter11.tex	532	TikZ
+eq109-13	498	484	398	figures/eq109-13.tex	chapter11.tex	541	TikZ
+eq110-1	502	488	400	figures/eq110-1.tex	chapter11.tex	594	TikZ
+eq110-4	502	488	401	figures/eq110-4.tex	chapter11.tex	603	TikZ
+eq110-8	504	490	402	figures/eq110-8.tex	chapter11.tex	628	TikZ
+amplitude110	505	491	403	figures/amplitude110.tex	chapter11.tex	652	TikZ
+eq110-16	506	492	403	figures/eq110-16.tex	chapter11.tex	670	TikZ
+eq111-7	508	494	405	figures/eq111-7.tex	chapter11.tex	718	TikZ
+eq112-2	511	497	408	figures/eq112-2.tex	chapter11.tex	773	TikZ
+eq113-1	515	501	410	figures/eq113-1.tex	chapter12.tex	7	TikZ
+pair113	516	502	410	figures/pair113.tex	chapter12.tex	23	TikZ
+Fig. 19	517	503	412	figures/fig019.tex	chapter12.tex	55	TikZ
+Fig. 20	519	505	413	figures/fig020.tex	chapter12.tex	97	TikZ
+Fig. 21	523	509	416	figures/fig021.tex	chapter12.tex	174	TikZ
+Fig. 22	524	510	417	figures/fig022.tex	chapter12.tex	189	TikZ
+eq117-1	531	517	422	figures/eq117-1.tex	chapter12.tex	327	TikZ
+eq118-5	536	522	426	figures/eq118-5.tex	chapter12.tex	414	TikZ
+eq119-1	538	524	427	figures/eq119-1.tex	chapter12.tex	448	TikZ
+eq121-1	548	534	435	figures/eq121-1.tex	chapter12.tex	637	TikZ
+eq121-2	549	535	435	figures/eq121-2.tex	chapter12.tex	644	TikZ
+eq123-2	558	544	443	figures/eq123-2.tex	chapter12.tex	833	TikZ
+eq125-2	567	553	449	figures/eq125-2.tex	chapter12.tex	1000	TikZ
+eq125-4	568	554	450	figures/eq125-4.tex	chapter12.tex	1007	TikZ
+eq125-9	569	555	451	figures/eq125-9.tex	chapter12.tex	1030	TikZ
+ladder125	570	556	451	figures/ladder125.tex	chapter12.tex	1036	TikZ
+eq125-10	570	556	451	figures/eq125-10.tex	chapter12.tex	1039	TikZ
+eq126-1	573	559	454	figures/eq126-1.tex	chapter12.tex	1101	TikZ
+eq126-2	573	559	454	figures/eq126-2.tex	chapter12.tex	1108	TikZ
+channel126	574	560	455	figures/channel126.tex	chapter12.tex	1128	TikZ
+crossed126	575	561	455	figures/crossed126.tex	chapter12.tex	1136	TikZ
+Fig. 23	578	564	458	figures/fig023.tex	chapter12.tex	1204	TikZ
+eq127-1	580	566	459	figures/eq127-1.tex	chapter12.tex	1236	TikZ
+Fig. 24	586	572	464	figures/fig024.tex	chapter12.tex	1347	Printed data, broken log scale
+eq130-15	603	589	477	figures/eq130-15.tex	chapter12.tex	1712	TikZ
+eq130-16	604	590	478	figures/eq130-16.tex	chapter12.tex	1722	TikZ
+Fig. 25	608	594	482	figures/fig025.tex	chapter12.tex	1807	TikZ
+vertex132a	613	599	485	figures/vertex132a.tex	chapter13.tex	38	TikZ
+vertex132b	614	600	486	figures/vertex132b.tex	chapter13.tex	56	TikZ
+eq132-12	614	600	486	figures/eq132-12.tex	chapter13.tex	66	TikZ
+eq132-13	614	600	487	figures/eq132-13.tex	chapter13.tex	70	TikZ
+eq134-9	620	606	491	figures/eq134-9.tex	chapter13.tex	170	TikZ
+eq134-10	620	606	491	figures/eq134-10.tex	chapter13.tex	181	TikZ
+eq134-11	621	607	492	figures/eq134-11.tex	chapter13.tex	189	TikZ
+eq134-13	622	608	492	figures/eq134-13.tex	chapter13.tex	202	TikZ
+eq135-4	623	609	493	figures/eq135-4.tex	chapter13.tex	232	TikZ
+eq136-1	628	614	497	figures/eq136-1.tex	chapter13.tex	342	TikZ
+eq137-3	631	617	500	figures/eq137-3.tex	chapter13.tex	399	TikZ
+eq137-5	632	618	500	figures/eq137-5.tex	chapter13.tex	413	TikZ
+eq137-6	632	618	500	figures/eq137-6.tex	chapter13.tex	416	TikZ
+eq137-14	634	620	502	figures/eq137-14.tex	chapter13.tex	449	TikZ
+eq138-2	638	624	505	figures/eq138-2.tex	chapter14.tex	15	TikZ
+eq139-2	643	629	509	figures/eq139-2.tex	chapter14.tex	99	TikZ
+eq140-2	646	632	511	figures/eq140-2.tex	chapter14.tex	164	TikZ
+eq140-3	647	633	512	figures/eq140-3.tex	chapter14.tex	169	TikZ
+eq140-5	647	633	512	figures/eq140-5.tex	chapter14.tex	176	TikZ
+eq141-2	650	636	514	figures/eq141-2.tex	chapter14.tex	227	TikZ
+eq142-1	652	638	516	figures/eq142-1.tex	chapter14.tex	276	TikZ
+conversion142	656	642	519	figures/conversion142.tex	chapter14.tex	353	TikZ
+eq144-1	659	645	522	figures/eq144-1.tex	chapter14.tex	439	TikZ

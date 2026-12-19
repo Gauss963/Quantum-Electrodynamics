@@ -1,0 +1,8 @@
+\begin{tikzpicture}[qed]
+\draw[fermion] (1.76,0) node[below] {$\mathbf p_1$} -- node[below] {$\varepsilon$} (0,0) node[below right] {$\mathbf p'$};
+\draw[fermion] (0,0) node[below left] {$\mathbf p''$} -- node[below] {$\varepsilon$} (-1.76,0) node[below] {$\mathbf p_2$};
+\draw[virtual] (0,0)--node[right=4pt] {$0,\mathbf k=\mathbf p''-\mathbf p'$} (0,1.46)
+ node[below left] {$\mathbf p$} node[below right] {$\mathbf p+\mathbf k$};
+\draw[electron,flow=.91] (0,1.46) .. controls (-.88,2.25) and (-.48,2.86) .. (0,2.86) node[above] {$\omega$}
+ .. controls (.48,2.86) and (.88,2.25) .. (0,1.46);
+\end{tikzpicture}

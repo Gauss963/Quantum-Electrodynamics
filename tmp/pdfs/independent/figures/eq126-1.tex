@@ -1,0 +1,12 @@
+\begin{tikzpicture}[qed]
+\foreach \x/\label/\leftleg/\rightleg/\horiz/\vert in {0/a/virtual/virtual/electron/electron,3.8/b/virtual/electron/electron/virtual,7.6/c/electron/electron/virtual/electron}{
+ \begin{scope}[shift={(\x,0)}]
+ \draw[\horiz] (-.58,.58)--(.58,.58) (-.58,-.58)--(.58,-.58);
+ \draw[electron] (-.58,.58)--(-.58,-.58);
+ \draw[\vert] (.58,.58)--(.58,-.58);
+ \foreach \s in {-1,1}{
+ \draw[\leftleg] (-1.32,\s*1.32)--(-.58,\s*.58);
+ \draw[\rightleg] (1.32,\s*1.32)--(.58,\s*.58);}
+ \node at (0,-1.48) {(\label)};
+ \end{scope}}
+\end{tikzpicture}

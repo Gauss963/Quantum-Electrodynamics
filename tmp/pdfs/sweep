@@ -1,0 +1,80 @@
+sub 1 42 442 i n_k), \quad \rho_{0i} = \rho_{\ii 0} = \rho_{00} = 0;\tag{8.1
+sub 2 50 64 \[T_{\ii 0} = \frac{\partial \psi^*}
+sub 5 186 275 (\psi_f^* \nabla \psi_i - \psi_\ii  \nabla \psi^*_f) + \frac{\
+el 5 202 589 drogen atom, where both \emph{E1} and \emph{E2} transitions 
+el 5 209 736 y forbidden by parity for an $E1$ transition, and by the rul
+el 5 219 911 For $E1$ transitions, however, ther
+el 5 219 911 protons ($N = Z$, $A = 2Z$), $E1$ transitions are possible o
+el 5 220 917 The probability of $E1$ transitions in the nucleus
+el 5 220 917 uction in the probability of $E1$ transitions.
+el 6 243 161  which is forbidden for both $E1$ and $M1$ radiation; see \S
+sub 7 292 646 \[(F_{00}, F_{\ii 0}, F_{ik}) \rightarrow (F_
+sub 10 411 868 {x_k}{r^3} \hat{p}_i + \hat{p}_\ii  \frac{x_k}{r^3} \right) \\
+el 10 413 917 bf{v}')^2 \dd \sigma_{\mathrm{el}} \frac{\dd \omega}{\omega}
+el 10 413 918 where $\dd \sigma_{\mathrm{el}} = f^2 \dd o_{\mathbf{p}'}
+el 10 414 921 f the factor $\sigma_{\mathrm{el}}$) occurs here for any $\o
+el 10 414 924 v^{\prime 2}) \sigma_{\mathrm{el}} \frac{\dd \omega}{\omega}
+el 10 414 925 where $\sigma_{\mathrm{el}} = 4\pi f^2$ is the total 
+el 10 414 926 45\pi} \alpha \sigma_{\mathrm{el}} \varepsilon (v/c)^2.\tag{
+rep 10 424 1117 ilon_+^2 - q^2) \sin^2 \theta_- \right. \\ \left. - \frac{2\omega^2}{\kappa_+ \
+rep 10 430 1228 lta_+^2 \delta_-^2) \xi_+ \xi_- \\ &{}- 2(\varepsilon_+^2 + \vareps
+el 10 446 1530 \[M_{fi}^{(\mathrm{el})} = \bar{u}(p') M u(p).\]
+el 10 447 1535 \[M_{fi} = M_{fi}^{(\mathrm{el})} e \sqrt{4\pi} \left( \fr
+el 10 447 1537  \sigma = \dd \sigma_{\mathrm{el}} \cdot 4\pi e^2 \left| \fr
+el 10 447 1539 2 \omega} \dd \sigma_{\mathrm{el}}.\tag{98.7}\]
+el 10 447 1541 2 \omega} \dd \sigma_{\mathrm{el}},\tag{98.8}\]
+el 10 447 1542 cient of $\dd \sigma_{\mathrm{el}}$ is in fact the same as t
+el 10 448 1557 \[M_{fi} = M_{fi}^{(\mathrm{el})} e \sqrt{4\pi} \sum Z \le
+el 10 448 1561 \[M_{fi} = M_{fi}^{(\mathrm{el})} \frac{e \sqrt{4\pi}}{\om
+el 10 448 1563 d} M_{fi} &= M_{fi}^{(\mathrm{el})} \frac{\sqrt{4\pi}}{\omeg
+el 10 448 1565 _\omega = \dd \sigma_{\mathrm{el}} \frac{2e^2}{3\pi} \left( 
+el 10 449 1569 fficient of $M_{fi}^{(\mathrm{el})}$ (98.5). This is easily 
+el 10 449 1579  \sigma = \dd \sigma_{\mathrm{el}} \dd w_1 \dots \dd w_n, \t
+el 10 449 1583 \omega_1) \dd \sigma_{\mathrm{el}}; \tag{98.15}\]
+el 10 450 1591 a \gtrsim \dd \sigma_{\mathrm{el}}$. This, however, means th
+el 10 450 1591 ess than $\dd \sigma_{\mathrm{el}}$. Thus in this case the s
+el 10 450 1594 \[\dd \sigma_{\mathrm{el}} \dd I/\varepsilon.\tag{98
+el 10 450 1602  \sigma = \dd \sigma_{\mathrm{el}} \cdot w(n).\tag{98.21}\]
+el 10 450 1603 n) = 1$, $\dd \sigma_{\mathrm{el}}$ is the total cross-secti
+el 10 451 1606 however, $\dd \sigma_{\mathrm{el}}$ is the purely elastic sc
+el 10 451 1606 ind that $\dd \sigma_{\mathrm{el}}$ calculated by perturbati
+el 10 451 1613 a/\omega) \dd \sigma_{\mathrm{el}},\tag{1}\]
+el 10 451 1621 \[\dd \sigma_{\mathrm{el}} \approx 4Z^2 r_e^2 \frac{
+el 10 452 1633 \sigma &= \dd \sigma_{\mathrm{el}} \cdot \alpha F(\xi) \frac
+el 10 461 1812 \[M_{fi} = M_{fi}^{(\mathrm{el})} \frac{1}{\omega} \left( 
+el 10 461 1816  \sigma = \dd \sigma_{\mathrm{el}} \cdot e^4 \left( \frac{Z_
+el 10 461 1819 $\dd \sigma_{\mathrm{el}}$ is the cross-section for
+el 10 461 1820 {aligned} \dd \sigma_{\mathrm{el}} &= 4(Z_1 Z_2 e^2)^2 M^2 \
+el 12 545 576 \[\dd \sigma = \dd \sigma_{el} \cdot e^2 \left| \frac{p'e
+el 12 545 577 where $\dd \sigma_{el}$ is the cross-section for 
+el 12 545 578 \[\dd \sigma = - \dd \sigma_{el} \cdot e^2 \left( \frac{p'}
+el 12 546 595 \[\dd \sigma = \dd \sigma_{el} \cdot \frac{e^2 \mathbf{q}
+el 12 546 597 \[\dd \sigma = \dd \sigma_{el} \cdot \frac{2\alpha}{3\pi}
+el 12 547 616 da} + F_1 \right] \dd \sigma_{el},\tag{120.11}\]
+el 12 548 633 }^2}{m^2} \right] \dd \sigma_{el}, \quad \mathbf{q}^2 \gg m^
+el 12 555 764 dd \sigma = \dd \sigma_{\text{el}} + \dd \sigma_{\text{el}} 
+el 12 555 764 text{el}} + \dd \sigma_{\text{el}} \int_0^{\omega_{\max }} \
+el 12 555 764  w_\omega + \dd \sigma_{\text{el}} \cdot \frac{1}{2!} \int_0
+el 12 555 765 ful, where $\dd \sigma_{\text{el}}$ is the cross-section for
+el 12 555 765 sumed that $\dd \sigma_{\text{el}}$ itself is calculated as 
+el 12 555 767 oximation, $\dd \sigma_{\text{el}} \sim \alpha^2$. This term
+el 12 555 767 pha^3$) to $\dd \sigma_{\text{el}}$ is to be taken into acco
+el 12 555 767 ication by $\dd \sigma_{\text{el}} \sim \alpha^2$ likewise g
+el 12 556 784 \[\dd \sigma_{\text{el}} \int_0^{\omega_{\max}} \d
+el 13 630 374 ltiplies $\dd \sigma_{\mathrm{el}}$), and the final result i
+el 13 631 387 ^2\omega} \dd \sigma_{\mathrm{el}},\tag{137.1}\]
+el 14 646 159  denoted by $M_{fi}^{(\mathrm{el})}$. In the next approximat
+el 14 646 161 in terms of $M_{fi}^{(\mathrm{el})}$, and that this is true 
+el 14 647 176 \[\ii M_{fi}^{(\mathrm{el})}=\qedgraph{eq140-5}\tag{1
+el 14 648 188 l amplitude $M_{fi}^{(\mathrm{el})}(s, t)$ with the change
+el 14 648 191  \rightarrow M_{fi}^{(\mathrm{el})}(s, t) - 2(kp_1 + kp_2)(\
+el 14 648 191 _2)(\partial M_{fi}^{(\mathrm{el})}/\partial s)_t.\]
+el 14 648 195 rac{\partial M_{fi}^{(\mathrm{el})}}{\partial s} + \dots,\ta
+el 14 648 197 1 k} \right) M_{fi}^{(\mathrm{el})}.\tag{140.9}\]
+el 14 648 201 rac{\partial M_{fi}^{(\mathrm{el})}}{\partial s}.\tag{140.10
+el 14 649 209 \prime\mu})\,M_{fi}^{(\mathrm{el})}.\tag{140.12}\]
+el 14 649 213 t{d}_1)_\mu |M_{fi}^{(\mathrm{el})}|^2.\tag{140.14}\]
+el 14 653 302 titution in (142.4) gives the El transition current:
+el 14 656 369 ame as Problem 1, but for an $El$ nuclear transition.
+el 14 659 426 psilon'_e \dd \sigma_{\mathrm{el}},\tag{143.14}\]
+el 14 659 428 \[\dd \sigma_{\mathrm{el}} = \frac{\alpha^2}{4\varep

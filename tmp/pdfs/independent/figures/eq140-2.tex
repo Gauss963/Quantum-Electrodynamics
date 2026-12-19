@@ -1,0 +1,21 @@
+\begin{tikzpicture}[qed]
+\begin{scope}\draw[photon] (0.92,.859)--(0,1.8) node[above] {$k$};
+\node[vertex,inner sep=2pt] at (0.92,.859) {};
+\draw[electron,flow=.33] (0.92,.859)--(0,0);
+\node[right] at (0.76,.31) {$p_1-k$};
+\draw[electron,flow=.42] (1.66,1.55) node[right] {$p_1$}--(0.92,.859);
+\draw[electron,flow=.42] (1.66,-1.55) node[right] {$p_2$}--(0,0);
+\draw[electron,flow=.68] (0,0)--(-1.66,1.55) node[left] {$p'_1$};
+\draw[electron,flow=.68] (0,0)--(-1.66,-1.55) node[left] {$p'_2$};
+\node[proper,minimum size=9mm,preaction={fill=white}] at (0,0) {};
+\node at (0,-1.82) {(a)};\end{scope}\begin{scope}[xshift=6.3cm]\draw[electron,flow=.42] (1.66,1.55) node[right] {$p_1$}--(0,0);
+\draw[electron,flow=.42] (1.66,-1.55) node[right] {$p_2$}--(0,0);
+\draw[photon] (-0.92,.859)--(0,1.8) node[above] {$k$};
+\node[vertex,inner sep=2pt] at (-0.92,.859) {};
+\draw[electron,flow=.79] (0,0)--(-0.92,.859);
+\node[left] at (-0.76,.31) {$p'_1+k$};
+\draw[electron,flow=.68] (-0.92,.859)--(-1.66,1.55) node[left] {$p'_1$};
+\draw[electron,flow=.68] (0,0)--(-1.66,-1.55) node[left] {$p'_2$};
+\node[proper,minimum size=9mm,preaction={fill=white}] at (0,0) {};
+\node at (0,-1.82) {(b)};\end{scope}
+\end{tikzpicture}

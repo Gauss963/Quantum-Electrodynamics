@@ -1,0 +1,13 @@
+\begin{tikzpicture}[qed,yscale=-1]
+\foreach \x/\s in {0/-1,5.8/1}{
+ \begin{scope}[xshift=\x cm]
+ \draw[fermion] (1.71,.45) node[right] {$p_2$} -- (.57,.45);
+ \draw[fermion] (.57,.45) -- (-.57,.45);
+ \draw[fermion] (-.57,.45) -- (-1.71,.45) node[left] {$p'_2$};
+ \draw[virtual] ({-.57*\s},.45) -- ({-.57*\s},-.45);
+ \draw[photon] ({.57*\s},.45) -- ({.57*\s},1.35) node[right] {$k$};
+ \draw[fermion] ({-.57*\s+1.1},-.45) node[right] {$p_1$} -- ({-.57*\s},-.45);
+ \draw[fermion] ({-.57*\s},-.45) -- ({-.57*\s-1.1},-.45) node[left] {$p'_1$};
+ \end{scope}
+}
+\end{tikzpicture}

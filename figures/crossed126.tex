@@ -1,0 +1,9 @@
+\begin{tikzpicture}[qed]
+\draw[fermion] (1.48,0) to[bend right=47] node[above] {$q-k_4$} (-1.48,0);
+\draw[fermion] (-1.48,0) to[bend right=47] node[below] {$q-k_2$} (1.48,0);
+\draw[electron,flow=.82] (-1.48,0)--(-2.5,1) node[left] {$k_3$};
+\draw[electron,flow=.42] (-2.5,-1) node[left] {$k_1$}--(-1.48,0);
+\draw[electron,flow=.42] (2.5,1) node[right] {$k_2$}--(1.48,0);
+\draw[electron,flow=.82] (1.48,0)--(2.5,-1) node[right] {$k_4$};
+\foreach \x in {-1.48,1.48}\node[blob] at (\x,0) {};
+\end{tikzpicture}

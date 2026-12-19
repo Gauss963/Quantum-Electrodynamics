@@ -2,6 +2,7 @@
 """Rebuild a single chapter with its full-book section and figure numbers."""
 import argparse
 from pathlib import Path
+import re
 import subprocess
 
 parser = argparse.ArgumentParser(description=__doc__)
@@ -20,7 +21,7 @@ driver.write_text(preamble + r'''\begin{document}
 \setcounter{figure}{%d}
 \input{chapter%d}
 \end{document}
-''' % (n-1, 1 + before.count(r'\section{'), before.count(r'\label{fig:'), n), encoding='utf-8')
+''' % (n-1, 1 + len(re.findall(r'^\\section(?:\[|\{)', before, re.M)), before.count(r'\label{fig:'), n), encoding='utf-8')
 subprocess.run(['tectonic', '-Z', f'search-path={root}', '--keep-logs', str(driver)],
                cwd=root, check=True)
 print(driver.with_suffix('.pdf'))

@@ -1,0 +1,7 @@
+\begin{tikzpicture}[mechanics]
+  \draw[Guide] (-.6,0)--(7,0) node[right] {$s$} (0,-.52)--(0,5.6) node[above] {$t$};
+  \draw[guide] (1,0) node[below,black] {$4m^2$}--(1,5.5) (0,1) node[left,black] {$4m^2$}--(6.85,1);
+  \path[fill=FieldTeal!10,postaction={pattern=north east lines,pattern color=FieldTeal!76}]
+    (1.25,5)--(6,5)--(6,1.2) plot[domain=6:1.25,samples=130] (\x,{\x/(\x-1)})--cycle;
+  \draw[track] plot[domain=1.25:6,samples=130] (\x,{\x/(\x-1)});
+\end{tikzpicture}

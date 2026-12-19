@@ -1,0 +1,38 @@
+\begin{tikzpicture}[qed,scale=.88]
+\begin{scope}[shift={(0,0)}]
+\draw[electron,line width=1.42pt] (0.0,0) to[bend left=60] (1.62,0);
+\draw[electron,line width=1.42pt] (0.0,0) to[bend right=60] (1.62,0);
+\draw[electron,flow=.41] (2.4000000000000004,0.8)--(1.62,0);
+\draw[electron,flow=.82] (0,0)--(-0.78,0.8);
+\draw[electron,flow=.82] (1.62,0)--(2.4000000000000004,-0.8);
+\draw[electron,flow=.41] (-0.78,-0.8)--(0,0);
+\node[blob,minimum size=7.8mm] at (0.0,0) {};
+\node[proper,preaction={fill=white},minimum size=7.8mm] at (1.62,0) {};
+\end{scope}
+\node at (2.91,0) {$=$};
+\begin{scope}[shift={(4.21,0)}]
+\draw[electron,line width=1.42pt] (0.0,0) to[bend left=60] (1.62,0);
+\draw[electron,line width=1.42pt] (0.0,0) to[bend right=60] (1.62,0);
+\draw[electron,flow=.41] (2.4000000000000004,0.8)--(1.62,0);
+\draw[electron,flow=.82] (0,0)--(-0.78,0.8);
+\draw[electron,flow=.82] (1.62,0)--(2.4000000000000004,-0.8);
+\draw[electron,flow=.41] (-0.78,-0.8)--(0,0);
+\node[blob,minimum size=7.8mm] at (0.0,0) {};
+\node[blob,minimum size=7.8mm] at (1.62,0) {};
+\end{scope}
+\node at (7.13,0) {$+$};
+\begin{scope}[shift={(8.44,0)}]
+\draw[electron,line width=1.42pt] (0.0,0) to[bend left=60] (1.62,0);
+\draw[electron,line width=1.42pt] (0.0,0) to[bend right=60] (1.62,0);
+\draw[electron,line width=1.42pt] (1.62,0) to[bend left=60] (3.24,0);
+\draw[electron,line width=1.42pt] (1.62,0) to[bend right=60] (3.24,0);
+\draw[electron,flow=.41] (4.0200000000000005,0.8)--(3.24,0);
+\draw[electron,flow=.82] (0,0)--(-0.78,0.8);
+\draw[electron,flow=.82] (3.24,0)--(4.0200000000000005,-0.8);
+\draw[electron,flow=.41] (-0.78,-0.8)--(0,0);
+\node[blob,minimum size=7.8mm] at (0.0,0) {};
+\node[blob,minimum size=7.8mm] at (1.62,0) {};
+\node[blob,minimum size=7.8mm] at (3.24,0) {};
+\end{scope}
+\node at (13.08,0) {$+\dots$};
+\end{tikzpicture}

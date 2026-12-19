@@ -1,0 +1,6 @@
+\begin{tikzpicture}[qed]
+\draw[electron] (-1.22,0) -- node[below] {$p$} (1.22,0);
+\foreach \s/\t in {-1/I,1/II}{
+  \foreach \y in {-.68,0,.68}\draw[electron] (1.22*\s,0)--(2.33*\s,\y);
+  \node[circle,draw=BodyBlue,fill=white,minimum size=8mm,thick] at (1.22*\s,0) {\t};}
+\end{tikzpicture}

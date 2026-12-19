@@ -1,0 +1,145 @@
+section	title	chapter	scan	folio	pdf	file	line
+1	The uncertainty principle in the relativistic case	0	15	1	14	introduction.tex	4
+2	Quantization of the free electromagnetic field	1	19	5	17	chapter1.tex	4
+3	Photons	1	24	10	21	chapter1.tex	109
+4	Gauge invariance	1	26	12	23	chapter1.tex	149
+5	The electromagnetic field in quantum theory	1	28	14	24	chapter1.tex	184
+6	The angular momentum and parity of the photon	1	30	16	25	chapter1.tex	211
+7	Spherical waves of photons	1	33	19	27	chapter1.tex	254
+8	The polarization of the photon	1	38	24	31	chapter1.tex	363
+9	A two-photon system	1	43	29	36	chapter1.tex	477
+10	The wave equation for particles with spin zero	2	47	33	39	chapter2.tex	4
+11	Particles and antiparticles	2	51	37	42	chapter2.tex	87
+12	Strictly neutral particles	2	55	41	45	chapter2.tex	153
+13	The transformations C, P and T	2	58	44	47	chapter2.tex	208
+14	The wave equation for a particle with spin one	2	64	50	52	chapter2.tex	326
+15	The wave equation for particles with higher integral spins	2	67	53	55	chapter2.tex	405
+16	Helicity states of a particle	2	69	55	56	chapter2.tex	446
+17	Four-dimensional spinors	3	76	62	62	chapter3.tex	4
+18	The relation between spinors and 4-vectors	3	78	64	64	chapter3.tex	59
+19	Inversion of spinors	3	82	68	67	chapter3.tex	136
+20	Dirac's equation in the spinor representation	3	87	73	70	chapter3.tex	240
+21	The symmetrical form of Dirac's equation	3	89	75	72	chapter3.tex	292
+22	Algebra of Dirac matrices	3	94	80	77	chapter3.tex	415
+23	Plane waves	3	98	84	79	chapter3.tex	484
+24	Spherical waves	3	102	88	82	chapter3.tex	565
+25	The relation between the spin and the statistics	3	105	91	85	chapter3.tex	642
+26	Charge conjugation and time reversal of spinors	3	108	94	87	chapter3.tex	703
+27	Internal symmetry of particles and antiparticles	3	113	99	91	chapter3.tex	815
+28	Bilinear forms	3	115	101	93	chapter3.tex	871
+29	The polarization density matrix	3	120	106	97	chapter3.tex	967
+30	Neutrinos	3	125	111	101	chapter3.tex	1075
+31	The wave equation for a particle with spin 3/2	3	129	115	104	chapter3.tex	1157
+32	Dirac's equation for an electron in an external field	4	132	118	106	chapter4.tex	4
+33	Expansion in powers of 1/c	4	136	122	109	chapter4.tex	88
+34	Fine structure of levels of the hydrogen atom	4	140	126	112	chapter4.tex	172
+35	Motion in a centrally symmetric field	4	142	128	114	chapter4.tex	217
+36	Motion in a Coulomb field	4	147	133	117	chapter4.tex	304
+37	Scattering in a centrally symmetric field	4	154	140	122	chapter4.tex	431
+38	Scattering in the ultra-relativistic case	4	156	142	124	chapter4.tex	473
+39	The continuous-spectrum wave functions for scattering in a Coulomb field	4	158	144	126	chapter4.tex	516
+40	An electron in the field of an electromagnetic plane wave	4	162	148	129	chapter4.tex	589
+41	Motion of spin in an external field	4	165	151	131	chapter4.tex	663
+42	Neutron scattering in an electric field	4	171	157	136	chapter4.tex	787
+43	The electromagnetic interaction operator	5	173	159	138	chapter5.tex	4
+44	Emission and absorption	5	175	161	140	chapter5.tex	53
+45	Dipole radiation	5	178	164	142	chapter5.tex	106
+46	Electric multipole radiation	5	180	166	143	chapter5.tex	148
+47	Magnetic multipole radiation	5	185	171	147	chapter5.tex	244
+48	Angular distribution and polarization of the radiation	5	187	173	149	chapter5.tex	299
+49	Radiation from atoms: the electric type	5	195	181	155	chapter5.tex	454
+50	Radiation from atoms: the magnetic type	5	200	186	159	chapter5.tex	550
+51	Radiation from atoms: the Zeeman and Stark effects	5	203	189	162	chapter5.tex	602
+52	Radiation from atoms: the hydrogen atom	5	206	192	164	chapter5.tex	668
+53	Radiation from diatomic molecules: electronic spectra	5	211	197	169	chapter5.tex	774
+54	Radiation from diatomic molecules: vibrational and rotational spectra	5	217	203	174	chapter5.tex	874
+55	Radiation from nuclei	5	219	205	175	chapter5.tex	897
+56	The photoelectric effect: non-relativistic case	5	221	207	177	chapter5.tex	949
+57	The photoelectric effect: relativistic case	5	226	212	181	chapter5.tex	1050
+58	Photodisintegration of the deuteron	5	230	216	184	chapter5.tex	1127
+59	The scattering tensor	6	235	221	188	chapter6.tex	4
+60	Scattering by freely oriented systems	6	245	231	196	chapter6.tex	199
+61	Scattering by molecules	6	251	237	201	chapter6.tex	336
+62	Natural width of spectral lines	6	254	240	204	chapter6.tex	396
+63	Resonance fluorescence	6	258	244	207	chapter6.tex	465
+64	The scattering amplitude	7	261	247	209	chapter7.tex	4
+65	Reactions involving polarized particles	7	266	252	213	chapter7.tex	110
+66	Kinematic invariants	7	270	256	216	chapter7.tex	191
+67	Physical regions	7	272	258	218	chapter7.tex	237
+68	Expansion in partial amplitudes	7	278	264	225	chapter7.tex	371
+69	Symmetry of helicity scattering amplitudes	7	282	268	227	chapter7.tex	434
+70	Invariant amplitudes	7	288	274	232	chapter7.tex	561
+71	The unitarity condition	7	292	278	236	chapter7.tex	657
+72	The chronological product	8	297	283	240	chapter8.tex	4
+73	Feynman diagrams for electron scattering	8	300	286	242	chapter8.tex	65
+74	Feynman diagrams for photon scattering	8	306	292	247	chapter8.tex	169
+75	The electron propagator	8	309	295	249	chapter8.tex	224
+76	The photon propagator	8	314	300	253	chapter8.tex	311
+77	General rules of the diagram technique	8	318	304	256	chapter8.tex	414
+78	Crossing invariance	8	325	311	261	chapter8.tex	531
+79	Virtual particles	8	326	312	262	chapter8.tex	548
+80	Scattering of an electron in an external field	9	331	317	266	chapter9.tex	4
+81	Scattering of electrons and positrons by an electron	9	335	321	269	chapter9.tex	86
+82	Ionization losses of fast particles	9	344	330	277	chapter9.tex	264
+83	Breit's equation	9	350	336	282	chapter9.tex	405
+84	Positronium	9	357	343	288	chapter9.tex	547
+85	The interaction of atoms at large distances	9	361	347	291	chapter9.tex	624
+86	Scattering of a photon by an electron	10	368	354	296	chapter10.tex	4
+87	Scattering of a photon by an electron. Polarization effects	10	373	359	300	chapter10.tex	122
+88	Two-photon annihilation of an electron pair	10	382	368	307	chapter10.tex	264
+89	Annihilation of positronium	10	385	371	310	chapter10.tex	337
+90	Synchrotron radiation	10	390	376	313	chapter10.tex	427
+91	Pair production by a photon in a magnetic field	10	400	386	321	chapter10.tex	626
+92	Electron-nucleus bremsstrahlung. The non-relativistic case	10	403	389	323	chapter10.tex	680
+93	Electron-nucleus bremsstrahlung. The relativistic case	10	414	400	332	chapter10.tex	927
+94	Pair production by a photon in the field of a nucleus	10	424	410	340	chapter10.tex	1114
+95	Exact theory of pair production in the ultra-relativistic case	10	427	413	342	chapter10.tex	1167
+96	Exact theory of bremsstrahlung in the ultra-relativistic case	10	433	419	348	chapter10.tex	1281
+97	Electron–electron bremsstrahlung in the ultra-relativistic case	10	440	426	353	chapter10.tex	1411
+98	Emission of soft photons in collisions	10	445	431	356	chapter10.tex	1500
+99	The method of equivalent photons	10	452	438	362	chapter10.tex	1638
+100	Pair production in collisions between particles	10	458	444	367	chapter10.tex	1760
+101	Emission of a photon by an electron in the field of a strong electromagnetic wave	10	463	449	371	chapter10.tex	1848
+102	Field operators in the Heisenberg representation	11	470	456	376	chapter11.tex	4
+103	The exact photon propagator	11	473	459	378	chapter11.tex	58
+104	The self-energy function of the photon	11	479	465	383	chapter11.tex	179
+105	The exact electron propagator	11	482	468	385	chapter11.tex	241
+106	Vertex parts	11	486	472	388	chapter11.tex	304
+107	Dyson's equations	11	490	476	391	chapter11.tex	378
+108	Ward's identity	11	492	478	393	chapter11.tex	419
+109	Electron propagators in an external field	11	495	481	395	chapter11.tex	484
+110	Physical conditions for renormalization	11	501	487	400	chapter11.tex	586
+111	Analytical properties of photon propagators	11	507	493	404	chapter11.tex	693
+112	Regularization of Feynman integrals	11	510	496	407	chapter11.tex	749
+113	Calculation of the polarization operator	12	515	501	410	chapter12.tex	4
+114	Radiative corrections to Coulomb's law	12	518	504	413	chapter12.tex	77
+115	Calculation of the imaginary part of the polarization operator from the Feynman integral	12	522	508	415	chapter12.tex	146
+116	Electromagnetic form factors of the electron	12	527	513	419	chapter12.tex	241
+117	Calculation of electron form factors	12	531	517	422	chapter12.tex	324
+118	Anomalous magnetic moment of the electron	12	535	521	425	chapter12.tex	397
+119	Calculation of the mass operator	12	538	524	427	chapter12.tex	445
+120	Emission of soft photons with non-zero mass	12	543	529	431	chapter12.tex	545
+121	Electron scattering in an external field in the second Born approximation	12	548	534	435	chapter12.tex	634
+122	Radiative corrections to electron scattering in an external field	12	554	540	439	chapter12.tex	750
+123	Radiative shift of atomic levels	12	558	544	442	chapter12.tex	822
+124	Radiative shift of mesic-atom levels	12	565	551	448	chapter12.tex	961
+125	The relativistic equation for bound states	12	566	552	449	chapter12.tex	984
+126	The double dispersion relation	12	573	559	454	chapter12.tex	1098
+127	Photon-photon scattering	12	580	566	459	chapter12.tex	1231
+128	Coherent scattering of a photon in the field of a nucleus	12	587	573	465	chapter12.tex	1380
+129	Radiative corrections to the electromagnetic field equations	12	589	575	467	chapter12.tex	1421
+130	Photon splitting in a magnetic field	12	599	585	474	chapter12.tex	1616
+131	Calculation of integrals over four-dimensional regions	12	606	592	480	chapter12.tex	1757
+132	Asymptotic form of the photon propagator for large momenta	13	611	597	484	chapter13.tex	4
+133	The relation between unrenormalized and actual charges	13	615	601	487	chapter13.tex	81
+134	Asymptotic form of the scattering amplitudes at high energies	13	617	603	489	chapter13.tex	126
+135	Separation of the double-logarithmic terms in the vertex operator	13	622	608	493	chapter13.tex	208
+136	Double-logarithmic asymptotic form of the vertex operator	13	628	614	497	chapter13.tex	339
+137	Double-logarithmic asymptotic form of the electron-muon scattering amplitude	13	630	616	499	chapter13.tex	381
+138	Electromagnetic form factors of hadrons	14	638	624	505	chapter14.tex	4
+139	Electron-hadron scattering	14	643	629	509	chapter14.tex	94
+140	The low-energy theorem for bremsstrahlung	14	646	632	511	chapter14.tex	157
+141	The low-energy theorem for photon-hadron scattering	14	649	635	514	chapter14.tex	218
+142	Multipole moments of hadrons	14	652	638	516	chapter14.tex	273
+143	Inelastic electron-hadron scattering	14	657	643	520	chapter14.tex	382
+144	Hadron formation from an electron-positron pair	14	659	645	522	chapter14.tex	435

@@ -1,11 +1,3 @@
-numbering 105 [1, 2, 3, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
-numbering 106 [1, 2, 3, 5, 6, 9, 13, 14, 15, 16, 17]
-numbering 107 [2, 4, 5, 6]
-numbering 108 [1, 2, 3, 4, 6, 7, 8, 9, 12, 13, 14]
-numbering 109 [1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27]
-numbering 110 [2, 3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20]
-numbering 111 [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13]
-numbering 112 [1, 3, 4, 5, 6, 7, 8, 9]
 470 depen dence schrodinger eikt | schr dinger
 math 470 e^2
 471 schrodinger func tion equa dvjv | schr dinger aligned function
@@ -29,30 +21,33 @@ math 480 \begin{aligned} \Pi(x - x') &= \frac{4\pi}{3} \ii e^2 \langle 0 | \math
 math 481 \Pi(\xi) = \frac{4\pi \ii e^2}{3} \sum_n \langle 0|j_\mu(0)|n\rangle \langle n|j^\mu(
 math 481 \rho(k^2) = -\frac{4\pi e^2}{3} (2\pi)^3 \sum_n \langle 0|j_\mu(0)|n\rangle \langle 0
 482  | aligned
-483 fint mrrjxwnxisio imik | 
+483 fint mrrjxwnxisio imik | tadpole
 math 483 e^2
 math 483 e^4
 math 483 e^4
 484 perturbationtheory transfromation stuv tdmx writtent | aligned perturbation theory written
 485 ssftfj dpdld teie | aligned
-math 485 \begin{aligned} & \langle 0 | T \e^{ie\delta\chi(x)} \e^{-ie\delta\chi(x')} | 0 \rang
+math 485 \begin{aligned} & \langle 0 | \mathrm{T} \e^{ie\delta\chi(x)} \e^{-ie\delta\chi(x')} 
 math 485 \mathscr{G} \rightarrow \mathscr{G} + \delta\mathscr{G}, \quad \delta\mathscr{G} = \i
-math 485 \delta\mathscr{G}(p) = \ii e^2 \int d^{(i)}(q) [\mathscr{G}(p) - \mathscr{G}(p - q)] 
+math 485 \delta\mathscr{G}(p) = \ii e^2 \int d^{(l)}(q) [\mathscr{G}(p) - \mathscr{G}(p - q)] 
 486 tauxi | 
 487 ierv | 
 489 kikjm kimm irnr rkum | aligned
-490 scat tering imfi ieyik irreduci | 
+490 scat tering imfi ieyik irreduci | assignment
 491 becomest iksi ieyvkik | becomes aligned
-math 491 \begin{aligned} \mathcal{M}(p) &= G^{-1}(p) - \mathscr{G}^{-1}(p) \\ &= -\ii e^2 \int
+math 491 \begin{aligned} \mathscr{M}(p) &= G^{-1}(p) - \mathscr{G}^{-1}(p) \\ &= -\ii e^2 \int
 math 491 \begin{aligned} \frac{\mathscr{P}_{\mu\nu}(k)}{4\pi} &= D^{-1}_{\mu\nu}(k) - \mathscr
 492 infinitesi | aligned
 math 492 G^{-1}(p)\mathscr{G}(p) = 1 - \ii e^2 \int \gamma^\nu \mathscr{G}(p+k) \Gamma^\mu(p+k
 494 trans formation lldp | transformation
 495 airier differen tiating wdfc ieis | differentiating
-math 495 \ii e^2\mathcal{S}
+math 495 \ii e^2\mathscr{S}
 496 rections represen tation fctfxr tilf eihl ihlf eyam | corrections aligned
-497 represen tation | 
+497 represen tation | gathered aligned
 math 497 e^2
+math 497 \begin{gathered}\qedgraph{eq109-9}\\
+\begin{aligned}
+ &=e^2\iiint G^{(e)}(\varepsilon
 498 dcollrr | aligned
 499  | aligned cases
 500 schrodinger electronpositron integrodifferential eyaw ifjv | schr dinger cases integro differential
@@ -60,7 +55,7 @@ math 497 e^2
 math 502 U = e^2/r
 math 502 e^2\mathscr{D}(k^2)
 503 pertur bation renor malization pagator | 
-math 503 4\pi e^2/k^2
+math 503 4\pi e^2/\mathbf k^2
 math 503 e_c^2 \mathscr{D}(k^2) \rightarrow 4\pi e^2/k^2
 math 503 e_c^2 Z = e^2
 504 variance | invariance
@@ -71,4 +66,4 @@ math 503 e_c^2 Z = e^2
 512 dptl | 
 math 512 -4\pi \ii e^2 \int \frac{\gamma^\nu(\gamma f)\gamma^\mu(\gamma f)\gamma_\nu}{f^2 \cdo
 513 feyn firstapproximation unam biguous | unambiguous
-11 514 147 tags 11 sections 0 problems 0 solutions
+11 514 170 tags 11 sections 0 problems 0 solutions

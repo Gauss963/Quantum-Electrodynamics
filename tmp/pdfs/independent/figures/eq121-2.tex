@@ -1,0 +1,19 @@
+\begin{tikzpicture}[qed]
+\draw[photon] (0,1.02)--node[right=2pt] {$q$} (0,0);
+\draw[fermion] (.92,-.89) node[below] {$p$}--(0,0);
+\draw[fermion] (0,0)--(-.92,-.89) node[below] {$p'$};
+\draw[fermion] (0,2.17) to[bend right=56] (0,1.02);
+\draw[fermion] (0,1.02) to[bend right=56] (0,2.17);
+\draw[photon] (0,3.16)--node[right=2pt] {$q$} (0,2.17);
+\node at (0,-1.52) {(a)};
+\begin{scope}[shift={(4.27,0)}]
+\draw[photon] (0,3.16)--node[right=2pt] {$q$} (0,2.17);
+\draw[fermion] (1.8,-.89) node[below] {$p$}--(1.35,-.125);
+\draw[fermion] (1.35,-.125)--(0,2.17);
+\draw[fermion] (0,2.17)--(-1.35,-.125);
+\draw[fermion] (-1.35,-.125)--(-1.8,-.89) node[below] {$p'$};
+\draw[photon] (1.35,-.125)--node[below=2pt] {$k$} (-1.35,-.125);
+\node at (0,-1.52) {(b)};
+\end{scope}
+\draw[decorate,decoration={brace,amplitude=5pt}] (4.27,-1.78)--node[below=5pt] {$M^{(3)}$} (0,-1.78);
+\end{tikzpicture}

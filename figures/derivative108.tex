@@ -1,0 +1,33 @@
+\begin{tikzpicture}[qed,font=\footnotesize]
+\node at (-5.13,2.5) {$\dfrac{\partial}{\partial k^\mu}\Bigg\{$};
+\begin{scope}[shift={(-2.33,2.5)}]
+\draw[photon] (-1.31,0)--node[above] {$k$} (-2.12,0);
+\draw[photon] (2.12,0)--node[above] {$k$} (1.31,0);
+\foreach \x in {-.89,.89}{
+ \begin{scope}[shift={(\x,0)}]
+ \draw[fermion] (.42,0)--(0,.68);
+ \draw[fermion] (0,.68)--(-.42,0);
+ \draw[fermion] (-.42,0)--(0,-.68);
+ \draw[fermion] (0,-.68)--(.42,0);
+ \end{scope}}
+\draw[virtual] (-.89,.68)--node[above] {$k-q_1-q_2$} (.89,.68)
+ (-.47,0)--node[above] {$q_2$} (.47,0)
+ (-.89,-.68)--node[above] {$q_1$} (.89,-.68);
+\node at (2.48,0) {$\Bigg\}$};
+\end{scope}
+\foreach \x/\op in {-4.05/=,0/+,4.05/+}{
+ \begin{scope}[shift={(\x,0)}]
+ \node at (-2,0) {$\op$};
+ \draw[virtual] (-1.77,0)--(-1.16,0) (-.43,0)--(.43,0) (1.16,0)--(1.77,0) (-.79,-.59)--(.79,-.59);
+ \draw[electron] (-1.16,0)--(-.79,-.59)--(-.43,0) (.43,0)--(.79,-.59)--(1.16,0);
+ \end{scope}}
+\begin{scope}[shift={(-4.05,0)}]
+\draw[electron] (-1.16,0)--(-.79,.59)--(-.43,0) (.43,0)--(.79,.59)--(1.16,0);
+\draw[virtual] (-.79,.59)--(0,1.03)--(.79,.59) (0,1.03)--node[right] {$k'=0$} (0,1.53);
+\end{scope}
+\foreach \x/\s in {0/1,4.05/-1}{
+ \begin{scope}[shift={(\x,0)},xscale=\s]
+ \draw[electron] (-1.16,0)--(-.95,.59)--(-.62,.59)--(-.43,0) (.43,0)--(.79,.59)--(1.16,0);
+ \draw[virtual] (-.62,.59)--(.79,.59) (-.95,.59)--node[right] {$k'=0$} (-.95,1.14);
+ \end{scope}}
+\end{tikzpicture}

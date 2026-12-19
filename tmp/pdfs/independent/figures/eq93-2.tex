@@ -1,0 +1,11 @@
+\begin{tikzpicture}[qed,font=\normalsize]
+\foreach \x/\s/\f in {0/-1/f',5/1/f}{
+ \begin{scope}[xshift=\x cm]
+ \draw[fermion] (1.48,-.93) node[right] {$p$} -- (.65,0);
+ \draw[fermion] (.65,0) -- node[below=2pt] {$\f$} (-.65,0);
+ \draw[fermion] (-.65,0) -- (-1.48,-.93) node[left] {$p'$};
+ \draw[photon] ({.65*\s},0) -- ({1.48*\s},.93) node[above] {$k$};
+ \draw[photon] ({-1.48*\s},.93) node[above] {$q$} -- ({-.65*\s},0);
+ \end{scope}
+}
+\end{tikzpicture}

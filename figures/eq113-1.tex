@@ -1,0 +1,9 @@
+\begin{tikzpicture}[qed]
+\draw[photon] (2.32,0)--node[below=1pt] {$k$} (.85,0);
+\draw[photon] (-.85,0)--node[below=1pt] {$k$} (-2.32,0);
+\draw[electron,flow=.78] (.85,0) to[bend right=56] coordinate[midway] (T) (-.85,0);
+\draw[electron,flow=.78] (-.85,0) to[bend right=56] coordinate[midway] (B) (.85,0);
+\foreach \c in {T,B}\draw[black,thick] (\c) ++(-.07,-.07)--++(.14,.14) (\c) ++(-.07,.07)--++(.14,-.14);
+\node[above=2pt] at (T) {$p$};
+\node[below=2pt] at (B) {$p-k$};
+\end{tikzpicture}

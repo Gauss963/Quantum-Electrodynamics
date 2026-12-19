@@ -1,0 +1,14 @@
+\begin{tikzpicture}[qed]
+\draw[photon] (1.56,0)--(.55,0);
+\draw[photon] (-.55,0)--(-1.56,0);
+\draw[FieldTeal,thick] (-.55,-.5) rectangle (.55,.5);
+\node at (0,0) {$\frac{\ii\mathscr P}{4\pi}$};
+\node at (2,0) {$\approx$};
+\begin{scope}[shift={(4.05,0)}]
+\qedloop00
+\node[above] at (0,.33) {$p+k$};
+\node[below] at (0,-.33) {$p$};
+\draw[photon] (1.63,0)--(.66,0);
+\draw[photon] (-.66,0)--(-1.63,0);
+\end{scope}
+\end{tikzpicture}

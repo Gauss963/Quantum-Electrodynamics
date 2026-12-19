@@ -1,0 +1,16 @@
+\begin{tikzpicture}[qed,font=\normalsize]
+\node[left] at (-2.22,0) {$4\pi e^2\bar u_2(\gamma e_2^*)G(f)(\gamma e_1)u_1 = {}$};
+\draw[fermion] (1.87,-.98) node[below] {$p_1$} -- (.88,0);
+\draw[photon] (1.87,.98) node[above] {$k_1$} -- (.88,0);
+\draw[fermion] (.88,0)--node[below=3pt] {$f=p_1+k_1$} (-.88,0);
+\draw[fermion] (-.88,0)--(-1.87,-.98) node[below] {$p_2$};
+\draw[photon] (-.88,0)--(-1.87,.98) node[above] {$k_2$};
+\begin{scope}[yshift=-3.04cm]
+\node[left] at (-2.22,0) {$4\pi e^2\bar u_2(\gamma e_1)G(f')(\gamma e_2^*)u_1 = {}$};
+\draw[fermion] (1.33,-1.17) node[right] {$p_1$} -- (0,-.58);
+\draw[photon] (0,-.58)--(-1.33,-1.17) node[left] {$k_2$};
+\draw[fermion] (0,-.58)--node[right=3pt] {$f'=p_1-k_2$} (0,.58);
+\draw[fermion] (0,.58)--(-1.33,1.17) node[left] {$p_2$};
+\draw[photon] (1.33,1.17) node[right] {$k_1$} -- (0,.58);
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,31 @@
+\begin{tikzpicture}[qed,inner sep=0pt,font=\normalsize]
+% Each of the four Wick contractions is drawn with the same eight operators.
+\newcommand{\contractions}[4]{%
+ \node (a) at (0,0) {$a_3$};
+ \node (b) at (.34,0) {$a_4$};
+ \node at (.57,0) {$( $};
+ \node (c) at (.79,0) {$\bar\psi$};
+ \node at (1.12,0) {$\gamma^\mu$};
+ \node (d) at (1.47,0) {$\psi$};
+ \node at (1.78,0) {$)($};
+ \node (e) at (2.06,0) {$\bar\psi'$};
+ \node at (2.43,0) {$\gamma^\nu$};
+ \node (f) at (2.82,0) {$\psi'$};
+ \node at (3.11,0) {$)$};
+ \node (g) at (3.4,0) {$a_2^+$};
+ \node (h) at (3.88,0) {$a_1^+$};
+ \foreach \x/\y in {#1/c,d/#2}{
+  \draw[BodyBlue,semithick] (\x.center) ++(0,.25) -- ++(0,.13) -| ($(\y.center)+(0,.25)$);}
+ \foreach \x/\y in {#3/e,f/#4}{
+  \draw[FieldTeal,semithick] (\x.center) ++(0,-.2) -- ++(0,-.13) -| ($(\y.center)+(0,-.2)$);}
+}
+\node[left] at (-.25,0) {$(73.5)={}$};
+\contractions{b}{g}{a}{h}
+\node at (4.38,0) {$+$};
+\begin{scope}[xshift=4.86cm]\contractions{a}{h}{b}{g}\end{scope}
+\node at (-.49,-1.03) {$+$};
+\begin{scope}[yshift=-1.03cm]\contractions{a}{g}{b}{h}\end{scope}
+\node at (4.38,-1.03) {$+$};
+\begin{scope}[xshift=4.86cm,yshift=-1.03cm]\contractions{b}{h}{a}{g}\end{scope}
+\node at (9.07,-1.03) {$,$};
+\end{tikzpicture}

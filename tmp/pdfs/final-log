@@ -1,0 +1,13 @@
+note: Running TeX ...
+note: Rerunning TeX because "main.aux" changed ...
+warning: chapter8:126: Overfull \vbox (0.27185pt too high) has occurred while \output is active
+note: Rerunning TeX because "main.aux" changed ...
+warning: chapter8:126: Overfull \vbox (0.27185pt too high) has occurred while \output is active
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `tmp/pdfs/final/main.pdf` (2.762068748474121 MiB)
+note: Writing `tmp/pdfs/final/cover.aux` (770 B)
+note: Writing `tmp/pdfs/final/main.aux` (28.69140625 KiB)
+note: Writing `tmp/pdfs/final/main.out` (39.798828125 KiB)
+note: Writing `tmp/pdfs/final/main.toc` (15.6533203125 KiB)
+note: Writing `tmp/pdfs/final/main.log` (48.015625 KiB)

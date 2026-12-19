@@ -1,0 +1,16 @@
+chapter	title	file	first_section	last_section	first_scan	last_scan	first_pdf	last_pdf	tags	figures	solutions	standalone_pages
+0	Introduction	introduction.tex	1	1	15	18	14	16	5	0	0	
+1	Photons	chapter1.tex	2	9	19	46	17	38	84	0	1	22
+2	Bosons	chapter2.tex	10	16	47	75	39	61	107	0	1	23
+3	Fermions	chapter3.tex	17	31	76	131	62	105	245	0	7	44
+4	Particles in an External Field	chapter4.tex	32	42	132	172	106	137	127	0	6	32
+5	Radiation	chapter5.tex	43	58	173	234	138	187	199	4	8	49
+6	Scattering of Radiation	chapter6.tex	59	63	235	260	188	208	69	0	6	21
+7	The Scattering Matrix	chapter7.tex	64	71	261	296	209	239	134	8	6	31
+8	Invariant Perturbation Theory	chapter8.tex	72	79	297	330	240	265	106	17	0	26
+9	Interaction of Electrons	chapter9.tex	80	85	331	367	266	295	121	4	12	30
+10	Interaction of Electrons with Photons	chapter10.tex	86	101	368	469	296	375	341	20	11	80
+11	Exact Propagators and Vertex Parts	chapter11.tex	102	112	470	514	376	409	170	41	0	34
+12	Radiative Corrections	chapter12.tex	113	131	515	610	410	483	324	27	2	73
+13	Asymptotic Formulae of Quantum Electrodynamics	chapter13.tex	132	137	611	637	484	504	107	14	0	21
+14	Electrodynamics of Hadrons	chapter14.tex	138	144	638	661	505	523	88	9	4	19

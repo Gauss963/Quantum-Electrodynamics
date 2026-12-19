@@ -1,0 +1,725 @@
+% Source PDF 331
+\chapter{Interaction of Electrons}
+\origpage{317}%
+\section{Scattering of an electron in an external field}
+
+\lead{Elastic} scattering of an electron in a constant external field is a simple process which occurs even in the first approximation of perturbation theory (the first Born approximation). It corresponds to a diagram with one vertex:
+\[\qedgraph{eq80-1}\tag{80.1}\]
+
+where $p$ and $p'$ are the initial and final 4-momenta of the electron, and $q = p' - p$. Since the electron energy is conserved in scattering in a constant field ($\varepsilon = \varepsilon'$), we have $q = (0, \mathbf{q})$.\fn{When there is an external field, such a diagram is, of course, not forbidden by the law of conservation of 4-momentum, as the diagram (73.19) with a real photon was: $q^2$, unlike the square of the 4-momentum of a real photon, need not be zero, and the component with the necessary $q$ is automatically taken from the Fourier integral which represents the external field.}
+
+The corresponding scattering amplitude is
+\[M_{fi} = -e\bar{u}(p')[\gamma A^{(e)}(\mathbf{q})]u(p),\tag{80.2}\]
+where $A^{(e)}(\mathbf{q})$ is the component of the spatial Fourier resolution of the external field. The scattering cross-section is, according to (64.26),
+\[\dd \sigma = \frac{1}{16\pi^2} |M_{fi}|^2 \dd o'.\tag{80.3}\]
+For an electrostatic field, $A^{(e)} = (A_0^{(e)}, 0)$, and hence
+\[\begin{aligned} M_{fi} &= -e\bar{u}(p')\gamma^0 u(p) A_0^{(e)}(\mathbf{q}) \\ &= -eu^*(p')u(p) A_0^{(e)}(\mathbf{q}). \end{aligned}\tag{80.4}\]
+In the non-relativistic case, the bispinor amplitudes $u(p)$ of the plane waves reduce to the non-relativistic (two-component) amplitudes. For scattering without change of polarization, $u' = u$, and $u^*u = 2m$ by the normalization condition chosen. Thus
+\[\dd \sigma = \left| -\frac{m}{2\pi} U(\mathbf{q}) \right|^2 \dd o',\]
+% Source PDF 332
+\origpage{318}%
+where $U(\mathbf{q}) = eA_0^{(e)}(\mathbf{q})$ is the Fourier component of the potential energy of the electron in the field; this expression is the same as the familiar Born's formula (\emph{QM}, (126.4)).
+
+In the general relativistic case, the cross-section for scattering of unpolarized electrons is obtained by averaging $|M_{fi}|^2$ over initial polarizations and summing over final polarizations, i.e.~by taking the quantity
+\[\frac{1}{2} \sum_{\text{polar.}} |M_{fi}|^2,\]
+where the summation is over the spin directions of the initial and final electrons; the factor $\frac{1}{2}$ changes one of these summations into an averaging. According to the rules given in \S{}65, we obtain
+\[\begin{aligned} \frac{1}{2} \sum_{\text{polar.}} |M_{fi}|^2 &= 2 \operatorname{tr} \rho'(\gamma A^{(e)}) \rho(\gamma A^{(e)*}) \\ &= \frac{1}{2} |A_0^{(e)}(\mathbf{q})|^2 \operatorname{tr} (m + \gamma p') \gamma^0 (m + \gamma p) \gamma^0. \end{aligned}\]
+To calculate the trace, we note that $\gamma^0(\gamma p) \gamma^0 = (\gamma \tilde{p})$, where $\tilde{p} = (\varepsilon, -\mathbf{p})$, and therefore
+\[\begin{aligned} \frac{1}{4} \operatorname{tr} (m + \gamma p') \gamma^0 (m + \gamma p) \gamma^0 &= \frac{1}{4} \operatorname{tr} (m + \gamma p') (m + \gamma \tilde{p}) \\ &= m^2 + p' \tilde{p} \\ &= \varepsilon^2 + m^2 + \mathbf{p} \cdot \mathbf{p}' \\ &= 2\varepsilon^2 - \frac{1}{2} \mathbf{q}^2. \end{aligned}\]
+Hence the cross-section is
+\[\dd \sigma = \frac{e^2 |A_0^{(e)}(\mathbf{q})|^2}{4\pi^2} \varepsilon^2 \left(1 - \frac{\mathbf{q}^2}{4\varepsilon^2}\right) \dd o'.\tag{80.5}\]
+For a field due to a static distribution of charge with density $\rho(\mathbf{r})$, we have
+\[A_0^{(e)}(\mathbf{q}) = 4\pi\rho(\mathbf{q})/\mathbf{q}^2,\tag{80.6}\]
+where $\rho(\mathbf{q})$ is the Fourier transform of the distribution $\rho(\mathbf{r})$ (the form factor). In particular, for the Coulomb field of a point charge $Ze$ we have $\rho(\mathbf{q}) = Ze$. The cross-section is then
+\[\dd \sigma = \dd o' \frac{4(Ze^2)^2 \varepsilon^2}{\mathbf{q}^4} \left(1 - \frac{\mathbf{q}^2}{4\varepsilon^2}\right)\tag{80.7}\]
+(N. F. Mott, 1929). The quantity $\mathbf{q}^2 = 4\mathbf{p}^2 \sin^2 \frac{1}{2}\theta$, where $\theta$ is the scattering angle. The angular dependence of the quantity preceding the parenthesis is therefore that of a
+% Source PDF 333
+\origpage{319}%
+Rutherford cross-section:
+\[\begin{aligned} \dd \sigma_{\text{Ru}} &= \dd o \frac{4(Ze^2)^2 \varepsilon^2}{\mathbf{q}^4} \\ &= \dd o \frac{(Ze^2)^2 \varepsilon^2}{4\mathbf{p}^4} \sin^{-4}\tfrac{1}{2} \theta; \end{aligned}\tag{80.8}\]
+in the non-relativistic limit, $\varepsilon^2/\mathbf{p}^4 \rightarrow 1/m^2 v^4$. Thus\fn{The difference between $\dd \sigma$ and $\dd \sigma_{\text{Ru}}$ shown by this formula is specific to particles with spin $\frac{1}{2}$. In the scattering of particles with spin 0, if their motion in the electromagnetic field is described by the wave equation, the result is $\dd \sigma = \dd \sigma_{\text{Ru}}$. At first sight it might appear puzzling that the factor expressing this purely quantum effect does not contain $\hbar$. However, it must be remembered that the condition for the Born approximation to be valid ($e^2/\hbar v \ll 1$) is contrary to the condition for quasi-classical motion in a Coulomb field, and therefore formula (80.9) cannot be taken to the classical limit.}
+\[\dd \sigma = \dd \sigma_{\text{Ru}}(1 - v^2 \sin^2 \frac{1}{2}\theta).\tag{80.9}\]
+In the ultra-relativistic case, the angular distribution differs from the non-relativistic case in that there is much less backward scattering: as $\theta \rightarrow \pi$, $\dd \sigma/\dd \sigma_{\text{Ru}} \rightarrow m^2/\varepsilon^2$.
+
+In the ultra-relativistic case, formula (80.7) gives for small-angle scattering
+\[\dd \sigma = \frac{4(Ze^2)^2}{\varepsilon^2 \theta^4} \dd o'.\tag{80.10}\]
+Although this formula has been derived in the Born approximation (i.e.~on the assumption that $Ze^2 \ll 1$), it remains valid (for angles $\theta \lesssim m/\varepsilon$) even if $Ze^2 \sim 1$. This can be seen by using the ultra-relativistic wave function $\psi_{\varepsilon\mathbf{p}}^{(+)}$ (39.10), which is exact as regards $Ze^2$. This solution, which is valid in the range (39.2), of course remains valid in the asymptotic range $r \rightarrow \infty$. Here
+\[F \sim 1 + \text{constant} \times \e^{\ii (pr - \mathbf{p}\cdot\mathbf{r})}, \quad \frac{\bm{\alpha} \cdot \nabla F}{\varepsilon} \sim 1 - \cos \theta \sim \theta^2 \ll 1,\]
+so that the correction term remains small, as it should. The wave function of the form $\e^{\ii \mathbf{p}\cdot\mathbf{r}} F$, which has the same form as the non-relativistic function (with an obvious change of parameters), has the same asymptotic expression, and therefore the cross-section is given by the Rutherford formula.
+
+To calculate the scattering cross-section for electrons with any polarization, we could use the density matrix (29.13), following the general procedure. In this case, however, the result can be more readily obtained by expressing the bispinor amplitudes $u(p')$ and $u(p)$ in the form (23.9). Multiplication gives
+\[u^*(p')u(p) = w^{\prime *} \{ \varepsilon + m + (\varepsilon - m)(\mathbf{n}' \cdot \bm{\sigma})(\mathbf{n} \cdot \bm{\sigma}) \} w,\]
+or, using (33.5),
+\[u^*(p')u(p) = w^{\prime *} \hat{f} w,\tag{80.11}\]
+% Source PDF 334
+\origpage{320}%
+where\fn{The definition of $\hat{f}$ used here differs by a factor from that in \S{}\S{}37 and 38.}
+\[\left. \begin{aligned} \hat{f} &= A + B \bm{\nu} \cdot \bm{\sigma}, \\ A &= (\varepsilon + m) + (\varepsilon - m) \cos \theta, \\ B &= -\ii(\varepsilon - m) \sin \theta, \\ \bm{\nu} &= \mathbf{n} \times \mathbf{n}' / \sin \theta. \end{aligned} \right\}\tag{80.12}\]
+The two-component quantity (three-dimensional spinor) $w$ is the non-relativistic spin wave function of the electron. The change to the partially polarized states is therefore made by replacing the products $w_\alpha w_\beta^*$ (where $\alpha, \beta$ are spinor indices) by the non-relativistic two-rowed density matrix $\rho_{\alpha\beta}$. Thus we must put
+\[|M_{fi}|^2 \rightarrow e^2 |A_0^{(e)}(\mathbf{q})|^2 \tr  \rho (A - B \bm{\nu} \cdot \bm{\sigma}) \rho' (A + B \bm{\nu} \cdot \bm{\sigma}),\]
+where
+\[\rho = \frac{1}{2}(1 + \bm{\sigma} \cdot \bm{\zeta}), \quad \rho' = \frac{1}{2}(1 + \bm{\sigma} \cdot \bm{\zeta}'),\]
+and $\bm{\zeta}, \bm{\zeta}'$ are the vectors of the initial polarization and the final polarization selected by the detector. The result of calculating the trace is
+\[\dd \sigma = \dd \sigma_0 \left\{ 1 + \frac{(A^2 - |B|^2) \bm{\zeta} \cdot \bm{\zeta}' + 2|B|^2(\bm{\nu} \cdot \bm{\zeta})(\bm{\nu} \cdot \bm{\zeta}') + 2A|B|\bm{\nu} \cdot \bm{\zeta} \times \bm{\zeta}'}{A^2 + |B|^2} \right\},\tag{80.13}\]
+where $\dd \sigma_0$ is the scattering cross-section for unpolarized electrons.
+
+Expressing the quantity in the braces in (80.13) in the form $\{1 + \bm{\zeta}^{(f)} \cdot \bm{\zeta}'\}$, we find the polarization $\bm{\zeta}^{(f)}$ of the final electron itself, as opposed to the detected polarization $\bm{\zeta}'$ (see \S{}65):\fn{Formula (80.14) corresponds to that derived in \emph{QM}, \S{}140, Problem 1, and is obtained from it by taking $A$ real and $B$ imaginary.}
+\[\bm{\zeta}^{(f)} = \frac{(A^2 - |B|^2) \bm{\zeta} + 2|B|^2(\bm{\nu} \cdot \bm{\zeta}) \bm{\nu} + 2A|B|\bm{\nu} \times \bm{\zeta}}{A^2 + |B|^2}\tag{80.14}\]
+We see that the scattered electrons are polarized only if the incident electrons are polarized. This is a general property of the first Born approximation; cf.~\emph{QM}, \S{}140.
+
+In the non-relativistic case ($\varepsilon \rightarrow m$), (80.14) gives $\bm{\zeta}^{(f)} = \bm{\zeta}$, i.e.~the electron retains its polarization on scattering, a natural consequence of the neglect of spin-orbit interaction.
+
+In the opposite (ultra-relativistic) case, we have
+\[A = \varepsilon(1 + \cos \theta), \quad B = -\ii \varepsilon \sin \theta,\]
+in accordance with the general formula (38.2).
+
+% Source PDF 335
+\origpage{321}%
+If the incident electron has a definite helicity ($\bm{\zeta} = 2\lambda \mathbf{n}$, $\lambda = \pm \frac{1}{2}$), (80.14) gives after a simple calculation
+\[\bm{\zeta}^{(f)} = 2\lambda \mathbf{n}'.\]
+Thus the electron remains helical after scattering, with the same value ($\lambda$) of the helicity.
+
+This property occurs because, as already mentioned in \S{}38, when the mass is neglected Dirac's equation in the spinor representation separates into two independent equations for the functions $\xi$ and $\eta$. The result has also a more general significance, since the current
+\[\hat{j} = (\xi^* \xi + \eta^* \eta, \quad \xi^* \bm{\sigma} \xi - \eta^* \bm{\sigma} \eta),\]
+and therefore the electromagnetic perturbation operator $\hat{V} = e\hat{j}\hat{A}$, do not contain mixed terms in $\xi$ and $\eta$, and thus have no matrix elements for transitions between $\xi$ states and $\eta$ states. Hence it follows that, if an ultra-relativistic electron has a definite helicity (i.e.~if either $\eta$ or $\xi$ is non-zero), this helicity is conserved in interaction processes in an approximation corresponding to completely neglecting the electron mass.
+
+\section{Scattering of electrons and positrons by an electron}
+
+Let us consider the scattering of an electron by an electron, in which two electrons with 4-momenta $p_1, p_2$ collide and emerge with 4-momenta $p'_1, p'_2$. The conservation of 4-momentum is expressed by
+\[p_1 + p_2 = p'_1 + p'_2. \tag{81.1}\]
+We shall use the kinematic invariants of \S{}66, defined by
+\[\left. \begin{aligned} s &= (p_1 + p_2)^2 = 2(m^2 + p_1 p_2), \\ t &= (p_1 - p'_1)^2 = 2(m^2 - p_1 p'_1), \\ u &= (p_1 - p'_2)^2 = 2(m^2 - p_1 p'_2), \\ s + t + u &= 4m^2. \end{aligned} \right\} \tag{81.2}\]
+The process in question is represented by the two Feynman diagrams (73.13), (73.14), and its amplitude is\fn{This form of $M_{fi}$ is in accordance with the general expression (70.5). In the first non-vanishing approximation of perturbation theory, only one of the five invariant amplitudes is non-zero: $f_3(t, u) = 4\pi e^2/t$.}
+\[M_{fi} = 4\pi e^2 \left\{ \frac{1}{t} (\bar{u}'_2 \gamma^\mu u_2) (\bar{u}'_1 \gamma_\mu u_1) - \frac{1}{u} (\bar{u}'_1 \gamma^\nu u_2) (\bar{u}'_2 \gamma_\nu u_1) \right\}. \tag{81.3}\]
+% Source PDF 336
+\origpage{322}%
+According to the rules given in \S{}65 for the states of initial and final particles described by polarization density matrices $\rho_1, \rho'_1, \dots$, we make the change
+\[\begin{aligned}|M_{fi}|^2 &\rightarrow 16\pi^2 e^4 \biggl\{ \frac{1}{t^2} \tr (\rho'_2 \gamma^\mu \rho_2 \gamma^\nu) \tr (\rho'_1 \gamma_\mu \rho_1 \gamma_\nu) + \frac{1}{u^2} \tr (\rho'_1 \gamma^\mu \rho_2 \gamma^\nu) \tr (\rho'_2 \gamma_\mu \rho_1 \gamma_\nu) \\ &\quad {}- \frac{1}{tu}  \tr (\rho'_2 \gamma^\mu \rho_2 \gamma^\nu \rho'_1 \gamma_\mu \rho_1 \gamma_\nu) - \frac{1}{tu} \tr (\rho'_1 \gamma^\mu \rho_2 \gamma^\nu \rho'_2 \gamma_\mu \rho_1 \gamma_\nu) \biggr\}.\end{aligned}\tag{81.4}\]
+For the scattering of unpolarized electrons (without regard to their polarization after scattering), we must put for all the density matrices $\rho = \frac{1}{2}(\gamma p + m)$, and multiply the result by $2 \times 2 = 4$ (averaging over the polarizations of the two initial electrons, and summation over the polarizations of the two final electrons). The scattering cross-section is given by formula (64.23), in which, by (64.15a), $I^2 = \frac{1}{4}s(s - 4m^2)$. It may be written
+\[\left. \begin{aligned} \dd \sigma &= \dd t \frac{4\pi e^4}{s(s - 4m^2)} \{f(t, u) + g(t, u) + f(u, t) + g(u, t)\}, \\ f(t, u) &= \frac{1}{16t^2} \tr  [(\gamma p'_2 + m)\gamma^\mu (\gamma p_2 + m)\gamma^\nu] \tr  [(\gamma p'_1 + m)\gamma_\mu (\gamma p_1 + m)\gamma_\nu], \\ g(t, u) &= -\frac{1}{16tu} \tr  [(\gamma p'_2 + m)\gamma^\mu (\gamma p_2 + m)\gamma^\nu (\gamma p'_1 + m)\gamma_\mu (\gamma p_1 + m)\gamma_\nu]. \end{aligned} \right\}\tag{81.5}\]
+In $f(t, u)$ the traces are first calculated (using (22.9), (22.10)), followed by summation over $\mu$ and $\nu$;\fn{The following formula is given for future reference:
+$\frac{1}{4} \tr (\gamma p_1 + m)\gamma^\mu (\gamma p_2 + m)\gamma^\nu = g^{\mu\nu}(m^2 - p_1 p_2) + p_1^\mu p_2^\nu + p_1^\nu p_2^\mu$.} in $g(t, u)$ the summation over $\mu$ and $\nu$ is taken first, using formulae (22.6). The result is
+\[f(t, u) = \frac{2}{t^2} [(p_1 p_2)^2 + (p_1 p'_2)^2 + 2m^2(m^2 - p_1 p'_1)],\]
+\[g(t, u) = \frac{2}{tu} (p_1 p_2 - 2m^2)(p_1 p_2),\]
+or, in terms of the invariants (81.2),
+\[\left. \begin{aligned} f(t, u) &= \frac{1}{t^2} [\frac{1}{2}(s^2 + u^2) + 4m^2(t - m^2)], \\ g(t, u) &= g(u, t) = \frac{2}{tu} (\frac{1}{2}s - m^2)(\frac{1}{2}s - 3m^2). \end{aligned} \right\}\tag{81.6}\]
+% Source PDF 337
+\origpage{323}%
+Thus the cross-section is
+\[\begin{aligned}\dd \sigma &= r_e^2 \frac{4\pi m^2 \dd t}{s(s-4m^2)} \biggl\{ \frac{1}{t^2} [\tfrac12(s^2 + u^2) + 4m^2(t-m^2)] \\ &\quad {}+ \frac{1}{u^2}  [\tfrac12(s^2 + t^2) + 4m^2(u-m^2)] + \frac{4}{tu} (\tfrac12s - m^2)(\tfrac12s - 3m^2) \biggr\},\end{aligned}\tag{81.7}\]
+where $r_e = e^2/m$.
+
+In the centre-of-mass system, we have
+\[\left.\begin{gathered}s = 4\varepsilon^2, \quad t = -4\mathbf{p}^2 \sin^2 \frac{1}{2}\theta, \quad u = -4\mathbf{p}^2 \cos^2 \frac{1}{2}\theta, \\ -\dd t = -2\mathbf{p}^2 \dd \cos \theta = (\mathbf{p}^2/\pi) \dd o,\end{gathered}\right\}\tag{81.8}\]
+where $|\mathbf{p}|$ and $\varepsilon$ are the magnitude of the momentum and energy of the electrons, which are unchanged in the scattering, and $\theta$ is the scattering angle. In the non-relativistic case ($\varepsilon \approx m$),\fn{The velocity $v$ is assumed small ($v \ll 1$) but such that the condition for perturbation theory to be applicable is still satisfied: $e^2/v (= e^2/\hbar v) \ll 1$.} we obtain for the cross-section
+\[\begin{aligned}\dd \sigma &= r_e^2 \frac{\pi m^4 \dd t}{\mathbf{p}^2} \left( \frac{1}{t^2} + \frac{1}{u^2} - \frac{1}{tu} \right) \\ &\quad {}= \left(  \frac{e^2}{mv^2} \right)^2 \left( \frac{1}{\sin^4 \frac{1}{2}\theta} + \frac{1}{\cos^4 \frac{1}{2}\theta} - \frac{1}{\sin^2 \frac{1}{2}\theta \cos^2 \frac{1}{2}\theta} \right) \dd o \\ &= \left( \frac{e^2}{mv^2} \right)^2 \frac{4(1+3\cos^2\theta)}{\sin^4\theta} \dd o \quad (\text{non-relativistic}),\end{aligned}\tag{81.9}\]
+where $\mathbf{v} = 2\mathbf{p}/m$ is the relative velocity of the electrons, in accordance with the non-relativistic theory (see \emph{QM}, \S{}137). In the general case of arbitrary velocities, formula (81.7) with the substitution (81.8) can easily be brought to the form
+\[\dd \sigma = r_e^2 \frac{m^2(\varepsilon^2 + \mathbf{p}^2)^2}{4\mathbf{p}^4\varepsilon^2} \left[ \frac{4}{\sin^4\theta} - \frac{3}{\sin^2\theta} + \left( \frac{\mathbf{p}^2}{\varepsilon^2 + \mathbf{p}^2} \right)^2 \left( 1 + \frac{4}{\sin^2\theta} \right) \right] \dd o\tag{81.10}\]
+(C. Møller, 1932). In the ultra-relativistic case ($\mathbf{p}^2 \approx \varepsilon^2$),
+\[\dd \sigma = r_e^2 \frac{m^2(3 + \cos^2\theta)^2}{\varepsilon^2 \sin^4\theta} \dd o \quad (\text{ultra-relativistic}).\tag{81.11}\]
+In the laboratory system, where one of the electrons (say electron 2) is at rest before the collision, the cross-section can be expressed in terms of the quantity
+\[\Delta = \frac{\varepsilon_1 - \varepsilon'_1}{m} = \frac{\varepsilon'_2 - m}{m},\tag{81.12}\]
+% Source PDF 338
+\origpage{324}%
+the energy (in units of $m$) transferred by the incident electron (electron 1) to electron 2.\fn{The kinematic relations for elastic collisions in various frames of reference are given in \emph{Fields}, \S{}13.} The invariants are
+\[s = 2m(m + \varepsilon_1), \quad t = -2m^2\Delta, \quad u = -2m(\varepsilon_1 - m - m\Delta).\tag{81.13}\]
+Substitution of these expressions in (81.7) gives the following formula for the energy distribution of the secondary electrons (called $\delta$ \emph{electrons}) formed in the scattering of fast primary electrons:
+\[\dd \sigma = 2\pi r_e^2 \frac{\dd \Delta}{\gamma^2 - 1} \left\{ \frac{(\gamma - 1)^2 \gamma^2}{\Delta^2(\gamma - 1 - \Delta)^2} - \frac{2\gamma^2 + 2\gamma - 1}{\Delta(\gamma - 1 - \Delta)} + 1 \right\},\tag{81.14}\]
+where $\gamma = \varepsilon_1/m$. The quantities $m\Delta$ and $m(\gamma - 1 - \Delta)$ are the kinetic energies of the two electrons after the collision; the identity of the two particles is shown here by the symmetry of the formula with respect to these quantities. If the term ``recoil electron'' is arbitrarily applied to the electron with the smaller energy, $\Delta$ takes values from 0 to $\frac{1}{2}(\gamma - 1)$. When $\Delta$ is small, formula (81.14) becomes
+\[\dd \sigma = 2\pi r_e^2 \frac{\gamma^2}{\gamma^2 - 1} \frac{\dd \Delta}{\Delta^2} = \frac{2\pi r_e^2}{v_1^2} \frac{\dd \Delta}{\Delta^2}, \quad \Delta \ll \gamma - 1.\tag{81.15}\]
+This formula, if expressed in terms of the velocity of the incident electron ($v_1 = |\mathbf{p}_1|/\varepsilon_1$), retains the same form in the non-relativistic case. Its form is naturally, therefore, the same as that of the result given by the non-relativistic theory (cf.~\emph{QM}, (148.17)).
+
+Let us now consider the scattering of a positron by an electron (H. J. Bhabha, 1936). This is another cross-channel of the same general reaction as the electron--electron scattering. If $p_-$, $p_+$ are the initial momenta of the electron and positron, and $p'_-$, $p'_+$ their final momenta, the change from one case to the other is made by the substitutions
+\[p_1 \rightarrow -p'_+, \quad p_2 \rightarrow p_-, \quad p'_1 \rightarrow -p_+, \quad p'_2 \rightarrow p'_-.\]
+The kinematic invariants (81.2) become
+\[s = (p_- - p'_+)^2, \quad t = (p_+ - p'_+)^2, \quad u = (p_- + p_+)^2.\tag{81.16}\]
+If $ee$ scattering is the \emph{s} channel, $\bar e e$ scattering is the \emph{u} channel of the reaction. The square of the scattering amplitude, expressed in terms of \emph{s}, \emph{t} and \emph{u}, remains as before; in the denominator of (81.5), \emph{s} must be replaced by \emph{u}. Thus the cross-section for scattering of a positron by an electron is, instead of (81.7),
+\[\begin{aligned}\dd \sigma &= r_e^2 \frac{4\pi m^2 \dd t}{u(u - 4m^2)} \biggl\{ \frac{1}{t^2} [\tfrac12(s^2 + u^2) + 4m^2(t - m^2)] \\ &\quad {}+ \frac{1}{u^2}  [\tfrac12(s^2 + t^2) + 4m^2(u - m^2)] + \frac{4}{tu} (\tfrac12s - m^2)(\tfrac12s - 3m^2) \biggr\}.\end{aligned}\tag{81.17}\]
+% Source PDF 339
+\origpage{325}%
+In the centre-of-mass system, the values of the invariants $s$, $t$, $u$ differ from (81.8) by the interchange of $s$ and $u$:
+\[s = -4\mathbf{p}^2 \cos^2 \frac{1}{2}\theta, \quad t = -4\mathbf{p}^2 \sin^2 \frac{1}{2}\theta, \quad u = 4\varepsilon^2.\tag{81.18}\]
+In the non-relativistic limit, formula (81.17) reduces to Rutherford's formula:
+\[\dd \sigma = \left( \frac{e^2}{mv^2} \right)^2 \frac{\dd o}{\sin^4 \frac{1}{2}\theta} \quad (\text{non-relativistic}),\tag{81.19}\]
+where $\mathbf{v} = 2\mathbf{p}/m$. This comes from the first term in the braces in (81.17), which originates from the ``scattering''-type diagram (see \S{}73). The contributions from the ``annihilation'' diagram (the second term in (81.17)) and from its interference with the scattering diagram (the third term) vanish in the non-relativistic limit.\fn{See (83.4) and (83.20) for the passage to the non-relativistic limit in the scattering and annihilation terms in the scattering amplitude. The latter term contains a factor $1/c^2$, and therefore tends to zero.}
+
+In the general case of arbitrary velocities, the contributions of all three terms in (81.17) are of the same order of magnitude; the first term predominates only at small angles, because of the factor $t^{-2} \propto \sin^{-4}\tfrac12\theta$. Combining like terms, we can write the cross-section for scattering of a positron by an electron (in the centre-of-mass system) in the form
+\[\begin{aligned}\dd \sigma &= \dd o \frac{r_e^2}{16} \frac{m^2}{\varepsilon^2} \biggl\{ \frac{(\varepsilon^2 + \mathbf{p}^2)^2}{\mathbf{p}^4} \frac{1}{\sin^4 \frac{1}{2}\theta} - \frac{8\varepsilon^4 - m^4}{\mathbf{p}^2 \varepsilon^2} \frac{1}{\sin^2 \frac{1}{2}\theta} \\ &\quad {}+ \frac{12 \varepsilon^4 + m^4}{\varepsilon^4} - \frac{4\mathbf{p}^2(\varepsilon^2 + \mathbf{p}^2)}{\varepsilon^4} \sin^2 \frac{1}{2}\theta + \frac{4\mathbf{p}^4}{\varepsilon^4} \sin^4 \frac{1}{2}\theta \biggr\}.\end{aligned}\tag{81.20}\]
+The symmetry with respect to $\theta$ and $\pi - \theta$ which is typical of scattering involving identical particles does not, of course, occur when a positron is scattered by an electron. In the ultra-relativistic limit, the expression (81.20) differs from the electron-electron cross-section only by the factor $\cos^4 \frac{1}{2}\theta$:
+\[\dd \sigma_{e\bar e} = \cos^4 \tfrac12\theta\,\dd \sigma_{ee} \quad (\text{ultra-relativistic}).\tag{81.21}\]
+In the laboratory system, where one of the particles (say the electron) is at rest before the collision, we again define
+\[\Delta = \frac{\varepsilon_+ - \varepsilon_+'}{m} = \frac{\varepsilon' - m}{m},\tag{81.22}\]
+i.e.~the energy transferred by the positron to the electron. As in (81.13), we now have
+\[\begin{gathered} s = -2m(\varepsilon_+ - m - m\Delta), \\ t = -2m^2\Delta, \quad u = 2m(m + \varepsilon_+). \end{gathered}\]
+Substitution of these expressions in (81.17) easily gives the following formula for
+% Source PDF 340
+\origpage{326}%
+the energy distribution of the secondary electrons:
+\[\begin{aligned}\dd \sigma &= 2\pi r_e^2 \frac{\dd \Delta}{\gamma^2 - 1} \biggl\{ \frac{\gamma^2}{\Delta^2} - \frac{2\gamma^2 + 4\gamma + 1}{\gamma + 1} \frac{1}{\Delta} + \frac{3\gamma^2 + 6\gamma + 4}{(\gamma + 1)^2} \\ &\quad {}- \frac{2\gamma}{ (\gamma + 1)^2} \Delta + \frac{1}{(\gamma + 1)^2} \Delta^2 \biggr\},\end{aligned}\tag{81.23}\]
+where $\gamma = \varepsilon_+/m$; $\Delta$ varies from 0 to $\gamma - 1$. When $\Delta \ll \gamma - 1$, (81.23) leads to the same formula (81.15) as for electron scattering.
+
+The polarization effects in the scattering of electrons or positrons are calculated by the general rules given in \S{}65. In all but special cases, the resulting formulae are lengthy. Here we shall give only some comments.\fn{For further details see the paper by W. H. McMaster, \emph{Reviews of Modern Physics} 33, 8, 1961.}
+
+In the approximation considered (the first non-vanishing approximation of perturbation theory), the cross-section contains no terms linear in the polarization vectors of the initial or final particles. As in the non-relativistic theory (\emph{QM}, \S{}140), such terms are forbidden in consequence of the requirement for the scattering matrix to be Hermitian. The scattering cross-section is therefore unchanged if only one of the colliding particles is polarized; and unpolarized particles do not become polarized as a result of scattering.
+
+The same conditions prohibit correlation terms in the cross-section which contain the products of the polarizations of three of the particles (initial and final) concerned in the process. The cross-section does, however, contain double and quadruple correlation terms. In the scattering of unlike particles (electron and positron, electron and muon), these terms vanish in the non-relativistic limit, since there is no spin-orbit interaction. In collisions of like particles, however, there are correlation terms even in the non-relativistic case, because of exchange effects.
+
+\problems
+
+\problem Determine the scattering cross-section for polarized electrons in the non-relativistic case.
+
+\solution In the non-relativistic case, the bispinor amplitudes in the standard representation have two components, and the density matrices are the two-rowed matrices (29.20). In the scattering amplitude (81.3), the only non-zero terms are those with $\mu = \nu = 0$, which contain matrices $\gamma^0$ that are diagonal (in the standard representation). Instead of (81.4) we have
+\[\begin{aligned} \sum_{\text{polar.}} |M_{fi}|^2 &= 16\pi^2 e^4 \cdot 4m^4 \biggl\{ \left( \frac{1}{t^2} + \frac{1}{u^2} \right) \tr (1 + \bm{\sigma} \cdot \bm{\zeta}_1) \tr (1 + \bm{\sigma} \cdot \bm{\zeta}_2) \\ &\qquad {}- \frac{2}{tu} \tr (1 + \bm{\sigma} \cdot \bm{\zeta}_1)(1 + \bm{\sigma} \cdot \bm{\zeta}_2) \biggr\} \\ &= 16\pi^2 e^4 \cdot 4m^4 \cdot 4 \left[ \frac{1}{t^2} + \frac{1}{u^2} - \frac{1}{tu} (1 + \bm{\zeta}_1 \cdot \bm{\zeta}_2) \right], \end{aligned}\]
+the summation being over the polarizations of the final electrons. Hence the scattering cross-section is
+\[\dd \sigma = \dd \sigma_0 \left( 1 - \frac{\sin^2 \theta}{1 + 3 \cos^2 \theta} \bm{\zeta}_1 \cdot \bm{\zeta}_2 \right),\]
+where $\theta$ is the scattering angle in the centre-of-mass system and $\dd \sigma_0$ the scattering cross-section (81.9) for unpolarized particles. For completely polarized electrons, this formula is the same as the result in
+% Source PDF 341
+\origpage{327}%
+\emph{QM}, \S{}137, Problem, with $|\bm{\zeta}_1| = |\bm{\zeta}_2| = 1$, $\bm{\zeta}_1 \cdot \bm{\zeta}_2 = \cos \alpha$, where $\alpha$ is the angle between the directions of polarization of the electrons.
+
+For the scattering of positrons by electrons, there is no dependence on the polarization in this approximation ($\dd \sigma = \dd \sigma_0$); this is easily seen by noticing that, in the non-relativistic limit, different pairs of components are non-zero in the electron and positron amplitudes $u_p$ and $u_{-p}$.
+
+\problem In the non-relativistic case, determine the polarization of scattered electrons in the scattering of an unpolarized beam by a polarized target.
+
+\solution We can calculate the scattering cross-section for given initial polarization $\bm{\zeta}_2$ and detected final polarization $\bm{\zeta}'_1$; only the polarization of one final electron is detected. By the same method as in Problem 1, we find
+\[\dd \sigma = \frac{1}{2} \dd \sigma_0 \left[ 1 - \bm{\zeta}'_1 \cdot \bm{\zeta}_2 \frac{2 \cos \theta (1 - \cos \theta)}{1 + 3 \cos^2 \theta} \right].\]
+The polarization vector of the scattered electron is therefore
+\[\bm{\zeta}_1^{(f)} = -\bm{\zeta}_2 \frac{2 \cos \theta (1 - \cos \theta)}{1 + 3 \cos^2 \theta}.\]
+\problem In the non-relativistic case, determine the probability of spin reversal of a completely polarized electron scattered by an unpolarized electron.
+
+\solution We similarly find the cross-section for given polarizations $\bm{\zeta}_1$ and $\bm{\zeta}'_1$:
+\[\dd \sigma = \frac{1}{2} \dd \sigma_0 \left[ 1 + \bm{\zeta}_1 \cdot \bm{\zeta}'_1 \frac{2 \cos \theta (1 + \cos \theta)}{1 + 3 \cos^2 \theta} \right].\]
+Putting $\bm{\zeta}_1 \cdot \bm{\zeta}'_1 = -1$, we then find the probability of reversal of the spin direction:
+\[\frac{\dd \sigma}{\dd \sigma_0} = \frac{(1 - \cos \theta)^2}{2(1 + 3 \cos^2 \theta)}.\]
+\problem Determine the ratio of the scattering cross-sections for helical electrons with parallel and antiparallel spins, in the ultra-relativistic case.
+
+\solution In (81.4) we must put, according to (29.22),
+\[\begin{aligned} \rho_1 &= \frac{1}{2}(\gamma p_1)(1 - 2\lambda_1\gamma^5), & \rho_2 &= \frac{1}{2}(\gamma p_2)(1 - 2\lambda_2\gamma^5), \\ \rho'_1 &= \frac{1}{2}\gamma p'_1, & \rho'_2 &= \frac{1}{2}\gamma p'_2, \end{aligned}\]
+where $\lambda_1, \lambda_2 = \pm \frac{1}{2}$. The traces are calculated by the formulae given in \S{}22; in particular,
+\[\begin{aligned} \tr (\gamma^5(\gamma a)\gamma^\mu(\gamma b)\gamma^\nu) \tr (\gamma^5(\gamma c)\gamma_\mu(\gamma d)\gamma_\nu) &= \ii^2(e^{\rho\mu\lambda\nu} a_\rho b_\lambda)(e_{\sigma\mu\tau\nu} c^\sigma d^\tau) \\ &= 2(\delta_\sigma^\rho \delta_\tau^\lambda - \delta_\tau^\rho \delta_\sigma^\lambda) a_\rho b_\lambda c^\sigma d^\tau \\ &= 2(ac)(bd) - 2(ad)(bc). \end{aligned}\]
+The result is
+\[\frac{\dd \sigma}{\dd t} \propto \left( \frac{s^2 + u^2}{t^2} + \frac{s^2 + t^2}{u^2} + \frac{2s^2}{tu} \right) + 4\lambda_1\lambda_2 \left( \frac{s^2 - u^2}{t^2} + \frac{s^2 - t^2}{u^2} + \frac{2s^2}{tu} \right).\]
+Since the momenta of the colliding electrons (in the centre-of-mass system) are opposite, antiparallel spins correspond to like helicities ($\lambda_1 = \lambda_2$), and parallel spins to unlike helicities ($\lambda_1 = -\lambda_2$). Substituting $s, t, u$ from (81.8) (with $\mathbf{p}^2 \approx \varepsilon^2$), we find the required ratio:
+\[\dd \sigma {\uparrow\uparrow} / \dd \sigma {\uparrow\downarrow} = \frac{1}{8}(1 + 6 \cos^2 \theta + \cos^4 \theta).\tag{1}\]
+This has its least value, $\frac{1}{8}$, when $\theta = \frac{1}{2}\pi$.
+
+% Source PDF 342
+\origpage{328}%
+\problem The same as Problem 4, but for the scattering of positrons by electrons.
+
+\solution In this case we have to calculate, instead of (81.4),
+\[|M_{fi}|^2 \rightarrow 16\pi^2 e^4 \left\{ \frac{1}{t^2} \tr (\rho'_- \gamma^\mu \rho_- \gamma^\nu) \tr (\rho_+ \gamma_\mu \rho'_+ \gamma_\nu) - \frac{1}{tu} \tr (\rho'_- \gamma^\mu \rho_- \gamma^\nu \rho_+ \gamma_\mu \rho'_+ \gamma_\nu) + \dots \right\};\]
+the remaining terms are obtained by interchanging $\rho_+$ and $\rho'_-$. The density matrices are
+\[\begin{aligned} \rho_- &= \frac{1}{2}(\gamma p_-)(1 - 2\lambda_- \gamma^5), & \rho_+ &= \frac{1}{2}(\gamma p_+)(1 + 2\lambda_+ \gamma^5), \\ \rho'_- &= \frac{1}{2}\gamma p'_-, & \rho'_+ &= \frac{1}{2}\gamma p'_+, \end{aligned}\]
+where $\lambda_+$, $\lambda_- = \pm \frac{1}{2}$ (and for the positron, as for the electron, $\lambda_+ = \frac{1}{2}$ denotes that the spin is parallel to the momentum). The result of the calculation is
+\[\frac{\dd \sigma}{\dd t} \propto \left( \frac{s^2 + u^2}{t^2} + \frac{s^2 + t^2}{u^2} + \frac{2s^2}{tu} \right) - 4\lambda_+ \lambda_- \left( \frac{s^2 - u^2}{t^2} + \frac{s^2 - t^2}{u^2} + \frac{2s^2}{tu} \right).\]
+Hence we find for the ratio of cross-sections the same value as formula (1), Problem 4.
+
+\problem Determine the cross-section for scattering of muons by electrons.
+
+\solution The process is described by the one diagram (73.17). Instead of (81.5) we have
+\[\left.\begin{aligned} \dd \sigma &= \frac{\pi e^4 \dd t}{(p_e p_\mu)^2 - m^2 \mu^2} f(t, u) \\ &= \frac{4\pi e^4 \dd t}{[s - (m + \mu)^2][s - (m - \mu)^2]} f(t, u), \\ f(t, u) &= \frac{1}{16t^2} \tr  [(\gamma p'_\mu + \mu) \gamma^\lambda (\gamma p_\mu + \mu) \gamma^\nu] \tr  [(\gamma p'_e + m) \gamma_\lambda (\gamma p_e + m) \gamma_\nu]; \end{aligned} \right\}\tag{1}\]
+$p_e, p_\mu$ and $p'_e, p'_\mu$ are the initial and final 4-momenta of the electron and the muon, and $m, \mu$ their masses. The invariants are
+\[\begin{aligned} s &= (p_e + p_\mu)^2 = m^2 + \mu^2 + 2p_e p_\mu; \\ t &= (p_e - p'_e)^2 = 2(m^2 - p_e p'_e) \\ &= 2(\mu^2 - p_\mu p'_\mu), \\ u &= (p_e - p'_\mu)^2 = m^2 + \mu^2 - 2p_e p'_\mu, \\ s + t + u &= 2(m^2 + \mu^2). \end{aligned}\]
+The result of the calculation is
+\[\begin{aligned} f &= \frac{2}{t^2} \{ (p_e p_\mu)^2 + (p_e p'_\mu)^2 + \frac{1}{2}(m^2 + \mu^2)t \} \\ &= \frac{1}{t^2} \{ \frac{1}{2}(s^2 + u^2) + (m^2 + \mu^2)(2t - m^2 - \mu^2) \}. \end{aligned}\tag{2}\]
+Formulae (1) and (2) give the solution of the problem. In the centre-of-mass system,
+\[\dd \sigma = \frac{e^4 \dd o}{8(\varepsilon_e + \varepsilon_\mu)^2 \mathbf{p}^4 \sin^4 \frac{1}{2}\theta} [(\varepsilon_e \varepsilon_\mu + \mathbf{p}^2)^2 + (\varepsilon_e \varepsilon_\mu + \mathbf{p}^2 \cos \theta)^2 - 2(m^2 + \mu^2)\mathbf{p}^2 \sin^2 \frac{1}{2}\theta],\]
+where $\dd o = 2\pi \sin \theta \dd \theta$; $\varepsilon_e, \varepsilon_\mu$ are the energies of the electron and the muon; $\mathbf{p}^2 = \varepsilon_e^2 - m^2 = \varepsilon_\mu^2 - \mu^2$. If $\mathbf{p}^2 \ll \mu^2$, we return to formula (80.9) for scattering by a fixed centre of Coulomb force. In the ultra-relativistic case ($\mathbf{p}^2 \gg \mu^2$),
+\[\dd \sigma = \frac{e^4}{8\mathbf{p}^4} \frac{1 + \cos^4 \frac{1}{2}\theta}{\sin^4 \frac{1}{2}\theta} \dd o.\]
+
+% Source PDF 343
+\origpage{329}%
+In the laboratory system (where the electron is at rest before the collision),
+\[\dd \sigma = 2\pi \left( \frac{e^2}{m} \right)^2 \frac{\dd \Delta}{v_\mu^2 \Delta^2} \left( 1 - v_\mu^2 \frac{\Delta}{\Delta_{\max}} + \frac{m^2}{2\varepsilon_\mu^2} \Delta^2 \right),\]
+where $\varepsilon_\mu$ is the energy of the incident muon, and $\mathbf{v}_\mu = \mathbf{p}_\mu/\varepsilon_\mu$ is its velocity; $m\Delta = \varepsilon'_e - m = \varepsilon_\mu - \varepsilon'_\mu$ is the energy of the recoil electron; and
+\[\Delta_{\max} = \frac{2\mathbf{p}_\mu^2}{m^2 + \mu^2 + 2m\varepsilon_\mu}\]
+is the maximum value of $\Delta$.
+
+\problem Determine the ratio of cross-sections for the mutual scattering of helical electrons and muons with parallel and with antiparallel spins, in the ultra-relativistic case ($\varepsilon_\mu \gg \mu$, $\varepsilon_e \gg m$).
+
+\solution\fn{Another method of solving this problem is given at the end of \S{}144.} As in Problem 4, we find
+\[\dd \sigma {\uparrow\uparrow} / \dd \sigma {\uparrow\downarrow} = \cos^4 \frac{1}{2}\theta.\]
+where $\theta$ is the scattering angle in the centre-of-mass system.
+
+\problem Determine the cross-section for the conversion of an electron pair into a muon pair (V. B. Berestetskii and I. Ya. Pomeranchuk, 1955).
+
+\solution This is another cross-channel of the reaction to which $\mu e$ scattering belongs. In this channel,
+\[s = (p_e - \bar{p}_\mu)^2, \quad t = (p_e + \bar{p}_e)^2, \quad u = (p_e - p_\mu)^2,\]
+where $p_e, \bar{p}_e$ are the 4-momenta of the electron and the positron, and $p_\mu, \bar{p}_\mu$ those of the muon and the antimuon. The reaction threshold corresponds to an energy $2\mu$ of the electron pair (in the centre-of-mass system), so that we must have $t > 4\mu^2$. In the laboratory system, where the electron is at rest before the collision and the positron has energy $\varepsilon_+$,
+\[t = 2m(\varepsilon_+ + m) \approx 2m\varepsilon_+,\]
+so that we must have $\varepsilon_+ > \varepsilon_t$, where the threshold energy $\varepsilon_t = 2\mu^2/m$; here and below, all approximations allowed by the inequality $\mu \gg m$ are made.
+
+The differential cross-section is (instead of formulae (1) and (2), Problem 6)
+\[\begin{aligned} \dd \sigma &= \frac{4\pi e^4 \dd s}{(t - 4m^2)t} f(t, u) \\ &\approx 4\pi e^4 \frac{\dd s}{t^4} [\frac{1}{2}(s^2 + u^2) + 2\mu^2 t - \mu^4]. \end{aligned}\]
+For given $t$, the quantity $s$ takes values between the limits determined by the equations $su \approx \mu^4$, $s + t + u \approx 2\mu^2$, i.e.
+\[\mu^2 - \frac{1}{2}t - \frac{1}{2}\sqrt{[t(t - 4\mu^2)]} \leq s \leq \mu^2 - \frac{1}{2}t + \frac{1}{2}\sqrt{[t(t - 4\mu^2)]}.\]
+An elementary integration gives
+\[\sigma = \frac{4\pi}{3} r_e^2 \frac{m^2}{t} \left( 1 - \frac{4\mu^2}{t} \right)^{\frac{1}{2}} \left( 1 + \frac{2\mu^2}{t} \right), \quad r_e = e^2/m; \tag{1}\]
+in the laboratory system, $t = 2m\varepsilon_+$. This formula is not valid in the immediate neighbourhood of the threshold: when $\varepsilon_+ - \varepsilon_t \sim \mu e^4$, the muons formed cannot be regarded as free particles; when the Coulomb interaction between them is taken into account, the cross-section tends not to zero but to a constant value as $\varepsilon_+ \rightarrow \varepsilon_t$ (see \emph{QM}, \S{}147).
+
+The cross-section (1) has its maximum value when $\varepsilon_+ = 1.7\varepsilon_t$. Its maximum value is about 20 times less than the cross-section for two-photon annihilation at the same energy.
+
+% Source PDF 344
+\section{Ionization losses of fast particles}
+\origpage{330}%
+
+Let us consider a collision between a fast relativistic particle and an atom, accompanied by excitation or ionization of the atom. Such inelastic collisions for the non-relativistic case have been discussed in \emph{QM}, \S{}\S{}148--150; here we shall derive the relativistic generalization of the formulae obtained in QM (H. A. Bethe, 1933).
+
+The velocity of the particle incident on the atom is assumed large in comparison with those of the atomic electrons; thus we always assume that $Z\alpha \ll 1$, i.e.~that the atomic number is fairly small. This condition ensures the applicability of the Born approximation to the process under consideration. The solution of the problem depends to some extent on whether the fast particle is light (electron or positron) or heavy (meson, proton, $\alpha$-particle, etc.). The second case is the simpler, and will be taken here.
+
+Let $p = (\varepsilon, \mathbf{p})$ and $p' = (\varepsilon', \mathbf{p}')$ be the initial and final momenta of the fast particle in the laboratory system, where the atom is at rest before the collision; the difference $q = p' - p$ gives the energy and momentum transferred to the atom by the particle. The range of possible momentum transfers can be divided into two parts:
+\[\text{(I)}\quad \mathbf{q}^2/m \ll m, \quad \text{(II)}\quad \mathbf{q}^2/m \gg I,\tag{82.1}\]
+where $m$ is the electron mass and $I$ is a mean energy of the atom, its ionization potential. The two parts overlap with $I \ll \mathbf{q}^2/m \ll m$; this allows an exact joining of the results for each part separately. The momentum transfer will be said to be respectively small and large in the two parts of the range.
+
+\subsection*{Small momentum transfer}
+
+In this range, the atomic electrons may be regarded as non-relativistic in both the initial and the final state of the atom.
+
+The amplitude of the process is
+\[M_{fi}^{(n)} = e^2 J_{n0}^\mu(-q) J_{p'p}^\nu(q) D_{\mu\nu}(q),\tag{82.2}\]
+where $J_{n0}$ is the transition 4-current of the atom from the initial state (0) to the final state ($n$), and $J_{p'p}$ is the transition 4-current of the fast particle; these currents here replace $\bar{u}'\gamma u$, which would occur, for example, in the scattering amplitude of two ``elementary'' particles such as the electron and muon in (73.17); cf.~also (139.3). The transition currents are taken in the momentum representation (see (43.11)). The cross-section of the process in the laboratory system is
+\[\dd \sigma_n = 2\pi\delta(\varepsilon - \varepsilon' - \omega_{n0}) |M_{fi}^{(n)}|^2 \frac{\dd^3p'}{2|\mathbf{p}| \cdot 2\varepsilon'(2\pi)^3},\tag{82.3}\]
+where $\omega_{n0} = E_n - E_0$ is the transition frequency between the states of the atom. The final state may belong to either the discrete or the continuous spectrum, corresponding to excitation and ionization of the atom respectively. In the law of
+% Source PDF 345
+\origpage{331}%
+conservation of energy (represented by the delta function in (82.3)), the recoil energy of the atom is neglected; this is certainly permissible for a small momentum transfer.
+
+The photon propagator is here conveniently taken in the gauge (76.14), in which only its space components are non-zero:
+\[D_{ik}(q) = -\frac{4\pi}{\omega^2 - \mathbf{q}^2} \left( \delta_{ik} - \frac{q_i q_k}{\omega^2} \right).\tag{82.4}\]
+Then only the space components of the transition currents in (82.2) are likewise needed.
+
+The atomic transition current $\mathbf{J}_{n0}(\mathbf{q})$ is here the Fourier component of the usual non-relativistic expression:
+\[\mathbf{J}_{n0}(\mathbf{q}) = \frac{\ii}{2m} \int \e^{-\ii \mathbf{q} \cdot \mathbf{r}} (\psi_0 \nabla \psi_n^* - \psi_n^* \nabla \psi_0) \dd^3x,\tag{82.5}\]
+where $\psi_0$ and $\psi_n$ are the atomic wave functions; for simplicity, the sign of summation over the electrons in the atom will be omitted henceforward, i.e.~the formulae will be written as if there were only one electron in the atom. Integrating by parts in the first term, we can rewrite this expression as a matrix element:
+\[\mathbf{J}_{n0}(\mathbf{q}) = \frac{1}{2} (\mathbf{v} \e^{-\ii \mathbf{q} \cdot \mathbf{r}} + \e^{-\ii \mathbf{q} \cdot \mathbf{r}} \mathbf{v})_{n0},\tag{82.6}\]
+where $\hat{\mathbf{v}} = -(\ii/m) \nabla$ is the electron velocity operator.
+
+Since the momentum lost by the scattered particle is relatively small ($|\mathbf{q}| \ll |\mathbf{p}|$), the transition current for this particle can be replaced simply by the diagonal element
+\[\mathbf{J}_{pp}(0) = 2\mathbf{p}z,\tag{82.7}\]
+corresponding to classical motion in a straight line (cf.~(99.5)); a factor $z$ is included to take account of a possible difference between the particle charge $ze$ and the electron charge $e$.
+
+Since $\mathbf{q}$ is small, so is the angle of deviation $\vartheta$ of the particle. The longitudinal and transverse components of $\mathbf{q}$ (relative to $\mathbf{p}$) are
+\[-q_{\parallel} \approx (\dd p/\dd \varepsilon) \omega_{n0} = \omega_{n0}/v, \quad q_{\perp} \approx |\mathbf{p}| \vartheta,\tag{82.8}\]
+and hence $\mathbf{q} \cdot \mathbf{p} \approx -\varepsilon \omega_{n0}$.
+
+Substitution of (82.4)--(82.8) in (82.2) gives
+\[M_{fi}^{(n)} = -\frac{4\pi z e^2}{q^2} \left\langle n \left| \frac{\varepsilon}{\omega_{n0}} (\mathbf{q} \cdot \mathbf{v} \e^{-\ii \mathbf{q} \cdot \mathbf{r}} + \e^{-\ii \mathbf{q} \cdot \mathbf{r}} \mathbf{q} \cdot \mathbf{v}) + (\mathbf{p} \cdot \mathbf{v} \e^{-\ii \mathbf{q} \cdot \mathbf{r}} + \e^{-\ii \mathbf{q} \cdot \mathbf{r}} \mathbf{p} \cdot \mathbf{v}) \right| 0 \right\rangle.\]
+In the first term, since
+\[\mathbf{q} \cdot \hat{\mathbf{v}} f + f \mathbf{q} \cdot \hat{\mathbf{v}} = 2\ii\hat{\dot f},\]
+% Source PDF 346
+\origpage{332}%
+where $f \equiv \e^{-\ii \mathbf{q} \cdot \mathbf{r}}$ (see \emph{QM}, \S{}149), the matrix element of this operator is $2\ii(\dot{f})_{n0} = 2\omega_{n0}f_{n0}$. In the second term, $\e^{-\ii \mathbf{q} \cdot \mathbf{r}}$ can be taken as unity, since $\mathbf{q}$ is small. Then
+\[M_{fi}^{(n)} = -\frac{8\pi ze^2}{q} \{\varepsilon(\e^{-\ii \mathbf{q} \cdot \mathbf{r}})_{n0} - \ii \mathbf{p} \cdot \mathbf{r}_{n0}\omega_{n0}\}.\]
+The squared modulus is
+\[|M_{fi}^{(n)}|^2 = \frac{64\pi^2(ze^2)^2}{(q^2)^2} \{\varepsilon^2|(\e^{-\ii \mathbf{q} \cdot \mathbf{r}})_{n0}|^2 + 2(\mathbf{q} \cdot \mathbf{r}_{n0})(\mathbf{p} \cdot \mathbf{r}_{n0})\varepsilon\omega_{n0} + (\mathbf{p} \cdot \mathbf{r}_{n0})^2\omega_{n0}^2\};\tag{82.9}\]
+here, in the second term, we have put $\e^{-\ii \mathbf{q} \cdot \mathbf{r}} \approx 1 - \ii \mathbf{q} \cdot \mathbf{r}$, but this cannot be done in the first term, for a reason explained in the next footnote but two.
+
+The energy lost by the fast particle in its inelastic collisions with atoms\fn{These are often called \emph{ionization losses}, although they are due to excitation as well as ionization of atoms.} is given by
+\[\kappa = \sum_n \int \omega_{n0} \dd \sigma_n = \frac{1}{16\pi^2} \sum_n \int \omega_{n0} |M_{fi}^{(n)}|^2 \dd o',\tag{82.10}\]
+where the summation is over all possible final states of the atom, and the integration is over the directions of the scattered particle; this quantity will be called the \emph{effective retardation} ($\kappa/\varepsilon$ is known as the \emph{energy loss cross-section}).
+
+The integration in (82.10) can be carried out in two stages, by averaging over the azimuth of the direction of $\mathbf{p}'$ relative to $\mathbf{p}$ and then integrating over $\dd o' \approx 2\pi\vartheta \dd\vartheta$, where $\vartheta$ is the small scattering angle. The first stage makes the change
+\[\mathbf{q} \cdot \mathbf{r}_{n0} \rightarrow q_{\parallel} x_{n0} = -(\omega_{n0}/v) x_{n0},\]
+where $x_{n0}$ is the matrix element of one of the Cartesian coordinates of the atomic electrons.\fn{It does not matter which coordinate: after the summation over the directions of the angular momentum of the atom in the final state, which is implied below, the matrix element does not depend on the direction of the $x$-axis.} The integration over $\dd\vartheta$ can be replaced by integration with respect to $q^2$, since
+\[-q^2 = -\omega_{n0}^2 + \mathbf{q}^2 \approx -\omega_{n0}^2 + \frac{\omega_{n0}^2}{v^2} + \mathbf{p}^2\vartheta^2 = \frac{\omega_{n0}^2 M^2}{\mathbf{p}^2} + \mathbf{p}^2\vartheta^2\tag{82.11}\]
+and therefore $2\vartheta \dd\vartheta = \dd |q^2|/\mathbf{p}^2$, $M$ being the mass of the fast particle. The result is
+\[\kappa = 4\pi(ze^2)^2 \sum_n \int \left\{ |(\e^{-\ii \mathbf{q} \cdot \mathbf{r}})_{n0}|^2 \frac{\omega_{n0}}{v^2} - \omega_{n0}^3 |x_{n0}|^2 \left( \frac{M^2}{p^2} + \frac{1}{v^2} \right) \right\} \frac{\dd |q^2|}{|q^2|^2}.\tag{82.12}\]
+The lower limit of the integration with respect to $q^2$ is
+\[|q^2|_{\min} = (M^2/\mathbf{p}^2)\omega_{n0}^2.\tag{82.13}\]
+% Source PDF 347
+\origpage{333}%
+As the upper limit, we take a value $|q^2|_1$ such that
+\[I \ll |q^2|_1/m \ll m,\tag{82.14}\]
+which thus lies in the overlap of ranges I and II (82.1).
+
+The integration and summation in (82.12) are carried out in the same way as was done for the non-relativistic case in \emph{QM}, \S{}149. The entire range of integration is divided into two parts: (a) from $|q^2|_{\min}$ to $|q^2|_0$ and (b) from $|q^2|_0$ to $|q^2|_1$, where $|q^2|_0$ is such that
+\[IM/|\mathbf{p}| \ll \sqrt{|q^2|_0} \ll m\alpha;\tag{82.15}\]
+the quantity $m\alpha$ on the right is of the order of the momenta of the atomic electrons. In part (a) we can put $\e^{-\ii \mathbf{q}\cdot\mathbf{r}} \approx 1 - \ii \mathbf{q}\cdot\mathbf{r}$, and the contribution of this part to $\kappa$ is
+\[\begin{aligned} & 4\pi(ze^2)^2 \sum_n \int_{|q^2|_{\min}}^{|q^2|_0} \left\{ \frac{1}{v^2} \omega_{n0} |x_{n0}|^2 \frac{1}{|q^2|} - \frac{M^2}{\mathbf{p}^2} \omega_{n0}^3 |x_{n0}|^2 \frac{1}{|q^2|^2} \right\} \dd |q^2| \\ & \approx \frac{4\pi(ze^2)^2}{v^2} \sum_n \omega_{n0} |x_{n0}|^2 \left[ \log \frac{|q^2|_0 \mathbf{p}^2}{M^2 \omega_{n0}^2} - v^2 \right]. \end{aligned}\]
+In the second term, the integration can be extended to infinity.
+
+The summation is carried out by means of the formula
+\[\sum_n \omega_{n0} |x_{n0}|^2 = Z/2m,\tag{82.16}\]
+where $Z$ is the number of electrons in the atom; see \emph{QM}, (149.10). The result can be written
+\[\frac{2\pi(ze^2)^2 Z}{mv^2} \left[ \log \frac{|q^2|_0 \mathbf{p}^2}{M^2 I^2} - v^2 \right],\tag{82.17}\]
+where $I$ is an average energy of the atom, defined by
+\[\begin{aligned} \log I &= \frac{\sum_n \omega_{n0} |x_{n0}|^2 \log \omega_{n0}}{\sum_n \omega_{n0} |x_{n0}|^2} \\ &= \frac{2m}{Z} \sum_n \omega_{n0} |x_{n0}|^2 \log \omega_{n0}. \end{aligned}\tag{82.18}\]
+In part (b), (82.11) shows that $|q^2| \approx \mathbf{p}^2 \vartheta^2$, i.e.~$|q^2|$ is independent of the particular final state $n$ of the atom, and the limits of integration are also independent of $n$. The summation over $n$ can therefore be taken inside the integral in (82.12). In the
+% Source PDF 348
+\origpage{334}%
+first term, the summation is carried out by means of the formula
+\[\sum_n |(\e^{-\ii \mathbf{q} \cdot \mathbf{r}})_{n0}|^2 \omega_{n0} = (Z/2m)\mathbf{q}^2\tag{82.19}\]
+(see \emph{QM}, (149.5)), and the integral is\fn{The logarithmic divergence of the integral at the upper limit is the reason why $\e^{-\ii \mathbf{q} \cdot \mathbf{r}}$ cannot be expanded in powers of $\mathbf{q}$ in the first term in (82.12).}
+\[\frac{2\pi Z(ze^2)^2}{mv^2} \log \frac{|q^2|_1}{|q^2|_0}.\]
+The integral of the second term in (82.12) over this part of the range makes a negligible contribution to $\kappa$.
+
+Adding the last formula to (82.17), we find as the contribution to $\kappa$ from the whole range of small momentum transfers
+\[\frac{2\pi Z(ze^2)^2}{mv^2} \left[ \log \frac{|q^2|_1 \mathbf{p}^2}{M^2 I^2} - v^2 \right].\tag{82.20}\]
+\subsection*{Large momentum transfer}
+
+Let us now consider collisions with a momentum transfer which is large compared with the momentum of the atomic electrons ($\mathbf{q}^2 \gg mI$). Here we can evidently neglect the binding of the electrons in the atom, regarding them as free. Accordingly, the collision between the fast particle and the atom may be taken as an elastic collision with each of the $Z$ atomic electrons. Because of the high speed of the particle, the atomic electrons may be assumed to be originally at rest.
+
+Let $m\Delta$ denote the energy transferred from the fast particle to an atomic electron, and let $\dd \sigma_\Delta$ be the cross-section for elastic scattering with this energy transfer. The differential effective retardation by the whole atom is then
+\[\dd \kappa = Zm\Delta \dd \sigma_\Delta.\tag{82.21}\]
+The maximum energy which can be transferred to an electron at rest by the impact of a particle with mass $M \gg m$ is
+\[m\Delta_{\max} = \frac{2m\mathbf{p}^2}{m^2 + M^2 + 2m\varepsilon} \approx \frac{2m\mathbf{p}^2}{M^2 + 2m\varepsilon},\]
+where $\varepsilon$ and $\mathbf{p}$ are the energy and momentum of the incident particle; see \emph{Fields}, (13.13). We shall also suppose that the energy $\varepsilon$, though ultra-relativistic ($\varepsilon \gg M$), is nevertheless such that
+\[\varepsilon \ll M^2/m.\tag{82.22}\]
+% Source PDF 349
+\origpage{335}%
+Then even the maximum energy transfer
+\[m\Delta_{\max} \approx 2m\mathbf{p}^2/M^2 = 2mv^2\gamma^2 \quad (\gamma = \varepsilon/M = 1/\sqrt{(1-v^2)})\tag{82.23}\]
+is small in comparison with the initial kinetic energy of the incident particle ($m\Delta_{\max} \ll \varepsilon - M$). Correspondingly, the momentum transfer $\mathbf{q}$ is always small in comparison with the initial momentum $\mathbf{p}$ of the particle. This enables us to regard the motion of the particle as being unaltered by the collision, i.e.~the particle itself as having infinite mass. Then the scattering cross-section is found by simply transforming the cross-section (80.7) for electron scattering by a fixed centre to the laboratory system, in which the electron is initially at rest. This is easily done by noting that, in the approximation used,
+\[-q^2 \approx \mathbf{q}^2 = 4\mathbf{p}^2 \sin^2 \frac{1}{2}\vartheta, \quad \dd o' = \pi \dd  |q^2|/\mathbf{p}^2,\]
+and the relative velocity is $v$ in both systems. Formula (80.7) becomes
+\[\dd \sigma = \frac{4\pi(ze^2)^2}{v^2} \left( 1 - \frac{|q^2|}{4m^2\gamma^2} \right) \frac{\dd |q^2|}{|q^2|^2}.\]
+The energy transfer $\Delta$ is expressed in terms of the same invariant $q^2$: $-q^2 = 2m^2\Delta$, and therefore\fn{In this expression, of course, no account is taken of the specific effects of strong interactions when the heavy particle is a hadron. Such effects (corresponding to the hadron form factor) are, however, important only when $|q^2| \propto 1/M^2$, and such momentum transfers are excluded by the condition (82.22).}
+\[\dd \sigma_\Delta = \frac{2\pi(ze^2)^2}{m^2v^2} \left( 1 - v^2 \frac{\Delta}{\Delta_{\max}} \right) \frac{\dd \Delta}{\Delta^2}.\tag{82.24}\]
+The contribution to the effective retardation from this range of momentum transfers is found by integrating (82.21) from the limit $|q^2|_1$ defined above to $|q^2|_{\max} = 2m^2\Delta_{\max}$. The result is
+\[\frac{2\pi(ze^2)^2 Z}{mv^2} \left( \log \frac{2\Delta_{\max} m^2}{|q^2|_1} - v^2 \right).\tag{82.25}\]
+Finally, adding the contributions (82.20) and (82.25), we have for the total ionization losses by the fast heavy particle (in ordinary units)
+\[\kappa = \frac{4\pi Z(ze^2)^2}{mv^2} \left( \log \frac{2mv^2}{I(1-v^2/c^2)} - \frac{v^2}{c^2} \right).\tag{82.26}\]
+In the non-relativistic case, this reduces to \emph{QM}, (150.10):
+\[\kappa = \frac{4\pi Z(ze^2)^2}{mv^2} \log \frac{2mv^2}{I},\tag{82.27}\]
+% Source PDF 350
+\origpage{336}%
+and in the ultra-relativistic case
+\[\kappa = \frac{4\pi Z(ze^2)^2}{mc^2} \left( \log \frac{2mc^2}{I(1-v^2/c^2)} - 1 \right).\tag{82.28}\]
+The retardation depends only on the velocity of the fast particle, and not on its mass. The decrease of the retardation with increasing velocity (82.27) changes to a slow (logarithmic) increase in the ultra-relativistic range.
+
+\problems
+
+\problem Determine the effective retardation of a relativistic electron.
+
+\solution The contribution of the range of small momentum transfers is again given by (82.20). For large momentum transfers, (82.24) must be replaced by (81.14), which includes exchange effects. Integrating $\Delta \cdot \dd \sigma_\Delta$ over $\dd \Delta$ from $|q^2|_1/2m^2$ to $\frac{1}{2}(\gamma - 1)$ and adding to (82.20), we get
+\[\kappa = \frac{2\pi Ze^4}{mv^2} \left[ \log \frac{m^2(\gamma^2 - 1)(\gamma - 1)c^4}{2I^2} - \left( \frac{2}{\gamma} - \frac{1}{\gamma^2} \right) \log 2 + \frac{1}{\gamma^2} + \frac{(\gamma - 1)^2}{8\gamma^2} \right],\tag{1}\]
+where
+\[\gamma = (1 - v^2/c^2)^{-\frac{1}{2}}.\]
+In the non-relativistic case, we get the formula given in \emph{QM}, \S{}149, Problem, and in the ultra-relativistic case ($\gamma \gg 1$)
+\[\kappa = \frac{2\pi Ze^4}{mc^2} \left( \log \frac{m^2 c^4 \gamma^3}{2I^2} + \frac{1}{8} \right).\tag{2}\]
+\problem The same as Problem 1, but for a positron.
+
+\solution For $\dd \sigma_\Delta$ in the range of large momentum transfers, the expression (81.23) must be used, the upper limit for $\Delta$ being $\gamma - 1$. In the ultra-relativistic case, the result is
+\[\kappa = \frac{2\pi Ze^4}{mc^2} \left( \log \frac{2m^2 c^4 \gamma^3}{I^2} - \frac{23}{12} \right).\]
+\section{Breit's equation}
+
+In classical electrodynamics, a system of interacting particles can be described by means of a Lagrangian function depending only on the coordinates and velocities of the particles, and correct as far as terms $\sim 1/c^2$ (\emph{Fields}, \S{}65). This is because radiation appears only as an effect of order $1/c^3$.
+
+In the quantum theory, this corresponds to the possibility of describing the system by Schrödinger's equation including second-order terms. For an electron moving in an external electromagnetic field such an equation has been derived in \S{}33. We shall now derive a similar equation describing a system of interacting particles.
+
+We start from the relativistic expression for the scattering amplitude for two particles. In the non-relativistic approximation, this becomes the usual Born
+% Source PDF 351
+\origpage{337}%
+amplitude, proportional to the Fourier component of the potential of electrostatic interaction of two charges. By calculating the amplitude as far as second-order terms, we can establish the form of the corresponding potential, taking account of terms $\sim 1/c^2$.
+
+Let us first assume that the two particles are different, with masses $m_1$ and $m_2$ (say an electron and muon). Then the scattering process is represented by a single diagram,
+\[\qedgraph{breit83}\]
+
+The corresponding amplitude is
+\[\left.\begin{aligned}M_{fi} &= e^2(\bar{u}'_1\gamma^\mu u_1)D_{\mu\nu}(q)(\bar{u}'_2\gamma^\nu u_2), \\ q &= p'_1 - p_1 = p_2 - p'_2;\end{aligned}\right\}\tag{83.1}\]
+
+here it is assumed that the charges have the same sign. If the signs are different, $e^2$ becomes $-e^2$.
+
+The subsequent calculations are considerably simplified if the photon propagator $D_{\mu\nu}$ is chosen not in the ordinary gauge but in the Coulomb gauge (76.12), (76.13):\fn{In this section, factors of $c$ will be written in all formulae, and factors of $\hbar$ in the final formulae.}
+\[D_{00} = -\frac{4\pi}{\mathbf{q}^2}, \quad D_{0i} = 0, \quad D_{ik} = \frac{4\pi}{\mathbf{q}^2 - \omega^2/c^2 - \ii 0} \left( \delta_{ik} - \frac{q_i q_k}{\mathbf{q}^2} \right).\tag{83.2}\]
+Then the scattering amplitude is
+\[M_{fi} = e^2\{(\bar{u}'_1\gamma^0 u_1)(\bar{u}'_2\gamma^0 u_2)D_{00} + (\bar{u}'_1\gamma^i u_1)(\bar{u}'_2\gamma^k u_2)D_{ik}\}.\tag{83.3}\]
+If all terms in $1/c$ are neglected, the second term in the braces vanishes, and the first term gives
+\[M_{fi} = -2m_1 \cdot 2m_2(w_1^{(0)\prime *} w_1^{(0)})(w_2^{(0)\prime *} w_2^{(0)})U(\mathbf{q}),\tag{83.4}\]
+where
+\[U(\mathbf{q}) = 4\pi e^2/\mathbf{q}^2,\tag{83.5}\]
+and $w_1^{(0)}, w_2^{(0)}, \dots$ denote the spinor (two-component) amplitudes of the non-relativistic plane waves, as defined in \S{}23. The function $U(\mathbf{q})$ is the Fourier component of the Coulomb interaction potential energy, $U(r) = e^2/r$.
+
+In the next approximation (with respect to $1/c$), the ``Schrödinger'' wave function of the free particle $\phi_{\text{Sch}}$ (normalized by the integral $\int |\phi_{\text{Sch}}|^2 \dd^3x$) satisfies
+% Source PDF 352
+\origpage{338}%
+the equation
+\[\left. \begin{aligned} \hat{H}^{(0)} \phi_{\text{Sch}} &= (\varepsilon - mc^2) \phi_{\text{Sch}}, \\ \hat{H}^{(0)} &= \frac{\hat{\mathbf{p}}^2}{2m} - \frac{\hat{\mathbf{p}}^4}{8m^3c^2}, \quad \hat{\mathbf{p}} = -\ii \nabla, \end{aligned} \right\}\tag{83.6}\]
+which includes the next term in the expansion of the relativistic expression for the kinetic energy. The (spinor) amplitude of this plane wave will be denoted by $w$, which tends to $w^{(0)}$ as $1/c \rightarrow 0$. The required scattering amplitude must be expressed in terms of these amplitudes, in order to determine from its form the ``Schrödinger'' interaction potential of the particles in the approximation considered.
+
+In accordance with formula (33.11), the bispinor amplitude $u$ of the free particle can be expressed in terms of the ``Schrödinger'' amplitude $w$, with sufficient accuracy, by
+\[u=\sqrt{2m}\begin{pmatrix}(1-\mathbf p^2/8m^2c^2)w\\(\bm\sigma\cdot\mathbf p/2mc)w\end{pmatrix}.\tag{83.7}\]
+This formula gives
+\[\begin{aligned} \bar{u}'_1 \gamma^0 u_1 &= u_1^{\prime *} u_1 \\ &= 2m_1 \left( 1 - \frac{\mathbf{p}_1^{\prime 2} + \mathbf{p}_1^2}{8m_1^2 c^2} \right) w_1^{\prime *} w_1 + \frac{1}{2m_1 c^2} w_1^{\prime *} (\bm{\sigma} \cdot \mathbf{p}'_1) (\bm{\sigma} \cdot \mathbf{p}_1) w_1 \\ &= 2m_1 w_1^{\prime *} \left\{ 1 - \frac{\mathbf{q}^2}{8m_1^2 c^2} + \frac{\ii \bm{\sigma} \cdot \mathbf{q} \times \mathbf{p}_1}{4m_1^2 c^2} \right\} w_1, \\ \bar{u}'_1 \bm{\gamma} u_1 &= u_1^{\prime *} \bm{\alpha} u_1 \\ &= (1/c) w_1^{\prime *} \{ \bm{\sigma} (\bm{\sigma} \cdot \mathbf{p}_1) + (\bm{\sigma} \cdot \mathbf{p}'_1) \bm{\sigma} \} w_1 \\ &= (1/c) w_1^{\prime *} \{ \ii \bm{\sigma} \times \mathbf{q} + 2\mathbf{p}_1 + \mathbf{q} \} w_1, \end{aligned}\]
+where $\mathbf{q} = \mathbf{p}'_1 - \mathbf{p}_1 = \mathbf{p}_2 - \mathbf{p}'_2$. The corresponding expressions for $(\bar{u}'_2 \gamma^0 u_2)$ and $(\bar{u}'_2 \bm{\gamma} u_2)$ differ in that the suffix 1 is replaced by 2 and $\mathbf{q}$ by $-\mathbf{q}$.
+
+We now substitute these expressions in (83.3). Since the product $(\bar{u}'_1 \bm{\gamma} u_1)(\bar{u}'_2 \bm{\gamma} u_2)$ already contains the factor $1/c^2$, the term $\omega^2/c^2$ in the denominator of $D_{ik}$ may be neglected. The scattering amplitude is then
+\[M_{fi} = -2m_1 \cdot 2m_2 (w_1^{\prime *} w_2^{\prime *} U(\mathbf{p}_1, \mathbf{p}_2, \mathbf{q}) w_1 w_2),\tag{83.8}\]
+where
+\[\begin{aligned} U(\mathbf{p}_1, \mathbf{p}_2, \mathbf{q}) &= 4\pi e^2 \left\{ \frac{1}{\mathbf{q}^2} - \frac{1}{8m_1^2 c^2} - \frac{1}{8m_2^2 c^2} + \frac{(\mathbf{q} \cdot \mathbf{p}_1)(\mathbf{q} \cdot \mathbf{p}_2)}{m_1 m_2 \mathbf{q}^4} \right. \\ &\quad \left. - \frac{\mathbf{p}_1 \cdot \mathbf{p}_2}{m_1 m_2 \mathbf{q}^2} + \frac{\ii \bm{\sigma}_1 \cdot \mathbf{q} \times \mathbf{p}_1}{4m_1^2 c^2 \mathbf{q}^2} - \frac{\ii \bm{\sigma}_1 \cdot \mathbf{q} \times \mathbf{p}_2}{2m_1 m_2 c^2 \mathbf{q}^2} - \frac{\ii \bm{\sigma}_2 \cdot \mathbf{q} \times \mathbf{p}_2}{4m_2^2 c^2 \mathbf{q}^2} \right. \\ &\quad \left. + \frac{\ii \bm{\sigma}_2 \cdot \mathbf{q} \times \mathbf{p}_1}{2m_1 m_2 c^2 \mathbf{q}^2} + \frac{(\bm{\sigma}_1 \cdot \mathbf{q})(\bm{\sigma}_2 \cdot \mathbf{q})}{4m_1 m_2 c^2 \mathbf{q}^2} - \frac{\bm{\sigma}_1 \cdot \bm{\sigma}_2}{4m_1 m_2 c^2} \right\}; \end{aligned}\tag{83.9}\]
+% Source PDF 353
+\origpage{339}%
+the suffixes 1 and 2 to the Pauli matrices indicate the spinor indices on which they act, $\sigma_1$ acting on $w_1$ and $\sigma_2$ on $w_2$.
+
+The function $U(\mathbf{p}_1, \mathbf{p}_2, \mathbf{q})$ is the particle interaction operator in the momentum representation. It is then related to the operator $\hat{U}(\hat{\mathbf{p}}_1, \hat{\mathbf{p}}_2, \mathbf{r})$ in the coordinate representation by
+\[\begin{aligned} \int \e^{-\ii (\mathbf{p}'_1 \cdot \mathbf{r}_1 + \mathbf{p}'_2 \cdot \mathbf{r}_2)} \hat{U}(\hat{\mathbf{p}}_1, \hat{\mathbf{p}}_2, \mathbf{r}) \e^{\ii (\mathbf{p}_1 \cdot \mathbf{r}_1 + \mathbf{p}_2 \cdot \mathbf{r}_2)} \dd^3x_1 \dd^3x_2 \\ = (2\pi)^3 \delta(\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}'_1 - \mathbf{p}'_2) U(\mathbf{p}_1, \mathbf{p}_2, \mathbf{q}). \end{aligned}\tag{83.10}\]
+If the operator $\hat{U}$ is simply a function $U(\mathbf{r})$ ($\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$), then $U(\mathbf{p}_1, \mathbf{p}_2, \mathbf{q})$ is independent of $\mathbf{p}_1$ and $\mathbf{p}_2$, and formula (83.10) reduces to the usual definition of the Fourier component:
+\[\int \e^{-\ii \mathbf{q} \cdot \mathbf{r}} U(\mathbf{r}) \dd^3x = U(\mathbf{q}).\]
+Hence it is clear that, to find $\hat{U}(\hat{\mathbf{p}}_1, \hat{\mathbf{p}}_2, \mathbf{r})$, we must calculate the integral
+\[\int \e^{\ii \mathbf{q} \cdot \mathbf{r}} U(\mathbf{p}_1, \mathbf{p}_2, \mathbf{q}) \dd^3q / (2\pi)^3,\]
+and then replace $\mathbf{p}_1$ and $\mathbf{p}_2$ by the operators $\hat{\mathbf{p}}_1 = -\ii \nabla_1$, $\hat{\mathbf{p}}_2 = -\ii \nabla_2$, writing these to the right of all the other factors.
+
+The required integrals are found by differentiation of the formula
+\[\int \e^{\ii \mathbf{q} \cdot \mathbf{r}} \frac{4\pi}{\mathbf{q}^2} \frac{\dd^3q}{(2\pi)^3} = \frac{1}{r}.\tag{83.11}\]
+For example, taking the gradient gives
+\[\int \e^{\ii \mathbf{q} \cdot \mathbf{r}} \frac{4\pi \mathbf{q}}{\mathbf{q}^2} \frac{\dd^3q}{(2\pi)^3} = -\ii  \nabla \frac{1}{r} = \frac{\ii \mathbf{r}}{r^3}.\tag{83.12}\]
+Next, with $\mathbf{a}$ and $\mathbf{b}$ constant vectors, we have
+\[\int \frac{4\pi(\mathbf{a} \cdot \mathbf{q})(\mathbf{b} \cdot \mathbf{q})}{\mathbf{q}^4} \e^{\ii \mathbf{q} \cdot \mathbf{r}} \frac{\dd^3q}{(2\pi)^3} = \frac{1}{2} \ii  \left( \mathbf{a} \cdot \frac{\partial}{\partial \mathbf{r}} \right) \int \e^{\ii \mathbf{q} \cdot \mathbf{r}} \left( \mathbf{b} \cdot \frac{\partial}{\partial \mathbf{q}} \right) \frac{1}{\mathbf{q}^2} \frac{\dd^3q}{(2\pi)^3},\]
+the resulting integral, after integration by parts, reduces to (83.12), so that
+\[\begin{aligned} \int \frac{4\pi(\mathbf{a} \cdot \mathbf{q})(\mathbf{b} \cdot \mathbf{q})}{\mathbf{q}^4} \e^{\ii \mathbf{q} \cdot \mathbf{r}} \frac{\dd^3q}{(2\pi)^3} &= \frac{1}{2} (\mathbf{a} \cdot \nabla) \frac{\mathbf{b} \cdot \mathbf{r}}{r} \\ &= \frac{1}{2r} \left[ \mathbf{a} \cdot \mathbf{b} - \frac{(\mathbf{a} \cdot \mathbf{r})(\mathbf{b} \cdot \mathbf{r})}{r^2} \right]. \end{aligned}\tag{83.13}\]
+% Source PDF 354
+\origpage{340}%
+Finally,
+\[\int \frac{4\pi(\mathbf{a} \cdot \mathbf{q})(\mathbf{b} \cdot \mathbf{q})}{\mathbf{q}^2} \e^{\ii \mathbf{q} \cdot \mathbf{r}} \frac{\dd^3 q}{(2\pi)^3} = -(\mathbf{a} \cdot \nabla)(\mathbf{b} \cdot \nabla) \frac{1}{r}.\]
+In expanding the derivatives, it must be remembered that these expressions include the delta function $\delta(\mathbf{r})$. To separate this, we note that, after averaging over the directions of $\mathbf{r}$,
+\[\overline{-(\mathbf{a} \cdot \nabla)(\mathbf{b} \cdot \nabla)\frac{1}{r}} = -\frac{1}{3}(\mathbf{a} \cdot \mathbf{b}) \nabla^2 \frac{1}{r} = \frac{4\pi}{3} (\mathbf{a} \cdot \mathbf{b}) \delta(\mathbf{r}).\]
+Now expanding the derivatives in the usual manner, we find
+\[\int \frac{4\pi(\mathbf{a} \cdot \mathbf{q})(\mathbf{b} \cdot \mathbf{q})}{\mathbf{q}^2} \e^{\ii \mathbf{q} \cdot \mathbf{r}} \frac{\dd^3 q}{(2\pi)^3} = \frac{1}{r^3} \left\{ \mathbf{a} \cdot \mathbf{b} - 3 \frac{(\mathbf{a} \cdot \mathbf{r})(\mathbf{b} \cdot \mathbf{r})}{r^2} \right\} + \frac{4\pi}{3} \mathbf{a} \cdot \mathbf{b} \delta(\mathbf{r});\tag{83.14}\]
+on averaging over the directions of $\mathbf{r}$, the first term vanishes and only the delta-function term remains.
+
+Using these formulae, we obtain the following final expression for the particle interaction operator:
+\[\begin{aligned} \hat{U}(\hat{\mathbf{p}}_1, \hat{\mathbf{p}}_2, \mathbf{r}) &= \frac{e^2}{r} - \frac{\pi e^2 \hbar^2}{2c^2} \left( \frac{1}{m_1^2} + \frac{1}{m_2^2} \right) \delta(\mathbf{r}) \\ &\quad - \frac{e^2}{2m_1 m_2 c^2 r} \left[ \hat{\mathbf{p}}_1 \cdot \hat{\mathbf{p}}_2 + \frac{\mathbf{r} \cdot (\mathbf{r} \cdot \hat{\mathbf{p}}_1) \hat{\mathbf{p}}_2}{r^2} \right] - \frac{e^2 \hbar}{4m_1^2 c^2 r^3} \mathbf{r} \times \hat{\mathbf{p}}_1 \cdot \bm{\sigma}_1 \\ &\quad + \frac{e^2 \hbar}{4m_2^2 c^2 r^3} \mathbf{r} \times \hat{\mathbf{p}}_2 \cdot \bm{\sigma}_2 - \frac{e^2 \hbar}{2m_1 m_2 c^2 r^3} \{ \mathbf{r} \times \hat{\mathbf{p}}_1 \cdot \bm{\sigma}_2 - \mathbf{r} \times \hat{\mathbf{p}}_2 \cdot \bm{\sigma}_1 \} \\ &\quad + \frac{e^2 \hbar^2}{4m_1 m_2 c^2} \left\{ \frac{\bm{\sigma}_1 \cdot \bm{\sigma}_2}{r^3} - 3 \frac{(\bm{\sigma}_1 \cdot \mathbf{r})(\bm{\sigma}_2 \cdot \mathbf{r})}{r^5} - \frac{8\pi}{3} \bm{\sigma}_1 \cdot \bm{\sigma}_2 \delta(\mathbf{r}) \right\}. \end{aligned}\tag{83.15}\]
+The total Hamiltonian of the two-particle system in this approximation is
+\[\hat{H} = \hat{H}_1^{(0)} + \hat{H}_2^{(0)} + \hat{U},\tag{83.16}\]
+where $\hat{H}^{(0)}$ is the free-particle Hamiltonian (83.6).
+
+\subsection*{Two electrons}
+
+If the two particles are identical (two electrons), then the scattering amplitude includes a second term which is represented by the ``exchange'' diagram
+\[\qedgraph{exchange83}\]
+% Source PDF 355
+\origpage{341}%
+There is, however, no need to calculate the contribution of this term to the interaction operator. The reason is that the description of a system of identical particles by means of Schrödinger's equation can be achieved with an interaction operator similar to that for non-identical particles, if the solutions of the equation are appropriately symmetrized. In particular, for particle scattering this symmetrization will automatically take account of the contributions to the amplitude which correspond to the two Feynman diagrams.
+
+Thus the Hamiltonian of the two-electron system is obtained from formulae (83.15), (83.16) by simply putting $m_1 = m_2$:\fn{The wave equation with the Hamiltonian (83.17) was first derived by G. Breit (1929); a consistent quantum-mechanical derivation was given by L. D. Landau (1932).}
+\[\begin{aligned}
+ \hat{H} &= \frac{1}{2m} (\hat{\mathbf{p}}_1^2 + \hat{\mathbf{p}}_2^2) - \frac{1}{8m^3c^2} (\hat{\mathbf{p}}_1^4 + \hat{\mathbf{p}}_2^4) + \hat{U}(\hat{\mathbf{p}}_1, \hat{\mathbf{p}}_2, \mathbf{r}), \\
+ \hat{U}(\hat{\mathbf{p}}_1, \hat{\mathbf{p}}_2, \mathbf{r}) &= \frac{e^2}{r} - \pi \left( \frac{e\hbar}{mc} \right)^2 \delta(\mathbf{r}) - \frac{e^2}{2m^2c^2r} \left( \hat{\mathbf{p}}_1 \cdot \hat{\mathbf{p}}_2 + \frac{\mathbf{r} \cdot (\mathbf{r} \cdot \hat{\mathbf{p}}_1)\hat{\mathbf{p}}_2}{r^2} \right) \\
+ &\quad + \frac{e^2\hbar}{4m^2c^2r^3} \{ -(\bm{\sigma}_1 + 2\bm{\sigma}_2) \cdot \mathbf{r} \times \hat{\mathbf{p}}_1 + (\bm{\sigma}_2 + 2\bm{\sigma}_1) \cdot \mathbf{r} \times \hat{\mathbf{p}}_2 \} \\
+ &\quad + \frac{1}{4} \left( \frac{e\hbar}{mc} \right)^2 \left\{ \frac{\bm{\sigma}_1 \cdot \bm{\sigma}_2}{r^3} - \frac{3(\bm{\sigma}_1 \cdot \mathbf{r})(\bm{\sigma}_2 \cdot \mathbf{r})}{r^5} - \frac{8\pi}{3} \bm{\sigma}_1 \cdot \bm{\sigma}_2 \delta(\mathbf{r}) \right\}. \end{aligned}\tag{83.17}\]
+The presence of terms in $\delta(\mathbf{r})$ does not, of course, imply that there is a particularly strong interaction. The value of all the correction terms after integration is of the same order, and according to the sense of the expansion used they are all to be regarded as small compared with the first term (the Coulomb interaction).
+
+The different groups of terms in the interaction operator (83.17) are of different types. The first three terms have a purely orbital origin. The next term is linear in the spin operators of the particles, and corresponds to the spin-orbit interaction. The last term, which is quadratic in the spin operators, describes the spin-spin interaction.\fn{This interaction has been mentioned in \emph{QM}, \S{}72, in connection with the fine structure of the atomic levels, and the spin-spin interaction between the electrons and the nucleus is considered in \emph{QM}, \S{}121, in connection with the hyperfine structure of levels. In particular, the formula \emph{QM} (121.9) corresponds to the delta-function term in the spin-spin interaction operator.}
+
+\subsection*{Electron and positron}
+
+The electron-positron system needs special consideration. The scattering amplitude in this case consists of two terms:
+\[\begin{aligned}
+ M_{fi} &= -e^2[\bar{u}(p'_-)\gamma^\mu u(p_-)]D_{\mu\nu}(p_- - p'_-)[\bar{u}(-p_+)\gamma^\nu u(-p'_+)] \\
+ &\quad + e^2[\bar{u}(-p_+)\gamma^\mu u(p_-)]D_{\mu\nu}(p_- + p_+)[\bar{u}(p'_-)\gamma^\nu u(-p'_+)]; \end{aligned}\tag{83.18}\]
+the first term corresponds to the scattering diagram and the second to the annihilation diagram. Since the wave function of the ``electron + positron'' system need
+% Source PDF 356
+\origpage{342}%
+not be antisymmetric, the two terms make independent contributions to the interaction operator.
+
+The first term (which has the same structure as the amplitude (83.1)) leads, of course, to an operator differing only in sign from (83.17). Let us now consider the transformation of the second term.
+
+Here we use the photon propagator in the ordinary gauge:
+\[D_{\mu\nu} = \frac{4\pi}{k^2} g_{\mu\nu} = \frac{4\pi}{\omega^2/c^2 - \mathbf{k}^2} g_{\mu\nu}\]
+In the present case $k = p_+ + p_-$, and since the particles are ``almost non-relativistic'', we have
+\[\omega^2/c^2 \equiv (\varepsilon_+ + \varepsilon_-)^2/c^2 \approx 4m^2 c^2 \gg (\mathbf{p}_+ + \mathbf{p}_-)^2 \equiv \mathbf{k}^2.\tag{83.19}\]
+For the photon propagator it is therefore sufficient to write
+\[D_{\mu\nu} \approx (\pi/m^2 c^2) g_{\mu\nu}\]
+This already contains a factor $1/c^2$. It is therefore sufficient to take the amplitudes $u(p)$ in the zero-order approximation:
+\[u(p_-) = \sqrt{(2m)} \begin{pmatrix} w_-^{(0)} \\ 0 \end{pmatrix}, \quad u(-p_+) = \sqrt{(2m)} \begin{pmatrix} 0 \\ w^{(0)} \end{pmatrix},\]
+where $w_-^{(0)}$, $w^{(0)}$ are the three-dimensional spinors which appear in (23.12); the index (0) will henceforward be omitted. With these amplitudes we have
+\[\begin{aligned} \bar{u}(-p_+) \gamma^0 u(p_-) &= u^*(-p_+) u(p_-) = 0, \\ \bar{u}(-p_+) \bm{\gamma} u(p_-) &= u^*(-p_+) \bm{\alpha} u(p_-) = 2m(w^* \bm{\sigma} w_-). \end{aligned}\]
+On substitution of these expressions, the ``annihilation'' term in the scattering amplitude becomes
+\[M_{fi}^{(\text{ann})} = -e^2 \frac{\pi}{m^2 c^2} (2m)^2 (w^* \bm{\sigma} w_-) (w_-^{\prime *} \bm{\sigma} w').\tag{83.20}\]
+It is not yet possible, however, to draw from this any immediate conclusions as to the form of the interaction operator. Firstly, the spinors $w$ in terms of which the amplitudes $u(-p_+)$ are expressed are not yet literally positron spinors. The positron amplitudes are got from $u(-p_+)$ by charge conjugation, and according to (26.6) the corresponding spinors (which we denote by $w_+$) are related to $w$ by $w_+ = \sigma_y w^*$, whence
+\[w^* = \sigma_y w_+ = -w_+ \sigma_y, \quad w = -\sigma_y w_+^*.\tag{83.21}\]
+Secondly, the scattering amplitude must be brought to a form in which the
+% Source PDF 357
+\origpage{343}%
+electron spinors ($w_-$ and $w'_-$) are contracted, and likewise the positron spinors ($w_+$ and $w'_+$). This is achieved by means of the formula
+\[(w^* \bm{\sigma} w_-)(w_-^{\prime *} \bm{\sigma} w') = \frac{3}{2}(w_-^{\prime *} w_-)(w^* w') - \frac{1}{2}(w_-^{\prime *} \bm{\sigma} w_-)(w^* \bm{\sigma} w'),\tag{83.22}\]
+which follows from (28.17)
+
+Finally, expressing $w$ and $w'$ in terms of $w_+$ and $w'_+$ by (83.21), we easily find
+\[\left. \begin{aligned} (w^* w') &= (w_+^{\prime *} w_+), \\ (w^* \bm{\sigma} w') &= -(w_+^{\prime *} \bm{\sigma} w_+). \end{aligned} \right\}\tag{83.23}\]
+Substituting (83.23) in (83.22) and then in (83.20), we obtain the final expression for the annihilation part of the scattering amplitude:
+\[M_{fi}^{(\text{ann})} = -4m^2 \left( w_-^{\prime *} w_+^{\prime *} \left[ \frac{\pi e^2}{2m^2 c^2} (3 + \bm{\sigma}_+ \cdot \bm{\sigma}_-) \right] w_- w_+ \right),\]
+the matrices $\bm{\sigma}_-$ and $\bm{\sigma}_+$ acting on $w_-$ and $w_+$ respectively. The expression in the square brackets is the interaction operator in the momentum representation. The corresponding coordinate operator is
+\[\hat{U}^{(\text{ann})}(\mathbf{r}) = \frac{\pi \hbar^2 e^2}{2m^2 c^2} (3 + \bm{\sigma}_+ \cdot \bm{\sigma}_-) \delta(\mathbf{r}), \quad \mathbf{r} = \mathbf{r}_- - \mathbf{r}_+\tag{83.24}\]
+(J. Pirenne, 1947; V. B. Berestetskiï and L. D. Landau, 1949). The total electron-positron interaction operator is $-\hat{U} + \hat{U}^{(\text{ann})}$, with $\hat{U}$ given by (83.17).
+
+\section{Positronium}
+
+The results obtained in \S{}83 can be applied to \emph{positronium}, a hydrogen-like system consisting of an electron and a positron.
+
+In the centre-of-mass system, the electron and positron momentum operators in positronium are $\hat{\mathbf{p}}_- = -\hat{\mathbf{p}}_+ \equiv \hat{\mathbf{p}}$, where $\hat{\mathbf{p}} = -\ii \hbar\nabla$ is the operator of the momentum of relative motion corresponding to the relative position vector $\mathbf{r} = \mathbf{r}_- - \mathbf{r}_+$. The total Hamiltonian for positronium is\fn{In ordinary units.}
+\[\left. \begin{aligned} \hat{H} &= \frac{\hat{\mathbf{p}}^2}{m} - \frac{e^2}{r} + \hat{V}_1 + \hat{V}_2 + \hat{V}_3, \\ \hat{V}_1 &= -\frac{\hat{\mathbf{p}}^4}{4m^3 c^2} + 4\pi\mu_0^2 \delta(\mathbf{r}) - \frac{e^2}{2m^2 c^2 r} \left\{ \hat{\mathbf{p}}^2 + \frac{\mathbf{r} \cdot (\mathbf{r} \cdot \hat{\mathbf{p}}) \hat{\mathbf{p}}}{r^2} \right\}, \\ \hat{V}_2 &= 6\mu_0^2 \frac{1}{r^3} \hat{\mathbf{l}} \cdot \hat{\mathbf{S}}, \\ \hat{V}_3 &= 6\mu_0^2 \frac{1}{r^3} \left\{ \frac{(\hat{\mathbf{S}} \cdot \mathbf{r})(\hat{\mathbf{S}} \cdot \mathbf{r})}{r^2} - \frac{1}{3} \hat{\mathbf{S}}^2 \right\} + 4\pi\mu_0^2 (\tfrac{7}{3} \hat{\mathbf{S}}^2 - 2) \delta(\mathbf{r}). \end{aligned} \right\}\tag{84.1}\]
+% Source PDF 358
+\origpage{344}%
+Here $\mu_0 = e\hbar/2mc$ is the Bohr magneton, $\hbar\hat{\mathbf{l}} = \mathbf{r} \times \hat{\mathbf{p}}$ is the orbital angular momentum operator, $\hat{\mathbf{S}} = \frac{1}{2}(\bm{\sigma}_+ + \bm{\sigma}_-)$ the total spin operator of the system, whose square $\hat{\mathbf{S}}^2 = \frac{1}{2}(3 + \bm{\sigma}_+ \cdot \bm{\sigma}_-)$. $\hat{V}_1$ includes all the purely orbital correction terms, $\hat{V}_2$ the spin-orbit interaction, and $\hat{V}_3$ the spin-spin and ``annihilation'' interactions.
+
+The ``unperturbed'' Hamiltonian
+\[\hat{H} = \hat{\mathbf{p}}^2/m - e^2/r\]
+naturally differs from the Hamiltonian of the hydrogen atom only in that the electron mass is replaced by the reduced mass $\frac{1}{2}m$. The energy levels of positronium therefore have absolute values which are half those of hydrogen:
+\[E = -me^4/4\hbar^2n^2,\tag{84.2}\]
+where $n$ is the principal quantum number.
+
+The remaining terms in (84.1) cause a splitting of the levels (84.2), i.e.~the appearance of a fine structure. The resulting levels are classified primarily by the values of the total angular momentum $j$. We also see that the particle spin operators appear in the Hamiltonian (84.1) only through the sum $\hat{\mathbf{S}}$. This means that the Hamiltonian commutes with the squared total spin operator $\hat{\mathbf{S}}^2$, i.e.~the value of the total spin continues to be conserved in the approximation considered (the second approximation with respect to $1/c$). The energy levels of positronium can therefore be classified by the total spin, which takes values $S = 0$ and $S = 1$. The levels with spin 0 are called \emph{parapositronium} levels, and those with spin 1 \emph{orthopositronium} levels.
+
+It must be emphasized that the conservation of the total spin in positronium is actually exact, and does not depend on any particular approximation with respect to $1/c$; it follows from the \emph{CP} invariance of electromagnetic interactions. Positronium is a strictly neutral system, and its states therefore have definite charge parity and combined parity. The latter is equal to $(-1)^{S+1}$ (see \S{}27, Problem); since $S$ can take only two values, 0 and 1, the conservation of combined parity is equivalent to that of total spin.
+
+When $S = 0$ the total angular momentum $j$ is equal to the orbital angular momentum, but when $S = 1$ and $j$ is given, the number $l$ can take the values $j, j \pm 1$, so that in general each level $(n, j)$ of orthopositronium is split into three. Since the values $l = j$ and $l = j \pm 1$ correspond to opposite parities, the Hamiltonian has no matrix elements between these states. But the perturbation operator (the first term in $\hat{V}_3$) in general has non-diagonal elements between states with $l = j + 1$ and $l = j - 1$; the number $l$ then, of course, no longer has the strict significance of an orbital angular momentum.
+
+The Zeeman effect in positronium has some unusual features (V. B. Berestetskii and I. Ya. Pomerachuk, 1949).
+
+The orbital magnetic moment of positronium is always zero: since in positronium $\mathbf{r}_+ \times \mathbf{p}_+ = \mathbf{r}_- \times \mathbf{p}_-$, we have the operator
+\[\hat{\bm{\mu}}_l = \mu_0(\mathbf{r}_+ \times \hat{\mathbf{p}}_+ - \mathbf{r}_- \times \hat{\mathbf{p}}_-) = 0.\]
+
+% Source PDF 359
+\origpage{345}%
+The spin magnetic moment operator is
+\[\hat{\bm{\mu}}_s = \mu_0(\bm{\sigma}_+ - \bm{\sigma}_-);\tag{84.3}\]
+it is not proportional to the total spin operator $\hat{\mathbf{S}} = \frac{1}{2}(\bm{\sigma}_+ + \bm{\sigma}_-)$, and the operators $\hat{\mathbf{S}}^2$ and $\hat{\bm{\mu}}^2$ do not commute. The states with definite values of the total spin $S$ and its component $S_z$ are therefore not, in general, eigenstates for the magnetic moment.
+
+States with given $S$ and $S_z$ are described by spin functions $\chi_{SS_z}$ having the form
+\[\left. \begin{aligned} \chi_{11} &= \alpha_+ \alpha_-, & \chi_{1,-1} &= \beta_+ \beta_-, \\ \chi_{10} &= \frac{1}{\sqrt{2}}(\alpha_+ \beta_- + \alpha_- \beta_+), \\ \chi_{00} &= \frac{1}{\sqrt{2}}(\alpha_+ \beta_- - \alpha_- \beta_+), \end{aligned} \right\}\tag{84.4}\]
+where $\alpha$ and $\beta$ are the spin functions of one particle corresponding to spin projections $+\frac{1}{2}$ and $-\frac{1}{2}$; the suffixes $+$ and $-$ indicate that the function belongs to the positron and the electron respectively. The first two spin functions, $\chi_{11}$ and $\chi_{1,-1}$, are also eigenfunctions of the operator $\mu_z$, corresponding to the eigenvalue zero. The functions $\chi_{10}$ and $\chi_{00}$ are not eigenfunctions of $\mu_z$, but the following combinations are eigenfunctions:
+\[\frac{1}{\sqrt{2}}(\chi_{10} + \chi_{00}) = \alpha_+ \beta_-, \quad \frac{1}{\sqrt{2}}(\chi_{10} - \chi_{00}) = \alpha_- \beta_+.\tag{84.5}\]
+It is easy to see that the only non-zero matrix elements $\langle S' S'_z | \mu_z | S S_z \rangle$ calculated from the functions (84.4) are
+\[\langle 00 | \mu_z | 10 \rangle = \langle 10 | \mu_z | 00 \rangle = 2\mu_0.\tag{84.6}\]
+In weak magnetic fields (when $\mu_0 H \ll \Delta$, where $\Delta$ is the difference between the level energies with $S = 0$ and $S = 1$) the initial approximation for the calculation of the Zeeman splitting is formed by states with definite values of the total spin. In the first approximation, this splitting is given by the mean value of the perturbation energy operator
+\[\hat{V}_H = -\hat{\mu}_z H.\]
+But all the diagonal matrix elements of the operator $\hat{\mu}_z$, and therefore $\hat{V}_H$, as calculated from the functions (84.4), are zero. Thus, in weak fields, there is no linear Zeeman effect in positronium.
+
+In the opposite limiting case of strong fields ($\mu_0 H \gg \Delta$), we can neglect the spin interaction which brings about definite values of $S$. The components of the split level will then correspond to states with definite values of $\mu_z = \pm 2\mu_0$ (described by the functions (84.5)), and the displacement of these components will be $\pm 2\mu_0 H$.
+
+% Source PDF 360
+\problems
+
+\problem \origpage{346}Determine the fine structure of the levels of parapositronium (V. B. Berestetskii, 1949).\fn{The fine structure of orthopositronium has been discussed by A. A. Sokolov and V. N. Tsytovich, \emph{Zhurnal eksperimental'noi i teoreticheskoi fiziki} 24, 253, 1953.}
+
+\solution The required level splitting energy is given by the mean values of the correction terms in the Hamiltonian (84.1), calculated by means of the wave functions of the unperturbed states with different values of $j = l$ ($= 0, 1, \dots, n - 1$). When $S = 0$, the only non-zero contributions come from $\hat{V}_1$ and the second term in $\hat{V}_3$.
+
+The unperturbed wave functions, which we denote by $\psi$, satisfy Schrödinger's equation\fn{In the calculation it is convenient to use atomic units.}
+\[\hat{\mathbf{p}}^2 \psi = -\nabla^2 \psi = \left( E + \frac{1}{r} \right) \psi, \quad E = -1/4n^2.\]
+Hence
+\[\begin{aligned} \hat{\mathbf{p}}^4 \psi &= \hat{\mathbf{p}}^2 \left( E + \frac{1}{r} \right) \psi = \left( E + \frac{1}{r} \right)^2 \psi - \psi \nabla^2 \left( \frac{1}{r} \right) + 2 \left( \nabla \frac{1}{r} \right) \cdot (\nabla \psi) \\ &= \left( E + \frac{1}{r} \right)^2 \psi + 4\pi \delta(\mathbf{r}) \psi + \frac{2}{r^2} \frac{\partial \psi}{\partial r}. \end{aligned}\]
+The mean value is
+\[\overline{\mathbf{p}^4}=\overline{\left(E+\frac1r\right)^2}+4\pi|\psi(0)|^2+\int\int_0^\infty\frac{\partial |\psi|^2}{\partial r}\dd r\,\dd o.\]
+The integral is equal to $-\int |\psi(0)|^2 \dd o$; since $\psi(0) = 0$ except when $l = 0$, and the wave functions of $S$ states are spherically symmetric, the integral is $-4\pi |\psi(0)|^2$ and cancels with the second term.
+
+Using the orbital angular momentum operator $\hat{\mathbf{l}} = \mathbf{r} \times \hat{\mathbf{p}}$, we can write
+\[-\hat{\mathbf{p}}^2 \psi = \frac{\partial^2 \psi}{\partial r^2} + \frac{2}{r} \frac{\partial \psi}{\partial r} - \frac{\hat{\mathbf{l}}^2 \psi}{r^2} = -\left( E + \frac{1}{r} \right) \psi.\]
+The other required mean value is therefore
+\[\begin{aligned} \int \psi^* \frac{\mathbf{r}}{r^3} \cdot (\mathbf{r} \cdot \hat{\mathbf{p}}) \hat{\mathbf{p}} \psi \dd^3x &= - \int \psi^* \frac{1}{r} \frac{\partial^2 \psi}{\partial r^2} \dd^3x \\ &= \frac{1}{r} \left( E + \frac{1}{r} \right) - 4\pi |\psi(0)|^2 - (+1) \overline{r^{-3}}; \end{aligned}\]
+if $l = 0$, the last term does not appear.
+
+According to the familiar formulae in the theory of the hydrogen atom (\emph{QM} (36.14), (36.16)), with the electron mass $m$ replaced by $\frac{1}{2}m$, we have
+\[\begin{aligned} |\psi(0)|^2 &= \frac{1}{8\pi n^3} \delta_{10}, \quad \overline{r^{-1}} = \frac{1}{2n^2}, \quad \overline{r^{-2}} = \frac{1}{2n^3(2l+1)}, \\ \overline{r^{-3}} &= \frac{1}{4n^3 l(l+1)(2l+1)} \quad (l \neq 0). \end{aligned}\]
+From these formulae, we find the required energy levels of parapositronium:
+\[E_{nl} = -\frac{1}{4n^2} - \alpha^2 \frac{me^4}{\hbar^2} \frac{1}{2n^3} \left( \frac{1}{2l+1} - \frac{11}{32n} \right).\]
+
+% Source PDF 361
+\origpage{347}%
+\problem Determine the difference between the energies of the ground states ($n = 1, l = 0$) of orthopositronium and parapositronium.
+
+\solution The dependence of the energy on the total spin $S$ when $l = 0$ arises only from the mean value of the second term in $\hat{V}_3$; the first term gives zero on averaging over angles in the spherically symmetric $S$ state.\fn{The averaging over angles must precede the integration over $r$, as is evident from the manner of calculation of the integral (83.14) which leads to the first term in $\hat{V}_3$.} The ground level of orthopositronium ($^3S_1$) lies above that of parapositronium ($^1S_0$) by an amount
+\[E(^3S_1) - E(^1S_0) = \frac{7}{12} \alpha^2 \frac{me^4}{\hbar^2} = 8.2 \times 10^{-4} \text{ eV}.\]
+\section{The interaction of atoms at large distances}
+
+Attractive forces act between two neutral atoms at a distance $r$ apart which is large compared with the dimensions of the atoms themselves. The usual quantum-mechanical calculation of these forces (see \emph{QM}, \S{}89) is, however, inapplicable at very large distances, because this calculation considered only the electrostatic interaction, i.e.~retardation effects are ignored. Such a treatment is valid only if the distance $r$ is small in comparison with the characteristic wavelengths $\lambda_0$ of the interacting atoms. In this section we shall give a calculation not subject to that limitation.
+
+The procedure is much the same as in \S{}83: the amplitude of elastic scattering (i.e.~scattering without change of internal state) for two different atoms is calculated in the first non-vanishing approximation. The resulting expression is compared with the amplitude which would result if the interaction between the atoms were described by the potential energy $U(r)$.
+
+In the latter case, the first non-vanishing $S$-matrix element describing the process in question would be the first-approximation element
+\[S_{fi} = -\ii \int \psi_1^{\prime *}(\mathbf{r}_1) \psi_2^{\prime *}(\mathbf{r}_2) U(r) \psi_1(\mathbf{r}_1) \psi_2(\mathbf{r}_2) \dd^3x_1 \dd^3x_2 \times \int \exp\{-\ii(\varepsilon_1 + \varepsilon_2 - \varepsilon'_1 - \varepsilon'_2)t\} \dd t.\tag{85.1}\]
+Here $\psi_1$, $\psi_2$ and $\psi'_1$, $\psi'_2$ are the time-independent parts of the wave functions (plane waves), describing the translational motion of the two atoms with initial and final momenta; $\varepsilon_1$, $\varepsilon_2$ and $\varepsilon'_1$, $\varepsilon'_2$ are the kinetic energies of this motion; the coordinates $\mathbf{r}_1$ and $\mathbf{r}_2$ of the atoms as a whole can be regarded as the coordinates of their nuclei, and the distance $r = |\mathbf{r}_1 - \mathbf{r}_2|$. The time integral in (85.1) gives, as usual, the delta function which expresses the law of conservation of energy. For convenience in the subsequent comparison, however, it is better to consider formally the limiting case of atoms of infinite mass; for given momenta, this limit corresponds to zero energies $\varepsilon$. Or we can say that the times considered are small in comparison with the periods $1/\varepsilon$.
+
+% Source PDF 362
+\origpage{348}%
+Then (85.1) becomes
+\[S_{fi} = -\ii t \iint \psi_1^{\prime *} \psi_2^{\prime *} U(r) \psi_1 \psi_2 \dd^3x_1 \dd^3x_2,\tag{85.2}\]
+where $t$ is the time integration range.
+
+The actual calculation of the elastic-scattering amplitude, under these assumptions, can be divided into two stages. We first average the S-operator over the wave functions of the unchanged (ground) states of the two atoms (for given coordinates $\mathbf{r}_1$ and $\mathbf{r}_2$ of their nuclei) and over the photon vacuum: no photons are present at the beginning and end of the process. We then obtain a quantity which is a function of the distance between the nuclei, and which we denote by $\langle S(r) \rangle$.\fn{In place of the more lengthy notation for a diagonal matrix element, indicating the states of the atom and of the photon field.} In order to find the required transition matrix element, we have then to calculate the integral
+\[S_{fi} = \iint \psi_1^{\prime *} \psi_2^{\prime *} \langle S(r) \rangle \psi_1 \psi_2 \dd^3x_1 \dd^3x_2.\tag{85.3}\]
+Comparison with (85.2) shows that, if $\langle S(r) \rangle$ is obtained in the form $\langle S(r) \rangle = -\ii tU(r)$, then the function $U(r)$ is the required energy of interaction of the atoms.
+
+Since we are here concerned with a collision not of elementary particles but of more complicated systems, namely atoms, which may be excited in the intermediate states, the usual formal rules of the diagram technique are not directly applicable, and we shall begin from the expression of the S-operator as the expansion (72.10).
+
+In the interaction of atoms, the important field components are those whose frequencies are of the order of atomic frequencies or less. The corresponding wavelengths are large compared with atomic dimensions. The electromagnetic interaction operator can therefore be taken in the form
+\[\hat{V} = -\hat{\mathbf{E}}(\mathbf{r}_1) \cdot \hat{\mathbf{d}}_1 - \hat{\mathbf{E}}(\mathbf{r}_2) \cdot \hat{\mathbf{d}}_2,\tag{85.4}\]
+where $\hat{\mathbf{d}}_1, \hat{\mathbf{d}}_2$ are the dipole moment operators of the atoms (i.e.~the time-dependent or Heisenberg operators) and $\hat{\mathbf{E}}(\mathbf{r})$ is the electric field operator at the positions of the corresponding atoms.
+
+The mean values of the dipole moment of the atom in its stationary states are zero (\emph{QM}, \S{}75). Hence it follows that a non-zero amplitude occurs only in the fourth approximation of perturbation theory, i.e.~as the matrix element of the operator
+\[\hat{S}^{(4)} = \frac{(-\ii)^4}{4!} \int \dd t_1 \dots \int \dd t_4 T\{\hat{V}(t_1)\hat{V}(t_2)\hat{V}(t_3)\hat{V}(t_4)\}:\tag{85.5}\]
+in lower orders, every term in the product of operators $\hat{V}$ will contain at least one of the operators $\hat{\mathbf{d}}_1$ and $\hat{\mathbf{d}}_2$ in the first degree, and on averaging over the state of the corresponding atom the result is zero.
+
+% Source PDF 363
+\origpage{349}%
+Let us now average the operator (85.5) over the photon vacuum. According to Wick's theorem, the expectation value of the product of four field operators $\hat{\mathbf{E}}$ is the sum of products of pairwise expectation values (contractions). The division into pairs can be made in three ways, which may be represented by the diagrams
+\[\qedgraph{eq85-6}\tag{85.6}\]
+
+where the broken lines represent contractions and the numbers correspond to the arguments $t_1, t_2, t_3, t_4$. Moreover, spatial coordinates $\mathbf{r}_1$ or $\mathbf{r}_2$ may correspond to each point, with two points having $\mathbf{r}_1$ and two $\mathbf{r}_2$, since otherwise, in the relevant term of the sum, one of the operators $\hat{\mathbf{d}}_1$ and $\hat{\mathbf{d}}_2$ will appear in the first degree, giving zero on averaging with respect to the state of the atom. It is clear that there must be one $\mathbf{r}_1$ and one $\mathbf{r}_2$ at the ends of each line, since otherwise the diagram (i.e.~the corresponding term in the matrix element) will reduce to a product of independent functions of $\mathbf{r}_1$ and of $\mathbf{r}_2$ instead of being a function of the difference $\mathbf{r}_1 - \mathbf{r}_2$; such terms do not pertain to scattering.\fn{They give corrections, of no interest here, to the energy eigenvalues of each atom.} In accordance with these conditions, the arguments $\mathbf{r}_1$ and $\mathbf{r}_2$ can be assigned to the four points in the diagram in four ways. Using also the commutativity of the operators $\hat{\mathbf{d}}_1$ and $\hat{\mathbf{d}}_2$ and averaging over the states of each atom, we find that all the $3 \times 4 = 12$ terms thus obtained are equal, differing only in the naming of the variables of integration. The result is
+\[\begin{aligned}\langle S(r) \rangle &= \frac{1}{2} \int \dd t_1 \dots \int \dd t_4 \langle T(E_i(\mathbf{r}_1, t_1) E_k(\mathbf{r}_2, t_2)) \rangle \\ &\quad {}\times \langle T(E_l(\mathbf{r}_2, t_3) E_m(\mathbf{r}_1, t_4)) \rangle \langle T(d_{1i}(t_1) d_{1m}(t_4)) \rangle \langle T(d_{2k}(t_2) d_{2l}(t_3)) \rangle,\end{aligned}\tag{85.7}\]
+where $i, k, l, m$ are three-dimensional vector indices.
+
+To calculate the quantities
+\[D_{ik}^E(x_1 - x_2) = \langle T(E_i(x_1) E_k(x_2)) \rangle\tag{85.8}\]
+we use the gauge in which the scalar potential $\Phi = 0$. Then $\hat{\mathbf{E}} = -\partial \hat{\mathbf{A}}/\partial t$, and we have
+\[\begin{aligned} D_{ik}^E(x_1 - x_2) &= \frac{\partial^2}{\partial t_1 \partial t_2} \langle T(A_i(x_1) A_k(x_2)) \rangle \\ &= \ii \frac{\partial^2}{\partial t^2} D_{ik}(x), \end{aligned}\]
+where $x = x_1 - x_2$ and $D_{ik}(x)$ is the photon propagator in this gauge.\fn{The first derivative $\partial D_{ik}(t)/\partial t$ has a finite discontinuity at $t = 0$. The second derivative, i.e.~the function $D_{ik}^E(t)$, therefore includes a delta-function term $\sim \delta^{(4)}(x_2 - x_1)$. This term, however, is zero for all $\mathbf{r}_1 \neq \mathbf{r}_2$ and is of no interest here.}
+
+% Source PDF 364
+\origpage{350}%
+We shall find it more convenient to use the propagator $D_{ik}(\omega, \mathbf{r})$ in the mixed $\omega$-$\mathbf{r}$ representation, related to $D_{ik}(t, \mathbf{r})$ by
+\[D_{ik}(t, \mathbf{r}) = \int D_{ik}(\omega, \mathbf{r}) \e^{-\ii \omega t} \dd \omega/2\pi,\]
+with
+\[D_{ik}^E(t, \mathbf{r}) = -\ii \int \omega^2 D_{ik}(\omega, \mathbf{r}) \e^{-\ii \omega t} \dd \omega/2\pi.\tag{85.9}\]
+The quantities
+\[\alpha_{ik}(t_1 - t_2) = \ii \langle T(d_i(t_1)d_k(t_2)) \rangle\tag{85.10}\]
+can be expressed as a Fourier integral
+\[\alpha_{ik}(t) = \int_{-\infty}^{\infty} \e^{-\omega t} \alpha_{ik}(\omega) \dd \omega/2\pi.\]
+Putting for convenience $t_2 = 0$, $t_1 = t$, and using the definition of the $T$ product, we can write
+\[\begin{aligned} \alpha_{ik}(\omega) &= \int_{-\infty}^{\infty} \e^{\ii \omega t} \alpha_{ik}(t) \dd t \\ &= \ii \int_{-\infty}^0 \e^{\ii \omega t} \langle d_k(0)d_i(t) \rangle \dd t + \ii \int_0^{\infty} \e^{\ii \omega t} \langle d_i(t)d_k(0) \rangle \dd t. \end{aligned}\tag{85.11}\]
+The mean values (with respect to the ground state of the atom) which appear here can be expressed in terms of the matrix elements of the dipole moment:
+\[\langle d_k(0)d_i(t) \rangle = \sum_n (d_k)_{0n} (d_i)_{n0} \e^{\ii \omega_{n0}t},\]
+\[\langle d_i(t)d_k(0) \rangle = \sum_n (d_i)_{0n} (d_k)_{n0} \e^{-\ii \omega_{n0}t}.\]
+For convergence of the integrals in (85.11) it is necessary to take $\omega$ in the first integral as $\omega - \ii 0$, and in the second as $\omega + \ii 0$. Carrying out the integrations, we obtain
+\[\alpha_{ik}(\omega) = \sum_n \left( \frac{(d_i)_{0n}(d_k)_{n0}}{\omega_{n0} - \omega - \ii 0} + \frac{(d_k)_{0n}(d_i)_{n0}}{\omega_{n0} + \omega - \ii 0} \right).\tag{85.12}\]
+% Source PDF 365
+\origpage{351}%
+If the ground state is an $S$ state, this tensor is simply a scalar, $\alpha_{ik}(\omega) = \alpha\delta_{ik}$, where
+\[\alpha(\omega) = \frac{1}{3} \sum_n |\mathbf{d}_{0n}|^2 \left( \frac{1}{\omega_{n0} - \omega - \ii 0} + \frac{1}{\omega_{n0} + \omega - \ii 0} \right).\tag{85.13}\]
+If, however, the atom has an angular momentum, the same result is obtained on averaging over the directions of this angular momentum, and it will be assumed that this has been done; we are, of course, interested in the interaction of atoms averaged over their mutual orientations.
+
+Comparison of (85.12) with (59.17) shows that $\alpha_{ik}(\omega)$ is the same as the tensor for coherent scattering of a photon of frequency $\omega$ by an atom. According to (59.23), $\alpha(\omega)$ for $\omega > 0$ is the polarizability of the atom. Its values for $\omega < 0$ are expressed in terms of those for $\omega > 0$ by means of the relation $\alpha(-\omega) = \alpha(\omega)$, which is obvious from (85.13).
+
+Substitution of these expressions in (85.7) gives
+\[\begin{aligned} \langle S(r) \rangle = & \frac{1}{2} \int \dd t_1 \dots \dd t_4 \frac{\dd \Omega_1}{2\pi} \frac{\dd \Omega_2}{2\pi} \frac{\dd \omega_1}{2\pi} \frac{\dd \omega_2}{2\pi} \\ &{}\times \alpha_1(\Omega_1) \alpha_2(\Omega_2) \omega_1^2 D_{ik}(\omega_1, \mathbf{r}) \omega_2^2 D_{ik}(\omega_2, \mathbf{r}) \\ &{}\times \exp\{-\ii \omega_1(t_1 - t_2) - \ii \omega_2(t_3 - t_4) - \ii\Omega_1(t_1 - t_4) - \ii\Omega_2(t_2 - t_3)\}, \end{aligned}\]
+where $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$, and we have used the fact that $D_{ik}(\omega, \mathbf{r})$ is an even function of $\mathbf{r}$. The integration over three times gives delta functions (whereby $-\Omega_1 = \Omega_2 = \omega_2 = \omega_1$), and that over the fourth time gives a factor $t$:
+\[\langle S(r) \rangle = -\ii tU(r),\]
+where
+\[U(r) = \frac{1}{2}\ii \int_{-\infty}^{\infty} \omega^4 \alpha_1(\omega) \alpha_2(\omega) [D_{ik}(\omega, \mathbf{r})]^2 \dd \omega / 2\pi.\tag{85.14}\]
+This formula gives the energy of interaction of two atoms at any distance large compared with the atomic dimensions $a$. We have now to find and insert an explicit expression for $D_{ik}(\omega, \mathbf{r})$.
+
+Comparison of the expressions (76.14) and (76.8) shows that
+\[D_{ik}(\omega, \mathbf{k}) = - \left( \delta_{ik} - \frac{k_1 k_k}{\omega^2} \right) D(\omega, \mathbf{k}),\]
+% Source PDF 366
+\origpage{352}%
+where $D(\omega, \mathbf{k})$ is given by (76.8). In the $\omega - \mathbf{r}$ representation, the relationship is correspondingly
+\[D_{ik}(\omega, \mathbf{r}) = - \left( \delta_{ik} + \frac{1}{\omega^2} \frac{\partial^2}{\partial x_i \partial x_k} \right) D(\omega, \mathbf{r}).\tag{85.15}\]
+Substitution of $D(\omega, \mathbf{r})$ from (76.16), and carrying out the differentiations, gives
+\[D_{ik}(\omega, \mathbf{r}) = \left[ \delta_{ik} \left( 1 + \frac{\ii}{|\omega|r} - \frac{1}{\omega^2 r^2} \right) + \frac{x_i x_k}{r^2} \left( \frac{3}{\omega^2 r^2} - \frac{3\ii}{|\omega|r} - 1 \right) \right] \frac{\e^{\ii|\omega|r}}{r}.\tag{85.16}\]
+Then, substituting this expression in (85.14), we find by a simple calculation, using the fact that $\alpha(\omega)$ is even, the final expression for the interaction energy of the atoms:
+\[U(r) = \frac{\ii}{\pi r^2} \int_0^\infty \omega^4 \alpha_1(\omega) \alpha_2(\omega) \e^{2\ii \omega r} \left[ 1 + \frac{2\ii}{\omega r} - \frac{5}{(\omega r)^2} - \frac{6\ii}{(\omega r)^3} + \frac{3}{(\omega r)^4} \right] \dd \omega.\tag{85.17}\]
+This general result can be simplified in the limiting cases of ``small'' distances ($a \ll r \ll \lambda_0$) and ``large'' distances ($r \gg \lambda_0$).
+
+When $r \ll \lambda_0$, the important values in the integral are (see below) $\omega \sim \omega_0$, where $\omega_0 \sim c/\lambda_0$ are the atomic frequencies, and therefore $\omega r \ll 1$. Then only the last term in the bracket need be retained, and the exponential may be replaced by unity. Writing the integral as one from $-\infty$ to $\infty$ (with a view to the subsequent calculations), we find
+\[U(r) = \frac{3\ii}{2\pi r^6} \int_{-\infty}^{\infty} \alpha_1(\omega) \alpha_2(\omega) \dd \omega.\tag{85.18}\]
+The interaction law at these distances proves to be $1/r^6$, as it should. The integral in (85.18) is easily calculated, after substitution of $\alpha(\omega)$ from (85.13), by closing the contour of integration with an infinite semicircle in the lower half of the complex $\omega$-plane; the integral is determined from the residues of the integrand at the poles $\omega = \omega_{n0} \sim \omega_0$. Assuming (to simplify the result) that the two atoms are identical, we find (in ordinary units)
+\[U(r) = - \frac{2}{3r^6} \sum_{n,n'} \frac{|\mathbf{d}_{0n}|^2 |\mathbf{d}_{0n'}|^2}{\hbar(\omega_{n0} + \omega_{n'0})},\tag{85.19}\]
+the same as the familiar London's formula (see \emph{QM}, \S{}89, Problem).
+
+In the limit of large distances ($r \gg \lambda_0$), the important values in the integral are $\omega \lesssim c/r \ll \omega_0$; when $\omega \gtrsim \omega_0$, the integral is made small by the rapidly oscillating
+% Source PDF 367
+\origpage{353}%
+factor $\exp 2\ii \omega r$. We can therefore replace the polarizabilities $\alpha_1(\omega)$ and $\alpha_2(\omega)$ by their static values $\alpha_1(0)$ and $\alpha_2(0)$. The integration is then elementary. (To ensure convergence, $r$ in the exponential is to be replaced by $r + \ii 0$.) The final result is (in ordinary units)
+\[U(r) = -\frac{23}{4\pi} \frac{\hbar c \alpha_1(0) \alpha_2(0)}{r^7}\tag{85.20}\]
+(H. B. G. Casimir and D. Polder, 1948).\fn{The derivation given here is due to I. E. Dzyaloshinskii.}

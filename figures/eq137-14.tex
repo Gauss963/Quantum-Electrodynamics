@@ -1,0 +1,14 @@
+\begin{tikzpicture}[qed,scale=.746,font=\footnotesize]
+\foreach \x/\n in {0/1,4.3/2,9/3}{
+\begin{scope}[shift={(\x,0)}]
+\foreach \j in {1,...,\n}{\draw[virtual,line width=1.1pt] (\j,.57)--(\j,-.57);}
+\foreach \j in {0,...,\n}{
+ \draw[fermion] (\j+1,.57)--(\j,.57);
+ \draw[fermion] (\j,-.57)--(\j+1,-.57);}
+\end{scope}}
+\node[left] at (0,.57) {$p'_e$};
+\node[right] at (2,.57) {$p_e$};
+\node[left] at (0,-.57) {$p_\mu$};
+\node[right] at (2,-.57) {$p'_\mu$};
+\foreach \x in {3.3,8.15}\node at (\x,0) {$+$};
+\end{tikzpicture}

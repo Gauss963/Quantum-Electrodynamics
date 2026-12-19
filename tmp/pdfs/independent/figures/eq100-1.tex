@@ -1,0 +1,23 @@
+\begin{tikzpicture}[qed]
+\foreach \x/\lbl in {0/a,5.6/b}{
+ \begin{scope}[xshift=\x cm]
+ \draw[fermion] (1.73,1.64)--(.66,1.64);
+ \draw[fermion] (.66,1.64)--(-.32,1.64);
+ \draw[virtual] (-.67,.82)--(-.67,0);
+ \node at (0,-.79) {(\lbl)};
+ \end{scope}}
+\draw[virtual] (.66,1.64)--(.66,0);
+\draw[fermion] (.22,.82)--(-.67,.82);
+\draw[fermion] (-.67,.82)--(-1.6,.82);
+\draw[fermion] (1.72,0)--node[below=2pt] {$-p_+$} (.66,0);
+\draw[fermion] (.66,0)--(-.67,0);
+\draw[fermion] (-.67,0)--node[below=2pt] {$p_-$} (-1.6,0);
+\begin{scope}[xshift=5.6cm]
+ \draw[virtual] (.66,1.64)--(.66,.82);
+ \draw[fermion] (1.72,.82)--(.66,.82);
+ \draw[fermion] (.66,.82)--(-.67,.82);
+ \draw[fermion] (-.67,.82)--(-1.62,.82);
+ \draw[fermion] (.27,0)--node[below=2pt] {$-p_+$} (-.67,0);
+ \draw[fermion] (-.67,0)--node[below=2pt] {$p_-$} (-1.62,0);
+\end{scope}
+\end{tikzpicture}

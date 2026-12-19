@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+  \node[plane] at (2.64,1.85) {$k_0$};
+  \draw[deformed,forward] (0,-2.5)--(0,2.5);
+  \node[left,FieldTeal] at (0,1.9) {$C'$};
+  \draw[contour,motion=.43] (-3.6,0)--(-2.18,0);
+  \draw[contour,motion=.58] (-2.18,0) arc(180:360:.38)--(1.42,0);
+  \draw[contour,motion=.82] (1.42,0) arc(180:0:.38)--(3.6,0) node[below] {$C$};
+  \foreach \s in {-1,1}{
+    \node[pole] at (\s*1.8,0) {};
+    \draw[->,AngleInk] (\s*3.32,\s*.18) to[bend right=18] (\s*2.82,\s*.76);}
+\end{tikzpicture}

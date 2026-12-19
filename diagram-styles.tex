@@ -38,7 +38,7 @@
 
 % Diagrams in the text follow the book's convention: fermions are solid,
 % virtual photons dashed. Arrowheads indicate the direction along the line.
-\newcommand{\qedgraph}[1]{\vcenter{\hbox{\input{figures/#1}}}}
+\newcommand{\qedgraph}[1]{\vcenter{\hbox{\hypertarget{graph.#1}{}\input{figures/#1}}}}
 \tikzset{
  qed/.style={font=\small,inner sep=2pt,line cap=round,line join=round,
    every node/.append style={text=black},>=Stealth},
@@ -88,3 +88,31 @@
 \tikzset{fullphoton/.style={virtual,line width=1.65pt},
  blob/.style={draw=FieldTeal,fill=white,thick,circle,minimum size=8mm,inner sep=0pt},
  proper/.style={blob,pattern=north east lines,pattern color=FieldTeal}}
+% Electron lines with self-energy insertions.
+\newcommand{\selfline}{%
+ \foreach \i in {1,...,5}{
+ \draw[fermion] ({(\i-2.5)*.61},0)--({(\i-3.5)*.61},0);}}
+\newcommand{\mixedloop}{%
+ \draw[fermion] (1.32,0)--(.6,0);
+ \draw[fermion] (.6,0) to[bend right=54] (-.6,0);
+ \draw[virtual] (.6,0) to[bend left=54] (-.6,0);
+ \draw[fermion] (-.6,0)--(-1.32,0);}
+\newcommand{\selfterms}[1]{%
+ \begin{scope}[shift={(-3.7,0)}]
+ \selfline
+ \draw[virtual] (-.915,0) to[bend left=74] (.305,0) (-.305,0) to[bend right=74] (.915,0);
+ \end{scope}
+ \node at (-1.85,0) {$+$};
+ \begin{scope}[yscale=#1]
+ \selfline
+ \draw[virtual] (-.915,0) to[bend left=74] (.915,0) (-.305,0) to[bend right=76] (.305,0);
+ \end{scope}
+ \node at (1.85,0) {$+$};
+ \begin{scope}[xshift=3.7cm]
+ \draw[fermion] (1.49,0)--(.92,0);
+ \draw[fermion] (.92,0)--(-.92,0);
+ \draw[fermion] (-.92,0)--(-1.49,0);
+ \draw[virtual] (-.92,0) to[bend left=25] (-.4,.72) (.4,.72) to[bend left=25] (.92,0);
+ \draw[fermion] (-.4,.72) to[bend left=54] (.4,.72);
+ \draw[fermion] (.4,.72) to[bend left=54] (-.4,.72);
+ \end{scope}}

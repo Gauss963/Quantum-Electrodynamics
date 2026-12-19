@@ -1,0 +1,14 @@
+\begin{tikzpicture}[qed]
+\draw[photon] (0,1.02)--node[right=2pt] {$q$} (0,0);
+\draw[fermion] (.92,-.89) node[below] {$p$}--(0,0);
+\draw[fermion] (0,0)--(-.92,-.89) node[below] {$p'$};
+\node at (0,-1.75) {$M^{(1)}$};
+\begin{scope}[shift={(5.12,0)}]
+\draw[photon] (-1,1.02)--node[left=2pt] {$q_2=p'-f$} (-1,0);
+\draw[photon] (1,1.02)--node[right=2pt] {$q_1=f-p$} (1,0);
+\draw[fermion] (1,0)--node[below=1pt] {$f$} (-1,0);
+\draw[fermion] (1.92,-.89) node[below] {$p$}--(1,0);
+\draw[fermion] (-1,0)--(-1.92,-.89) node[below] {$p'=p+q$};
+\node at (0,-1.75) {$M^{(2)}$};
+\end{scope}
+\end{tikzpicture}

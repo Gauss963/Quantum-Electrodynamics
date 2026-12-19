@@ -142,7 +142,7 @@ The intensity $I$ is found by multiplying the probability by $\hbar\omega$:
 This is directly analogous to the classical formula (see \emph{Fields}, (67.11)) for the intensity of dipole radiation from a system of periodically moving particles: the intensity of radiation at frequency $\omega_s = s\omega$ (where $\omega$ is the frequency of the particle motion and $s$ an integer) is
 \[I_s = (4\omega_s^4/3c^3)|\mathbf{d}_s|^2,\tag{45.9}\]
 where $\mathbf{d}_s$ are the Fourier components of the dipole moment, i.e.~the coefficients in the expansion
-\[\mathbf{d}(t) = \sum_{s=-\infty}^{\infty} \mathbf{d}_s \e^{-is\omega t}.\tag{45.10}\]
+\[\mathbf{d}(t) = \sum_{s=-\infty}^{\infty} \mathbf{d}_s \e^{-\ii s\omega t}.\tag{45.10}\]
 The quantum formula (45.8) is got from (45.9) by replacing these Fourier components by the matrix elements of the corresponding transitions. This rule (which is an expression of Bohr's \emph{correspondence principle}) is a particular case of a general relation between the Fourier components of classical quantities and the quantum matrix elements in the quasi-classical case (see \emph{QM}, \S{}48). The radiation is quasi-classical for transitions between states having large quantum numbers; the transition energy $\hbar\omega = E_i - E_f$ is then small in comparison with the energies $E_i$ and $E_f$ of the radiator. This, however, would not lead to any change in the form of (45.8), which is valid for all transitions. This explains the fact (which is something of an accident) that the correspondence principle for the radiation intensity is valid not only in the quasi-classical but in the general quantum case.
 
 \section{Electric multipole radiation}
@@ -203,7 +203,7 @@ Summing (46.10) with respect to $m$, we naturally obtain the earlier formula (45
 The angular distribution of multipole radiation is given by formula (7.11). When this is normalized to the total emission probability $w_{jm}$, we have
 \[\begin{aligned} \dd w_{jm} &= |\mathbf{Y}_{jm}^{(e)}(\mathbf{n})|^2 w_{jm} \dd o \\ &= \frac{w_{jm}}{j(j+1)} |\nabla_{\mathbf{n}} Y_{jm}|^2 \dd o. \end{aligned}\tag{46.12}\]
 In particular, for $j = 1$,
-\[Y_{10} = i \sqrt{\frac{3}{4\pi}} \cos \theta, \quad Y_{1,\pm 1} = \mp i \sqrt{\frac{3}{8\pi}} \sin \theta \cdot \e^{\pm \ii \phi},\]
+\[Y_{10} = \ii \sqrt{\frac{3}{4\pi}} \cos \theta, \quad Y_{1,\pm 1} = \mp \ii \sqrt{\frac{3}{8\pi}} \sin \theta \cdot \e^{\pm \ii \phi},\]
 where $\theta$ and $\phi$ are the polar angle and azimuth of the direction $\mathbf{n}$ relative to the $z$-axis. On calculating the gradient, we find that the angular distribution of dipole radiation with a definite value of $m$ is given by
 \[\dd w_{10} = w_{10} \frac{3}{8\pi} \sin^2 \theta \dd o, \quad \dd w_{1,\pm 1} = w_{1,\pm 1} \frac{3}{8\pi} \frac{1 + \cos^2 \theta}{2} \dd o.\tag{46.13}\]
 These expressions could also, of course, be obtained from formula (45.6) by putting firstly (for $m = 0$) $d_x = d_y = 0$, $d_z = d$, secondly (for $m = \pm 1$) $d_y = \mp \ii d_x = d/\sqrt{2}$, $d_z = 0$.
@@ -272,7 +272,7 @@ which is similar in form to the classical magnetic moment (see \emph{Fields}, \S
 We shall show how formula (47.4) is related to the usual non-relativistic quantum expression for the magnetic moment operator.
 
 The expression for the transition current is (see \emph{QM}, \S{}115)
-\[\mathbf{j}_{fi} = -\frac{\ii}{2m} (\psi_f^* \nabla \psi_i - \psi_\ii  \nabla \psi^*_f) + \frac{\mu}{es} \nabla\times (\psi_f^* \hat{\mathbf{s}} \psi_i),\tag{47.6}\]
+\[\mathbf{j}_{fi} = -\frac{\ii}{2m} (\psi_f^* \nabla \psi_i - \psi_i \nabla \psi^*_f) + \frac{\mu}{es} \nabla\times (\psi_f^* \hat{\mathbf{s}} \psi_i),\tag{47.6}\]
 where $\mu$ is the magnetic moment of the particle and $s$ its spin. Hence
 \[\bm{\mu}_{fi} = -\frac{\ii e}{4m} \int \psi_f^*(\mathbf{r} \times \nabla) \psi_i \dd^3x + \frac{\ii e}{4m} \int \psi_i(\mathbf{r} \times \nabla) \psi^*_f \dd^3x + \frac{\mu}{2s} \int \mathbf{r} \times \nabla\times (\psi_f^* \hat{\mathbf{s}} \psi_i) \dd^3x.\tag{47.7}\]
 In the second term, we write
@@ -682,7 +682,7 @@ The non-relativistic radial functions of the discrete spectrum of the hydrogen a
 % Source PDF 207
 \origpage{193}%
 The integral in (52.1), containing the product of two confluent hypergeometric functions, is calculated by means of the formulae in \emph{QM}, \S{}f.\fn{In the notation used there, we have to calculate the integral $J_{2l+2}^{12}(-n+l+1, -n'+l)$. This is done by means of formulae (f.12)--(f.16).} The result is
-\[\begin{gathered} \langle n', l-1 \Vert r \Vert nl \rangle = i \sqrt{l} \frac{(-1)^{n'-1}}{4(2l-1)!} \sqrt{\frac{(n+l)!(n'+l-1)!}{(n-l-1)!(n'-l)!}} \frac{(4nn')^{l+1}(n-n')^{n+n'-2l-2}}{(n+n')^{n+n'}} \\ {}\times \left\{ F(-n+l+1, -n'+l, 2l, -4nn'/(n-n')^2) \right. \\ \left. - \left( \frac{n-n'}{n+n'} \right)^2 F(-n+l-1, -n'+l, 2l, -4nn'/(n-n')^2) \right\}, \end{gathered}\tag{52.3}\]
+\[\begin{gathered} \langle n', l-1 \Vert r \Vert nl \rangle = \ii \sqrt{l} \frac{(-1)^{n'-1}}{4(2l-1)!} \sqrt{\frac{(n+l)!(n'+l-1)!}{(n-l-1)!(n'-l)!}} \frac{(4nn')^{l+1}(n-n')^{n+n'-2l-2}}{(n+n')^{n+n'}} \\ {}\times \left\{ F(-n+l+1, -n'+l, 2l, -4nn'/(n-n')^2) \right. \\ \left. - \left( \frac{n-n'}{n+n'} \right)^2 F(-n+l-1, -n'+l, 2l, -4nn'/(n-n')^2) \right\}, \end{gathered}\tag{52.3}\]
 where the $F(\alpha, \beta, \gamma, z)$ are hypergeometric functions. Since the parameters $\alpha$ and $\beta$ in this case are negative integers or zero, these functions reduce to polynomials.\fn{Numerical tabulations of the matrix elements and transition probabilities for hydrogen are given by H. A. Bethe and E. E. Salpeter, \emph{Handbuch der Physik} 35, 88--436, Springer, Berlin, 1957.}
 
 For reference, the following are the expressions obtained from (52.3) in some particular cases (the values of $l$ being indicated by the spectroscopic symbols $s, p, d, \dots$):
@@ -701,7 +701,7 @@ After $n - l - 1$ integrations by parts, we obtain an integral of the form
 in which we replace the Laguerre polynomial by its explicit form:
 \[L_n^m(\rho) = (-1)^m n! \sum_{k=0}^{n-m} \binom{n}{m+k} \frac{(-\rho)^k}{k!}.\]
 After the differentiation in the sum, only three terms remain, and the integration is then elementary. The result is simply
-\[\langle n, l - 1 \| r \| nl \rangle = i \sqrt{l} \cdot \frac{3}{2} n \sqrt{(n^2 - l^2)}.\tag{52.6}\]
+\[\langle n, l - 1 \| r \| nl \rangle = \ii \sqrt{l} \cdot \frac{3}{2} n \sqrt{(n^2 - l^2)}.\tag{52.6}\]
 The integral
 \[\int_0^\infty R_{n', l-1} R_{nl} r^3 \dd r = \int_0^\infty \chi_{n', l-1}(r \chi_{nl}) \dd r,\]
 where $\chi_{nl} = r R_{nl}$, is the coefficient in the expansion of the function $r \chi_{nl}$ in terms of the orthogonal functions $\chi_{n', l-1}$ ($n' = 1, 2, \dots$). The sum of the squared moduli of these coefficients is equal to the integral of the square of the expanded function.\fn{The summation is over states of both the discrete spectrum and the continuous spectrum.} Hence
@@ -1148,7 +1148,7 @@ The deuteron ground state is ${}^3S_1$, with a small ``admixture'' of ${}^3D_1$ 
 The reason is that, in the theory under consideration, the ``size of the deuteron'' $1/\kappa$ is assumed large in comparison with the effective interaction radius $a$. The interaction between the proton and the neutron therefore has to be taken into account only in $S$ states, and can be neglected in states with $l \neq 0$, whose wave functions are small at small distances. According to the selection rules, electric dipole transitions between two $S$ states (the ground state and an $S$ state of the continuous spectrum) are forbidden, and it is therefore possible in this case to neglect the nucleon interaction in the final state.
 
 Integration by parts gives the matrix element
-\[\begin{aligned} \mathbf{p}_{fi} &= -i \sqrt{\frac{\kappa}{2\pi}} \int \e^{-\ii \mathbf{p} \cdot \mathbf{r}} \nabla \frac{\e^{-\kappa r}}{r} \dd^3x \\ &= \sqrt{\frac{\kappa}{2\pi}} \mathbf{p} \left( \frac{\e^{-\kappa r}}{r} \right)_{\mathbf{p}} \\ &= \sqrt{\frac{\kappa}{2\pi}} \frac{4\pi \mathbf{p}}{p^2 + \kappa^2}, \end{aligned}\]
+\[\begin{aligned} \mathbf{p}_{fi} &= -\ii \sqrt{\frac{\kappa}{2\pi}} \int \e^{-\ii \mathbf{p} \cdot \mathbf{r}} \nabla \frac{\e^{-\kappa r}}{r} \dd^3x \\ &= \sqrt{\frac{\kappa}{2\pi}} \mathbf{p} \left( \frac{\e^{-\kappa r}}{r} \right)_{\mathbf{p}} \\ &= \sqrt{\frac{\kappa}{2\pi}} \frac{4\pi \mathbf{p}}{p^2 + \kappa^2}, \end{aligned}\]
 see the second footnote to \S{}57.
 
 Using also the equation

@@ -1,0 +1,7 @@
+\begin{tikzpicture}[qed]
+\draw[photon] (0,1)--node[right=2pt] {$q$} (0,0);
+\draw[electron,flow=.72] (0,0)--(-1.45,-4) node[left] {$p_2$};
+\draw[electron,flow=.24] (1.45,-4) node[right] {$p_1$}--(0,0);
+\foreach \i/\j/\k in {.22/.46/1,.35/.21/2,.48/.79/3,.61/.52/4}{
+\draw[virtual] (1.45*\i,-4*\i) node[right=1pt] {$f_\k$}--(-1.45*\j,-4*\j);}
+\end{tikzpicture}

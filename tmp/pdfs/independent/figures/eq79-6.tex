@@ -1,0 +1,9 @@
+\begin{tikzpicture}[qed]
+\foreach \x/\s/\t in {0/-1/I,4/1/II}{
+  \begin{scope}[xshift=\x cm]
+    \node at (0,0) {$\Pi_{\mathrm{\t}}$};
+    \foreach \a in {90,162,234,306,378}{
+      \draw[virtual] (\a:.56)--(\a:1.28);
+      \draw[electron,flow=.62] (\a:.56)--({\a+72*\s}:.56);}
+  \end{scope}}
+\end{tikzpicture}

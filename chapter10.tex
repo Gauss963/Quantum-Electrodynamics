@@ -130,7 +130,7 @@ where
 % Source PDF 374
 \origpage{360}%
 The quantities $Q^{\mu\nu}$ in (86.5) are given by (86.4). They may be regarded as components of a 4-tensor (in the sense that they form a 4-tensor after being contracted with spinors as the quantities $\bar{u}'Q^{\mu\nu}u$). All the components of a 4-tensor can be obtained by projecting it on four mutually orthogonal 4-vectors, for instance on $P$, $N$, $q$ and $K$ defined above. Since the tensors $\rho_{\mu\nu}^{(\gamma)' }, \rho_{\mu\nu}^{(\gamma)}$ contain only components along $P$ and $N$, we need in fact only the components of $Q_{\mu\nu}$ along these 4-vectors. In other words, it is sufficient to find in $Q_{\mu\nu}$ the terms of the form
-\[\begin{aligned}Q_{\mu\nu} &= Q_0(e_\mu^{(1)}e_\nu^{(1)} + e_\mu^{(2)}e_\nu^{(2)}) + Q_1(e_\mu^{(1)}e_\nu^{(2)} + e_\mu^{(2)}e_\nu^{(1)}) \\ &\quad {}- iQ _2(e_\mu^{(1)}e_\nu^{(2)} - e_\mu^{(2)}e_\nu^{(1)}) + Q_3(e_\mu^{(1)}e_\nu^{(1)} - e_\mu^{(2)}e_\nu^{(2)});\end{aligned}\tag{87.3}\]
+\[\begin{aligned}Q_{\mu\nu} &= Q_0(e_\mu^{(1)}e_\nu^{(1)} + e_\mu^{(2)}e_\nu^{(2)}) + Q_1(e_\mu^{(1)}e_\nu^{(2)} + e_\mu^{(2)}e_\nu^{(1)}) \\ &\quad {}- \ii Q _2(e_\mu^{(1)}e_\nu^{(2)} - e_\mu^{(2)}e_\nu^{(1)}) + Q_3(e_\mu^{(1)}e_\nu^{(1)} - e_\mu^{(2)}e_\nu^{(2)});\end{aligned}\tag{87.3}\]
 the remaining terms would disappear on substitution in (86.5). The quantities $Q_0$ and $Q_3$ are scalars in the same sense that $Q_{\mu\nu}$ is a 4-tensor; they therefore contain the matrices $\gamma$ only in the ``invariant'' combinations $\gamma K$, etc. In the same sense, $Q_1$ and $Q_2$ are pseudoscalars ($N$ is a pseudovector), and hence must contain the matrix $\gamma^5$.
 
 By direct projection of the tensor $Q_{\mu\nu}$ we find
@@ -173,7 +173,7 @@ where $\phi$ is the azimuth in the centre-of-mass or laboratory system. Some of 
 Here $\dd \bar{\sigma}$ is the scattering cross-section for unpolarized photons given by (86.9); the factor $\frac{1}{2}$ appears because there is no summation over the polarizations of the final photon in (87.11).
 
 % Source PDF 377
-\origpage{363}%
+\leavevmode\origpage{363}%
 In the laboratory system, formula (87.11) becomes
 \[\dd \sigma = \frac{1}{4} r_e^2 \left(\frac{\omega'}{\omega}\right)^2 \dd o' \{ F_0 + F_3(\xi_3 + \xi_3') + F_{11}\xi_1\xi_1' + F_{22}\xi_2\xi_2' + F_{33}\xi_3\xi_3' \},\]
 \[\dd o' = \sin \vartheta \dd\vartheta \dd \phi,\tag{87.12}\]
@@ -607,7 +607,7 @@ With the expansions
 \[\mathbf{B}_2 = \frac{\omega}{2\varepsilon} \left( \mathbf{n} - \mathbf{v} - \frac{1}{2}\tau\dot{\mathbf{v}} + \mathbf{v} \frac{m}{\varepsilon} \right),\]
 \[\mathbf{r}_2 - \mathbf{r}_1 = \tau\mathbf{v} + \frac{\tau^3}{24}\ddot{\mathbf{v}},\]
 and substituting (90.28) in (90.21) and thence in (90.10), we find the differential transition probability per unit time ($\dd w = \dd I/\hbar\omega$). The integration over $\dd^3k$ is carried out by means of the formula
-\[\int f(k_\mu) \e^{-\ii kx} \frac{\dd^3k}{\omega} = -f(i\partial_\mu) \frac{4\pi}{(x_0 - \ii 0)^2 - \mathbf{x}^2},\tag{90.29}\]
+\[\int f(k_\mu) \e^{-\ii kx} \frac{\dd^3k}{\omega} = -f(\ii \partial_\mu) \frac{4\pi}{(x_0 - \ii 0)^2 - \mathbf{x}^2},\tag{90.29}\]
 where in this case
 \[x_0 = \tau, \quad \mathbf{x} = \mathbf{r}_2 - \mathbf{r}_1, \quad x^2 = x_0^2 - \mathbf{x}^2 = \tau^2 \left( \frac{m^2}{\varepsilon^2} + \frac{\tau^2\omega_0^2}{12} \right).\]
 The result of the calculation is
@@ -718,7 +718,7 @@ After differentiating in (92.6), we can put $\mathbf{q} = \mathbf{p}' - \mathbf{
 ($z < 0$). Also,
 \[-\mathbf{q}^2 - 2\mathbf{q} \cdot \mathbf{p} = \mathbf{q}^2 - 2\mathbf{q} \cdot \mathbf{p}' = \mathbf{p}^2 - \mathbf{p}^{\prime 2} > 0.\]
 The matrix element is thus finally found to be
-\[\begin{aligned}\mathbf{p}_{fi} &= A_i A_f \frac{8\pi i \e^{-\pi\nu}}{(p-p')^3(p+p')} \left( \frac{p+p'}{p-p'} \right)^{-\ii (\nu+\nu')} \\ &\quad {}\times (1-z)^{\ii (\nu+\nu')-1} [\ii \nu p \mathbf{q} F(z) + (1-z) F'(z) (p' \mathbf{p} - p \mathbf{p}')],\end{aligned}\tag{92.10}\]
+\[\begin{aligned}\mathbf{p}_{fi} &= A_i A_f \frac{8\pi \ii \e^{-\pi\nu}}{(p-p')^3(p+p')} \left( \frac{p+p'}{p-p'} \right)^{-\ii (\nu+\nu')} \\ &\quad {}\times (1-z)^{\ii (\nu+\nu')-1} [\ii \nu p \mathbf{q} F(z) + (1-z) F'(z) (p' \mathbf{p} - p \mathbf{p}')],\end{aligned}\tag{92.10}\]
 where we have put for brevity
 \[F(z) = F(\ii \nu', \ii \nu, 1, z).\tag{92.11}\]
 The cross-section is obtained by substituting (92.10) in (92.3), but the general formula is very lengthy and obscure. We shall therefore go on immediately to calculate the spectral distribution of the radiation, i.e.~to integrate the cross-section over the directions of the photon and the final electron.
@@ -835,7 +835,7 @@ The matrix element is
 where $\mathbf{p} = \mu \mathbf{v}$, $\mathbf{p}' = \mu \mathbf{v}'$ are the momenta of relative motion, and it is calculated from the plane waves\fn{The replacement of two particles by a single particle having the reduced mass is, of course, permissible only in the non-relativistic case.}
 \[\psi_{\mathbf{p}} = \e^{\ii \mathbf{p} \cdot \mathbf{r}}, \quad \psi_{\mathbf{p}'} = \e^{\ii \mathbf{p}' \cdot \mathbf{r}}\]
 by means of the formula
-\[\left( \nabla \frac{1}{r} \right)_{\mathbf{p}'\mathbf{p}} = \frac{4\pi i \mathbf{q}}{q^2}, \quad \mathbf{q} = \mathbf{p}' - \mathbf{p}.\]
+\[\left( \nabla \frac{1}{r} \right)_{\mathbf{p}'\mathbf{p}} = \frac{4\pi \ii \mathbf{q}}{q^2}, \quad \mathbf{q} = \mathbf{p}' - \mathbf{p}.\]
 
 % Source PDF 411
 \origpage{397}%
@@ -865,7 +865,7 @@ and is\fn{This expression is analogous to the classical form
 \[\dddot{D}_{ik} = \frac{4e^3}{m^2} \left[ 6 \frac{x_i}{r^3} p_k + 6 \frac{x_k}{r^3} p_i - 9 \frac{x_i x_k}{r^5} \mathbf{p} \cdot \mathbf{r} - \frac{1}{r^3} \delta_{ik} \mathbf{p} \cdot \mathbf{r} \right],\]
 which would be obtained on differentiating $D_{ik}$ and using the classical equation of motion:
 \[\frac{1}{2} m \ddot{\mathbf{r}} = e^2 \mathbf{r} / r^3.\]}
-\[\begin{gathered}\dddot{\hat{D}}_{ik} = \frac{2e^3}{m} \Biggl[ 6 \left( \frac{x_i}{r^3} \hat{p}_k + \hat{p}_k \frac{x_i}{r^3} \right) + 6 \left( \frac{x_k}{r^3} \hat{p}_i + \hat{p}_\ii  \frac{x_k}{r^3} \right) \\ {}- 9 \left( \frac{x_i x_k x_l}{r^5} \hat{p}_l + \hat{p}_l \frac{x_i x_k x_l}{r^5} \right) - \delta_{ik} \left( \frac{x_l}{r^3} \hat{p}_l + \hat{p}_l \frac{x_l}{r^3} \right) \Biggr].\end{gathered}\]
+\[\begin{gathered}\dddot{\hat{D}}_{ik} = \frac{2e^3}{m} \Biggl[ 6 \left( \frac{x_i}{r^3} \hat{p}_k + \hat{p}_k \frac{x_i}{r^3} \right) + 6 \left( \frac{x_k}{r^3} \hat{p}_i + \hat{p}_i \frac{x_k}{r^3} \right) \\ {}- 9 \left( \frac{x_i x_k x_l}{r^5} \hat{p}_l + \hat{p}_l \frac{x_i x_k x_l}{r^5} \right) - \delta_{ik} \left( \frac{x_l}{r^3} \hat{p}_l + \hat{p}_l \frac{x_l}{r^3} \right) \Biggr].\end{gathered}\]
 
 % Source PDF 412
 \origpage{398}%
@@ -1269,9 +1269,9 @@ An extra factor 2 has been included because the integration over $z$ is to be ta
 The integration over $z$ is effected by means of formula (92.14), which, for $\nu' = -\nu$ (and $F(z)$ accordingly real), becomes
 \[\frac{F^2}{1-z^2} + \frac{z}{\nu^2} F^{\prime 2} = \frac{1}{\nu^2} \frac{\dd }{\dd z} (zFF').\]
 The integral of this expression is $z_1 F(z_1) F'(z_1)/\nu^2$. The value of $z_1 F(z_1) \approx F(1)$ is taken from (95.17), and the limit of $F'(z_1 \rightarrow 1)$ is given by\fn{The derivation of this formula is in the Appendix to the paper by H. Davies, H. A. Bethe and L. C. Maximon, \emph{Physical Review} 93, 788, 1954.}
-\[\begin{aligned} \frac{1}{\nu^2} F'(z) &= F(1-i\nu, 1+i\nu, 2, z) \\ &\approx -[\log(1-z) + 2f(\nu)] \frac{\sinh \pi\nu}{\pi\nu}, \end{aligned}\]
+\[\begin{aligned} \frac{1}{\nu^2} F'(z) &= F(1-\ii \nu, 1+\ii \nu, 2, z) \\ &\approx -[\log(1-z) + 2f(\nu)] \frac{\sinh \pi\nu}{\pi\nu}, \end{aligned}\]
 where
-\[\begin{aligned} f(\nu) &= \frac{1}{2}[\Psi(1+i\nu) + \Psi(1-i\nu) - 2\Psi(1)] \\ &= \nu^2 \sum_{n=1}^{\infty} \frac{1}{n(n^2 + \nu^2)}, \\ \Psi(z) &= \Gamma'(z)/\Gamma(z). \end{aligned} \tag{95.19}\]
+\[\begin{aligned} f(\nu) &= \frac{1}{2}[\Psi(1+\ii \nu) + \Psi(1-\ii \nu) - 2\Psi(1)] \\ &= \nu^2 \sum_{n=1}^{\infty} \frac{1}{n(n^2 + \nu^2)}, \\ \Psi(z) &= \Gamma'(z)/\Gamma(z). \end{aligned} \tag{95.19}\]
 Substituting the above expressions in (95.18), we obtain as the final formula
 \[\dd \sigma_{\varepsilon_+} = 4Z^2 \alpha r_e^2 (\varepsilon_+^2 + \varepsilon_-^2 + \frac{2}{3}\varepsilon_+\varepsilon_-) \left[ \log \frac{2\varepsilon_+\varepsilon_-}{m\omega} - \frac{1}{2} - f(\alpha Z) \right] \frac{\dd \varepsilon_+}{\omega^3}. \tag{95.20}\]
 The total cross-section for pair production by a photon with energy $\omega$ is
@@ -1869,14 +1869,14 @@ According to (40.14), the 4-vector $q$ is the mean 4-momentum of the electron; w
 The S-matrix element for a transition of the electron from the state $\psi_p$ to the state $\psi_{p'}$ with emission of a photon having 4-momentum $k^{\mu\prime} = (\omega', \mathbf{k}')$ and polarization 4-vector $e'$ is
 \[S_{fi} = -\ii e \int \bar{\psi}_{p'}(\gamma e^{\prime *}) \psi_p \frac{\e^{\ii k'x}}{\sqrt{(2\omega')}} \dd^4x.\tag{101.5}\]
 The integrand in (101.5) is a linear combination of the quantities
-\[\begin{aligned} & \e^{-\ii \alpha_1 \sin \phi + i\alpha_2 \cos \phi}, \\ & \cos \phi \cdot \e^{-\ii \alpha_1 \sin \phi + i\alpha_2 \cos \phi}, \\ & \sin \phi \cdot \e^{-\ii \alpha_1 \sin \phi + i\alpha_2 \cos \phi}, \end{aligned}\]
+\[\begin{aligned} & \e^{-\ii \alpha_1 \sin \phi + \ii \alpha_2 \cos \phi}, \\ & \cos \phi \cdot \e^{-\ii \alpha_1 \sin \phi + \ii \alpha_2 \cos \phi}, \\ & \sin \phi \cdot \e^{-\ii \alpha_1 \sin \phi + \ii \alpha_2 \cos \phi}, \end{aligned}\]
 where
 \[\alpha_1 = e \left( \frac{a_1 p}{kp} - \frac{a_1 p'}{kp'} \right), \quad \alpha_2 = e \left( \frac{a_2 p}{kp} - \frac{a_2 p'}{kp'} \right).\tag{101.6}\]
-These quantities, together with the factor $\exp[i(k' + p' - p)x]$, give the whole dependence of the integrand on $x$. We expand them in Fourier series, denoting the
+These quantities, together with the factor $\exp[\ii (k' + p' - p)x]$, give the whole dependence of the integrand on $x$. We expand them in Fourier series, denoting the
 % Source PDF 465
 \origpage{451}%
 expansion coefficients by $B_s$, $B_{1s}$, $B_{2s}$ respectively; for example,
-\[\begin{aligned} \e^{-\ii \alpha_1 \sin \phi + i\alpha_2 \cos \phi} &= \e^{-\ii \sqrt{(\alpha_1^2 + \alpha_2^2)} \sin(\phi - \phi_0)} \\ &= \sum_{s=-\infty}^{\infty} B_s \e^{-\ii s\phi}. \end{aligned}\]
+\[\begin{aligned} \e^{-\ii \alpha_1 \sin \phi + \ii \alpha_2 \cos \phi} &= \e^{-\ii \sqrt{(\alpha_1^2 + \alpha_2^2)} \sin(\phi - \phi_0)} \\ &= \sum_{s=-\infty}^{\infty} B_s \e^{-\ii s\phi}. \end{aligned}\]
 These coefficients can be expressed in terms of Bessel functions by the formulae
 \[\left. \begin{aligned} B_s &= J_s(z) \e^{\ii s\phi_0}, \\ B_{1s} &= \frac{1}{2} [J_{s+1}(z) \e^{\ii (s+1)\phi_0} + J_{s-1}(z) \e^{\ii (s-1)\phi_0}], \\ B_{2s} &= \frac{1}{2\ii} [J_{s+1}(z) \e^{\ii (s+1)\phi_0} - J_{s-1}(z) \e^{\ii (s-1)\phi_0}], \end{aligned} \right\}\tag{101.7}\]
 where

@@ -103,7 +103,7 @@ Substituting $\psi' = \begin{pmatrix} \phi' \\ \chi' \end{pmatrix}$, we obtain t
 The primes to $\phi$ and $\chi$ will henceforth be omitted; this will cause no misunderstanding, since only the transformed function $\psi'$ is used in the present section.
 
 % Source PDF 137
-\origpage{123}%
+\leavevmode\origpage{123}%
 In the first approximation, only the term $2mc^2\chi$ is retained on the left-hand side of (33.3), which gives
 \[\chi = \frac{1}{2mc} \bm{\sigma} \cdot \left( \hat{\mathbf{p}} - \frac{e}{c} \mathbf{A} \right) \phi\tag{33.4}\]
 (thus $\chi \sim \phi/c$). Substitution of this in (33.2) gives
@@ -129,7 +129,7 @@ The current density is
 We substitute here, from (33.4),
 \[\begin{aligned} \chi &= \frac{1}{2mc} \bm{\sigma} \cdot \left( -\ii \hbar \nabla - \frac{e}{c} \mathbf{A} \right) \phi, \\ \chi^* &= \frac{1}{2mc} \left( \ii \hbar \nabla - \frac{e}{c} \mathbf{A} \right) \phi^* \cdot \bm{\sigma}, \end{aligned}\]
 and transform the products containing two factors $\bm{\sigma}$ by means of (33.5) in the form
-\[(\bm{\sigma} \cdot \mathbf{a}) \bm{\sigma} = \mathbf{a} + i \bm{\sigma} \times \mathbf{a}, \quad \bm{\sigma} (\bm{\sigma} \cdot \mathbf{a}) = \mathbf{a} + i \mathbf{a} \times \bm{\sigma}.\tag{33.9}\]
+\[(\bm{\sigma} \cdot \mathbf{a}) \bm{\sigma} = \mathbf{a} + \ii \bm{\sigma} \times \mathbf{a}, \quad \bm{\sigma} (\bm{\sigma} \cdot \mathbf{a}) = \mathbf{a} + \ii \mathbf{a} \times \bm{\sigma}.\tag{33.9}\]
 The result is
 \[\mathbf{j} = \frac{\ii \hbar}{2m} (\phi \nabla \phi^* - \phi^* \nabla \phi) - \frac{e}{mc} \mathbf{A} \phi^* \phi + \frac{\hbar}{2m} \nabla\times  (\phi^* \bm{\sigma} \phi),\tag{33.10}\]
 in agreement with the expression in the non-relativistic theory, \emph{QM} (115.4).
@@ -276,7 +276,7 @@ The wave functions of the discrete spectrum ($\varepsilon < m$) decrease exponen
 \[f = -\sqrt{\frac{m+\varepsilon}{m-\varepsilon}} g = \frac{A_0}{r} \exp[-r\sqrt{(m^2-\varepsilon^2)}],\tag{35.9}\]
 where $A_0$ is a constant.
 
-As in the non-relativistic theory, the phase shifts $\delta_\kappa$ (more precisely, the quantities $\e^{2i\delta_\kappa} - 1$) determine the scattering amplitudes in a given field, as will be further discussed in \S{}37. We shall not pause to investigate here the analytical properties of these amplitudes (cf.~\emph{QM}, \S{}128), but merely note than $\e^{2i\delta_\kappa}$ again has, as a function of energy, poles at the points corresponding to the levels for bound states of the particle. The residue of $\e^{2i\delta_\kappa}$ at such a pole is related in a certain manner to the coefficient in the asymptotic expression for the corresponding wave function of the discrete spectrum. This relation may be found by a generalization of the non-relativistic formula, \emph{QM} (128.17). The necessary calculations are entirely similar to those in \emph{QM}, \S{}128.
+As in the non-relativistic theory, the phase shifts $\delta_\kappa$ (more precisely, the quantities $\e^{2\ii \delta_\kappa} - 1$) determine the scattering amplitudes in a given field, as will be further discussed in \S{}37. We shall not pause to investigate here the analytical properties of these amplitudes (cf.~\emph{QM}, \S{}128), but merely note than $\e^{2\ii \delta_\kappa}$ again has, as a function of energy, poles at the points corresponding to the levels for bound states of the particle. The residue of $\e^{2\ii \delta_\kappa}$ at such a pole is related in a certain manner to the coefficient in the asymptotic expression for the corresponding wave function of the discrete spectrum. This relation may be found by a generalization of the non-relativistic formula, \emph{QM} (128.17). The necessary calculations are entirely similar to those in \emph{QM}, \S{}128.
 
 Differentiation of equations (35.5) with respect to the energy gives
 \[\begin{aligned} \left( \frac{\partial(rf)}{\partial\varepsilon} \right)' + \frac{\kappa}{r} \frac{\partial(rf)}{\partial\varepsilon} - (\varepsilon + m - U) \frac{\partial(rg)}{\partial\varepsilon} &= rg, \\ \left( \frac{\partial(rg)}{\partial\varepsilon} \right)' - \frac{\kappa}{r} \frac{\partial(rg)}{\partial\varepsilon} + (\varepsilon - m - U) \frac{\partial(rf)}{\partial\varepsilon} &= -rf. \end{aligned}\]
@@ -291,7 +291,7 @@ and take the limit as $r \rightarrow \infty$. The integral on the right tends to
 which is derived from (35.5) by neglecting terms in $U$ and in $1/r$. The result is
 \[\frac{1}{\varepsilon + m} \left[ (rf)' \frac{\partial(rf)}{\partial \varepsilon} - rf \left( \frac{\partial(rf)}{\partial \varepsilon} \right)' \right] = 1.\tag{35.10}\]
 This formula differs only in the coefficient ($\varepsilon + m$ replacing $2m$) from the corresponding non-relativistic formula (for the function $\chi$). There is therefore no need to repeat the subsequent calculations; the final formula, valid near the point $\varepsilon = \varepsilon_0$ (where $\varepsilon_0$ is the energy level), is
-\[\e^{2i\delta_\kappa} = (-1)^l \frac{2A_0^2}{\varepsilon - \varepsilon_0} \sqrt{\frac{m - \varepsilon_0}{m + \varepsilon_0}},\tag{35.11}\]
+\[\e^{2\ii \delta_\kappa} = (-1)^l \frac{2A_0^2}{\varepsilon - \varepsilon_0} \sqrt{\frac{m - \varepsilon_0}{m + \varepsilon_0}},\tag{35.11}\]
 where $A_0$ is the coefficient in the asymptotic expression (35.9).
 
 \par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
@@ -401,26 +401,26 @@ The asymptotic expression for this function is derived by means of QM (d. 14), w
 where
 \[\delta_\kappa = \xi - \arg \Gamma(\gamma + 1 + \ii \nu) - \frac{1}{2}\pi\gamma + \frac{1}{2}l\pi,\tag{36.17}\]
 or
-\[\e^{2i\delta_\kappa} = \frac{\kappa - \ii \nu m/\varepsilon}{\gamma - \ii \nu} \frac{\Gamma(\gamma + 1 - \ii \nu)}{\Gamma(\gamma + 1 + \ii \nu)} \e^{\ii \pi(l-\gamma)}.\tag{36.18}\]
+\[\e^{2\ii \delta_\kappa} = \frac{\kappa - \ii \nu m/\varepsilon}{\gamma - \ii \nu} \frac{\Gamma(\gamma + 1 - \ii \nu)}{\Gamma(\gamma + 1 + \ii \nu)} \e^{\ii \pi(l-\gamma)}.\tag{36.18}\]
 For future reference, we shall give an expression for the phase in the ultra%
 % Source PDF 153
 \origpage{139}%
 relativistic case ($\varepsilon \gg m$, $\nu \approx Z\alpha$):
-\[\e^{2i\delta_\kappa} = \frac{\kappa}{\gamma - \ii Z\alpha} \frac{\Gamma(\gamma + 1 - \ii Z\alpha)}{\Gamma(\gamma + 1 + \ii Z\alpha)} \e^{\ii \pi(l-\gamma)}.\tag{36.19}\]
+\[\e^{2\ii \delta_\kappa} = \frac{\kappa}{\gamma - \ii Z\alpha} \frac{\Gamma(\gamma + 1 - \ii Z\alpha)}{\Gamma(\gamma + 1 + \ii Z\alpha)} \e^{\ii \pi(l-\gamma)}.\tag{36.19}\]
 The expression (36.16) differs from (35.8) only by the logarithmic term in the argument of the trigonometric function. As in Schrödinger's equation, the slowness of the decrease of the Coulomb potential affects the phase of the wave, which becomes a slowly varying function of $r$.
 
 Analytical continuation into the region $\varepsilon < m$ gives, in place of (36.18),
-\[\e^{2i\delta_\kappa} = \frac{\kappa - Z\alpha m/\lambda}{\gamma - Z\alpha \varepsilon/\lambda} \frac{\Gamma(\gamma + 1 - Z\alpha \varepsilon/\lambda)}{\Gamma(\gamma + 1 + Z\alpha \varepsilon/\lambda)} \e^{\ii \pi(l-\gamma)}.\tag{36.20}\]
+\[\e^{2\ii \delta_\kappa} = \frac{\kappa - Z\alpha m/\lambda}{\gamma - Z\alpha \varepsilon/\lambda} \frac{\Gamma(\gamma + 1 - Z\alpha \varepsilon/\lambda)}{\Gamma(\gamma + 1 + Z\alpha \varepsilon/\lambda)} \e^{\ii \pi(l-\gamma)}.\tag{36.20}\]
 This expression has poles at the points where $\gamma + 1 - Z\alpha \varepsilon/\lambda = 1 - n_r$, $n_r = 1, 2, \dots$ (poles of the gamma function in the numerator), and also at the point $\gamma - Z\alpha \varepsilon = -n_r = 0$ (if also $\kappa < 0$); these points coincide with the discrete energy levels, as they should.
 
 Near any of the poles with $n_r \neq 0$, we have
-\[\e^{2i\delta_\kappa} \approx \frac{(Z\alpha m/\lambda - \kappa) \e^{\ii \pi(l-\gamma)}}{n_r \Gamma(2\gamma + 1 + n_r)} \Gamma(\gamma + 1 - Z\alpha \varepsilon/\lambda).\]
+\[\e^{2\ii \delta_\kappa} \approx \frac{(Z\alpha m/\lambda - \kappa) \e^{\ii \pi(l-\gamma)}}{n_r \Gamma(2\gamma + 1 + n_r)} \Gamma(\gamma + 1 - Z\alpha \varepsilon/\lambda).\]
 The form of the gamma function near its pole is found by means of the familiar formula $\Gamma(z)\Gamma(1-z) = \pi/\sin \pi z$:
 \[\begin{aligned} \Gamma\left(\gamma + 1 - \frac{Z\alpha \varepsilon}{\lambda}\right) &\approx \frac{\pi}{\Gamma(n_r) \sin \pi(\gamma + 1 - Z\alpha \varepsilon/\lambda)}, \\ \sin \pi(\gamma + 1 - Z\alpha \varepsilon/\lambda) &\approx \pi \cos \pi n_r \cdot \frac{\dd }{\dd \varepsilon} \left( \frac{Z\alpha \varepsilon}{\lambda} \right) \cdot (\varepsilon - \varepsilon_0) \\ &= (-1)^{n_r} (\pi Z\alpha m^2/\lambda^3) (\varepsilon - \varepsilon_0), \end{aligned}\]
 where $\varepsilon_0$ is the energy level. Thus we have\fn{This formula is easily seen to be valid even if $n_r = 0$.}
-\[\e^{2i\delta_\kappa} \approx (-1)^{1+n_r} \frac{\e^{-\ii \pi\gamma} (Z\alpha m/\lambda - \kappa)}{n_r! \Gamma(2\gamma + 1 + n_r)} \frac{\lambda^3}{Z\alpha m^2} \frac{1}{\varepsilon - \varepsilon_0}.\tag{36.21}\]
-At the end of \S{}35 a formula (35.11) was derived which relates the residue of the function $\e^{2i\delta_\kappa}$ at its pole to the coefficient in the asymptotic expression for the wave function of the corresponding bound state. For a Coulomb field, however, the formula (35.10) must be slightly modified, because the constant phase shift $\delta_\kappa$ in (35.7) is replaced in (36.16) by the sum $\delta_\kappa + \nu \log 2pr$. We must therefore replace $\e^{2i\delta_\kappa}$ on the left-hand side of (35.11) by
-\[\exp(2i\delta_\kappa + 2\ii \nu \log 2pr) \rightarrow \e^{2i\delta_\kappa} (2\ii \lambda r)^{2(n_r+\gamma)}.\]
+\[\e^{2\ii \delta_\kappa} \approx (-1)^{1+n_r} \frac{\e^{-\ii \pi\gamma} (Z\alpha m/\lambda - \kappa)}{n_r! \Gamma(2\gamma + 1 + n_r)} \frac{\lambda^3}{Z\alpha m^2} \frac{1}{\varepsilon - \varepsilon_0}.\tag{36.21}\]
+At the end of \S{}35 a formula (35.11) was derived which relates the residue of the function $\e^{2\ii \delta_\kappa}$ at its pole to the coefficient in the asymptotic expression for the wave function of the corresponding bound state. For a Coulomb field, however, the formula (35.10) must be slightly modified, because the constant phase shift $\delta_\kappa$ in (35.7) is replaced in (36.16) by the sum $\delta_\kappa + \nu \log 2pr$. We must therefore replace $\e^{2\ii \delta_\kappa}$ on the left-hand side of (35.11) by
+\[\exp(2\ii \delta_\kappa + 2\ii \nu \log 2pr) \rightarrow \e^{2\ii \delta_\kappa} (2\ii \lambda r)^{2(n_r+\gamma)}.\]
 
 % Source PDF 154
 \origpage{140}%
@@ -445,8 +445,8 @@ angular momentum $j = l + \frac{1}{2}$ and $j = l - \frac{1}{2}$. According to t
 \[\delta_l^+ \rightarrow \delta_{-(l+1)}, \quad \delta_l^- \rightarrow \delta_l\]
 and remember that the suffix to $\delta$ now represents the value of $\kappa$. Thus we find
 \[\hat{f} = A + B \bm{\nu} \cdot \bm{\sigma},\tag{37.3}\]
-\[A = \frac{1}{2\ii p} \sum_{l=0}^{\infty} [(l+1)(\e^{2i\delta_{-l-1}} - 1) + l(\e^{2i\delta_l} - 1)] P_l(\cos \theta),\tag{37.4}\]
-\[B = \frac{1}{2p} \sum_{l=1}^{\infty} (\e^{2i\delta_{-l-1}} - \e^{2i\delta_l}) P_l^1(\cos \theta),\tag{37.5}\]
+\[A = \frac{1}{2\ii p} \sum_{l=0}^{\infty} [(l+1)(\e^{2\ii \delta_{-l-1}} - 1) + l(\e^{2\ii \delta_l} - 1)] P_l(\cos \theta),\tag{37.4}\]
+\[B = \frac{1}{2p} \sum_{l=1}^{\infty} (\e^{2\ii \delta_{-l-1}} - \e^{2\ii \delta_l}) P_l^1(\cos \theta),\tag{37.5}\]
 where $\bm{\nu}$ is a unit vector in the direction of $\mathbf{n} \times \mathbf{n}'$.
 
 Since $w$ is the spinor wave function in the rest frame, the polarization properties of the scattering are given in terms of $\hat{f}$ by the same formulae as in \emph{QM}, \S{}140.
@@ -454,7 +454,7 @@ Since $w$ is the spinor wave function in the rest frame, the polarization proper
 For a Coulomb field, it is possible to express both functions $A(\theta)$ and $B(\theta)$ in terms of one function. The calculation is briefly as follows.\fn{R. L. Gluckstern and S. R. Lin, \emph{Journal of Mathematical Physics} 5, 1594, 1964.}
 
 In a Coulomb field, the phases $\delta_\kappa$ are given by (36.18), which we write in the form
-\[\left. \begin{aligned} \e^{2i\delta_\kappa} &= -\left( \kappa - \ii  \frac{Ze^2 m}{p} \right) \frac{\kappa}{|\kappa|} C_\kappa, \\ C_\kappa &= -\frac{\Gamma(\gamma - \ii\nu)}{\Gamma(\gamma + 1 + \ii\nu)} \e^{\ii \pi(|\kappa| - \gamma)}, \end{aligned} \right\}\tag{37.6}\]
+\[\left. \begin{aligned} \e^{2\ii \delta_\kappa} &= -\left( \kappa - \ii  \frac{Ze^2 m}{p} \right) \frac{\kappa}{|\kappa|} C_\kappa, \\ C_\kappa &= -\frac{\Gamma(\gamma - \ii\nu)}{\Gamma(\gamma + 1 + \ii\nu)} \e^{\ii \pi(|\kappa| - \gamma)}, \end{aligned} \right\}\tag{37.6}\]
 $\e^{\ii \pi l} = \e^{\ii \pi\kappa}$ when $\kappa > 0$, and $\e^{\ii \pi l} = -\e^{\ii \pi\kappa}$ when $\kappa < 0$. Using the quantities thus defined we can put the series (37.4), (37.5) in the form
 \[\left. \begin{aligned} A(\theta) &= \frac{1}{p} G(\theta) - \ii  \frac{Ze^2 m}{p^2} F(\theta), \\ B(\theta) &= -\frac{\ii}{p} \tan \frac{1}{2} \theta \cdot G(\theta) + \frac{Ze^2 m}{p^2} \cot \frac{1}{2} \theta \cdot F(\theta), \end{aligned} \right\}\tag{37.7}\]
 where
@@ -499,9 +499,9 @@ The expression (37.4) for $A(\theta)$ can also be simplified if a relation betwe
 which do not affect the parameters of the particle or field itself. We must therefore have $f_\kappa/g_\kappa = -g_{-\kappa}/f_{-\kappa}$, and substitution of the asymptotic expressions gives
 \[\begin{aligned} \tan(pr - \frac{1}{2}l\pi + \delta_\kappa) &= -\cot(pr - \frac{1}{2}l'\pi + \delta_{-\kappa}), \\ \delta_\kappa &= \delta_{-\kappa} - \frac{1}{2}(l' - l)\pi + (n + \frac{1}{2})\pi, \end{aligned}\]
 whence
-\[\e^{2i\delta_\kappa} = \e^{2i\delta_{-\kappa}}.\tag{38.4}\]
+\[\e^{2\ii \delta_\kappa} = \e^{2\ii \delta_{-\kappa}}.\tag{38.4}\]
 From this relation, and replacing the summation variable $l$ by $l - 1$ in the first term of the sum in (37.4), we find
-\[A(\theta) = \frac{1}{2\ii p} \sum_{l=1}^{\infty} l(\e^{2i\delta_l} - 1)[P_l(\cos \theta) + P_{l-1}(\cos \theta)].\tag{38.5}\]
+\[A(\theta) = \frac{1}{2\ii p} \sum_{l=1}^{\infty} l(\e^{2\ii \delta_l} - 1)[P_l(\cos \theta) + P_{l-1}(\cos \theta)].\tag{38.5}\]
 From (38.2) it follows that $\text{re}(AB^*) = 0$. Hence, in the approximation considered, the cross-section is independent of the initial polarization of the particles,
 % Source PDF 158
 \origpage{144}%
