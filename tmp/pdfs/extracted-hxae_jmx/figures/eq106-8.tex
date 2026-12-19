@@ -1,0 +1,11 @@
+\begin{tikzpicture}[qed]
+\draw[electron] (-.54,-.81)--(0,-.27)--(.54,-.81);
+\draw[virtual] (0,-.27)--(0,.35) (0,1.12)--(0,1.62);
+\draw[electron] (0,.35) to[bend left=62] (0,1.12) to[bend left=62] (0,.35);
+\foreach \x in {3,6,9}{
+ \draw[electron] (\x-.95,-.81)--(\x,.14)--(\x+.95,-.81);
+ \draw[virtual] (\x,.14)--(\x,1.62);}
+\draw[virtual] (2.2,-.66) to[bend left=76] (2.77,-.09);
+\draw[virtual] (6.23,-.09) to[bend left=76] (6.8,-.66);
+\draw[virtual] (8.35,-.51)--(9.65,-.51);
+\end{tikzpicture}

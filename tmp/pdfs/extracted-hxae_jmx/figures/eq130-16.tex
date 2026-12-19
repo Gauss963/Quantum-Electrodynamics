@@ -1,0 +1,7 @@
+\begin{tikzpicture}[qed]
+\draw[electron] (0:1) \foreach \a in {60,120,...,300}{--(\a:1)}--cycle;
+\draw[photon] (120:1)--(-2.45,.866) node[left] {$k_1$};
+\draw[photon] (-1,0)--(-2.45,0) node[left] {$k_2$};
+\draw[photon] (2.45,.866) node[right] {$k$}--(60:1);
+\draw[virtual] (1,0)--(2.45,0) (240:1)--(-2.45,-.866) (300:1)--(2.45,-.866);
+\end{tikzpicture}

@@ -1,0 +1,9 @@
+\begin{tikzpicture}[qed]
+\draw[virtual] (-.67,-.57)--(-.67,.57) (.67,-.57)--(.67,.57);
+\draw[electron] (-.67,-.57) rectangle (.67,-1.46);
+\draw[photon] (2.1,-1.46) node[right] {$p_2$}--(.67,-1.46);
+\draw[photon] (-.67,-1.46)--(-2.1,-1.46) node[left] {$p_4$};
+\draw[fermion] (2.1,.57) node[right] {$p_1$}--(.67,.57);
+\draw[fermion] (.67,.57)--(-.67,.57);
+\draw[fermion] (-.67,.57)--(-2.1,.57) node[left] {$p_3$};
+\end{tikzpicture}

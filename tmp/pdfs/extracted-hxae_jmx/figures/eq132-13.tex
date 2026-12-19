@@ -1,0 +1,8 @@
+\begin{tikzpicture}[qed]
+\draw[virtual] (0,.95)--(0,0);
+\node[vertex] at (0,0) {};
+\foreach \s in {-1,1}{\draw[electron,line width=1.7pt] (0,0)--(\s*.72,-1.2) node[vertex] {};
+\draw[electron,line width=1.7pt] (\s*.72,-1.2)--(\s*1.2,-2) node[vertex] {};
+\draw[electron] (\s*1.2,-2)--(\s*1.6,-2.67);
+\draw[virtual,line width=1.5pt] (\s*.72,-1.2)--(-\s*1.2,-2);}
+\end{tikzpicture}

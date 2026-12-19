@@ -1,0 +1,556 @@
+% Source PDF 47
+\chapter{Bosons}
+\origpage{33}%
+\section{The wave equation for particles with spin zero}
+
+\lead{It} HAS been shown in Chapter I how a quantum description of the free electromagnetic field can be constructed on the basis of the known properties of the field in the classical limit and the concepts of ordinary quantum mechanics. The resulting scheme for describing the field as a system of photons contains many features which occur also in the relativistic quantum theory description of particles.
+
+The electromagnetic field is a system having an infinite number of degrees of freedom. For this system there is no law of conservation of number of particles (photons), and its possible states include states with an arbitrary number of particles.\fn{In reality, of course, the number of photons changes only as a result of various interaction processes.} In the relativistic theory, systems composed of any particles must in general share this property. The conservation of number of particles in the non-relativistic theory depends on the law of conservation of mass: the sum of the (rest) masses of the particles is unaffected by their interactions, and the constancy of the total mass in a system of electrons, say, implies that the number of electrons is also unchanged. In relativistic mechanics, however, there is no law of conservation of mass; only the total energy of the system is conserved, which includes the rest energy of the particles. The number of particles therefore need not be conserved, and consequently every relativistic theory of particles must be a theory of systems having an infinite number of degrees of freedom. That is to say, any such theory of particles must be a field theory.
+
+The second quantization formalism (\emph{QM}, \S{}\S{}64, 65) is a satisfactory means of describing systems with a variable number of particles. In the quantum description of the electromagnetic field, the second quantization operator is the 4-potential $\hat{A}$. This is expressed in terms of the (coordinate) wave functions of the individual particles (photons) and their creation and annihilation operators. The quantized wave function operator has a similar role in the description of a system of particles. To derive this operator, we must first know the form of the wave function of a single free particle and the equation satisfied by this function.
+
+The concept of a field of free particles is, it must be emphasized, only an aid to the theory. Actual particles interact, and the task of the theory is to consider these interactions. But any interaction is equivalent to a collision, before and after which the system may be regarded as an ensemble of free particles. It has been remarked in \S{}1 that the only measurable objects are of this kind. We therefore use the fields of free particles as a means of describing the initial and final states.
+
+% Source PDF 48
+\origpage{34}%
+Let us first consider the relativistic description of free particles having spin zero. This case is mathematically simple, and illustrates most clearly the basic ideas and typical features of the description.
+
+The state of a free particle (with spin zero) can be completely defined by specifying its momentum $\mathbf{p}$ only. The energy $\varepsilon$ of the particle\fn{We denote the energy of a single particle by $\varepsilon$, to distinguish it from the energy $E$ of a system of particles.} is given by $\varepsilon^2 = \mathbf{p}^2 + m^2$ (where $m$ is the mass of the particle) or, in four-dimensional form,
+\[p^2 = m^2.\tag{10.1}\]
+The laws of conservation of momentum and energy are well known to be related to the homogeneity of space and time, i.e.~to the symmetry with respect to any parallel displacement of the 4-coordinate system. In the quantum description, this requirement of symmetry means that, under such a transformation of the 4-coordinates, the wave function of a particle having a given 4-momentum must be multiplied by a phase factor (of unit modulus). This can be true only for an exponential function, with the exponent linear in the 4-coordinates. Thus the wave function of the state of a free particle with a given 4-momentum $p^\mu = (\varepsilon, \mathbf{p})$ must be a plane wave:
+\[\text{constant} \times \e^{-\ii px}, \quad px = \varepsilon t - \mathbf{p} \cdot \mathbf{r};\tag{10.2}\]
+the choice of sign of the exponent in the relativistic theory itself is arbitrary, and is here made in accordance with the non-relativistic case.
+
+The wave equation must have the functions (10.2) as particular solutions for any 4-vector $p$ which satisfies the condition (10.1). It must be linear, on account of the principle of superposition: any linear combination of the functions (10.2) also describes a possible state of the particle, and must therefore also be a solution. Finally, the equation must be of the lowest possible order; any higher order would bring in redundant solutions.
+
+The spin is the angular momentum of the particle in a frame of reference in which the particle is at rest. If the spin of the particle is $s$, its wave function in the rest frame is a three-dimensional spinor of rank 2$s$. To describe the particle in an arbitrary frame of reference, its wave function must be expressed in terms of four-dimensional quantities.
+
+A particle with spin zero is described in the rest frame by a three-dimensional scalar. This scalar, however, can have more than one four-dimensional ``origin'': either a four-dimensional scalar $\psi$, or as the fourth component of a (time-like) 4-vector $\psi_\mu$ of which only the component $\psi_0$ is non-zero in the rest frame.\fn{Or, similarly, as the time component of a 4-tensor of higher order; but this would lead to higher-order equations.}
+
+For a free particle, the only operator that can appear in the wave equation is the 4-momentum operator $\hat{p}$. Its components are the operators of differentiation with respect to coordinates and time:
+\[\hat{p}^\mu = \ii \partial^\mu = \left( \ii  \frac{\partial}{\partial t}, -\ii  \nabla \right).\tag{10.3}\]
+% Source PDF 49
+\origpage{35}%
+The wave equation must be a differential relationship between the quantities $\psi$ and $\psi_\mu$ through the operator $\hat{p}$. This relationship must, of course, be given by relativistically invariant expressions. Such expressions are
+\[m\psi_\mu = \hat{p}_\mu\psi, \quad \hat{p}^\mu\psi_\mu = m\psi,\tag{10.4}\]
+where $m$ is a dimensional constant characteristic of the particle.\fn{The constants $m$ are shown in (10.4) so that $\psi_\mu$ and $\psi$ shall have the same dimensions. There would be no point in using different constants $m_1$ and $m_2$ in the two equations, since they could always be made the same by redefining $\psi$ or $\psi_\mu$.}
+
+Substituting $\psi_\mu$ from the first equation (10.4) in the second equation, we obtain
+\[(\hat{p}^2 - m^2)\psi = 0\tag{10.5}\]
+(O. Klein, and V. A. Fock, 1926; W. Gordon, 1927). The explicit form of this equation is
+\[-\partial_\mu\partial^\mu\psi \equiv \left(-\frac{\partial^2}{\partial t^2} + \nabla^2\right)\psi = m^2\psi.\tag{10.6}\]
+Substitution of $\psi$ as the plane wave (10.2) gives $p^2 = m^2$, from which it is evident that $m$ is the mass of the particle. We may note that the form of equation (10.5) is in any case obvious a priori, since $\hat{p}^2$ is the only scalar operator which can be derived from $\hat{p}$ (and, for the same reason, a similar equation is satisfied by every component of the wave function of a particle having any spin value, as will be seen on several occasions below).
+
+Thus a particle with spin zero is essentially described by a single (four-dimensional) scalar $\psi$, which satisfies the second-order equation (10.5). In the first-order equations (10.4), the wave function is represented by the set of quantities $\psi$ and $\psi_\mu$, the 4-vector $\psi_\mu$ being the 4-gradient of the scalar $\psi$. In the rest frame, the wave function of the particle is independent of the (space) coordinates, and the space components of the 4-vector $\psi_\mu$ are therefore zero, as they should be.
+
+In order to continue with the second quantization procedure, it is useful to express the energy and momentum of the particle as the space integrals of certain combinations bilinear in $\psi$ and $\psi^*$, which represent a kind of space density of these quantities. We thus have to find an energy--momentum tensor $T_{\mu\nu}$ which corresponds to equation (10.5). In terms of this tensor the law of conservation of energy and momentum is expressed by the equation
+\[\partial_\mu T_\nu^\mu = 0.\tag{10.7}\]
+Following the general procedure of field theory (see \emph{Fields}, \S{}32), we write down a variational principle which would lead to equation (10.5). This principle must be that the ``action integral''
+\[S = \int L \dd^4x\tag{10.8}\]
+% Source PDF 50
+\origpage{36}%
+of some real 4-scalar $L$, the Lagrangian density of the field,\fn{The corresponding second-quantized operator $\hat{L}$ is called the \emph{Lagrangian} of the field. To simplify the terminology, we shall use this term for either the ``quantized'' or the ``non-quantized'' Lagrangian density, as convenient.} should take a minimum value. Using the scalar $\psi$ (and the operator $\partial^\mu$), we can construct a real bilinear scalar expression of the form
+\[L = \partial_\mu \psi^* \cdot \partial^\mu \psi - m^2 \psi^* \psi,\tag{10.9}\]
+where $m$ is a dimensional constant. Regarding $\psi$ and $\psi^*$ as independent variables describing the field (``generalized field coordinates'' $q$), we easily see that Lagrange's equation
+\[\frac{\partial}{\partial x^\mu} \frac{\partial L}{\partial q_{,\mu}} = \frac{\partial L}{\partial q}\tag{10.10}\]
+(where $q_{,\mu} \equiv \partial_\mu q$) is in fact the same as the equation (10.5) for $\psi$ and $\psi^*$, $m$ being the mass of the particle. The sign of the expression (10.9) has been taken such that the square of the time derivative, $|\partial\psi/\partial t|^2$, appears in $L$ with a positive sign; otherwise, the action could not take a minimum value (cf.~\emph{Fields}, \S{}27). The choice of the numerical factor in $L$ is arbitrary (and affects only the normalization factor in $\psi$).
+
+The energy--momentum tensor can now be calculated from the formula
+\[T_\mu^\nu = \sum q_{,\mu} \frac{\partial L}{\partial q_{,\nu}} - L \delta_\mu^\nu,\tag{10.11}\]
+the summation being over all $q$. Substitution of (10.9) gives
+\[T_{\mu\nu} = \partial_\mu \psi^* \cdot \partial_\nu \psi + \partial_\nu \psi^* \cdot \partial_\mu \psi - L g_{\mu\nu};\tag{10.12}\]
+these quantities are real (as they should be), since $L$ is real. In particular,
+\[\begin{aligned} T_{00} &= 2 \frac{\partial \psi^*}{\partial t} \frac{\partial \psi}{\partial t} - L \\ &= \frac{\partial \psi^*}{\partial t} \frac{\partial \psi}{\partial t} + \nabla \psi^* \cdot \nabla \psi + m^2 \psi^* \psi, \end{aligned}\tag{10.13}\]
+\[T_{i0} = \frac{\partial \psi^*}{\partial t} \frac{\partial \psi}{\partial x^i} + \frac{\partial \psi^*}{\partial x^i} \frac{\partial \psi}{\partial t}.\tag{10.14}\]
+The 4-momentum of the field is given by the integral
+\[P_\mu = \int T_{\mu 0} \dd^3 x,\tag{10.15}\]
+i.e.~$T_{00}$ and $T_{0i}$ act as the energy and momentum densities. The quantity $T_{00}$ is essentially positive.
+
+% Source PDF 51
+\origpage{37}%
+Formula (10.13) can be used for the normalization of the wave function. A plane wave, normalized to ``one particle in the volume $V = 1$'', is
+\[\psi_p = \frac{1}{\sqrt{2\varepsilon}} \e^{-\ii px},\tag{10.16}\]
+since for this function $T_{00} = \varepsilon$, and the total energy in the volume $V = 1$ is therefore equal to the energy of a single particle.
+
+The angular momentum, whose conservation is due to the isotropy of space, can also be expressed as a space integral, but we shall not need this representation.
+
+There is one further conservation law allowed by equations (10.4) in addition to those arising directly from space--time symmetry. It is easily seen that these equations and those for $\psi^*$ lead to the equation
+\[\partial_\mu j^\mu = 0,\tag{10.17}\]
+where
+\[\begin{aligned} j_\mu &= m(\psi^* \psi_\mu + \psi_\mu^* \psi) \\ &= \ii [\psi^* \partial_\mu \psi - (\partial_\mu \psi^*) \psi]. \end{aligned}\tag{10.18}\]
+Thus $j^\mu$ acts as a current density 4-vector, and (10.17) is the equation of continuity expressing the law of conservation of the quantity
+\[Q = \int j_0 \dd^3x,\tag{10.19}\]
+where
+\[j_0 = j^0 = \ii  \left( \psi^* \frac{\partial \psi}{\partial t} - \frac{\partial \psi^*}{\partial t} \psi \right).\tag{10.20}\]
+It should be noted that $j_0$ need not be positive. This shows that it cannot in general be interpreted as the probability density of spatial localization of the particle. The significance of the conservation law expressed by equation (10.17) will be shown in \S{}11.
+
+\section{Particles and antiparticles}
+
+In accordance with the general procedure of the second quantization method, we have to consider the expansion of an arbitrary wave function in terms of the eigenfunctions of a complete set of possible states of a free particle, for instance in plane waves $\psi_p$:
+\[\psi = \sum_{\mathbf{p}} a_{\mathbf{p}} \psi_p, \quad \psi^* = \sum_{\mathbf{p}} a_{\mathbf{p}}^* \psi_p^*.\]
+
+% Source PDF 52
+\origpage{38}%
+The coefficients $a_{\mathbf{p}}, a_{\mathbf{p}}^*$ are then to be regarded as the annihilation and creation operators $\hat{a}_{\mathbf{p}}, \hat{a}_{\mathbf{p}}^+$ of particles in the corresponding states.\fn{The $\psi$ function is given the 4-momentum $p$ as suffix, since we intend to denote the functions with ``negative frequency'' by $\psi_{-p}$. The operators $\hat{a}$ and $\hat{a}^+$ are given the three-dimensional momentum $\mathbf{p}$ as suffix, since this entirely defines the state of an actual particle.}
+
+Here, however, we immediately encounter a difference of principle as compared with the non-relativistic theory. In a plane wave which is a solution of equation (10.5), the energy $\varepsilon$ need satisfy (for a given momentum $\mathbf{p}$) only the condition $\varepsilon^2 = \mathbf{p}^2 + m^2$, i.e.~it can have two values, $\pm\sqrt{(\mathbf{p}^2 + m^2)}$. Only positive values of $\varepsilon$ can have the physical significance of the energy of a free particle. But the negative values cannot be simply omitted: the general solution of the wave equation can be obtained only by superposing all its independent particular solutions. This shows that the interpretation of the expansion coefficients for $\psi$ and $\psi^*$ in the second quantization method must be somewhat different.
+
+We may write the expansion in the form
+\[\psi = \sum_{\mathbf{p}} \frac{1}{\sqrt{2\varepsilon}} a_{\mathbf{p}}^{(+)} \e^{\ii (\mathbf{p} \cdot \mathbf{r} - \varepsilon t)} + \sum_{\mathbf{p}} \frac{1}{\sqrt{2\varepsilon}} a_{\mathbf{p}}^{(-)} \e^{\ii (\mathbf{p} \cdot \mathbf{r} + \varepsilon t)},\tag{11.1}\]
+where the first sum contains plane waves with positive ``frequency'', normalized according to (10.16), and the second sum contains those with negative ``frequency'', $\varepsilon$ always denoting the positive quantity $+\sqrt{(\mathbf{p}^2 + m^2)}$. In the second quantization, the coefficients $a_{\mathbf{p}}^{(+)}$ in the first sum are replaced as usual by the particle annihilation operators $\hat{a}_{\mathbf{p}}$. In the second sum, we note that, in the subsequent derivation of the matrix elements, the time dependence of the terms will correspond to particle creation, not annihilation: the factor $\e^{\ii \varepsilon t} = (\e^{-\ii \varepsilon t})^*$ corresponds to one extra particle with energy $\varepsilon$ in the final state (cf.~the end of \S{}2). Accordingly, the coefficients $a_{\mathbf{p}}^{(-)}$ are replaced by creation operators $\hat{b}_{-\mathbf{p}}^+$ relating to other particles. If the summation variable $\mathbf{p}$ in the second sum in (11.1) is replaced by $-\mathbf{p}$ in order to put the exponential factor in the form $\e^{-\ii (\mathbf{p} \cdot \mathbf{r} - \varepsilon t)}$, the $\psi$-operators are obtained as
+\[\left. \begin{aligned} \hat{\psi} &= \sum_{\mathbf{p}} \frac{1}{\sqrt{2\varepsilon}} (\hat{a}_{\mathbf{p}} \e^{-\ii px} + \hat{b}_{\mathbf{p}}^+ \e^{\ii px}), \\ \hat{\psi}^+ &= \sum_{\mathbf{p}} \frac{1}{\sqrt{2\varepsilon}} (\hat{a}_{\mathbf{p}}^+ \e^{\ii px} + \hat{b}_{\mathbf{p}} \e^{-\ii px}). \end{aligned} \right\}\tag{11.2}\]
+Thus all the operators $\hat{a}_{\mathbf{p}}, \hat{b}_{\mathbf{p}}$ are multiplied by functions with the ``correct'' time dependence ($\sim \e^{-\ii \varepsilon t}$), while the operators $\hat{a}_{\mathbf{p}}^+, \hat{b}_{\mathbf{p}}^+$ are multiplied by the complex conjugate functions. This makes it possible to interpret the former operators, in accordance with the general rules, as annihilation operators for particles with momentum $\mathbf{p}$ and energy $\varepsilon$, and the latter as creation operators for these particles.
+
+In this way we arrive at the concept of particles of two types which occur simultaneously and on an equal footing. These are called \emph{particles} and \emph{antiparticles}; the significance of the names will be shown later. One type corresponds to the operators $\hat{a}_{\mathbf{p}}, \hat{a}_{\mathbf{p}}^+$ in the second quantization formalism, and the other type to $\hat{b}_{\mathbf{p}}, \hat{b}_{\mathbf{p}}^+$. The two types of particle have the same mass, since their operators appear in the same $\psi$-operator.
+
+% Source PDF 53
+\origpage{39}%
+The reason for these results can also be examined from the point of view of the requirements of relativistic invariance.
+
+The Lorentz transformations are, mathematically, rotations of the four-dimensional coordinate system which change the direction of the time axis; together with the purely spatial rotations which do not affect the time axis, they form the \emph{Lorentz group} of transformations.\fn{The set of all three-dimensional (spatial) rotations is itself a group, which constitutes a subgroup of the Lorentz group. The set of the Lorentz transformations is not itself a group, since the result of successive Lorentz transformations may be a purely spatial rotation.} All the Lorentz transformations have the property that they leave the $t$ axis within the corresponding light cone, and this expresses the physical principle that there exists a maximum possible velocity of propagation of signals.
+
+In a purely mathematical sense, the simultaneous change of sign of all four coordinates (\emph{four-dimensional inversion}) is also a rotation, since the determinant of this transformation is $+1$, like that of any rotational transformation. The time axis is thereby carried from one light cone to the other. Although this means that such a transformation is physically impossible (as a transformation of the frame of reference), the only difference mathematically is that, because the metric is pseudo-Euclidean, such a rotation cannot be effected continuously without allowing also a complex transformation of the coordinates.
+
+It is reasonable to suppose that this difference is unimportant in relation to four-dimensional invariance. Then any expression which is invariant under the Lorentz transformations must be invariant under 4-inversion also. A precise statement of this condition as applied to the scalar $\psi$-operator will be given in \S{}13, but here it may be noted that the condition will certainly make necessary the simultaneous presence in the $\psi$-operators of terms having both signs of $\varepsilon$ in the exponents, since this sign is changed by the substitution $t \rightarrow -t$.
+
+Let us return now to equations (11.2) and derive the commutation relations between the operators $\hat{a}_{\mathbf{p}}$, $\hat{a}_{\mathbf{p}}^+$ (and $\hat{b}_{\mathbf{p}}$, $\hat{b}_{\mathbf{p}}^+$). For photons (the operators $\hat{c}_{\mathbf{p}}$, $\hat{c}_{\mathbf{p}}^+$), this was done on the basis of the analogy with oscillators, that is, essentially from the properties of the electromagnetic field in the classical limit. Here there is no such analogy. In deriving the (Bose or Fermi) commutation rules between the operators, we can be guided only by the form of the Hamiltonian constructed from these operators.
+
+This Hamiltonian is obtained (see \emph{QM}, \S{}64) by substituting $\hat{\psi}$ and $\hat{\psi}^+$ in place of $\psi$ and $\psi^*$ in the integral $\int T_{00} \dd^3x$.\fn{In the non-relativistic theory, the conjugate operator $\hat{\psi}^+$ is by convention written to the left of $\hat{\psi}$. Here, the order is of no importance, since the interchange of $\hat{\psi}$ and $\hat{\psi}^+$ would cause only the interchange of the equivalent operators $\hat{a}_{\mathbf{p}}$ and $\hat{b}_{\mathbf{p}}$. However, once a particular order has been selected, the same order must be used throughout.} We then find
+\[\hat{H} = \sum_{\mathbf{p}} \varepsilon (\hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}} + \hat{b}_{\mathbf{p}} \hat{b}_{\mathbf{p}}^+).\tag{11.3}\]
+It is easily seen that a reasonable result is obtained for the eigenvalues of this Hamiltonian only if the operators satisfy the Bose commutation rules:
+\[\{\hat{a}_{\mathbf{p}}, \hat{a}_{\mathbf{p}}^+\}_- = \{\hat{b}_{\mathbf{p}}, \hat{b}_{\mathbf{p}}^+\}_- = 1\tag{11.4}\]
+% Source PDF 54
+\origpage{40}%
+(all other pairs of operators commute, including each particle operator $\hat{a}_{\mathbf{p}}$, $\hat{a}_{\mathbf{p}}^+$ with each antiparticle operator $\hat{b}_{\mathbf{p}}$, $\hat{b}_{\mathbf{p}}^+$). For, in this case,
+\[\hat{H} = \sum_{\mathbf{p}} \varepsilon(\hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}} + \hat{b}_{\mathbf{p}}^+ \hat{b}_{\mathbf{p}} + 1).\]
+The eigenvalues of the products $\hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}}$ and $\hat{b}_{\mathbf{p}}^+ \hat{b}_{\mathbf{p}}$ are positive integers $N_{\mathbf{p}}$ and $\bar{N}_{\mathbf{p}}$, the numbers of particles and antiparticles. The infinite additive constant $\Sigma \varepsilon$ (the ``energy of the vacuum'') may again be simply omitted:
+\[E = \sum_{\mathbf{p}} \varepsilon(N_{\mathbf{p}} + \bar{N}_{\mathbf{p}});\tag{11.5}\]
+cf.~formula (3.1) and the footnote to it. This expression is essentially positive, and corresponds to the idea of two types of actual particles. Similarly, we have for the total momentum of the system
+\[\mathbf{P} = \sum_{\mathbf{p}} \mathbf{p}(N_{\mathbf{p}} + \bar{N}_{\mathbf{p}}).\tag{11.6}\]
+If, instead of (11.4), we used the Fermi commutation rules (anticommutators instead of commutators), we should obtain
+\[\hat{H} = \sum_{\mathbf{p}} \varepsilon(\hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}} - \hat{b}_{\mathbf{p}}^+ \hat{b}_{\mathbf{p}} + 1),\]
+and instead of (11.5) the physically meaningless expression $\Sigma \varepsilon(N_{\mathbf{p}} - \bar{N}_{\mathbf{p}})$, which is not positive-definite and hence cannot represent the energy of a system of free particles.
+
+Particles with spin zero are therefore bosons.
+
+Next, let us consider the integral $Q$ (10.19). Replacing the functions $\psi$ and $\psi^*$ in $j^0$ by the operators $\hat{\psi}$ and $\hat{\psi}^+$, and carrying out the integration, we obtain
+\[\hat{Q} = \sum_{\mathbf{p}} (\hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}} - \hat{b}_{\mathbf{p}} \hat{b}_{\mathbf{p}}^+) = \sum_{\mathbf{p}} (\hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}} - \hat{b}_{\mathbf{p}}^+ \hat{b}_{\mathbf{p}} - 1).\tag{11.7}\]
+The eigenvalues of this operator are (omitting the unimportant additive constant $\Sigma 1$)
+\[Q = \sum_{\mathbf{p}} (N_{\mathbf{p}} - \bar{N}_{\mathbf{p}}),\tag{11.8}\]
+and are therefore equal to the differences between the total numbers of particles and antiparticles.
+
+So long as we are discussing free particles and ignoring any interaction between them, the law of conservation of the quantity $Q$ is, of course, largely conventional (like those of total energy (11.5) and total momentum (11.6)): what is actually
+% Source PDF 55
+\origpage{41}%
+conserved is not only the sum $Q$ but the numbers $N_{\mathbf{p}}$, $\bar{N}_{\mathbf{p}}$ individually. The nature of the interaction decides whether the quantity $Q$ is conserved. If $Q$ is conserved (i.e.~if the operator $\hat{Q}$ commutes with the Hamiltonian of the interaction), the formula (11.8) shows the limitation imposed by the conservation law on the possible variation of the number of particles: only ``particle--antiparticle'' pairs can be formed or disappear.
+
+If a particle is electrically charged, its antiparticle must have a charge of the opposite sign: if both had charges of the same sign, the creation or annihilation of the particle--antiparticle pair would contravene a rigorous law of nature, the conservation of total electric charge. We shall see later (\S{}32) how the theory automatically leads to this oppositeness of the charges (for interactions of particles with an electromagnetic field).
+
+The quantity $Q$ is sometimes called the \emph{charge} of the field of the particles concerned. For electrically charged particles $Q$ gives, in particular, the total electric charge of the system in terms of the unit charge $e$. But particles and antiparticles may also be electrically neutral.
+
+Thus we see that the nature of the relativistic relation between the energy and the momentum (the twofold root of the equation $\varepsilon^2 = \mathbf{p}^2 + m^2$), together with the requirements of relativistic invariance, leads in the quantum theory to a new principle of classification of particles: there can exist pairs of different particles (particle and antiparticle) which are interrelated in the way described above. This remarkable prediction was first made (for particles with spin $\frac{1}{2}$) by Dirac in 1930, before the discovery of the first antiparticle, the positron.\fn{The antiparticle concept was extended to bosons by V. Weisskopf and W. Pauli (1934).}
+
+\section{Strictly neutral particles}
+
+In the second quantization of the $\psi$-function (11.1), the coefficients $a_{\mathbf{p}}^{(+)}$ and $a_{\mathbf{p}}^{(-)}$ were treated as operators relating to different particles. This is not necessary, however: as a particular case, the annihilation and creation operators in $\hat{\psi}$ may relate to the same particles, as for photons (cf.~(2.17)). Then, denoting these operators by $\hat{c}_{\mathbf{p}}$ and $\hat{c}_{\mathbf{p}}^+$, we write the $\psi$-operator as
+\[\hat{\psi} = \sum_{\mathbf{p}} \frac{1}{\sqrt{2\varepsilon}} (\hat{c}_{\mathbf{p}} \e^{-\ii px} + \hat{c}_{\mathbf{p}}^+ \e^{\ii px}).\tag{12.1}\]
+The field described by this operator corresponds to a system of particles of one kind only, which may be said to be their own antiparticles.
+
+The operator (12.1) is Hermitian ($\hat{\psi}^+ = \hat{\psi}$), and in this sense such a field has only half as many ``degrees of freedom'' as a complex field for which the operators $\hat{\psi}$ and $\hat{\psi}^+$ are not the same.
+
+In consequence, the field Lagrangian, expressed in terms of the Hermitian operator $\hat{\psi}$, must contain a further factor $\frac{1}{2}$ in comparison with (10.9):\fn{This resembles the extra factor $\frac{1}{2}$ in the operator (2.10) of the electromagnetic field energy density (when the field is expressed in terms of the Hermitian operators $\hat{\mathbf E}$ and $\hat{\mathbf H}$), in comparison with the photon energy density (3.2) expressed in terms of the complex wave function; cf.~the last footnote to \S{}3.}
+\[\hat{L} = \frac{1}{2} (\partial_\mu \hat{\psi} \cdot \partial^\mu \hat{\psi} - m^2 \hat{\psi}^2).\tag{12.2}\]
+% Source PDF 56
+\origpage{42}%
+The corresponding energy--momentum tensor is
+\[\hat{T}_{\mu\nu} = \partial_\mu \hat{\psi} \cdot \partial_\nu \hat{\psi} - \hat{L} g_{\mu\nu},\tag{12.3}\]
+and hence the energy density operator is
+\[\begin{aligned} \hat{T}_{00} &= (\partial \hat{\psi} / \partial t)^2 - \hat{L} \\ &= \frac{1}{2} [(\partial \hat{\psi} / \partial t)^2 + (\nabla \hat{\psi})^2 + m^2 \hat{\psi}^2]. \end{aligned}\tag{12.4}\]
+Substituting (12.1) in the integral $\int \hat{T}_{00} \dd^3x$, we obtain the field Hamiltonian:
+\[\hat{H} = \frac{1}{2} \sum_{\mathbf{p}} \varepsilon (\hat{c}_{\mathbf{p}}^+ \hat{c}_{\mathbf{p}} + \hat{c}_{\mathbf{p}} \hat{c}_{\mathbf{p}}^+).\tag{12.5}\]
+This again shows that Bose quantization is necessary:
+\[\{\hat{c}_{\mathbf{p}}, \hat{c}_{\mathbf{p}}^+\}_- = 1,\tag{12.6}\]
+and the energy eigenvalues (again without the additive constant) are
+\[E = \sum_{\mathbf{p}} \varepsilon_{\mathbf{p}} N_{\mathbf{p}}.\tag{12.7}\]
+Fermi quantization would lead to the absurd result that $E$ is independent of $N_{\mathbf{p}}$.
+
+The ``charge'' $Q$ of this field is zero, as is evident from the fact that $Q$ must change sign when particles are replaced by antiparticles, whereas in the present case there is no difference between the two. The current density 4-vector therefore does not exist, since the expression
+\[\hat{j}_\mu = \ii [\hat{\psi}^+ \partial_\mu \hat{\psi} - (\partial_\mu \hat{\psi}^+) \hat{\psi}]\tag{12.8}\]
+for the operator $\hat{j}$ of the conserved 4-vector is zero when $\hat{\psi} = \hat{\psi}^+$ (the vector $\hat{\psi} \partial_\mu \hat{\psi}$ is not itself conserved). This, in turn, means that there is no special conservation law restricting the possible changes in the number of particles. Such particles must clearly be electrically neutral.
+
+Particles of this kind are said to be \emph{strictly neutral}, as opposed to electrically neutral particles which are not their own antiparticles. Whereas the latter can be annihilated (transformed into photons) only as pairs, strictly neutral particles can be annihilated singly.
+
+The structure of the $\psi$-operator (12.1) is similar to that of the electromagnetic field operators (2.17)--(2.20). In this sense we may say that photons are themselves strictly neutral particles. For the electromagnetic field, the operators are Hermitian because the fields are measurable physical quantities (in the classical limit) and are therefore real. For the $\psi$-operators of particles there is no such relation, since they do not correspond to any quantities that are directly measurable.
+
+The absence of a conserved current 4-vector is a general property of strictly neutral particles, and does not require the spin to be zero; for instance, it occurs
+% Source PDF 57
+\origpage{43}%
+for photons also. Physically, it expresses the absence of the corresponding prohibitions on a change in the number of particles. There is a direct formal relation between the absence of a conserved current and the fact that the field is real (the operator $\hat{\psi}$ is Hermitian).
+
+The Lagrangian of a complex field,
+\[\hat{L} = \partial_\mu \hat{\psi}^+ \cdot \partial^\mu \hat{\psi} - m^2 \hat{\psi}^+ \hat{\psi},\tag{12.9}\]
+is invariant under multiplication of the $\psi$-operator by any phase factor, i.e.~under the \emph{gauge transformations}
+\[\hat{\psi} \rightarrow \e^{\ii \alpha} \hat{\psi}, \quad \hat{\psi}^+ \rightarrow \e^{-\ii \alpha} \hat{\psi}^+.\tag{12.10}\]
+In particular, the Lagrangian is unchanged under the infinitesimal transformation
+\[\hat{\psi} \rightarrow \hat{\psi} + \ii  \delta\alpha \cdot \hat{\psi}, \quad \hat{\psi}^+ \rightarrow \hat{\psi}^+ - \ii  \delta\alpha \cdot \hat{\psi}^+.\tag{12.11}\]
+When the ``generalized coordinates'' $q$ undergo an infinitesimal change, the change in the Lagrangian is
+\[\begin{aligned} \delta\hat{L} &= \sum \left( \frac{\partial\hat{L}}{\partial q} \delta q + \frac{\partial\hat{L}}{\partial q_{,\mu}} \delta q_{,\mu} \right) \\ &= \sum \left( \frac{\partial\hat{L}}{\partial q} - \frac{\partial}{\partial x^\mu} \frac{\partial\hat{L}}{\partial q_{,\mu}} \right) \delta q + \sum \frac{\partial}{\partial x^\mu} \left( \frac{\partial\hat{L}}{\partial q_{,\mu}} \delta q \right) \end{aligned}\]
+(with summation over all $q$). The first term is zero, from the ``equations of motion'' (Lagrange's equations). If the ``coordinates'' $q$ are taken to be the operators $\hat{\psi}$ and $\hat{\psi}^+$, and with $\delta\hat{\psi} = \ii  \delta\alpha \cdot \hat{\psi}$, $\delta\hat{\psi}^+ = -\ii  \delta\alpha \cdot \hat{\psi}^+$, we obtain
+\[\delta\hat{L} = \ii  \delta\alpha \frac{\partial}{\partial x^\mu} \left( \hat{\psi} \frac{\partial\hat{L}}{\partial \hat{\psi}_{,\mu}} - \hat{\psi}^+ \frac{\partial\hat{L}}{\partial \hat{\psi}_{,\mu}^+} \right).\]
+Hence we see that the condition for the Lagrangian to be invariant ($\delta\hat{L} = 0$) is equivalent to the equation of continuity ($\partial_\mu \hat{j}^\mu = 0$) for the 4-vector
+\[\hat{j}^\mu = \ii  \left( \hat{\psi}^+ \frac{\partial L}{\partial \hat{\psi}_{,\mu}^+} - \hat{\psi} \frac{\partial L}{\partial \hat{\psi}_{,\mu}} \right)\tag{12.12}\]
+It is easily shown that, with the Lagrangian (12.9), this formula yields the current (12.8).
+
+Thus, in the mathematical formalism of the theory, the existence of a conserved current is related to the invariance of the Lagrangian under the gauge transformations (W. Pauli, 1941). The Lagrangian (12.2) of the strictly neutral field does not possess this symmetry.
+
+% Source PDF 58
+\origpage{44}%
+\section{The transformations \textit{C}, \textit{P} and \textit{T}}
+
+Unlike 4-inversion, three-dimensional (spatial) inversion is not reducible to any rotations of the 4-coordinate system; its determinant is $-1$, not $+1$. The symmetry properties of particles with respect to inversion (the $P$ transformation) are therefore not determined already by considerations of relativistic invariance.\fn{The Lorentz group together with spatial inversion is called the \emph{extended Lorentz group} (in contrast to the original group without $P$, which in this connection is called the \emph{proper Lorentz group}). The extended group includes all transformations which leave the $t$ axis within the corresponding light cone.}
+
+The inversion operation, as applied to a scalar wave function, is the transformation
+\[\hat{P}\psi(t, \mathbf{r}) = \pm \psi(t, -\mathbf{r}),\tag{13.1}\]
+where the plus and minus signs on the right correspond to true scalars and pseudoscalars respectively.
+
+Hence we see that two features of the behaviour of the wave function under inversion must be distinguished. One of these relates to the coordinate dependence of the wave function. In non-relativistic quantum mechanics, only this aspect was considered; it leads to the concept of the parity of the state (which we shall here call the \emph{orbital parity}), describing the symmetry properties of the motion of the particle. If the state has a definite orbital parity ($+1$ or $-1$), this means that
+\[\psi(t, -\mathbf{r}) = \pm \psi(t, \mathbf{r}).\]
+The other feature is the behaviour of the wave function at a given point (which may conveniently be taken as the origin) under inversion of the coordinate axes. This leads to the concept of the \emph{internal parity} of the particle. The two signs in (13.1) correspond to internal parity $+1$ and $-1$ (for a particle with spin zero). The total parity of a system of particles is given by the product of their internal parities and the orbital parity of their relative motion.
+
+The ``internal'' symmetry properties of various particles appear, of course, only in their mutual transformation processes. In non-relativistic quantum mechanics, the analogue of the internal parity is the parity of a bound state of a composite system, such as a nucleus. In the relativistic theory, which makes no essential distinction between composite and elementary particles, this internal parity is no different from the internal parity of those particles which are regarded as elementary in the non-relativistic theory. In the non-relativistic case, where these particles are regarded as unalterable, their internal symmetry properties are not observable, and a discussion of these would therefore be devoid of physical significance.
+
+In the second quantization formalism, the internal parity is expressed by the behaviour of the $\psi$-operators under inversion. Scalar and pseudoscalar fields correspond to the transformation laws
+\[P: \hat{\psi}(t, \mathbf{r}) \rightarrow \pm \hat{\psi}(t, -\mathbf{r}).\tag{13.2}\]
+The actual significance of the action of inversion on the $\psi$-operator must be
+% Source PDF 59
+\origpage{45}%
+formulated as a particular transformation of the particle annihilation and creation operators, such as to lead to the result (13.2). It is easily seen that such transformations are
+\[P: \hat{a}_{\mathbf{p}} \rightarrow \pm \hat{a}_{-\mathbf{p}}, \quad \hat{b}_{\mathbf{p}} \rightarrow \pm \hat{b}_{-\mathbf{p}}\tag{13.3}\]
+(and the same for the conjugate operators). For, on making these changes in the operator
+\[\hat{\psi}(t, \mathbf{r}) = \sum_{\mathbf{p}} \frac{1}{\sqrt{2\varepsilon}} (\hat{a}_{\mathbf{p}} \e^{-\ii \omega t + \ii \mathbf{p} \cdot \mathbf{r}} + \hat{b}_{\mathbf{p}}^+ \e^{\ii \omega t - \ii \mathbf{p} \cdot \mathbf{r}})\tag{13.4}\]
+and then changing the notation for the summation variable ($\mathbf{p} \rightarrow -\mathbf{p}$), we can bring it to the form $\pm \hat{\psi}(t, -\mathbf{r})$. Thus, if $\hat{\psi}^P(t, \mathbf{r})$ denotes the operator after the substitutions (13.3), we have
+\[\hat{\psi}^P(t, \mathbf{r}) = \pm \hat{\psi}(t, -\mathbf{r}).\tag{13.5}\]
+The transformation (13.3) is entirely reasonable, since inversion changes the sign of the polar vector $\mathbf{p}$, and particles with momentum $\mathbf{p}$ are therefore replaced by particles with momentum $-\mathbf{p}$.
+
+In (13.3) the operators $\hat{a}_{\mathbf{p}}$ and $\hat{b}_{\mathbf{p}}$ are transformed either both with the upper sign or both with the lower sign. In the second quantization formalism, this expresses the fact that particles and antiparticles (with spin zero) have the same internal parity, a result which is evident because they are described by the same (scalar or pseudoscalar) wave functions.
+
+The $\psi$-operator (13.4) is also symmetrical under a transformation which has no analogue in the non-relativistic theory, that of \emph{charge conjugation} (the $C$ transformation). If all the operators $\hat{a}_{\mathbf{p}}$ and $\hat{b}_{\mathbf{p}}$ are respectively interchanged:
+\[C: \hat{a}_{\mathbf{p}} \rightarrow \hat{b}_{\mathbf{p}}, \quad \hat{b}_{\mathbf{p}} \rightarrow \hat{a}_{\mathbf{p}}\tag{13.6}\]
+(i.e.~if particles and antiparticles are interchanged), then $\hat{\psi}$ becomes the charge-conjugate operator $\hat{\psi}^C$, where
+\[\hat{\psi}^C(t, \mathbf{r}) = \hat{\psi}^+(t, \mathbf{r}).\tag{13.7}\]
+This equation expresses the symmetry of the concepts of particles and antiparticles in the theory.
+
+There is an unimportant formal arbitrariness in the definition of the charge-conjugation transformation. The significance of the transformation is unchanged if an arbitrary phase factor is included in the definition (13.6):
+\[\hat{a}_{\mathbf{p}} \rightarrow \e^{\ii \alpha} \hat{b}_{\mathbf{p}}, \quad \hat{b}_{\mathbf{p}} \rightarrow \e^{-\ii \alpha} \hat{a}_{\mathbf{p}}.\]
+This would lead to
+\[\hat{\psi} \rightarrow \e^{\ii \alpha} \hat{\psi}^+, \quad \hat{\psi}^+ \rightarrow \e^{-\ii \alpha} \hat{\psi},\]
+% Source PDF 60
+\origpage{46}%
+and a twofold repetition of the transformation would again yield an identity ($\hat{\psi} \rightarrow \hat{\psi}$). All such definitions are equivalent, however. Since the properties of the $\psi$-operators are unchanged on multiplication by a phase factor (cf.~the end of \S{}12), we can simply write $\hat{\psi} \e^{\ii \alpha/2}$ in place of $\hat{\psi}$, and thus again obtain the definition of charge conjugation (13.6), (13.7).
+
+Since charge conjugation replaces a particle by its antiparticle, which is not identical with it, no new properties of a particle or a system of particles, as such, will in general arise.
+
+An exception is formed by systems comprising equal numbers of particles and antiparticles. The operator $\hat{C}$ transforms such a system into itself, and so in this case the operator has eigenstates, corresponding to the eigenvalues $C = \pm 1$ (since $\hat{C}^2 = 1$). To describe the charge symmetry, we may regard the particle and the antiparticle as two different ``charge states'' of the same particle, differing in the value of the charge quantum number $Q = \pm 1$. The wave function of the system is the product of an orbital function and a ``charge'' function, and must be symmetrical with respect to simultaneous interchange of all the variables (coordinate and charge) of any pair of particles. The symmetry of the ``charge'' function determines the charge parity of the system (see the Problem at the end of this section).\fn{In this discussion we are considering a particle with spin zero. The treatment given here can be immediately generalized to other spin values; see, for instance, \S{}27, Problem.}
+
+The concept of charge parity, which arises in a natural manner for ``strictly neutral'' systems, must apply also to strictly neutral ``elementary'' particles. In the second quantization formalism, this concept is represented by the equation
+\[\hat{\psi}^C = \pm \hat{\psi},\tag{13.8}\]
+where the plus and minus signs correspond to charge-even and charge-odd particles respectively.
+
+Relativistic invariance implies invariance under 4-inversion (see \S{}11). For a scalar field operator (in the sense of 4-rotations) this means that 4-inversion must give
+\[\hat{\psi}(t, \mathbf{r}) \rightarrow \hat{\psi}(-t, -\mathbf{r})\]
+with the right-hand side always positive. In terms of transformations of the operators $\hat{a}_{\mathbf{p}}$, $\hat{b}_{\mathbf{p}}$, the transformation of $\hat{\psi}(t, \mathbf{r})$ into $\hat{\psi}(-t, -\mathbf{r})$ is obtained by interchanging the coefficients of $\e^{-\ii px}$ and $\e^{\ii px}$ in (13.4), i.e.~by making
+\[\hat{a}_{\mathbf{p}} \rightarrow \hat{b}_{\mathbf{p}}^+, \quad \hat{b}_{\mathbf{p}} \rightarrow \hat{a}_{\mathbf{p}}^+.\tag{13.9}\]
+Since $a$-operators are replaced by $b$-operators, this involves interchange of particles and antiparticles. We see that, in the relativistic theory, there is a natural requirement of invariance under a transformation in which spatial inversion ($P$) and time reversal ($T$) are accompanied by charge conjugation ($C$); this is called the \emph{CPT theorem}.\fn{This theorem was enunciated by G. Lüders (1954) and W. Pauli (1955).}
+
+% Source PDF 61
+\origpage{47}%
+Here, however, it must be emphasized that, although the arguments given in \S{}\S{}11 and 12 and the present section are a natural development of the ideas of ordinary quantum mechanics and classical relativity theory, the results thus obtained go beyond these both in form ($\psi$-operators including both particle creation and particle annihilation operators at the same time) and in content (particles and antiparticles). They cannot therefore be regarded as logically necessary, but embrace new physical principles whose correctness can be tested only by experiment.
+
+If the operator (13.4) transformed by (13.9) is denoted by $\hat{\psi}^{CPT}(t, \mathbf{r})$, we can write
+\[\hat{\psi}^{CPT}(t, \mathbf{r}) = \hat{\psi}(-t, -\mathbf{r}).\tag{13.10}\]
+Thus, if 4-inversion is formulated as the transformation (13.9), we thereby establish also the formulation of the time-reversal transformation of the $\psi$-operator: together with the \emph{combined inversion} transformation $CP$, it must give (13.9). Using the definitions (13.3) and (13.6), we therefore find
+\[T: \hat{a}_{\mathbf{p}} \rightarrow \pm \hat{a}_{-\mathbf p}^+, \quad \hat{b}_{\mathbf{p}} \rightarrow \pm \hat{b}_{-\mathbf p}^+,\tag{13.11}\]
+where the signs $\pm$ correspond to those in (13.3). The significance of this transformation is obvious: time reversal not only changes motion with momentum $\mathbf{p}$ into motion with momentum $-\mathbf{p}$, but also interchanges initial and final states in the matrix elements. The annihilation operators for particles with momentum $\mathbf{p}$ are therefore replaced by creation operators for particles with momentum $-\mathbf{p}$. Making the substitutions (13.11) in (13.4) and changing the notation for the summation variable ($\mathbf{p} \rightarrow -\mathbf{p}$), we obtain\fn{If the operation $T$ is defined without regard to the other transformations, there is the same arbitrariness in the choice of the phase factor as occurs for the operation $C$. The requirement of $CPT$ symmetry implies that the phase factor can be chosen arbitrarily for only one of the transformations $C$ and $T$.}
+\[\hat{\psi}^T(t, \mathbf{r}) = \pm \hat{\psi}^+(-t, \mathbf{r}).\tag{13.12}\]
+This is similar to the general rule for time reversal in quantum mechanics: if a certain state is described by the wave function $\psi(t, \mathbf{r})$, then the ``time-reversed'' state is described by the function $\psi^*(-t, \mathbf{r})$. The change to the complex conjugate function is necessary because the ``correct'' time dependence must be restored, after being lost through the change in the sign of $t$ (E. P. Wigner, 1932).
+
+Since the transformation $T$ (and therefore $CPT$) interchanges the initial and final states, there are no eigenstates and eigenvalues, and therefore no new properties of particles as such. The consequences as regards scattering processes will be discussed in \S{}\S{}69 and 71.
+
+Let us see how the current 4-vector operator $\hat{j}^\mu$ (12.8) is affected by the transformations $C$, $P$ and $T$. The transformation (13.2), together with $(\partial_0, \partial_i) \rightarrow (\partial_0, -\partial_i)$, gives
+\[P : (\hat{j}^0, \hat{\mathbf{j}})_{t, \mathbf{r}} \rightarrow (\hat{j}^0, -\hat{\mathbf{j}})_{t, -\mathbf{r}},\tag{13.13}\]
+% Source PDF 62
+\origpage{48}%
+as we should expect for a true 4-vector. The transformation (13.7) would give simply
+\[C: (\hat{j}^0, \hat{\mathbf{j}})_{t,\mathbf r} \rightarrow (-\hat{j}^0, -\hat{\mathbf{j}})_{t,\mathbf r}\tag{13.14}\]
+if the operators $\hat{\psi}$ and $\hat{\psi}^+$ commuted. However, the non-commutativity of these operators is due only to that of the operators $\hat{a}_{\mathbf{p}}$ and $\hat{a}_{\mathbf{p}}^+$ (or $\hat{b}_{\mathbf{p}}$ and $\hat{b}_{\mathbf{p}}^+$) with the same $\mathbf{p}$, and from the commutation rules (11.4) the interchange of these operators produces only terms independent of the occupation numbers, i.e.~independent of the state of the field. Omitting these terms as unimportant, as in (11.5), (11.6), we return to (13.14), whose significance is evident: charge conjugation replaces particles by antiparticles and thus changes the sign of every component of the 4-current.
+
+Since the operation of time reversal involves transposing the initial and final states, it changes the order of the factors in a product of operators. For example,
+\[(\hat{\psi}^+ \partial_\mu \hat{\psi})^T = (\partial_\mu \hat{\psi})^T (\hat{\psi}^+)^T.\]
+Here, however, this is not important: since the $\psi$-operators commute (in the sense explained above), the result is unaffected by returning to the original order of factors. Since also $(\partial_0, \partial_i) \rightarrow (-\partial_0, \partial_i)$ under time reversal, the current transformation rule is
+\[T: (\hat{j}^0, \hat{\mathbf{j}})_{t,\mathbf r} \rightarrow (\hat{j}^0, -\hat{\mathbf{j}})_{-t,\mathbf r}.\tag{13.15}\]
+The three-dimensional vector $\hat{\mathbf j}$ changes sign, in accordance with its classical significance.
+
+Finally, for the CPT transformation,
+\[CPT: (\hat{j}^0, \hat{\mathbf{j}})_{t,\mathbf r} \rightarrow (-\hat{j}^0, -\hat{\mathbf{j}})_{-t,-\mathbf r},\tag{13.16}\]
+in accordance with the significance of this operation as 4-inversion. Here it must be emphasized that, since 4-inversion is a rotation of the 4-coordinate system, it does not correspond to two types (true and pseudo) of 4-tensors of any rank.
+
+So far, we have assumed that the particles are free; but parity quantum numbers acquire real significance only when interacting particles are considered and definite selection rules are imposed which allow or forbid specified processes. Only conserved properties, however, can have this significance; that is, the eigenvalues of operators which commute with the Hamiltonian of the interacting particles.
+
+Because of relativistic invariance, the CPT transformation operator always commutes with the Hamiltonian. For the $C$ and $P$ (and therefore $T$) transformations separately, experiment shows that the electromagnetic and strong interactions are invariant, and the corresponding parity quantum numbers are therefore conserved in these interactions. In a weak interaction, these conservation laws do not hold.\fn{The idea that parity might not be conserved in weak interactions was first put forward by T. D. Lee and C. N. Yang (1956). The general notion that the laws of physics might not have $P$ and $T$ invariance had previously been suggested by Dirac (1949).}
+
+% Source PDF 63
+\origpage{49}%
+Anticipating a little, we may mention that the operator of the interaction between charged particles and the electromagnetic field is given by the product of the operator 4-vectors $\hat{A}$ and $\hat{j}$. Since charge conjugation changes the sign of $\hat{j}$, the invariance of the electromagnetic interaction under this transformation means that the sign of $\hat{A}$ must also be changed. Thus photons are charge-odd particles.
+
+This behaviour of the operators $\hat{A}$ is in accordance with the properties of the 4-potential in the classical theory: from the transformations
+\[\begin{aligned} C: \quad (\hat{A}_0, \hat{\mathbf{A}}) &\rightarrow (-\hat{A}_0, -\hat{\mathbf{A}})_{t,\mathbf r}, \\ P: \quad (\hat{A}_0, \hat{\mathbf{A}}) &\rightarrow (\hat{A}_0, -\hat{\mathbf{A}})_{t,-\mathbf r}, \\ CPT: \quad (\hat{A}_0, \hat{\mathbf{A}}) &\rightarrow (-\hat{A}_0, -\hat{\mathbf{A}})_{-t,-\mathbf r}, \end{aligned}\]
+it follows that
+\[T: \quad (\hat{A}_0, \hat{\mathbf{A}}) \rightarrow (\hat{A}_0, -\hat{\mathbf{A}})_{-t,\mathbf r},\]
+in agreement with the classical rule for the transformation of the electromagnetic field potentials under time reversal.
+
+The requirement of $CPT$ invariance does not impose any limitations on the properties of the particles themselves, but it implies certain relations between those of particles and antiparticles. Firstly, their masses must be equal, as is evident from the relation described in \S{}11 between 4-inversion and the basis of the concept of particles and antiparticles. Next, it follows from $CPT$ invariance that there is only a difference of sign in the proportionality coefficients between the electric and magnetic moment vectors and the particle and antiparticle spin vector. The magnetic moment changes sign under the $C$ and $T$ transformations but (being an axial vector) is not affected by the $P$ transformation. Hence the $CPT$ transformation, which converts a particle into an antiparticle, does not change the sign of the magnetic moment; the spin vector does change sign. The same applies to the electric moment, which is unchanged by time reversal but changes sign under the $C$ transformation and (being a polar vector) under spatial inversion.
+
+The requirements of $P$ and $T$ invariance (if complied with) restrict the properties of each particle, prohibiting the existence of an electric dipole moment: the only vector that can be constructed from the $\psi$-operators of an elementary particle at rest is its spin operator vector, which is $P$-even and $T$-odd, and can therefore give rise to a magnetic moment but not an electric moment. We must emphasize that either $P$ invariance or $T$ invariance is sufficient to invoke this prohibition.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the charge and spatial parities of a system of two particles with spin zero (particle and antiparticle) and orbital angular momentum of relative motion $l$.
+
+\solution Interchanging the coordinates of the particles is equivalent to inversion (about their centre of mass), and therefore multiplies the orbital function by $(-1)^l$; interchanging the charge variables is equivalent to charge conjugation, and multiplies the ``charge'' factor in the wave function by the required parity $C$. The condition $C(-1)^l = 1$ gives
+\[C = (-1)^l.\]
+
+% Source PDF 64
+\origpage{50}%
+The spatial parity $P$ of the system is the product of the orbital parity and the internal parities of the two particles. Since the particle and the antiparticle have the same internal parity, in this case $P$ is equal to the orbital parity:
+\[P = (-1)^l.\]
+\section{The wave equation for a particle with spin one}
+
+A particle with spin one is described in its rest frame by a three-component wave function, a three-dimensional vector; such a particle is often called a \emph{vector particle}. The four-dimensional origin of this vector may be as the three spatial components of the space-like 4-vector $\psi^\mu$ or the mixed components of the antisymmetric 4-tensor $\psi^{\mu\nu}$ of rank two; the time component $\psi^0$ and the space components $\psi^{ik}$ are zero in the rest frame.\fn{Anticipating, we may mention that the ensemble of the 4-vector $\psi_\mu$ and the 4-tensor $\psi^{\mu\nu}$ corresponds to that of the 4-dimensional spinors of rank two $\xi^{\alpha\beta}$, $\eta_{\dot\alpha\dot\beta}$, $\zeta^{\alpha\dot\beta}$, where $\xi^{\alpha\beta}$ and $\eta_{\dot\alpha\dot\beta}$ are symmetrical spinors changed into each other on inversion (\S{}19).}
+
+The wave equation is a differential relation between the quantities $\psi^\mu$ and $\psi^{\mu\nu}$, and will be written as the equations
+\[\ii \psi_{\mu\nu} = \hat{p}_\mu\psi_\nu - \hat{p}_\nu\psi_\mu,\tag{14.1}\]
+\[\ii m^2\psi_\mu = \hat{p}^\nu\psi_{\mu\nu},\tag{14.2}\]
+with $\hat{p} = \ii \partial$ (A. Proca, 1936). Applying the operator $\hat{p}^\mu$ to both sides of equation (14.2), we have
+\[\hat{p}^\mu\psi_\mu = 0,\tag{14.3}\]
+since $\psi_{\mu\nu}$ is antisymmetric.
+
+By substituting (14.1) in (14.2) to eliminate $\psi_{\mu\nu}$, and using (14.3), we obtain
+\[(\hat{p}^2 - m^2)\psi_\mu = 0,\tag{14.4}\]
+whence it is again evident (cf.~\S{}10) that $m$ is the mass of the particle. Thus a free particle with spin one can be described by a single 4-vector $\psi^\mu$, whose components satisfy the second-order equation (14.4), and also the further condition (14.3), which eliminates from $\psi^\mu$ the part pertaining to spin zero.
+
+In the rest frame, where $\psi_\mu$ is independent of the spatial coordinates, we find that $\hat{p}^0\psi_0 = 0$. Since also $\hat{p}^0\psi_0 = m\psi_0$, it is seen that in the rest frame $\psi_0 = 0$, as it should be, and the $\psi_{ik}$ are likewise zero.
+
+A particle with spin one can have different internal parities, according as $\psi^\mu$ is a true vector or a pseudovector. In the former case
+\[\hat{P}\psi^\mu = (\psi^0, -\psi^i),\]
+and in the latter case
+\[\hat{P}\psi^\mu = (-\psi^0, \psi^i).\]
+
+% Source PDF 65
+\origpage{51}%
+Equations (14.1), (14.2) can be derived from the variational principle, using the Lagrangian
+\[L = \frac{1}{2}\psi_{\mu\nu}\psi^{\mu\nu*} - \frac{1}{2}\psi^{\mu\nu*}(\partial_\mu\psi_\nu - \partial_\nu\psi_\mu) - \frac{1}{2}\psi^{\mu\nu}(\partial_\mu\psi_\nu^* - \partial_\nu\psi_\mu^*) + m^2\psi_\mu\psi^{\mu*}.\tag{14.5}\]
+The independent generalized coordinates are here represented by $\psi_\mu$, $\psi_\mu^*$, $\psi_{\mu\nu}$, $\psi_{\mu\nu}^*$.\fn{If the variation were made with respect to $\psi_\mu$ only (assuming $\psi_{\mu\nu}$ already expressed in terms of $\psi_\mu$ by (14.1)), equation (14.3) would have to be imposed as an additional condition unrelated to the variational principle.}
+
+To find the energy--momentum tensor, formula (10.11) is not entirely suitable here, since it would lead to an unsymmetrical tensor requiring further symmetrization. Instead, we can use the formula
+\[\frac{1}{2}T_{\mu\nu}\sqrt{-g} = -\frac{\partial}{\partial x^\lambda}\frac{\partial(L\sqrt{-g})}{\partial g^{\mu\nu}{}_{,\lambda}} + \frac{\partial(L\sqrt{-g})}{\partial g^{\mu\nu}},\tag{14.6}\]
+in which $L$ is assumed to be expressed in a form appropriate to any curvilinear coordinates (see \emph{Fields}, \S{}94). If $L$ contains only the components of the metric tensor $g_{\mu\nu}$, and not their derivatives with respect to the coordinates, the formula becomes simply
+\[T_{\mu\nu} = \frac{2}{\sqrt{-g}}\frac{\partial(L\sqrt{-g})}{\partial g^{\mu\nu}} = 2\frac{\partial L}{\partial g^{\mu\nu}} - g_{\mu\nu}L\]
+(since $\dd \log g = -g_{\mu\nu}\dd g^{\mu\nu}$).
+
+Since the differentiation in formula (14.6) is not with respect to the quantities $\psi_\mu$, $\psi_{\mu\nu}$, these quantities need not be regarded as independent when applying the formula; we may immediately make use of the relationship (14.1) to rewrite the Lagrangian (14.5) as
+\[L = -\frac{1}{2}\psi_{\mu\nu}\psi_{\lambda\rho}^*g^{\mu\lambda}g^{\nu\rho} + m^2\psi_\mu\psi_\nu^*g^{\mu\nu}.\tag{14.7}\]
+Then
+\[T_{\mu\nu} = -\psi_{\mu\lambda}\psi_\nu^{\lambda*} - \psi_{\mu\lambda}^*\psi_\nu^\lambda + m^2(\psi_\mu^*\psi_\nu + \psi_\nu^*\psi_\mu) + g_{\mu\nu}(\frac{1}{2}\psi_{\lambda\rho}\psi^{\lambda\rho*} - m^2\psi_\lambda^*\psi^\lambda).\tag{14.8}\]
+In particular, the energy density is given by the essentially positive expression
+\[T_{00} = \frac{1}{2}\psi_{ik}\psi_{ik}^* + \psi_{0i}\psi_{0i}^* + m^2(\psi_0\psi_0^* + \psi_i\psi_i^*).\tag{14.9}\]
+The conserved current density 4-vector is given by
+\[j^\mu = \ii(\psi^{\mu\nu*}\psi_\nu - \psi^{\mu\nu}\psi_\nu^*).\tag{14.10}\]
+This can be obtained, in accordance with (12.12), by differentiating the Lagrangian
+% Source PDF 66
+\origpage{52}%
+(14.5) with respect to the derivative $\partial_\mu \psi_\nu$. In particular
+\[j^0 = \ii(\psi^{0k*}\psi_k-\psi^{0k}\psi_k^*)\tag{14.11}\]
+and is not an essentially positive quantity.
+
+A plane wave normalized to one particle in the volume $V = 1$ is
+\[\psi_\mu = \frac{1}{\sqrt{2\varepsilon}} u_\mu \e^{-\ii px}, \quad u_\mu u^{\mu*} = -1,\tag{14.12}\]
+where $u_\mu$ is the unit polarization 4-vector, which, by (14.3), satisfies the condition of four-dimensional transversality,
+\[u_\mu p^\mu = 0.\tag{14.13}\]
+For, on substituting the function (14.12) in (14.9) and (14.11), we obtain
+\[T_{00} = -2\varepsilon^2 \psi_\mu \psi^{\mu*} = \varepsilon, \quad j^0 = 1.\]
+Unlike the photon, a vector particle with non-zero mass has three independent directions of polarization. The corresponding amplitudes are given in (16.21).
+
+The density matrix for partially polarized vector particles is defined so that in a pure state it reduces to the product
+\[\rho_{\mu\nu} = u_\mu u_\nu^*\]
+(similarly to (8.7) for photons). According to (14.12) and (14.13), it satisfies the conditions
+\[p^\mu \rho_{\mu\nu} = 0, \quad \rho_\mu^\mu = -1.\tag{14.14}\]
+For unpolarized particles, $\rho_{\mu\nu}$ must have the form $ag_{\mu\nu} + bp_\mu p_\nu$. When the coefficients $a$ and $b$ are found from (14.14), the result is
+\[\rho_{\mu\nu} = -\frac{1}{3}(g_{\mu\nu} - p_\mu p_\nu / m^2).\tag{14.15}\]
+The quantization of the vector particle field is entirely analogous to the scalar case, and there is no need to repeat the arguments. The $\psi$-operators of the vector field are
+\[\left. \begin{aligned} \hat{\psi}_\mu &= \sum_{\mathbf p,\alpha} \frac{1}{\sqrt{2\varepsilon}} (\hat{a}_{\mathbf p\alpha} u_\mu^{(\alpha)} \e^{-\ii px} + \hat{b}_{\mathbf p\alpha}^+ u_\mu^{(\alpha)*} \e^{\ii px}), \\ \hat{\psi}_\mu^+ &= \sum_{\mathbf p,\alpha} \frac{1}{\sqrt{2\varepsilon}} (\hat{a}_{\mathbf p\alpha}^+ u_\mu^{(\alpha)*} \e^{\ii px} + \hat{b}_{\mathbf p\alpha} u_\mu^{(\alpha)} \e^{-\ii px}), \end{aligned} \right\}\tag{14.16}\]
+where the suffix $\alpha$ labels the three independent polarizations.
+
+% Source PDF 67
+\origpage{53}%
+As in the scalar case, Bose quantization is necessary because the expression (14.9) for $T_{00}$ is positive definite and the expression (14.11) for $j^0$ is not.
+
+There is a close connection between the properties of strictly neutral vector and electromagnetic fields. The neutral vector field is described by an Hermitian $\psi$-operator:
+\[\hat{\psi}_\mu = \sum_{\mathbf{p}, \alpha} \frac{1}{\sqrt{2\varepsilon}} (\hat{c}_{\mathbf{p}\alpha} u_\mu^{(\alpha)} \e^{-\ii px} + \hat{c}_{\mathbf{p}\alpha}^+ u_\mu^{(\alpha)*} \e^{\ii px}).\tag{14.17}\]
+The Lagrangian of this field is
+\[\hat{L} = \frac{1}{4} \hat{\psi}_{\mu\nu} \hat{\psi}^{\mu\nu} - \frac{1}{2} \hat{\psi}^{\mu\nu} (\partial_\mu \hat{\psi}_\nu - \partial_\nu \hat{\psi}_\mu) + \frac{1}{2} m^2 \hat{\psi}_\mu \hat{\psi}^\mu.\tag{14.18}\]
+The electromagnetic field corresponds to $m = 0$. The 4-vector $\psi^\mu$ then becomes the 4-potential $A^\mu$, and the 4-tensor $\psi^{\mu\nu}$ becomes the field tensor $F^{\mu\nu}$, which is related to the potential by the definition (14.1). Equation (14.2) becomes $\partial^\nu \psi_{\mu\nu} = 0$, corresponding to the second pair of Maxwell's equations. This does not imply the condition (14.3), which therefore is no longer obligatory. Since the extra condition has disappeared, there is no need to regard $\hat{\psi}_\mu$ and $\hat{\psi}_{\mu\nu}$ as independent ``coordinates'' in the Lagrangian, and (14.18) becomes
+\[\hat{L} = -\frac{1}{4} \hat{\psi}_{\mu\nu} \hat{\psi}^{\mu\nu},\tag{14.19}\]
+in agreement with the familiar classical expression for the Lagrangian of the electromagnetic field. This Lagrangian, like the tensor $\hat{\psi}_{\mu\nu}$, is invariant under any gauge transformation of the ``potentials'' $\psi_\mu$. There is an evident connection between this property and the zero mass: the Lagrangian (14.18) does not possess the property, because of the term $m^2 \hat{\psi}_\mu \hat{\psi}^\mu$.
+
+\section{The wave equation for particles with higher integral spins}
+
+Since the wave equations (14.3), (14.4) follow immediately when the particle mass and spin are given, the practical utilization of the Lagrangian involves not so much the derivation of these equations as the establishment of expressions for the field energy, momentum and charge.
+
+To do so we can, as already mentioned, use in place of (14.5) the expression (14.7), and the latter can be further transformed as follows. From (14.1), it can be rewritten as
+\[\begin{aligned} L &= -(\partial_\mu \psi_\nu^*)(\partial^\mu \psi^\nu) + (\partial_\nu \psi_\mu^*)(\partial^\mu \psi^\nu) + m^2 \psi_\mu \psi^{\mu*} \\ &= -(\partial_\mu \psi_\nu^*)(\partial^\mu \psi^\nu) + m^2 \psi_\mu^* \psi^\mu + \partial_\nu (\psi_\mu^* \partial^\mu \psi^\nu) - \psi_\mu^* \partial^\mu \partial_\nu \psi^\nu. \end{aligned}\]
+The last term is zero, by (14.3), and the one preceding it is a total derivative. Omitting this, we obtain the Lagrangian
+\[L' = -(\partial_\mu \psi_\nu^*)(\partial^\mu \psi^\nu) + m^2 \psi_\mu^* \psi^\mu.\tag{15.1}\]
+% Source PDF 68
+\origpage{54}%
+This has the same form as the Lagrangian (10.9) for a particle with spin zero, the only difference being that the scalar $\psi$ is replaced by the 4-vector $\psi_\mu$ and the sign is changed. The change of sign occurs because $\psi_\mu$ is a space-like vector, so that $\psi_\mu \psi^{\mu*} < 0$, whereas for a scalar particle $\psi \psi^* > 0$.
+
+On constructing the energy--momentum 4-tensor and the current 4-vector from the Lagrangian (15.1), we obtain expressions of the same form as (10.12) and (10.18) for the scalar field:
+\[T_{\mu\nu} = -\partial_\mu \psi^{\lambda*} \cdot \partial_\nu \psi_\lambda - \partial_\nu \psi^{\lambda*} \cdot \partial_\mu \psi_\lambda - L' g_{\mu\nu},\tag{15.2}\]
+\[j_\mu = -\ii [\psi^*_\lambda \partial_\mu \psi^\lambda - (\partial_\mu \psi^*_\lambda) \psi^\lambda].\tag{15.3}\]
+The difference between these and (14.8), (14.10) is again a total derivative. But it has already been stressed that the local values of these quantities have no profound physical significance. Only the volume integrals $P_\mu$ (10.15) and $Q$ (10.19) are important, and these will be the same for either choice of $T_{\mu\nu}$ and $j_\mu$.
+
+This method of description can be immediately generalized to particles with any (integral) spin. The wave function of a particle with spin $s$ is an irreducible 4-tensor of rank $s$, i.e.~a tensor symmetrical in all its indices and vanishing on contraction with respect to any pair of indices:
+\[\psi_{\dots \mu \dots \nu \dots} = \psi_{\dots \nu \dots \mu \dots}, \quad \psi_{\dots\mu\,\cdot}{}^\mu{}_{\dots}=0.\tag{15.4}\]
+This tensor must satisfy the additional condition of 4-transversality:
+\[\hat{p}^\mu \psi_{\dots \mu \dots} = 0,\tag{15.5}\]
+and each of its components must satisfy the second-order equation
+\[(\hat{p}^2 - m^2) \psi_{\dots} = 0.\tag{15.6}\]
+In the rest frame, the condition (15.5) means that every component of the 4-tensor whose indices include a zero must vanish. Thus the wave function in the rest frame (i.e.~in the non-relativistic limit) is equivalent, as it should be, to an irreducible 3-tensor of rank $s$, the number of independent components of which is $2s + 1$.
+
+The Lagrangian, the energy--momentum tensor and the current vector for a field of particles with spin $s$ differ from (15.1)--(15.3) only in that $\psi_\lambda$ is replaced by $\psi_{\lambda\mu\dots}$.
+
+The normalized plane wave is
+\[\psi^{\mu\nu\dots} = \frac{1}{\sqrt{2\varepsilon}} u^{\mu\nu\dots} \e^{-\ii px}, \quad u^*_{\mu\nu\dots} u^{\mu\nu\dots} = -1,\tag{15.7}\]
+the wave amplitude satisfying the conditions
+\[u^{\dots \mu \dots} p_\mu = 0.\tag{15.8}\]
+There are $2s + 1$ independent polarization states.
+
+% Source PDF 69
+\origpage{55}%
+The quantization of the field is effected by an obvious generalization from the cases of spin zero and one.
+
+The procedure given above is entirely sufficient for the stated purpose: to describe a field of free particles. The situation is different if it is proposed to describe the interaction of the particles with an electromagnetic field. This interaction would have to be included in the Lagrangian in order to yield all the equations without the need to impose additional conditions. In practice, however, this description of the interaction is found to be applicable only for electrons, i.e.~particles with spin $\frac{1}{2}$ (see \S{}32). For other spin values, therefore, the problem is only of methodological interest.
+
+For any spin $s > 1$ (integral or half-integral), it proves impossible to formulate a variational principle by means of a single (tensor or spinor) function whose rank corresponds to the given spin. It is necessary to use additional tensor or spinor quantities of lower rank. The Lagrangian is then so chosen that these auxiliary quantities must be zero on account of the free-particle field equations which follow from the variational principle.\fn{See M. Fierz and W. Pauli, \emph{Proceedings of the Royal Society} A173, 211, 1939. The procedure indicated above is carried out in this paper for particles with spin $3/2$ and 2.}
+
+\section[Helicity states of a particle]{Helicity states of a particle\protect\footnotemark}\footnotetext{The discussion in this section relates to particles with any spin (integral or half-integral).}
+
+In the relativistic theory the orbital angular momentum $\mathbf{l}$ and the spin $\mathbf{s}$ of a moving particle are not separately conserved. Only the total angular momentum $\mathbf{j} = \mathbf{l} + \mathbf{s}$ is conserved. The component of the spin in any fixed direction (taken as the $z$-axis) is therefore also not conserved, and cannot be used to enumerate the polarization (spin) states of the moving particle.
+
+The component of the spin in the direction of the momentum is conserved, however: since $\mathbf{l} = \mathbf{r} \times \mathbf{p}$ the product $\mathbf{s} \cdot \mathbf{n}$ is equal to the conserved product $\mathbf{j} \cdot \mathbf{n}$ ($\mathbf{n} = \mathbf{p}/|\mathbf{p}|$). This quantity is called the \emph{helicity}; it has already been mentioned in \S{}8 in relation to the photon. Its eigenvalues will be denoted by $\lambda$ ($\lambda = -s, \dots, +s$), and states of a particle having definite values of $\lambda$ will be called \emph{helicity states}.
+
+Let $\psi_{\mathbf{p}\lambda}$ be the wave function (plane wave) describing the state of a particle with definite values of $\mathbf{p}$ and $\lambda$, and $u^{(\lambda)}(\mathbf{p})$ its amplitude; to simplify the notation, we shall omit the indices for the components of this function (4-tensor indices for a particle with integral spin).
+
+It has been shown in earlier sections that a wave function with more than $2s + 1$ components is needed in order to give a relativistic description of particles with non-zero (integral) spin. But the number of independent components remains equal to $2s + 1$; the ``extra'' components are eliminated by imposing additional conditions which cause these components to vanish in the rest frame. In Chapter III this will be shown for half-integral $s$ also.
+
+According to the formulae for transformation of the angular momentum (see \emph{Fields}, \S{}14), the helicity is invariant under those Lorentz transformations which do not alter the direction of $\mathbf{p}$ along which the angular momentum component is taken. The number $\lambda$ therefore remains a good quantum number under such
+% Source PDF 70
+\origpage{56}%
+transformations, and the symmetry properties of helicity states can be studied by means of a frame of reference in which the momentum $|\mathbf{p}| \ll m$ (in the limit, the rest frame). Then $\psi_{\mathbf{p}\lambda}$ reduces to a non-relativistic wave function with $2s + 1$ components. Let its amplitude be denoted by $w^{(\lambda)}(\mathbf{n})$, the argument being the direction $\mathbf{n} = \mathbf{p}/|\mathbf{p}|$ along which the angular momentum is quantized. The amplitude $w^{(\lambda)}$ is an eigenfunction of the operator $\mathbf{n} \cdot \hat{\mathbf{s}}$:
+\[(\mathbf{n} \cdot \hat{\mathbf{s}})w^{(\lambda)}(\mathbf{n}) = \lambda w^{(\lambda)}(\mathbf{n}).\tag{16.1}\]
+In the spinor representation, $w^{(\lambda)}$ is a contravariant symmetrical spinor of rank $2s$; according to the correspondence formulae (\emph{QM}, (57.2)), its components can also be enumerated by the corresponding values of the spin component $\sigma$ along a fixed $z$-axis.\fn{These arguments, like the possible values shown for $\lambda$, apply to particles with non-zero mass. For massless particles there is no rest frame, and the helicity can take only the two values $\lambda = \pm s$. This is because of the fact already mentioned in \S{}8, that the states of such a particle are classified by their behaviour with respect to the axial-symmetry group, which allows only twofold degeneracy of levels (as regards the properties of the wave equation, this means that in the limit as $m \rightarrow 0$ the set of equations for a particle with spin $s$ separates into independent equations corresponding to massless particles with spins $s, s-1, \dots$). For example, the photon has $\lambda = \pm 1$, and the corresponding $w^{(\lambda)}$ are the three-dimensional vectors $\mathbf{e}^{(\pm 1)}$ (8.2).}
+
+In the momentum representation, the wave functions of the states considered are essentially the same as the amplitudes $u^{(\lambda)}(\mathbf{p})$:
+\[\psi_{\mathbf{p}\lambda}(\mathbf{k}) = u^{(\lambda)}(\mathbf{k})\delta^{(2)}(\bm{\nu} - \mathbf{n}) = u^{(\lambda)}(\mathbf{p})\delta^{(2)}(\bm{\nu} - \mathbf{n}),\tag{16.2}\]
+where the momentum as an independent variable is denoted by $\mathbf{k}$, as contrasted with its eigenvalue $\mathbf{p}$, and $\bm{\nu} = \mathbf{k}/|\mathbf{k}|$, as against $\mathbf{n} = \mathbf{p}/|\mathbf{p}|$.\fn{The delta function $\delta^{(2)}$ is defined so that
+\[\int \delta^{(2)}(\bm{\nu} - \mathbf{n}) \dd o_{\bm{\nu}} = 1.\]
+The delta function which imposes a fixed value of the energy is omitted in (16.2), and similarly in (16.4) below.} In the non-relativistic limit,
+\[\psi_{\mathbf{n}\lambda}(\bm{\nu}) = w^{(\lambda)}(\bm{\nu})\delta^{(2)}(\bm{\nu} - \mathbf{n}) = w^{(\lambda)}(\mathbf{n})\delta^{(2)}(\bm{\nu} - \mathbf{n}).\tag{16.3}\]
+This expression should be written in the more explicit form
+\[\psi_{\mathbf{n}\lambda}(\bm{\nu}, \sigma) = w_{\sigma}^{(\lambda)}(\bm{\nu})\delta^{(2)}(\bm{\nu} - \mathbf{n}),\]
+showing the discrete independent variable $\sigma$.
+
+The helicity operator $\hat{\mathbf{s}} \cdot \mathbf{n}$ commutes with the operators $\hat{j}_z$ and $\hat{\mathbf{j}}^2$, since the angular momentum operator is related to an infinitesimal rotation of the coordinates, and the scalar product of two vectors is invariant under any rotation. There exist, therefore, stationary states in which the particle simultaneously has definite values of the angular momentum $j$, its component $j_z = m$, and the helicity $\lambda$. Such states will be called \emph{spherical helicity states}.
+
+Let us determine the wave functions of these states in the momentum
+% Source PDF 71
+\origpage{57}%
+representation. This may be done by direct analogy with the formulae derived in \emph{QM}, \S{}103 for the wave functions of a symmetrical top. They were obtained there on the basis of the formulae for the transformation of wave functions under finite rotations (\emph{QM}, \S{}58). These in turn were based solely on the symmetry properties with respect to rotation, and are therefore applicable to functions in the momentum representation just as much as to coordinate functions.
+
+In addition to the coordinates $x$, $y$, $z$ fixed in space (with respect to which the functions $\psi_{jm\lambda}$ are written), we shall also use ``moving'' coordinates $\xi$, $\eta$, $\zeta$, with the $\zeta$-axis in the direction of $\bm{\nu}$. Without repeating the argument (cf.~the derivation of \emph{QM}, (103.8)), we can write
+\[\psi_{jm\lambda}(\mathbf{k}) = \psi_{j\lambda}^{(0)} D_{\lambda m}^{(j)}(\bm{\nu}),\]
+where $\psi_{j\lambda}^{(0)}$ is the wave function in the moving coordinates, describing the state of a particle with a definite value of the $\zeta$-component of the angular momentum, $j_\zeta = \lambda$; in the momentum representation, of course, this function is the same as the amplitude $u^{(\lambda)}$. The normalized wave function (see below) is
+\[\psi_{jm\lambda}(\mathbf{k}) = \sqrt{\frac{2j+1}{4\pi}} D_{\lambda m}^{(j)}(\bm{\nu}) u^{(\lambda)}(\mathbf{k}).\tag{16.4}\]
+Here, however, there is a question of the choice of phases, because of the following non-uniqueness: a rotation of the coordinates $\xi$, $\eta$, $\zeta$ relative to $x$, $y$, $z$ is defined by three Eulerian angles $\alpha$, $\beta$, $\gamma$, whereas the direction of $\bm{\nu}$, on which the particle wave function can alone depend, is defined by the two spherical angles $\alpha \equiv \phi$ and $\beta \equiv \theta$. It is thus necessary to agree on some definite choice of the angle $\gamma$. We shall take $\gamma = 0$, defining $D_{\lambda m}^{(j)}(\bm{\nu})$ as
+\[D_{\lambda m}^{(j)}(\bm{\nu}) = D_{\lambda m}^{(j)}(\phi, \theta, 0) = \e^{\ii m\phi} d_{\lambda m}^{(j)}(\theta).\tag{16.5}\]
+From \emph{QM}, (58.21), the functions (16.5) are seen to satisfy the orthonormality conditions:
+\[\int D_{\lambda_1 m_1}^{(j_1)*}(\bm{\nu}) D_{\lambda_2 m_2}^{(j_2)}(\bm{\nu}) \frac{\dd o_{\bm{\nu}}}{4\pi} = \frac{1}{2j+1} \delta_{j_1 j_2} \delta_{m_1 m_2},\tag{16.6}\]
+where $\dd o_{\bm{\nu}} = \sin \theta \dd \theta \dd \phi$. The orthogonality of the functions $\psi_{jm\lambda}$ with respect to the suffix $\lambda$ is ensured by the factor $u^{(\lambda)}$. Thus the functions $\psi_{jm\lambda}$ are orthogonal in all three suffixes, as they should be, and with the coefficient chosen in (16.4) they are normalized by the condition
+\[\int |\psi_{jm\lambda}|^2 \dd o_{\bm{\nu}} = 1.\tag{16.7}\]
+Here we assume that the amplitudes $u^{(\lambda)}$ are normalized to unity: $u^{(\lambda)} u^{(\lambda)*} = 1$.
+
+Let us now consider the behaviour of the wave functions of helicity states under inversion of the coordinates. The product of the polar vector $\bm{\nu}$ and the axial vector $\mathbf{j}$ is a pseudoscalar. It is therefore obvious that inversion will change a state
+% Source PDF 72
+\origpage{58}%
+with helicity $\lambda$ into one with helicity $-\lambda$; all that is necessary is to determine the phase factors in these transformations.
+
+Under inversion, $\bm{\nu} \rightarrow -\bm{\nu}$. The vector $\bm{\nu}$ is defined by the two angles $\phi$ and $\theta$, and the transformation $\bm{\nu} \rightarrow -\bm{\nu}$ is brought about by the changes $\phi \rightarrow \phi + \pi$, $\theta \rightarrow \pi - \theta$. This determines the $\zeta$-axis but leaves indefinite the position of the $\xi$ and $\eta$ axes, which depends also on the third Eulerian angle $\gamma$; the transformation of $\theta$ and $\phi$ alone does not distinguish, in this sense, between reflection of the coordinates and rotation of the $\zeta$-axis. Expressed in terms of all three Eulerian angles, inversion is the transformation
+\[\alpha \equiv \phi \rightarrow \phi + \pi, \quad \beta \equiv \theta \rightarrow \pi - \theta, \quad \gamma \rightarrow \pi - \gamma.\tag{16.8}\]
+Hence, if $D_{\lambda m}^{(j)}(\bm{\nu})$ is defined as in (16.5) (i.e.~with $\gamma = 0$), and the transformation $\bm{\nu} \rightarrow -\bm{\nu}$ is regarded as being the result of inversion, then
+\[D_{\lambda m}^{(j)}(-\bm{\nu}) = D_{\lambda m}^{(j)}(\phi + \pi, \pi - \theta, \pi).\tag{16.9}\]
+From formulae \emph{QM} (58.9), (58.16) and (58.18) we hence find
+\[\begin{aligned} D_{\lambda m}^{(j)}(-\bm{\nu}) &= \e^{\ii \lambda\pi} d_{\lambda m}^{(j)}(\pi - \theta) \e^{\ii m(\phi+\pi)} \\ &= (-1)^{j-\lambda} \e^{\ii m\phi} d_{-\lambda, m}^{(j)}(\theta) \\ &= (-1)^{j-\lambda} D_{-\lambda, m}^{(j)}(\phi, \theta, 0), \end{aligned}\]
+or
+\[D_{\lambda m}^{(j)}(-\bm{\nu}) = (-1)^{j-\lambda} D_{-\lambda, m}^{(j)}(\bm{\nu}),\tag{16.10}\]
+where $j - \lambda$ is an integer.
+
+A similar formula for the spinor $w^{(\lambda)}$ can be obtained by noticing that its components $w_{\sigma}^{(\lambda)}$ are the same, apart from a factor, as the functions
+\[w_{\sigma}^{(\lambda)}(\bm{\nu}) \sim D_{\lambda\sigma}^{(s)}(\bm{\nu})^*.\tag{16.11}\]
+For, by applying the transformation formulae \emph{QM} (58.7) to the spin eigenfunctions and taking the $\zeta$-component of the spin to have a definite value $\lambda$ (i.e.~replacing $\psi_{jm'}$ by $\delta_{m'\lambda}$ on the right-hand side of \emph{QM} (58.7)), we find that $D_{\lambda\sigma}^{(s)}(\bm{\nu})$ are the spin wave functions corresponding to definite values of the $z$ and $\zeta$ components ($\sigma$ and $\lambda$) of the spin. The set of these functions with $\sigma = -s, \dots, +s$ forms, according to the correspondence formulae (\emph{QM} (57.6)), a covariant spinor of rank $2s$. The components of the contravariant spinor, which according to the formulae \emph{QM} (57.2) correspond to the components $w_{\sigma}^{(\lambda)}$, are transformed as the complex conjugates of the components of the covariant spinor of the same rank.
+
+From (16.10) and (16.11), we have
+\[w^{(\lambda)}(-\bm{\nu}) = (-1)^{s-\lambda} w^{(-\lambda)}(\bm{\nu}),\tag{16.12}\]
+where $s - \lambda$ is an integer. The inversion operation applied to $w^{(\lambda)}$, however, not only changes $\bm{\nu}$ into $-\bm{\nu}$ but also multiplies $w^{(\lambda)}$ by a common phase factor (the
+% Source PDF 73
+\origpage{59}%
+``internal parity'' of the particle), which we shall denote by $\eta$:
+\[\hat{P}w^{(\lambda)}(\bm{\nu}) = \eta w^{(\lambda)}(-\bm{\nu}) = \eta(-1)^{s-\lambda} w^{(-\lambda)}(\bm{\nu}).\tag{16.13}\]
+For the relativistic amplitude $u^{(\lambda)}(\mathbf{k})$, this transformation becomes
+\[\begin{aligned} \hat{P}u^{(\lambda)}(\mathbf{k}) &= \eta \beta u^{(\lambda)}(-\mathbf{k}) \\ &= \eta(-1)^{s-\lambda} u^{(-\lambda)}(\mathbf{k}), \end{aligned}\tag{16.14}\]
+where $\beta$ is a certain matrix which is a unit matrix with respect to the components of $u^{(\lambda)}$ which remain in the limit $|\mathbf{p}| \rightarrow 0$. It is important to note that this matrix does not depend on the quantum numbers of the state, and in this sense the difference between (16.13) and (16.14) is unimportant.\fn{For example, when $s=1$ the amplitudes $u^{(\lambda)}$ are the 4-vectors (16.22); $\beta$ is then entirely a unit matrix with respect to the 4-vector indices, $\beta_{\mu\nu} = \delta_{\mu\nu}$. When $s=\frac{1}{2}$, as we shall see in Chapter III, $u^{(\lambda)}$ is a bispinor, the phase factor $\eta = \ii$, and $\beta$ is the Dirac matrix $\gamma^\nu$ (see (21.10)).}
+
+On applying (16.14) to (16.2), we obtain the law of transformation of the wave functions of the states $|\mathbf{n}\lambda\rangle$:
+\[\hat{P}\psi_{\mathbf{n}\lambda}(\bm{\nu}) = \eta(-1)^{s-\lambda} \psi_{-\mathbf{n},-\lambda}(\bm{\nu}).\tag{16.15}\]
+For spherical helicity states, using (16.10) and (16.12), we obtain the transformation law
+\[\hat{P}\psi_{jm\lambda}(\bm{\nu}) = \eta(-1)^{j-s} \psi_{jm,-\lambda}(\bm{\nu}).\tag{16.16}\]
+The states $\psi_{jm0}$ are transformed into themselves, according to (16.16), i.e.~they have a definite parity. If $\lambda \neq 0$, however, only superpositions of states with opposite helicities have a definite parity:
+\[\psi_{jm|\lambda|}^{(\pm)} = \frac{1}{\sqrt{2}} (\psi_{jm\lambda} \pm \psi_{jm,-\lambda}).\tag{16.17}\]
+On inversion, these are transformed into themselves:
+\[\hat{P}\psi_{jm|\lambda|}^{(\pm)}(\bm{\nu}) = \pm \eta(-1)^{j-s} \psi_{jm|\lambda|}^{(\pm)}(\bm{\nu}).\tag{16.18}\]
+It should be noted that in this section we have arrived at a classification of states of a free particle with a given angular momentum, using only conserved quantities and without invoking the concept of the orbital angular momentum (which was employed, for instance, in \S{}\S{}6 and 7 for classifying photon states).
+
+As an example, let us consider the case of spin one. In the rest frame the amplitudes $u^{(\lambda)}$ (4-vectors) become the three-dimensional vectors $\mathbf{e}^{(\lambda)}$, which here take the place of the amplitudes $w^{(\lambda)}$. The action of the operator of spin one on the vector function $\mathbf{e}$ is given by the formula
+\[(\hat{s}_i \mathbf{e})_k = -\ii e_{ikl} e_l;\tag{16.19}\]
+% Source PDF 74
+\origpage{60}%
+see \emph{QM}, \S{}57, Problem 2. Thus equation (16.1) becomes
+\[\ii \mathbf{n} \times \mathbf{e}^{(\lambda)} = \lambda \mathbf{e}^{(\lambda)}.\tag{16.20}\]
+The solutions of this equation (in $\xi\eta\zeta$ coordinates with the $\zeta$-axis in the direction of $\mathbf{n}$) are the same as the spherical unit vectors (7.14):\fn{The choice of phase factors is determined by the condition that the spin operator matrix elements calculated with the eigenfunctions (16.21) must be in accordance with the general definitions in \emph{QM}, \S{}\S{}27 and 107.}
+\[\mathbf{e}^{(0)} = \ii(0, 0, 1), \quad \mathbf{e}^{(\pm 1)} = \mp \frac{\ii}{\sqrt{2}}(1, \pm \ii, 0).\tag{16.21}\]
+In a frame of reference in which the particle has momentum $\mathbf{p}$, the helicity state amplitudes are the 4-vectors
+\[u^{(0)\mu} = \left( \frac{|\mathbf{p}|}{m}, \frac{\varepsilon}{m} \mathbf{e}^{(0)} \right), \quad u^{(\pm 1)\mu} = (0, \mathbf{e}^{(\pm 1)}).\tag{16.22}\]
+If $\mathbf{e}$ is a polar vector, then $\eta = -1$, and the functions (16.17), which are three-dimensional vectors when $s = 1$, have the following parities:
+\[\begin{aligned} \psi_{jm|\lambda|}^{(+)}: P &= (-1)^j, \\ \psi_{jm|\lambda|}^{(-)}: P &= (-1)^{j+1}, \\ \psi_{jm0}: P &= (-1)^j. \end{aligned}\]
+On comparing with the definition of the spherical harmonic vectors (7.4), we see that these functions are identical (apart from phase factors) with $\mathbf{Y}_{jm}^{(e)}$, $\mathbf{Y}_{jm}^{(m)}$, $\mathbf{Y}_{jm}^{(l)}$ respectively. After ascertaining the phase factors (by comparing values for $\theta = 0$, say), we obtain the equations
+\[\left. \begin{aligned} \mathbf{Y}_{jm}^{(e)} &= \ii^{j-1} \sqrt{\frac{2j+1}{8\pi}} (\mathbf{e}^{(1)} D_{1m}^{(j)} + \mathbf{e}^{(-1)} D_{-1,m}^{(j)}), \\ \mathbf{Y}_{jm}^{(m)} &= \ii^{j-1} \sqrt{\frac{2j+1}{8\pi}} (\mathbf{e}^{(1)'} D_{1m}^{(j)} + \mathbf{e}^{(-1)'} D_{-1,m}^{(j)}), \\ \mathbf{Y}_{jm}^{(l)} &= \ii^{j-1} \sqrt{\frac{2j+1}{4\pi}} \mathbf{e}^{(0)} D_{0m}^{(j)}, \end{aligned} \right\}\tag{16.23}\]
+where $j$ is an integer; $\mathbf{e}^{(\lambda)'} = \mathbf{n} \times \mathbf{e}^{(\lambda)}$ are spherical unit vectors along axes $\xi'$, $\eta'$, $\zeta$ which are obtained from $\xi$, $\eta$, $\zeta$ by a rotation of $90^\circ$ about the $\zeta$-axis.
+
+The last formula (16.23) is equivalent to the expression \emph{QM} (58.23) for $d_{0m}^{(j)}(\theta)$. The first or second formula (16.23) leads to a simple expression for the functions
+% Source PDF 75
+\origpage{61}%
+$d_{\pm 1, m}^{(j)}$. We have
+\[\begin{aligned} \ii^{j-1} \sqrt{\frac{2j+1}{8\pi}} D_{\pm 1, m}^{(j)} &= \mathbf{Y}_{jm}^{(e)} \cdot \mathbf{e}^{(\pm 1)*} \\ &= \frac{1}{\sqrt{[j(j+1)]}} \mathbf{e}^{(\pm 1)*} \cdot \nabla Y_{jm}. \end{aligned}\]
+The scalar product on the right can be written explicitly in the coordinates $\xi, \eta, \zeta$, with
+\[\left( \frac{\partial}{\partial \xi}, \frac{\partial}{\partial \eta} \right) \rightarrow \left( \frac{\partial}{\partial \theta}, \frac{1}{\sin \theta} \frac{\partial}{\partial \phi} \right).\]
+With the definitions (7.2) of $Y_{jm}$ and (16.5), the result is
+\[d_{\pm 1, m}^{(j)}(\theta) = (-1)^{m+1} \sqrt{\frac{(j-m)!}{(j+m)!j(j+1)}} \left( \pm \frac{\partial}{\partial \theta} + \frac{m}{\sin \theta} \right) P_j^m(\cos \theta), \quad m \geq 0. \tag{16.24}\]

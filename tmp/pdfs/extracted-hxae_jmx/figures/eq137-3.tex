@@ -1,0 +1,6 @@
+\begin{tikzpicture}[qed]
+\foreach \y/\i in {.86/e,-.86/\mu}{
+\draw[fermion] (2.34,\y) node[right] {$p_{\i}$}--(0,\y);
+\draw[fermion] (0,\y)--(-2.34,\y) node[left] {$p'_{\i}$};}
+\draw[photon] (0,.86)--node[right=2pt] {$p_e-p'_e$} (0,-.86);
+\end{tikzpicture}

@@ -1,0 +1,621 @@
+% Source PDF 297
+\chapter{Invariant Perturbation Theory}
+\origpage{283}%
+\section{The chronological product}
+
+\lead{The} probabilities of various processes in collisions between particles whose interaction may be regarded as small are calculated by means of perturbation theory. In its ordinary form (in non-relativistic quantum mechanics), however, the formalism of this theory has the defect of not exhibiting explicitly the conditions of relativistic invariance. Although, when this formalism is applied to relativistic problems, the final result will satisfy these conditions, the calculations are considerably complicated by the non-invariant form of the intermediate expressions. The present chapter will deal with the development of a consistent relativistic perturbation theory free from this defect, first established by R. P. Feynman (1948--1949).
+
+With a view to a second-quantization description of the system, let $\Phi$ denote its wave function in the ``space'' of occupation numbers for the various states of free particles. The Hamiltonian of the system is $\hat{H} = \hat{H}_0 + \hat{V}$, where $\hat{V}$ is the interaction operator. Let $\Phi_n$ be the eigenfunctions of the unperturbed Hamiltonian, each corresponding to certain definite values of all the occupation numbers. Any function $\Phi$ can be expanded as $\Phi = \sum C_n \Phi_n$. Then the exact wave equation
+\[\ii  \partial \Phi / \partial t = (\hat{H}_0 + \hat{V}) \Phi\tag{72.1}\]
+becomes a set of equations for the coefficients $C_n$:
+\[\ii  \dot{C}_n = \sum_m V_{nm} \e^{\ii (E_n - E_m)t} C_m,\tag{72.2}\]
+where $V_{nm}$ are the time-independent matrix elements of the operator $\hat{V}$, and $E_n$ the energy levels of the unperturbed system (cf.~\emph{QM}, \S{}40).
+
+By definition, the operator $\hat{V}$ does not depend explicitly on the time. The quantities
+\[V_{nm}(t) = V_{nm} \e^{\ii (E_n - E_m)t},\tag{72.3}\]
+on the other hand, may be regarded as matrix elements of the time-dependent operator
+\[\hat{V}(t) = \e^{\ii \hat{H}_0 t} \hat{V} \e^{-\ii \hat{H}_0 t}.\tag{72.4}\]
+This is said to be an operator in the \emph{interaction representation}, as opposed to the
+% Source PDF 298
+\origpage{284}%
+original time-independent Schrödinger operator $\hat{V}$.\fn{It must be emphasized that the definition (72.4) makes use of the unperturbed Hamiltonian $\hat{H}_0$. In this it differs from the \emph{Heisenberg representation} of operators, where
+\[\hat{V}^H(t) = \e^{\ii \hat{H}t} \hat{V} \e^{-\ii \hat{H}t},\]
+see \emph{QM}, \S{}13.} Now denoting the wave function in this new representation by the same letter $\Phi$, we can write equations (72.2) symbolically as
+\[\ii\dot{\Phi} = \hat{V}(t)\Phi. \tag{72.5}\]
+The change in the wave function in this representation is due entirely to the action of the perturbation, i.e.~it corresponds to processes which result from the interaction of the particles.
+
+If $\Phi(t)$ and $\Phi(t + \delta t)$ are the values of $\Phi$ at two successive instants, (72.5) shows that
+\[\begin{aligned} \Phi(t + \delta t) &= [1 - \ii \delta t \cdot \hat{V}(t)]\Phi(t) \\ &= \e^{-\ii \delta t \cdot \hat{V}(t)}\Phi(t). \end{aligned}\]
+Accordingly the value of $\Phi$ at any instant $t_f$ can be expressed in terms of its value at some initial instant $t_i$ ($< t_f$) by
+\[\Phi(t_f) = \left( \prod_i \e^{-\ii \delta t_\alpha \hat{V}(t_\alpha)} \right) \Phi(t_i), \tag{72.6}\]
+where the product $\prod$ is the limit of the product over all the infinitesimal intervals $\delta t_\alpha$ between $t_i$ and $t_f$. If $V(t)$ were an ordinary function, this limit would reduce simply to
+\[\exp\left(-\ii  \int_{t_i}^{t_f} V(t) \dd t\right),\]
+but this result depends on the commutativity of the factors pertaining to different instants, which is assumed in changing from the product in (72.6) to the summation in the exponent. For the operator $\hat{V}(t)$ there is no such commutativity, and the reduction to an ordinary integral is not possible.
+
+We can write (72.6) in the symbolic form
+\[\Phi(t_f) = T \exp\left\{-\ii  \int_{t_i}^{t_f} \hat{V}(t) \dd t\right\} \Phi(t_i), \tag{72.7}\]
+where $T$ is the \emph{chronological operator}, implying a certain ``chronological'' sequence
+% Source PDF 299
+\origpage{285}%
+of time instants in the successive factors of the product (72.6). In particular, putting $t_i \rightarrow -\infty$, $t_f \rightarrow +\infty$, we have
+\[\Phi(+\infty) = \hat{S}\Phi(-\infty),\tag{72.8}\]
+where
+\[\hat{S} = T \exp \left\{ -\ii  \int_{-\infty}^{\infty} \hat{V}(t) \dd t \right\}.\tag{72.9}\]
+The significance of writing the formally exact solution of the wave equation in the form (72.7)--(72.9) is that it easily leads to the series in powers of the perturbation
+\[\hat{S} = \sum_{k=0}^{\infty} \frac{(-\ii )^k}{k!} \int_{-\infty}^{\infty} \dd t_1 \int_{-\infty}^{\infty} \dd t_2 \dots \int_{-\infty}^{\infty} \dd t_k \cdot T\{\hat{V}(t_1)\hat{V}(t_2)\dots\hat{V}(t_k)\}.\tag{72.10}\]
+Here, in each term, the $k$th power of the integral is written as a $k$-fold integral, and the symbol $T$ signifies that in each range of values of the variables $t_1, t_2, \dots, t_k$ the corresponding operators must be put in chronological order, with the value of $t$ increasing from right to left.\fn{The derivation of the rules of relativistic perturbation theory by means of the expansion (72.10) is due to F. J. Dyson (1949).}
+
+It is evident from the definition (72.8) that, if the system was in a state $\Phi_i$ (an assembly of free particles) before the collision, the probability amplitude for a transition to a state $\Phi_f$ (another assembly of free particles) is the matrix element $S_{fi}$. Thus these form the $S$-matrix.
+
+The electromagnetic interaction operator has already been given in \S{}43:
+\[\hat{V} = e \int (\hat{j}\hat{A}) \dd^3x.\tag{72.11}\]
+Substitution of this in (72.9) gives
+\[\hat{S} = T \exp \left\{ -\ii e \int (\hat{j}\hat{A}) \dd^4x \right\}.\tag{72.12}\]
+It is important to note that the operator (72.12) is relativistically invariant. This is seen from the facts that the integrand is a scalar, the integration over $\dd^4x$ is invariant, and the time-ordering operation is invariant. The last point, however, needs further explanation.
+
+The order of two time instants $t_1$ and $t_2$, i.e.~the sign of $t_2 - t_1$, is independent of the frame of reference chosen if these instants relate to world points $x_1$ and $x_2$ separated by a time-like interval: $(x_2 - x_1)^2 > 0$. In such a case the invariance of
+% Source PDF 300
+\origpage{286}%
+time-ordering necessarily follows. But if $(x_2 - x_1)^2 < 0$ (a space-like interval), we may have both $t_2 > t_1$ and $t_2 < t_1$ in different frames of reference.\fn{Instead of using the terms ``time-like'' and ``space-like'', we often refer briefly to regions respectively inside and outside the light cone: all points $x$ separated from a point $x'$ by an interval such that $(x - x')^2 > 0$ lie within a double cone having its vertex at $x'$; points for which $(x - x')^2 < 0$ lie outside this cone.} Now two such points correspond to events between which there can be no causal connection. It is therefore evident that the operators of two physical quantities relating to such points must commute, since the non-commutativity of operators signifies, physically, that the corresponding quantities cannot be measured simultaneously, and this presupposes a physical connection between the two measurements. Thus the time-ordering of the product remains invariant in this case also: though a Lorentz transformation may reverse the sequence of time instants, the factors commute and can therefore be restored to their chronological order.\fn{This statement needs refinement to avoid misunderstanding in its application to the product $\hat{V}(t_1)\hat{V}(t_2)\dots$. Since the operator $\hat{V}$ itself is not gauge-invariant (it varies with $\hat{A}$), the factors $\hat{V}(t_1)$, $\hat{V}(t_2)$, ..., though commuting in one gauge of the potential, may be non-commutative in some other gauge. The statements made above must therefore be formulated as asserting the possibility of choosing a gauge for the potential in which $\hat{V}(t_1)$ and $\hat{V}(t_2)$ commute outside the light cone. This reservation clearly has no effect on the invariance of the \emph{S}-matrix: the scattering amplitudes, which are actual physical quantities, cannot depend on the gauge of the potential, a result which formally follows from the gauge invariance of the action integral (\S{}43).}
+
+It is easy to see that the definition of the \emph{S}-matrix given in this section necessarily satisfies the unitarity condition. Writing $\hat{S}$ as the chronological product in (72.6) and using the fact that $\hat{V}$ is Hermitian, we find that $\hat{S}^+$ is given by the product of similar factors, $\exp[\ii \delta t_\alpha \cdot \hat{V}(t_\alpha)]$ (with the opposite sign of the exponent), in the reverse of the chronological order. Thus all the factors cancel in pairs when $\hat{S}$ is multiplied by $\hat{S}^+$.
+
+It should be noted that the unitarity of the operator $\hat{S}$ is ensured in this case because the Hamiltonian is Hermitian. The unitarity condition is actually more general than the assumptions on which the theory given here is based. It must be satisfied even in a quantum-mechanical description which makes no use of the concepts of the Hamiltonian and the wave functions.
+
+\section{Feynman diagrams for electron scattering}
+
+We shall show by means of specific examples how the scattering matrix elements are calculated. These examples will facilitate the subsequent formulation of the general rules of invariant perturbation theory.
+
+The current operator $\hat{j}$ contains the product of two electron $\psi$-operators. Hence processes might occur in the first order of perturbation theory which involve (in the initial and final states) only three particles: two electrons (the operator $\hat{j}$) and one photon (the operator $\hat{A}$). It is easily seen, however, that such processes cannot occur between free particles, being forbidden by the laws of conservation of energy and momentum. If $p_1$ and $p_2$ are the 4-momenta of the electrons, and $k$ that of the photon, the conservation of 4-momentum would be represented by $k = p_2 - p_1$ or $k = p_2 + p_1$. But such equations are impossible, since for a photon $k^2 = 0$, whereas the square $(p_2 \pm p_1)^2$ is certainly not zero: if we calculate this invariant in
+% Source PDF 301
+\origpage{287}%
+the rest frame of one of the electrons, we have
+\[\begin{aligned} (p_2 \pm p_1)^2 &= 2(m^2 \pm p_1 p_2) \\ &= 2(m^2 \pm \varepsilon_1 \varepsilon_2 \mp \mathbf{p}_1 \cdot \mathbf{p}_2) \\ &= 2m(m \pm \varepsilon_2), \end{aligned}\]
+and, since $\varepsilon_2 > m$, it follows that
+\[(p_2 + p_1)^2 > 0, \quad (p_2 - p_1)^2 < 0.\tag{73.1}\]
+Thus the first non-vanishing (non-diagonal) elements of the $S$-matrix can appear only in the second order of perturbation theory. All the relevant processes are comprised in the second-order operator obtained by expanding the expression (72.12):
+\[\hat{S}^{(2)} = -\frac{e^2}{2!} \iint \dd^4x \dd^4x' \cdot T(\hat{j}^\mu(x)\hat{A}_\mu(x)\hat{j}^\nu(x')\hat{A}_\nu(x')).\]
+Since the electron and photon operators commute, the $T$ product can be resolved into two:
+\[\hat{S}^{(2)} = -\frac{e^2}{2!} \iint \dd^4x \dd^4x' \cdot T(\hat{j}^\mu(x)\hat{j}^\nu(x'))T(\hat{A}_\mu(x)\hat{A}_\nu(x')).\tag{73.2}\]
+As a first example, let us consider elastic scattering of two electrons. In the initial state there are two electrons with 4-momenta $p_1$ and $p_2$, in the final state two electrons with other 4-momenta $p_3$ and $p_4$. It is also assumed that all the electrons are in definite spin states; the spin variable indices will be everywhere omitted, for brevity.
+
+Since there are no photons in either state, the required matrix element of the $T$ product of the photon operators is the diagonal element $\langle 0|\dots|0\rangle$, where $|0\rangle$ denotes the photon vacuum state. This value of the $T$ product averaged over the vacuum is (for each pair of indices $\mu, \nu$) a definite function of the coordinates of the two points $x$ and $x'$. Since 4-space is homogeneous, the coordinates can appear only as the difference $x - x'$. The tensor
+\[D_{\mu\nu}(x - x') = \ii\langle 0|TA_\mu(x)A_\nu(x')|0\rangle\tag{73.3}\]
+is called the \emph{photon propagation function} or \emph{photon propagator}. It will be calculated in \S{}76.
+
+For the $T$ product of the electron operators, we have to calculate the matrix element
+\[\langle 34|Tj^\mu(x)j^\nu(x')|12\rangle,\tag{73.4}\]
+where the symbols $|12\rangle$, $|34\rangle$ denote states in which pairs of electrons have the
+% Source PDF 302
+\origpage{288}%
+corresponding momenta. This element also can be represented as a vacuum expectation value, by using the obvious relation
+\[\langle 2|F|1\rangle = \langle 0|a_2 F a_1^+|0\rangle,\]
+where $\hat{F}$ is any operator, $\hat{a}_1^+$ the creation operator for the first electron and $\hat{a}_2$ the annihilation operator for the second electron. Hence, instead of (73.4), we can calculate the quantity
+\[\langle 0|a_3 a_4 T(j^\mu(x)j^\nu(x'))a_2^+ a_1^+|0\rangle,\tag{73.5}\]
+the indices 1, 2, ... being abbreviations for $p_1, p_2, \dots$
+
+Each of the two current operators is a product, $\hat{j} = \hat{\bar{\psi}}\gamma\hat{\psi}$, and each of the $\psi$-operators is a sum:
+\[\hat{\psi} = \sum_{\mathbf{p}} (\hat{a}_{\mathbf{p}}\psi_{\mathbf{p}} + \hat{b}_{\mathbf{p}}^+\psi_{-\mathbf{p}}), \quad \hat{\bar{\psi}} = \sum_{\mathbf{p}} (\hat{a}_{\mathbf{p}}^+\bar{\psi}_{\mathbf{p}} + \hat{b}_{\mathbf{p}}\bar{\psi}_{-\mathbf{p}});\tag{73.6}\]
+the second term in each expression contains the positron operators, which in the present case ``do not act''. Hence the product $\hat{j}^\mu(x)\hat{j}^\nu(x')$ is a sum of terms, each containing the product of two operators $\hat{a}_{\mathbf{p}}$ and two $\hat{a}_{\mathbf{p}}^+$. These operators must annihilate electrons 1 and 2, and create electrons 3 and 4. They must therefore be the operators $\hat{a}_1, \hat{a}_2, \hat{a}_3^+, \hat{a}_4^+$, which are said to \emph{contract} with the ``external'' operators $\hat{a}_1^+, \hat{a}_2^+, \hat{a}_3, \hat{a}_4$ in (73.5) and cancel according to the equations
+\[\langle 0|a_{\mathbf{p}}a_{\mathbf{p}}^+|0\rangle = 1.\tag{73.7}\]
+Four terms result, according to the $\psi$-operators from which $\hat{a}_1, \hat{a}_2, \hat{a}_3^+, \hat{a}_4^+$ in (73.5) are taken:
+\[\qedgraph{eq73-8}\tag{73.8}\]
+where $\psi = \psi(x)$, $\psi' = \psi(x')$, and the brackets join operators which contract, i.e.~those from which a pair of operators $\hat{a}, \hat{a}^+$ is taken for the cancellation according to (73.7). In each term we can bring the conjugate operators together in pairs $(\hat{a}_1 \hat{a}_1^+, \text{etc.})$ by successive interchanges of $\hat{a}_1, \hat{a}_2, \dots$, and the mean value of their product is then equal to the product of the mean values (73.7). Since all these operators anticommute (1, 2, 3, 4 being different states),\fn{Because of this anticommutativity, the operators $\hat{j}(x)$ and $\hat{j}(x')$ may here be considered to commute (in the calculation of the matrix element), and the $T$ product symbol may therefore be omitted.} we find that the matrix element (73.4) is
+\[\begin{aligned}\langle 34|Tj^\mu(x)j^\nu(x')|12\rangle &= (\bar{\psi}_4\gamma^\mu\psi_2)(\bar{\psi}_3'\gamma^\nu\psi_1') + (\bar{\psi}_3\gamma^\mu\psi_1)(\bar{\psi}_4'\gamma^\nu\psi_2') \\ &\quad {}- (\bar{\psi}_3\gamma^\mu\psi_2)(\bar{\psi}_4'\gamma^\nu\psi_1') - (\bar{\psi}_4\gamma^\mu\psi_1)(\bar{\psi}_3'\gamma^\nu\psi_2').\end{aligned}\tag{73.9}\]
+% Source PDF 303
+\origpage{289}%
+The sign of the entire sum is arbitrary, and depends on the order of the ``external'' electron operators in (73.5). This is in accordance with the fact that the sign of the matrix element for scattering of identical fermions is itself arbitrary. The relative sign of the various terms in (73.9), of course, does not depend on the order of the external operators.
+
+The two terms in each line of (73.9) differ only by a simultaneous interchange of the indices $\mu$, $\nu$ and the arguments $x$, $x'$. This interchange clearly does not affect the matrix element (73.3), in which the order of factors is still established by the symbol T. Hence when (73.3) is multiplied by (73.9) and integrated over $\dd^4x \dd^4x'$, the four terms in (73.9) give two pairs of equal results, and the matrix element is therefore
+\[S_{fi} = \ii e^2 \iint \dd^4x \dd^4x' D_{\mu\nu}(x-x') \{(\bar{\psi}_4 \gamma^\mu \psi_2)(\bar{\psi}'_3 \gamma^\nu \psi'_1) - (\bar{\psi}_4 \gamma^\mu \psi_1)(\bar{\psi}'_3 \gamma^\nu \psi'_2)\};\tag{73.10}\]
+the factor $\frac{1}{2}$ has now disappeared.
+
+The electron wave functions are the plane waves (64.8). The expression in the braces is therefore
+\[\begin{aligned} \{\dots\} &= (\bar{u}_4 \gamma^\mu u_2)(\bar{u}_3 \gamma^\nu u_1) \e^{-\ii (p_2-p_4)x-\ii(p_1-p_3)x'} \\ &\quad {}- (\bar{u}_4 \gamma^\mu u_1)(\bar{u}_3 \gamma^\nu u_2) \e^{-\ii (p_1-p_4)x-\ii(p_2-p_3)x'} \\ &= \{(\bar{u}_4 \gamma^\mu u_2)(\bar{u}_3 \gamma^\nu u_1) \e^{-\ii [(p_2-p_4)+(p_3-p_1)]\xi/2} \\ &\quad {}- (\bar{u}_4 \gamma^\mu u_1)(\bar{u}_3 \gamma^\nu u_2) \e^{-\ii [(p_1-p_4)+(p_3-p_2)]\xi/2}\} \e^{-\ii (p_1+p_2-p_3-p_4)X}, \end{aligned}\]
+where $X = \frac{1}{2}(x+x')$, $\xi = x-x'$. The integration over $\dd^4x \dd^4x'$ is replaced by one over $\dd^4\xi \dd^4X$. The integral over $\dd^4X$ gives a delta function, so that $p_1+p_2 = p_3+p_4$. Then, changing from the matrix $S$ to the matrix $M$ (\S{}64), we have finally for the scattering amplitude
+\[M_{fi} = e^2 \{(\bar{u}_4 \gamma^\mu u_2) D_{\mu\nu}(p_4-p_2)(\bar{u}_3 \gamma^\nu u_1) - (\bar{u}_4 \gamma^\mu u_1) D_{\mu\nu}(p_4-p_1)(\bar{u}_3 \gamma^\nu u_2)\}.\tag{73.11}\]
+Here we have used the photon propagation function in the momentum representation:
+\[D_{\mu\nu}(k) = \int D_{\mu\nu}(\xi) \e^{\ii k\xi} \dd^4\xi.\tag{73.12}\]
+Each of the two terms in the amplitude (73.11) can be symbolically represented by means of a \emph{Feynman diagram}: the first term by
+\begingroup\setlength{\abovedisplayskip}{5pt plus 2pt minus 2pt}
+\[e^2(\bar u_4\gamma^\mu u_2)D_{\mu\nu}(k)(\bar u_3\gamma^\nu u_1) = \quad \qedgraph{eq73-13}\tag{73.13}\]
+\endgroup
+% Source PDF 304
+\origpage{290}%
+Each point of intersection of lines (a \emph{vertex} of the diagram) has a corresponding factor $\gamma$. The ``incoming'' continuous lines towards a vertex represent the initial electrons, which are associated with the factors $u$, the bispinor amplitudes of the corresponding electron states. The ``outgoing'' continuous lines leaving a vertex are the final electrons, and correspond to the factors $\bar{u}$. When the diagram is ``read'', these factors are written from left to right in the order of movement along the continuous lines against the direction of the arrows. The two vertices are joined by a broken line which represents a \emph{virtual} (intermediate) photon ``emitted'' at one vertex and ``absorbed'' at the other, and corresponds to the factor $-\ii D_{\mu\nu}(k)$. The 4-momentum of the virtual photon $k$ is determined by the ``conservation of 4-momentum'' at the vertex: the total momenta of the incoming and outgoing lines are equal. In this case $k = p_1 - p_3 = p_4 - p_2$. As well as the factors mentioned, the whole diagram is also assigned a factor $(-\ii e)^2$ (the exponent being the number of vertices in the diagram), and then represents a term in $\ii M_{fi}$. Similarly, the second term in (73.11) is represented by the diagram
+\[e^2(\bar u_4\gamma^\mu u_1)D_{\mu\nu}(k')(\bar u_3\gamma^\nu u_2) = \quad \qedgraph{eq73-14}\tag{73.14}\]
+
+with $k' = p_1 - p_4 = p_3 - p_2$. It does not matter whether the diagram is read from the end of $p_3$ or from that of $p_4$. The resulting expressions are equal, because the tensor $D_{\mu\nu}$ is symmetrical. The choice of direction for the virtual photon line is also immaterial: a change in its direction simply reverses the sign of $k$, which does not matter, since the functions $D_{\mu\nu}(k)$ are even (see \S{}76).
+
+The lines corresponding to the initial and final particles are called the \emph{external lines} or \emph{free ends} of the diagram. The diagrams (73.13) and (73.14) differ by the interchange of two electron free ends ($p_3$ and $p_4$). This interchange of two fermions reverses the sign of the diagram, in accordance with the fact that the two terms appear with opposite signs in the amplitude (73.11).
+
+We shall everywhere use Feynman diagrams in this momentum representation, but they can also be associated with the terms in the scattering amplitude in the original coordinate representation (the integrals (73.10)). Here the electron amplitudes are replaced by the corresponding coordinate wave functions, and the propagators are in the coordinate representation. Each vertex corresponds to one of the variables of integration ($x$ or $x'$ in (73.10)); the factors assigned to the lines that meet at a vertex are taken as functions of the corresponding variable.
+
+Let us now consider the mutual scattering of an electron and a positron; their initial momenta will be denoted by $p_-$ and $p_+$ respectively, and their final momenta by $p'_-$ and $p'_+$.
+
+The positron creation and annihilation operators appear in the $\psi$-operators (73.6) together with the electron annihilation and creation operators respectively. Whereas in the previous case the operator $\hat{\psi}$ annihilated the two initial particles and $\hat{\bar{\psi}}$ created the two final particles, here these operators act oppositely with
+% Source PDF 305
+\origpage{291}%
+regard to electrons and positrons. The conjugate function $\bar{\psi}(-p_+)$ will therefore now describe the initial positron, and $\psi(-p'_+)$ the final positron, both being functions of the 4-momentum with reversed sign. Taking account of this difference, we obtain the scattering amplitude\fn{The sign of the whole amplitude is definite in the scattering of non-identical particles, being determined by the fact that in (73.5) the ``external'' operators must be arranged so that the two electron operators are both at the ends: $\langle 0|a'b' \dots b^+ a^+|0 \rangle$ (or both in the middle); this condition ensures the ``same sign'' of the initial and final vacuum states. The sign of the amplitude can also be verified from the non-relativistic limit: we shall see later (\S{}81) that, in this limit, the second term in (73.15) tends to zero, and the first term tends to the Born amplitude of Rutherford scattering.}
+\[\begin{aligned}M_{fi} &= -e^2(\bar{u}(p'_-)\gamma^\mu u(p_-))D_{\mu\nu}(p_- - p'_-)(\bar{u}(-p_+)\gamma^\nu u(-p'_+)) \\ &\quad {}+ e^2(\bar{u}(-p_+)\gamma^\mu u(p_-))D_{\mu\nu}(p_- + p_+)(\bar{u}(p'_-)\gamma^\nu u(-p'_+)).\end{aligned}\tag{73.15}\]
+The two terms in this expression are represented by the following diagrams:
+\[\qedgraph{eq73-16}\tag{73.16}\]
+
+The rules for constructing the diagrams are altered only as regards the positrons. The incoming and outgoing continuous lines are again associated with factors $u$ and $\bar{u}$ respectively. Now, however, the incoming lines correspond to final positrons and the outgoing lines to initial positrons, the momenta of all the positrons being taken with reversed sign.
+
+The difference between the two diagrams (73.16) should be noted. In the first diagram, lines of the initial and final electrons meet at one vertex, and those of the two positrons at the other. In the second diagram, initial electron and positron lines meet at one vertex, and final lines at the other. The upper vertex represents annihilation of a pair with emission of a virtual photon; the lower vertex represents the creation of a pair from this photon.
+
+This difference affects the properties of the virtual photons in the two diagrams. In the first diagram (``scattering'' type), the 4-momentum of the virtual photon is the difference between those of the two electrons (or positrons); hence $k^2 < 0$ (cf.~(73.1)). In the second diagram (``annihilation'' type), $k' = p_- + p_+$, and hence $k^{\prime 2} > 0$. Here it should be noted that for a virtual photon we always have $k^2 \neq 0$, unlike a real photon, for which $k^2 = 0$.
+
+If the colliding particles are not identical and also not a particle and its antiparticle (for instance, an electron and a muon), then the scattering amplitude is represented by a single diagram:
+\[\qedgraph{eq73-17}\tag{73.17}\]
+% Source PDF 306
+\origpage{292}%
+There can be no annihilation or exchange type diagram in this case. The same result can be obtained analytically by writing the current operator as the sum of electron and muon currents:
+\[\begin{aligned}\hat{j} &= \hat{j}^{(e)} + \hat{j}^{(\mu)} \\ &= (\hat{\bar{\psi}}^{(e)}\gamma\hat{\psi}^{(e)}) + (\hat{\bar{\psi}}^{(\mu)}\gamma\hat{\psi}^{(\mu)})\end{aligned}\]
+and taking, in the product $\hat{j}^\mu(x)\hat{j}^\nu(x')$, the matrix elements of terms which give the required annihilations and creations of particles.
+
+Let us now consider first-order processes, which, as mentioned at the beginning of this section, are forbidden by the conservation of 4-momentum. The matrix elements of the operator
+\[\hat{S}^{(1)} = -\ii e \int \hat{j}(x)\hat{A}(x) \dd^4x\tag{73.18}\]
+for such transitions correspond to the creation or annihilation of three real particles (two electrons and one photon) at ``the same point $x$''. They occur by the contraction of the operators $\hat{\psi}(x)$ and $\hat{\bar{\psi}}(x)$ at the same point, and are expressed, for example in the case of photon emission, by integrals of the form
+\[S_{fi} = -\ii e \int \bar{\psi}_2(x)\psi_1(x)(\gamma A^*(x)) \dd^4x,\]
+which vanish because the integrand includes the factor $\exp[-\ii(p_1 - p_2 - k)x]$ with a non-zero exponent. In the language of Feynman diagrams, this means that diagrams with three free ends such as
+\[\qedgraph{eq73-19}\tag{73.19}\]
+
+are zero.
+
+For the same reason, second-order processes involving six particles in the initial state (or in the final state) are impossible. In the matrix element $S_{fi}$ for such a transition, the integral over $\dd^4x \dd^4x'$ would separate into a product of two vanishing integrals over $\dd^4x$ and $\dd^4x'$ of products of three wave functions taken at the same point. In other words, the corresponding diagram would separate into two independent diagrams of the type (73.19).
+
+\section{Feynman diagrams for photon scattering}
+
+Let us now consider another second-order effect: the scattering of a photon by an electron (the \emph{Compton effect}). In the initial state let the photon and the electron
+% Source PDF 307
+\origpage{293}%
+have 4-momenta $k_1$ and $p_1$, and in the final state $k_2$ and $p_2$ (and also definite polarizations, which will be omitted for brevity).
+
+The photon matrix element is
+\[\langle 2|TA_\mu(x)A_\nu(x')|1\rangle = \langle 0|c_2TA_\mu(x)A_\nu(x')c_1^+|0\rangle,\tag{74.1}\]
+where
+\[\hat{A} = \sum_k (\hat{c}_k A_k + \hat{c}_k^+ A_k^*).\]
+Contraction of the external and internal operators gives
+\[\qedgraph{eq74-2}\tag{74.2}\]
+where we have used the commutativity of the operators $\hat{c}_1$ and $\hat{c}_2^+$; for the same reason, the symbol T can here be omitted.
+
+The electron matrix element is
+\[\langle 2|Tj^\mu(x)j^\nu(x')|1\rangle = \langle 0|a_2 T(\bar{\psi}\gamma^\mu\psi)(\bar{\psi}'\gamma^\nu\psi')a_1^+|0\rangle.\tag{74.3}\]
+This involves four $\psi$-operators. Only two are concerned with the annihilation of electron 1 and the creation of electron 2, and will be contracted with the operators $\hat{a}_1^+$ and $\hat{a}_2$. These may be $\hat{\bar{\psi}}'$, $\hat{\psi}$ or $\hat{\psi}'$, $\hat{\bar{\psi}}$ (but not $\hat{\psi}$, $\hat{\bar{\psi}}$ or $\hat{\psi}'$, $\hat{\bar{\psi}}'$; the creation and annihilation of two real electrons and one real photon at the same point $x$ or $x'$ would give an expression equal to zero). By carrying out the two possible ways of contraction, we obtain two terms in the matrix element (74.3). These will first be written on the assumption that $t > t'$:
+\[\qedgraph{eq74-4}\tag{74.4}\]
+In the first term the contracted operators are $\hat{a}_2\hat{\bar{\psi}} \rightarrow \hat{a}_2\hat{a}_2^+\bar{\psi}_2$, $\hat{\psi}'\hat{a}_1^+ \rightarrow \hat{a}_1\hat{a}_1^+\psi'_1$. Since the operators $\hat{a}_2\hat{a}_2^+$ and $\hat{a}_1\hat{a}_1^+$ are diagonal and appear at the end of the products, they can be replaced by the vacuum expectation value, i.e.~unity. To make a similar transformation in the second term of (74.4), the operator $\hat{a}_2^+$ must first be ``pulled'' to the left, and $\hat{a}_1$ to the right. This is done by means of the commutation rules for the operators $\hat{a}_{\mathbf p}$, $\hat{a}_{\mathbf p}^+$:
+\[\left. \begin{aligned} \{\hat{a}_{\mathbf p}, \hat{\psi}\}_+ &= \{\hat{a}_{\mathbf p}^+, \hat{\bar{\psi}}\}_+ = 0, \\ \{\hat{a}_{\mathbf p}, \hat{\bar{\psi}}\}_+ &= \bar{\psi}_{\mathbf p}, \quad \{\hat{a}_{\mathbf p}^+, \hat{\psi}\}_+ = \psi_{\mathbf p}. \end{aligned} \right\}\tag{74.5}\]
+Then (74.4) becomes
+\[\langle 0|(\bar{\psi}_2\gamma^\mu\hat{\psi})(\hat{\bar{\psi}}'\gamma^\nu\psi'_1) - (\hat{\bar{\psi}}\gamma^\mu\psi_1)(\bar{\psi}'_2\gamma^\nu\hat{\psi}')|0\rangle, \quad t > t';\tag{74.6}\]
+% Source PDF 308
+\origpage{294}%
+only the operator factors are averaged, of course. Similarly, for $t < t'$, we obtain an expression differing by the interchange of $\mu$ and $\nu$ and of the primed and unprimed symbols:
+\[\langle 0 | - (\hat{\bar{\psi}}' \gamma^\nu \psi'_1) (\bar{\psi}_2 \gamma^\mu \hat{\psi}) + (\bar{\psi}'_2 \gamma^\nu \hat{\psi}') (\hat{\bar{\psi}} \gamma^\mu \psi_1) | 0 \rangle, \quad t < t'.\tag{74.7}\]
+The two expressions (74.6) and (74.7) can be written as one by using the chronological product of the $\psi$-operators:
+\[\left. \begin{aligned} T \hat{\psi}_i(x) \hat{\bar{\psi}}_k(x') &= \hat{\psi}_i(x) \hat{\bar{\psi}}_k(x'), & t' < t; \\ &= - \hat{\bar{\psi}}_k(x') \hat{\psi}_i(x), & t' > t, \end{aligned} \right\}\tag{74.8}\]
+where $i$ and $k$ are bispinor indices. Then the first and second terms in (74.6), (74.7) can be combined in the form
+\[\bar{\psi}_2 \gamma^\mu \langle 0 | T \psi \cdot \bar{\psi}' | 0 \rangle \gamma^\nu \psi'_1 + \bar{\psi}'_2 \gamma^\nu \langle 0 | T \psi' \cdot \bar{\psi} | 0 \rangle \gamma^\mu \psi_1,\tag{74.9}\]
+where $\psi \cdot \bar{\psi}$ denotes the matrix $\psi_i \bar{\psi}_k$.
+
+It should be noted that, in the natural definition (74.8), the operator products are taken with opposite signs for $t < t'$ and $t > t'$. In this respect it differs from the definition of the $T$ product which has been used for the operators $\hat{A}$ and $\hat{j}$. This difference arises because the fermion operators $\hat{\psi}$ and $\hat{\bar{\psi}}$ anticommute outside the light cone, unlike the commuting boson operators $\hat{A}$ and the bilinear operators $\hat{j} = \hat{\bar{\psi}} \gamma \hat{\psi}$.\fn{The $\psi$-operators themselves, it will be recalled, correspond to no measurable physical quantities, and therefore need not commute outside the light cone.} This procedure ensures the relativistic invariance of the definition (74.8). A formal proof of the commutation rules for the $\psi$-operators will be given in \S{}75.\fn{The $T$ product of any number of $\psi$-operators may be defined similarly. It is equal to the product of all the operators arranged in order of increasing time from right to left, the sign being determined by the parity of the interchange needed to obtain this order from the order shown under the $T$ product symbol. Accordingly, this sign changes when any two $\psi$-operators are interchanged; for example,
+\[T \hat{\psi}_i(x) \hat{\bar{\psi}}_k(x') = -T \hat{\bar{\psi}}_k(x') \hat{\psi}_i(x).\]}
+
+We shall define the \emph{electron propagation function} or \emph{electron propagator}, a bispinor of rank two, as
+\[G_{ik}(x - x') = -\ii \langle 0 | T \psi_i(x) \bar{\psi}_k(x') | 0 \rangle.\tag{74.10}\]
+Then the electron matrix element becomes
+\[\langle 2 | T j^\mu(x) j^\nu(x') | 1 \rangle = \ii \bar{\psi}_2 \gamma^\mu G \gamma^\nu \psi'_1 + \ii \bar{\psi}'_2 \gamma^\nu G \gamma^\mu \psi_1.\tag{74.11}\]
+On multiplication by the photon matrix element (74.1) and integration over $\dd^4x \dd^4x'$, the two terms in (74.11) give the same result, and so we have
+\[\begin{aligned} S_{fi} &= -\ii e^2 \iint \dd^4x \dd^4x' \bar{\psi}_2(x) \gamma^\mu G(x - x') \gamma^\nu \psi_1(x') \\ &{}\times \{ A_{2\mu}^*(x) A_{1\nu}(x') + A_{2\nu}^*(x') A_{1\mu}(x) \}. \end{aligned}\tag{74.12}\]
+% Source PDF 309
+\origpage{295}%
+Substituting the plane waves (64.8), (64.9) for the electron and photon wave functions and separating the delta function as in (73.10), we obtain finally the scattering amplitude
+\[M_{fi} = -4\pi e^2 \bar{u}_2 \{(\gamma e_2^*) G(p_1 + k_1)(\gamma e_1) + (\gamma e_1) G(p_1 - k_2)(\gamma e_2^*)\} u_1,\tag{74.13}\]
+where $e_1, e_2$ are the photon polarization 4-vectors and $G(\rho)$ the electron propagator in the momentum representation.
+
+The two terms in this expression are represented by the following Feynman diagrams:
+\[\qedgraph{eq74-14}\tag{74.14}\]
+
+The broken-line free ends of the diagrams correspond to real photons; the incoming lines (initial photon) are associated with a factor $\sqrt{4\pi}\,e$, and the outgoing lines (final photon) with a factor $\sqrt{4\pi}\,e^*$, where $e$ is the polarization 4-vector. In the first diagram, the initial photon is absorbed together with the initial electron, and the final photon is emitted together with the final electron. In the second diagram, the final photon is emitted together with the annihilation of the initial electron, and the initial photon is absorbed together with the creation of the final electron.
+
+The continuous internal line joining the two vertices represents a virtual electron whose 4-momentum is determined by the conservation of the 4-momentum at the vertices. This line is associated with a factor $\ii G(f)$. Unlike the 4-momentum of a real particle, that of the virtual electron has a square which is not equal to $m^2$. If the invariant $f^2$ is considered, for example, in the rest frame of the electron, we easily find that
+\[f^2 = (p_1 + k_1)^2 > m^2, \quad f^{\prime 2} = (p_1 - k_2)^2 < m^2.\tag{74.15}\]
+\section{The electron propagator}
+
+The propagation functions or propagators defined in \S{}\S{}73 and 74 are of fundamental importance in the formalism of quantum electrodynamics. The photon propagator $D_{\mu\nu}$ is a basic characteristic of the interaction of two electrons, as is
+% Source PDF 310
+\origpage{296}%
+shown by its position in the electron scattering amplitude, in which it is multiplied by the transition currents of the two particles. The electron propagator plays a similar part in the electron-photon interaction.
+
+Let us now calculate the actual values of the propagators, taking first the electron propagator. Let the operator $\gamma\hat{p} - m$, where $\hat{p}_\mu = \ii \partial_\mu$, act on the function
+\[G_{ik}(x - x') = -\ii \langle 0 | T \psi_i(x) \bar{\psi}_k(x') | 0 \rangle,\tag{75.1}\]
+$i$ and $k$ being bispinor indices. Since $\hat{\psi}(x)$ satisfies Dirac's equation $(\gamma\hat{p} - m)\hat{\psi}(x) = 0$, we find that the result is zero at all points $x$, except those for which $t = t'$. The reason is that $G(x - x')$ tends to different limits as $t \rightarrow t' + 0$ and $t \rightarrow t' - 0$: according to the definition (74.8) these limits are respectively
+\[-\ii \langle 0 | \psi_i(\mathbf{r}, t) \bar{\psi}_k(\mathbf{r}', t) | 0 \rangle \quad \text{and} \quad +\ii \langle 0 | \bar{\psi}_k(\mathbf{r}', t) \psi_i(\mathbf{r}, t) | 0 \rangle,\]
+and, as we shall see, they are not the same on the light cone. This causes an additional delta-function term to appear in the derivative $\partial G / \partial t$:
+\[\frac{\partial G}{\partial t} = -\ii  \left\langle 0 \left| T \frac{\partial \psi_i(x)}{\partial t} \bar{\psi}_k(x') \right| 0 \right\rangle + \delta(t - t')(G_{t \rightarrow t'+0} - G_{t \rightarrow t'-0}).\tag{75.2}\]
+Since the derivative with respect to $t$ appears in the operator $\gamma\hat{p} - m$ in the form $\ii \gamma^0 \partial / \partial t$, we therefore have
+\[(\gamma\hat{p} - m)_{ik} G_{kl}(x - x') = \delta(t - t') \gamma_{ik}^0 \langle 0 | \{ \psi_k(\mathbf{r}, t), \bar{\psi}_l(\mathbf{r}', t) \}_+ | 0 \rangle.\tag{75.3}\]
+The anticommutator is calculated as follows. On multiplying the operators $\hat{\psi}(\mathbf{r}, t)$ and $\hat{\bar{\psi}}(\mathbf{r}', t)$ (see (73.6)) and using the rules for interchange of the fermion operators $\hat{a}_{\mathbf p}$, $\hat{b}_{\mathbf p}$, we find
+\[\{ \hat{\psi}_i(\mathbf{r}, t), \hat{\bar{\psi}}_k(\mathbf{r}', t) \}_+ = \sum_{\mathbf{p}} [\psi_{\mathbf p i}(\mathbf{r}) \bar{\psi}_{\mathbf p k}(\mathbf{r}') + \psi_{-\mathbf p,i}(\mathbf{r}) \bar{\psi}_{-\mathbf p,k}(\mathbf{r}')],\tag{75.4}\]
+where $\psi_{\pm\mathbf p}(\mathbf{r})$ are wave functions without the time factor; as in \S{}\S{}73 and 74, the polarization indices are omitted for brevity. The set of all functions $\psi_{\pm\mathbf p}(\mathbf{r})$, which are eigenfunctions of the electron Hamiltonian, forms a complete set of normalized functions, and according to the general properties of these (cf.~\emph{QM}, (5.12)) we have
+\[\sum_{\mathbf{p}} [\psi_{\mathbf p i}(\mathbf{r}) \psi_{\mathbf p k}^*(\mathbf{r}') + \psi_{-\mathbf p,i}(\mathbf{r}) \psi_{-\mathbf p,k}^*(\mathbf{r}')] = \delta_{ik} \delta(\mathbf{r} - \mathbf{r}').\tag{75.5}\]
+The sum on the right-hand side of (75.4) differs from that in (75.5) in that $\psi_k^*$ is replaced by $(\psi^* \gamma^0)_k$, and its value is $\gamma_{ik}^0 \delta(\mathbf{r} - \mathbf{r}')$. Thus
+\[\{ \hat{\psi}_i(\mathbf{r}, t), \hat{\bar{\psi}}_k(\mathbf{r}', t) \}_+ = \delta(\mathbf{r} - \mathbf{r}') \gamma_{ik}^0.\tag{75.6}\]
+From this formula it follows, in particular, that the operators $\hat{\psi}$ and $\hat{\bar{\psi}}$ anti%
+% Source PDF 311
+\origpage{297}%
+commute outside the light cone, as stated in \S{}74. When $(x - x')^2 < 0$ there is always a frame of reference in which $t = t'$; if then $\mathbf{r} \neq \mathbf{r}'$, the anticommutator (75.6) is in fact zero.
+
+Substituting (75.6) in (75.3) (and omitting the bispinor indices), we have finally\fn{The explicit form, including the bispinor indices, is
+\[(\gamma\hat{p} - m)_{il} G_{lk}(x - x') = \delta^{(4)}(x - x') \delta_{ik}.\tag{75.7a}\]}
+\[(\gamma\hat{p} - m)G(x - x') = \delta^{(4)}(x - x').\tag{75.7}\]
+Thus the electron propagator satisfies Dirac's equation with a delta function on the right-hand side. Mathematically speaking, therefore, it is the Green's function for Dirac's equation.
+
+We shall later be concerned not with the function $G(\xi)$ itself ($\xi = x - x'$), but with its Fourier components:
+\[G(p) = \int G(\xi) \e^{\ii p\xi} \dd^4\xi\tag{75.8}\]
+(the propagator in the momentum representation). Taking the Fourier component of each side of (75.7), we find that $G(p)$ satisfies the algebraic equations
+\[(\gamma p - m)G(p) = 1,\tag{75.9}\]
+the solution of which is
+\[G(p) = \frac{\gamma p + m}{p^2 - m^2}.\tag{75.10}\]
+The four components of the 4-vector $p$ in $G(p)$ are independent variables, not related by $p^2 \equiv p_0^2 - \mathbf{p}^2 = m^2$. Writing the denominator in (75.10) as $p_0^2 - (\mathbf{p}^2 + m^2)$, we see that $G(p)$, as a function of $p_0$ for given $\mathbf{p}^2$, has two poles at $p_0 = \pm \varepsilon$, where $\varepsilon = \sqrt{(\mathbf{p}^2 + m^2)}$. Thus, in the integration with respect to $p_0$ in the integral
+\[\begin{aligned} G(\xi) &= \frac{1}{(2\pi)^4} \int \e^{-\ii p\xi} G(p) \dd^4p \\ &= \frac{1}{(2\pi)^4} \int \dd^3p \cdot \e^{\ii \mathbf{p} \cdot \mathbf{r}} \int \dd p_0 \cdot \e^{-\ii p_0 \tau} G(p) \end{aligned}\tag{75.11}\]
+(where $\tau = t - t'$), the question of avoiding the poles arises; until this is decided, the expression (75.10) remains essentially indeterminate.
+
+To settle this question, we go back to the original definition (75.1), and substitute in it the $\psi$-operators as the sums (73.6), noting that the only non-zero vacuum expectation values are those of the following products of creation and annihilation operators:
+\[\langle 0 | a_{\mathbf{p}} a_{\mathbf{p}}^+ | 0 \rangle = 1, \quad \langle 0 | b_{\mathbf{p}} b_{\mathbf{p}}^+ | 0 \rangle = 1.\]
+
+% Source PDF 312
+\origpage{298}%
+(Since in the vacuum state there are no particles, a particle has to be ``created'' by the operator $\hat{a}_{\mathbf p}^+$ or $\hat{b}_{\mathbf p}^+$ before it can be ``annihilated'' by $\hat{a}_{\mathbf p}$ or $\hat{b}_{\mathbf p}$.) The result is
+\[\left. \begin{aligned} G_{ik}(x-x') &= -\ii \sum_{\mathbf{p}} \psi_{\mathbf p i}(\mathbf{r}, t) \bar{\psi}_{\mathbf p k}(\mathbf{r}', t') \\ &= -\ii \sum_{\mathbf{p}} \e^{-\ii \varepsilon(t-t')} \psi_{\mathbf p i}(\mathbf{r}) \bar{\psi}_{\mathbf p k}(\mathbf{r}') && \text{for } t-t' > 0; \\ G_{ik}(x-x') &= \ii \sum_{\mathbf{p}} \bar{\psi}_{-\mathbf p,k}(\mathbf{r}', t') \psi_{-\mathbf p,i}(\mathbf{r}, t) \\ &= \ii \sum_{\mathbf{p}} \e^{\ii \varepsilon(t-t')} \psi_{-\mathbf p,i}(\mathbf{r}) \bar{\psi}_{-\mathbf p,k}(\mathbf{r}') && \text{for } t-t' < 0. \end{aligned} \right\}\tag{75.12}\]
+For $t > t'$ only the electron terms contribute to $G$, and for $t < t'$ only the positron terms.
+
+If the summation over $\mathbf{p}$ is replaced by an integration over $\dd^3p$, a comparison of (75.12) and (75.11) shows that the integral
+\[\int \e^{-\ii p_0\tau} G(p) \dd p_0\tag{75.13}\]
+must have a phase factor $\e^{-\ii \varepsilon\tau}$ for $\tau > 0$ and $\e^{\ii \varepsilon\tau}$ for $\tau < 0$. This can be achieved by passing above the pole $p_0 = \varepsilon$ and below $p_0 = -\varepsilon$ in the plane of the complex variable $p_0$:
+\[\qedgraph{eq75-14}\tag{75.14}\]
+
+For, when $\tau > 0$, the path of integration is closed by an infinite semicircle in the lower half-plane, so that the value of the integral (75.13) is given by the residue at the pole $p_0 = \varepsilon$; when $\tau < 0$, the path is closed in the upper half-plane, and the integral is given by the residue at the pole $p_0 = -\varepsilon$. The desired result is thus obtained in each case.
+
+This rule for avoiding the poles (Feynman's rule) can be differently stated as follows: the integration is everywhere along the real axis, but the mass $m$ of the particle is given an infinitesimal negative imaginary part:
+\[m \rightarrow m - \ii 0.\tag{75.15}\]
+We then have
+\[\begin{aligned} \varepsilon &\rightarrow \sqrt{[\mathbf{p}^2 + (m - \ii 0)^2]} \\ &= \sqrt{[\mathbf{p}^2 + m^2 - \ii 0]} \\ &= \varepsilon - \ii 0. \end{aligned}\]
+% Source PDF 313
+\origpage{299}%
+The poles $p_0 = \pm \varepsilon$ are therefore moved off the real axis:
+\[\qedgraph{eq75-16}\tag{75.16}\]
+
+and the integration along this axis is equivalent to integration along the path (75.14).\fn{It is useful to note that the rule for moving the poles corresponds to an infinitesimal damping of $G(x - x')$ with respect to $|\tau| \equiv |t - t'|$: if the value of $p_0$ at the displaced poles is written as $-(\varepsilon - \ii \delta)$ and $+(\varepsilon - \ii \delta)$, with $\delta \rightarrow +0$, then the time factor in the integral (75.13) becomes $\exp(-\ii \varepsilon|\tau| - \delta|\tau|)$.} Using the rule (75.15), we can write the propagator (75.10) in the form
+\[G(p) = \frac{\gamma p + m}{p^2 - m^2 + \ii 0}.\tag{75.17}\]
+The rule of integration with displaced poles can be proved by means of the relation
+\[\frac{1}{x + \ii 0} = P \frac{1}{x} - \ii \pi \delta(x),\tag{75.18}\]
+which is to be taken in the sense that multiplication by any function $f(x)$ and integration gives
+\[\int_{-\infty}^{\infty} \frac{f(x)}{x + \ii 0} \dd x = P \int_{-\infty}^{\infty} \frac{f(x)}{x} \dd x - \ii \pi f(0)\tag{75.19}\]
+(the symbol $P$ denoting the principal value).
+
+The Green's function (75.10) is the product of the bispinor factor $\gamma p + m$ and a scalar,
+\[G^{(0)}(p) = 1/(p^2 - m^2).\tag{75.20}\]
+The corresponding coordinate function $G^{(0)}(\xi)$ is evidently a solution of the equation
+\[(\hat{p}^2 - m^2)G^{(0)}(x - x') = \delta^{(4)}(x - x'),\tag{75.21}\]
+i.e.~it is the Green's function of the equation $(\hat{p}^2 - m^2)\psi = 0$. In this sense we can say that $G^{(0)}(x - x')$ is the scalar-particle propagator. It is easily seen by calculation, in the same manner as above, that the scalar field propagation function can be expressed in terms of the $\psi$-operators (11.2) by
+\[G^{(0)}(x - x') = -\ii \langle 0 | T \psi(x) \psi^+(x') | 0 \rangle,\tag{75.22}\]
+which is analogous to the definition (75.1). The chronological product is defined (as
+% Source PDF 314
+\origpage{300}%
+for all boson operators) by
+\[\left. \begin{aligned} T\hat{\psi}(x)\hat{\psi}^+(x') &= \hat{\psi}(x)\hat{\psi}^+(x'), & t > t'; \\ &= \hat{\psi}^+(x')\hat{\psi}(x), & t < t', \end{aligned} \right\}\tag{75.23}\]
+with the same sign for both $t > t'$ and $t < t'$.
+
+\section{The photon propagator}
+
+Hitherto we have been concerned (in \S{}\S{}43 and 74) with the explicit form of the electromagnetic field operator $\hat{A}$ only in finding the matrix elements with respect to a change in the number of real photons. For this purpose it was sufficient to use the representation (\S{}2) of the free field potentials in terms of transverse plane waves.
+
+This representation, however, does not give a complete description of every field, as is clear from the fact that the scattering diagrams (73.13), (73.14) must also take account of the Coulomb interaction of the electrons. The latter is described by the scalar potential $\Phi$ and certainly cannot be reduced to an exchange between transverse virtual photons (describable by a vector potential such that $\nabla\cdot \mathbf{A} = 0$).\fn{With the condition $\nabla\cdot \mathbf{A} = 0$, Maxwell's equations lead to the following equations for $\mathbf{A}$ and $\Phi$:
+\[\square \mathbf{A} = -4\pi\mathbf{j} + \nabla \frac{\partial \Phi}{\partial t}, \quad \Delta \Phi = -4\pi\rho.\]
+In this gauge, the potential $\Phi$ satisfies the static Poisson's equation; cf.~(76.13) below with $D_{00}$ in the same gauge.}
+
+Thus we have as yet essentially no complete definition of the operators $\hat{A}$, and without this it is impossible to carry out a direct calculation of the photon propagator by means of the formula
+\[D_{\mu\nu}(x - x') = \ii \langle 0 | T A_\mu(x) A_\nu(x') | 0 \rangle.\tag{76.1}\]
+On the other hand, the fact that the potentials are not gauge-invariant deprives of much of their physical meaning the operators which would be needed for a complete quantization of the electromagnetic field.
+
+These difficulties, however, are purely formal, not physical, and can be avoided by using certain general properties of the propagator, which are evident from the requirements of relativistic invariance and gauge invariance.
+
+The most general 4-tensor of rank two which depends only on the 4-vector $\xi = x - x'$ is
+\[D_{\mu\nu}(\xi) = g_{\mu\nu} D(\xi^2) - \partial_\mu \partial_\nu D^{(l)}(\xi^2),\tag{76.2}\]
+where $D$ and $D^{(l)}$ are scalar functions of the invariant $\xi^2$.\fn{These functions are different in the three ranges of values of the argument which are not mutually interchanged by Lorentz transformations: the regions outside the light cone ($\xi^2 < 0$), and within its two parts ($\xi^2 > 0$; $\xi_0 > 0$, $\xi_0 < 0$).} This tensor is necessarily symmetrical.
+
+% Source PDF 315
+\origpage{301}%
+In the momentum representation, we correspondingly have
+\[D_{\mu\nu}(k) = D(k^2)g_{\mu\nu} + k_\mu k_\nu D^{(l)}(k^2).\tag{76.3}\]
+where $D(k^2)$, $D^{(l)}(k^2)$ are the Fourier components of the functions $D(\xi^2)$, $D^{(l)}(\xi^2)$.
+
+The photon propagation function, in physical quantities (scattering amplitudes), is multiplied by the transition currents of two electrons, i.e.~it appears in combinations of the form $(j^\mu)_{21}D_{\mu\nu}(j^\nu)_{43}$; see, for instance, (73.13). But, because of the conservation of current ($\partial_\mu j^\mu = 0$), the matrix elements $j_{21} = \bar{\psi}_2 \gamma \psi_1$ satisfy the condition of 4-transversality,
+\[k_\mu(j^\mu)_{21} = 0,\tag{76.4}\]
+where $k = p_2 - p_1$; cf.~(43.13). It is therefore clear that all physical results are unchanged by the substitution
+\[D_{\mu\nu} \rightarrow D_{\mu\nu} + \chi_\mu k_\nu + \chi_\nu k_\mu,\tag{76.5}\]
+where the $\chi_\mu$ are any functions of $\mathbf{k}$ and $k_0$. This arbitrariness in the choice of $D_{\mu\nu}$ corresponds to that in the field potential gauge.
+
+The arbitrary gauge transformation (76.5) can violate the relativistically invariant form $D_{\mu\nu}$ assumed in (76.3) if the quantities $\chi_\mu$ do not make up a 4-vector. But, even considering only relativistically invariant forms of the propagator, we see that the choice of the function $D^{(l)}(k^2)$ in (76.3) is entirely arbitrary; it does not affect any physical results, and can be made in any convenient manner (L. D. Landau, A. A. Abrikosov and I. M. Khalatnikov, 1954).
+
+Thus the determination of the propagation function amounts to that of a single gauge-invariant function $D(k^2)$. If we take a given value of $k^2$, and the $z$-axis in the direction of $\mathbf{k}$, the transformations (76.5) will not affect the components $D_{xx} = D_{yy} = -D(k^2)$. It is therefore sufficient to calculate the component $D_{xx}$, using any gauge for the potentials.
+
+We shall use a gauge in which $\nabla\cdot \hat{\mathbf{A}} = 0$ and the operator $\hat{\mathbf{A}}$ is given by the expansion (2.17), (2.18):
+\[\hat{\mathbf{A}} = \sum_{\mathbf{k}, \alpha} \sqrt{\frac{2\pi}{\omega}} (\hat{c}_{\mathbf{k}\alpha} \mathbf{e}^{(\alpha)} \e^{-\ii kx} + \hat{c}_{\mathbf{k}\alpha}^+ \mathbf{e}^{(\alpha)*} \e^{\ii kx}), \quad \omega = |\mathbf{k}|;\tag{76.6}\]
+the index $\alpha = 1, 2$ labels the polarizations. The only non-zero vacuum expectation values of products of the operators $\hat{c}$, $\hat{c}^+$ are $\langle 0 | c_{\mathbf{k}\alpha} c_{\mathbf{k}\alpha}^+ | 0 \rangle = 1$. Then, by the definition (76.1), we have
+\[D_{ik}(\xi) = \frac{1}{(2\pi)^3} \int \frac{2\pi \ii \dd^3 k}{\omega} \left( \sum_\alpha e_i^{(\alpha)} e_k^{(\alpha)*} \right) \e^{-\ii \omega|\tau| + \ii \mathbf{k} \cdot \bm{\xi}},\tag{76.7}\]
+where $i, k$ are three-dimensional vector indices; the summation over $\mathbf{k}$ has been replaced by an integration over $\dd^3 k / (2\pi)^3$. The absolute value of $\tau = t - t'$ appears in the exponent, because the operator product in (76.1) is chronological.
+
+% Source PDF 316
+\origpage{302}%
+It is evident from (76.7) that the integrand without the factor $\e^{\ii\mathbf{k} \cdot \bm{\xi}}$ is the component of the three-dimensional Fourier expansion of the function $D_{ik}(\mathbf{r}, t)$. For $D_{xx} = -D$, it is
+\[(2\pi \ii/\omega) \e^{-\ii \omega|\tau|} \sum_{\alpha} |e_x^{(\alpha)}|^2 = (2\pi \ii/\omega) \e^{-\ii \omega|\tau|}.\]
+To find $D_{xx}(k^2)$ we now have to represent this function as a Fourier integral over time. The appropriate formula is
+\[\frac{2\pi \ii}{\omega} \e^{-\ii \omega|\tau|} = -\frac{1}{2\pi} \int_{-\infty}^{\infty} \frac{4\pi}{k_0^2 - \mathbf{k}^2 + \ii 0} \e^{-\ii k_0\tau} \dd k_0.\]
+As explained in \S{}75, this integration is understood to be taken along a contour passing below the pole $k_0 = |\mathbf{k}| = \omega$ and above the pole $k_0 = -|\mathbf{k}| = -\omega$; for $\tau > 0$ the value of the integral is determined by the residue at the pole $k_0 = +\omega$, and for $\tau < 0$ by that at $k_0 = -\omega$.
+
+Thus we have finally
+\[D(k^2) = 4\pi/(k^2 + \ii 0).\tag{76.8}\]
+The term $+\ii 0$ in the denominator which results from this proof is in accordance with the rule (75.15), $\ii 0$ being subtracted from the (zero) mass of the photon. It is evident from (76.8) that the corresponding coordinate function $D(\xi^2)$ satisfies the equation
+\[-\partial_\mu \partial^\mu D(x - x') = 4\pi \delta^{(4)}(x - x'),\tag{76.9}\]
+i.e.~it is the Green's function of the wave equation.
+
+We shall generally take $D^{(l)} = 0$, i.e.~use the propagation function
+\[D_{\mu\nu} = g_{\mu\nu} D(k^2) = \frac{4\pi}{k^2 + \ii 0} g_{\mu\nu}\tag{76.10}\]
+(the Feynman gauge).
+
+There are also other gauges which may be advantageous in certain applications. Putting $D^{(l)} = -D/k^2$, we obtain the propagator in the form
+\[D_{\mu\nu} = \frac{4\pi}{k^2} \left( g_{\mu\nu} - \frac{k_\mu k_\nu}{k^2} \right)\tag{76.11}\]
+(the Landau gauge), with $D_{\mu\nu} k^\nu = 0$. This choice is similar to the Lorentz gauge for potentials ($A_\mu k^\mu = 0$).
+
+The propagator gauge conditions $D_{ii} k^i = 0$, $D_{0i} k^i = 0$ are analogous to the three-dimensional gauge condition $\nabla\cdot \mathbf{A} = 0$ for the potentials. Together with
+\[D_{xx} = -D = -4\pi/k^2,\]
+% Source PDF 317
+\origpage{303}%
+these conditions give
+\[D_{il} = -\frac{4\pi}{\omega^2 - \mathbf{k}^2} \left( \delta_{il} - \frac{k_i k_l}{\mathbf{k}^2} \right).\tag{76.12}\]
+In order to obtain this $D_{il}$, we must apply to the propagator (76.10) the transformation (76.5), putting
+\[\chi_0 = -\frac{4\pi\omega}{2(\omega^2 - \mathbf{k}^2)\mathbf{k}^2}, \quad \chi_i = \frac{4\pi k_i}{2(\omega^2 - \mathbf{k}^2)\mathbf{k}^2}.\]
+The remaining components $D_{\mu\nu}$ are then found to be
+\[D_{00} = -4\pi/\mathbf{k}^2, \quad D_{0i} = 0.\tag{76.13}\]
+This is called the \emph{Coulomb gauge} (E. E. Salpeter, 1952). $D_{00}$ is here the Fourier component of the Coulomb potential.
+
+Finally, the propagator gauge in which
+\[D_{il} = -\frac{4\pi}{\omega^2 - \mathbf{k}^2} \left( \delta_{il} - \frac{k_i k_l}{\omega^2} \right), \quad D_{0i} = D_{00} = 0,\tag{76.14}\]
+is analogous to the potential gauge condition $\Phi = 0$. This is a convenient form for use in non-relativistic problems (I. E. Dzyaloshinskii and L. P. Pitaevskii, 1959).
+
+All the above expressions relate to the momentum representation of the propagator. In some cases, it is convenient to use the mixed frequency-coordinate representation, i.e.~the function
+\[D_{\mu\nu}(\omega, \mathbf{r}) = \int D_{\mu\nu}(\omega, \mathbf{k}) \e^{\ii \mathbf{k} \cdot \mathbf{r}} \dd^3k / (2\pi)^3.\tag{76.15}\]
+In the Feynman gauge (76.10)
+\[D_{\mu\nu}(\omega, \mathbf{r}) = g_{\mu\nu} D(\omega, \mathbf{r}),\]
+where
+\[\begin{aligned} D(\omega, \mathbf{r}) &= 4\pi \int \frac{\e^{\ii \mathbf{k} \cdot \mathbf{r}}}{\omega^2 - \mathbf{k}^2 + \ii 0} \frac{\dd^3k}{(2\pi)^3} \\ &= -\frac{\ii}{\pi r} \int_0^\infty \frac{\e^{\ii kr} - \e^{-\ii kr}}{\omega^2 - k^2 + \ii 0} k \dd k \end{aligned}\]
+or, changing $k$ to $-k$ in the second term in the integrand,
+\[D(\omega, \mathbf{r}) = -\frac{\ii}{\pi r} \int_{-\infty}^{\infty} \frac{\e^{\ii kr} k \dd k}{\omega^2 - k^2 + \ii 0}.\]
+
+% Source PDF 318
+\origpage{304}%
+The integration here is carried out by closing the contour of integration with an infinite semicircle in the upper half-plane of the complex variable $k$, and amounts to taking the residue at the pole $k = |\omega| + \ii 0$. The final result is
+\[D(\omega, \mathbf{r}) = -\frac{1}{r} \e^{\ii|\omega|r}.\tag{76.16}\]
+The following comment may be made regarding this expression. The process described by the diagrams (73.13) and (73.14) may be intuitively regarded as the scattering of electron 2 in the field due to electron 1 (or vice versa). The function (76.16) corresponds to the usual ``retarded'' potential $\propto \e^{\ii \omega r}$ (see \emph{Fields}, (64.1), (64.2)) only when $\omega > 0$. The sign of $\omega$, however, depends on the arbitrary choice of the direction of the arrow of $k$ in the diagram. The above-mentioned property of $D(\omega, \mathbf{r})$ signifies that in quantum electrodynamics the source of the field is to be regarded as the particle which loses energy, i.e.~emits a virtual photon.
+
+To conclude this section, let us also consider the problem of the propagator for particles with spin 1 and non-zero mass. There is then no arbitrariness of the gauge, and the choice of the propagator is unambiguous.
+
+Substituting the $\psi$-operators (14.16) in the definition
+\[G_{\mu\nu} = -\ii \langle 0|T\psi_\mu(x)\psi_\nu^+(x')|0\rangle,\tag{76.17}\]
+we obtain an expression that differs from (76.7) only in that the sum over polarizations in the integrand is replaced by
+\[\sum_\alpha u_\mu^{(\alpha)} u_\nu^{(\alpha)*}.\]
+Summation over polarizations is equivalent to averaging and multiplication by 3, the number of independent polarizations. Averaging gives the density matrix of unpolarized particles (14.15). Thus we find for the propagator of vector particles
+\[G_{\mu\nu}(p) = -\frac{1}{p^2 - m^2 + \ii 0} \left( g_{\mu\nu} - \frac{p_\mu p_\nu}{m^2} \right).\tag{76.18}\]
+The propagators (75.17) and (76.18) have similar structures: the denominator contains the difference $p^2 - m^2$, and the numerator is (apart from a factor) the density matrix of unpolarized particles with a given spin.
+
+\section{General rules of the diagram technique}
+
+The calculation of the scattering matrix elements that has been given for some simple cases in \S{}\S{}73 and 74 contains all the fundamental features of the general method. There is no particular difficulty in deriving the corresponding general rules for calculating the matrix elements in any order of perturbation theory.
+
+As has already been mentioned, the matrix element of the scattering operator $\hat{S}$ for the transition between any initial and final states is equal to the vacuum
+% Source PDF 319
+\origpage{305}%
+expectation value of the operator obtained by multiplying $\hat{S}$ on the right by the creation operators of all the initial particles and on the left by the annihilation operators of all the final particles.
+
+This treatment puts the $S$-matrix element in the following form in the $n$th order of perturbation theory:
+\[\begin{gathered}\langle f | S^{(n)} | i \rangle = \frac{1}{n!} \langle 0 | \dots b_{2f} b_{1f} \dots a_{1f} \dots c_{1f} \\
+{}\times \int \dd^4x_1 \dots \dd^4x_n T\{(\bar{\psi}_1(-\ii e\gamma A_1)\psi_1) \dots (\bar{\psi}_n(-\ii e\gamma A_n)\psi_n)\} c_{1i}^+ \dots a_{1i}^+ \dots b_{1i}^+ \dots |0\rangle;\end{gathered}\tag{77.1}\]
+the suffixes $1i, 2i, \dots$ label the initial particles (positrons, electrons and photons separately), and the suffixes $1f, 2f, \dots$ label the final particles. The suffixes $1, 2, \dots$ to the operators $\hat{\psi}$ and $\hat{A}$ signify that $\hat{\psi}_1 = \hat{\psi}(x_1)$ and so on. The operators $\hat{\psi}$ and $\hat{A}$ which appear here are linear combinations of the creation and annihilation operators of the corresponding particles in various states. Thus we obtain expressions for the matrix elements which are the vacuum expectation values of the products of the particle creation and annihilation operators and of their linear combinations. The calculation of such expectation values is effected by means of the following results, which constitute \emph{Wick's theorem} (G. C. Wick, 1950).
+
+(1) The vacuum expectation value of the product of any number of boson operators $\hat{c}^+$ and $\hat{c}$ is equal to the sum of the products of all possible expectation values of these operators taken in pairs (contraction). In each pair, the factors must be placed in the same order as in the original product.
+
+(2) For the fermion operators $\hat{a}^+, \hat{a}, \hat{b}^+, \hat{b}$ (of the same or different particles), the rule is the same except that each term appears in the sum with positive or negative sign according to the parity of the number of interchanges of fermion operators needed to bring together all the operators that are averaged in pairs.
+
+The expectation value must obviously be zero unless the product contains a factor $\hat{a}^+, \hat{b}^+, \hat{c}^+$ for each factor $\hat{a}, \hat{b}, \hat{c}$. Then only pairs of operators $(\hat{a}, \hat{a}^+), \dots$, pertaining to the same states are to be contracted, and moreover only those pairs in which $\hat{a}^+$, etc., is to the right of $\hat{a}$, etc.: the particle is first created and then annihilated (whereas $\langle 0 | a^+ a | 0 \rangle = 0$, etc.).
+
+If each pair $(\hat{a}, \hat{a}^+)$, etc. appears only once in the product, Wick's theorem is obviously true, the expectation value then reducing to a single product of pairwise expectation values. Its validity is also evident when all the annihilation operators in the product are to the right of the creation operators; this is called a \emph{normal product}. The expectation value is then zero. Wick's theorem is now easily proved by induction for the general case where one pair of operators appears $k$ times in the product, as follows.
+
+Let us consider the expectation value $\langle 0 | \dots cc^+ \dots | 0 \rangle$, in which the pair of boson operators appears $k$ times; the argument is entirely similar for fermion operators. If we interchange the factors $\hat{c}$ and $\hat{c}^+$ in one pair, the commutation rules give
+\[\langle 0 | \dots cc^+ \dots | 0 \rangle = \langle 0 | \dots c^+ c \dots | 0 \rangle + \langle 0 | \dots 1 \dots | 0 \rangle.\tag{77.2}\]
+% Source PDF 320
+\origpage{306}%
+The expectation value $\langle 0 | \dots 1 \dots | 0 \rangle$ contains $k-1$ pairs, and Wick's theorem is assumed to be valid for it. If the expectation value $\langle 0 | \dots c c^+ \dots | 0 \rangle$ is expanded by Wick's theorem, it differs from $\langle 0 | \dots c^+ c \dots | 0 \rangle$ by just the term
+\[\langle 0 | \dots 1 \dots | 0 \rangle \langle 0 | c c^+ | 0 \rangle = \langle 0 | \dots 1 \dots | 0 \rangle;\]
+in the expansion of $\langle 0 | \dots c^+ c \dots | 0 \rangle$, the corresponding term $\langle 0 | \dots 1 \dots | 0 \rangle \langle 0 | c^+ c | 0 \rangle$ is zero. Hence it follows from (77.2) that, if Wick's theorem is valid for a matrix element $\langle 0 | \dots c^+ c \dots | 0 \rangle$, it is still valid when $\hat{e}$ and $\hat{e}^+$ are interchanged. Since the theorem is known to be valid for one particular order of factors (the normal order), it is therefore true in every case.
+
+Since Wick's theorem is valid for products of operators $\hat{a}, \hat{b}, \dots$, it is also true for all products which contain the linear combinations $\hat{\psi}, \hat{\bar{\psi}}, \hat{A}$ of $\hat{a}, \hat{b}, \dots$, as well as the latter operators themselves. On applying this theorem to the matrix element (77.1), we bring it to the form of a sum of terms, each term being the product of a number of pairwise expectation values. The latter will include contractions of the operators $\hat{\psi}, \hat{\bar{\psi}}, \hat{A}$ with ``external'' operators---those which create the initial particles or annihilate the final particles. These contractions are expressed in terms of the wave functions of the initial and final particles by the formulae
+\[\left. \begin{aligned} \langle 0 | A c_{\mathbf{p}}^+ | 0 \rangle &= A_{\mathbf{p}}, & \langle 0 | c_{\mathbf{p}} A | 0 \rangle &= A_{\mathbf{p}}^*, \\ \langle 0 | \psi a_{\mathbf{p}}^+ | 0 \rangle &= \psi_{\mathbf{p}}, & \langle 0 | a_{\mathbf{p}} \bar{\psi} | 0 \rangle &= \psi_{\mathbf{p}}^*, \\ \langle 0 | b_{\mathbf{p}} \psi | 0 \rangle &= \psi_{-\mathbf{p}}, & \langle 0 | \bar{\psi} b_{\mathbf{p}}^+ | 0 \rangle &= \bar{\psi}_{-\mathbf{p}}, \end{aligned} \right\}\tag{77.3}\]
+where $A_{\mathbf{p}}$ and $\psi_{\mathbf{p}}$ are the photon and electron wave functions with momentum $\mathbf{p}$ (the polarization indices are omitted for brevity, as in \S{}\S{}73 and 74). Contractions of the ``internal'' operators in the $T$ product will also occur. Since the sequence of factors in each contracted pair is preserved when applying Wick's theorem, the chronological sequence of operators is preserved in these contractions, and they are therefore replaced by the corresponding propagators.\fn{The following comment must be made regarding this last statement. In proving Wick's theorem, we have made use of the commutation rules for the operators $\hat{e}$ and $\hat{e}^+$, which are meaningful only for real (``transverse'') photons. The ``external'' operators $\hat{e}_i^+$, $\hat{e}_f$ do in fact, of course, correspond to such (initial and final) photons, but the operators $\hat{A}$ (which appear within the $T$ product) describe, as shown in \S{}76, not only transverse photons. The situation here is similar to that in the calculation of $D_{\mu\nu}$ (\S{}76). Owing to the relativistic and gauge invariance, it is sufficient to prove the theorem for those products (i.e.~components of the tensors $\langle 0 | T A_\mu A_\nu \dots | 0 \rangle$) which are determined by the transverse parts of the potentials. The theorem is then valid for all products.}
+
+Each term of the sum obtained from the matrix element by applying Wick's theorem is represented by a particular Feynman diagram. In the $n$th-order diagram there are $n$ vertices, each corresponding to one of the variables of integration (the 4-vectors $x_1, x_2, \dots$). Three lines meet at each vertex, two being continuous (electron lines) and one broken (photon line); these correspond to the electron operators $\hat{\psi}$ and $\hat{\bar{\psi}}$ and the photon operator $\hat{A}$ as functions of the same variable $x$. The operator $\hat{\psi}$ corresponds to the incoming line and $\hat{\bar{\psi}}$ to the outgoing line.
+
+By way of illustration, we shall give some examples of the correlation between the terms of the matrix element in the third approximation and the diagrams.
+
+% Source PDF 321
+\origpage{307}%
+Omitting the integral sign and the symbol T, and also the operator symbols, the factors $-\ii e\gamma$, and the arguments of the operators, we can symbolically write these terms as
+\[\qedgraph{eq77-4}\tag{77.4}\]
+For clarity, the electron and photon contractions are shown by continuous and broken lines as in the diagrams. The direction of the arrows from $\hat{\bar{\psi}}$ to $\hat{\psi}$ for the electron contractions is the same as in the diagrams. For the internal photon contractions the direction is immaterial (the photon propagator is an even function of $x - x'$).
+
+The terms thus obtained include equivalent terms which differ only in that the vertices are renumbered, i.e.~that the correlation between the vertices and the variables is changed, or simply that the variables of integration are renamed. The number of such interchanges is $n!$; this cancels the factor $1/n!$ in (77.1), and there is then no need to consider diagrams differing only by interchange of vertices. This has already been noted in \S{}\S{}73 and 74. For example, there are two equivalent diagrams in the second approximation:
+\[\qedgraph{eq77-5}\tag{77.5}\]
+In (77.4) and (77.5) only internal contractions which correspond to internal diagram lines are shown (virtual electrons and photons). The operators still free are contracted with external operators, and this establishes a correlation between the free ends of the diagrams and certain initial and final particles. Then $\hat{\bar{\psi}}$ (contracting with operators $\hat{a}_f$ or $\hat{b}_i^+$) gives the final electron line or the initial positron line, and $\hat{\psi}$ (contracting with $\hat{a}_i^+$ or $\hat{b}_f$) gives the initial electron line or the final positron line.
+
+% Source PDF 322
+\origpage{308}%
+The free operator $\hat{A}$ (contracting with $\hat{c}_i^+$ or $\hat{c}_f$) can correspond to either an initial or a final photon. Thus we obtain sets of several topologically identical diagrams (i.e.~diagrams having the same number of lines arranged in the same way), differing only by interchanges of initial and final particles between incoming and outgoing free ends.
+
+Each such interchange is clearly equivalent to a certain interchange of the external operators $\hat{a}$, $\hat{b}$, ... in (77.1). It is therefore evident that, if the initial particles or the final particles include identical fermions, diagrams which differ by an odd number of interchanges of free ends must have opposite signs.
+
+An uninterrupted sequence of continuous lines in the diagrams constitutes an electron line along which the arrows maintain a constant direction. Such a line may have two free ends or form a closed loop. For example, the diagram
+\[\qedgraph{loop77}\]
+
+has a loop with two vertices. The maintenance of direction along the electron line is the graphical expression of the conservation of charge: the ``incoming'' charge at each vertex is equal to the ``outgoing'' charge.
+
+The arrangement of the bispinor indices along the continuous electron line corresponds to writing the matrices from left to right in motion contrary to the arrows. The bispinor indices of different electron lines can never become confused. Along an open line, the sequence of indices terminates at the free ends with electron (or positron) wave functions; in a closed loop, the sequence of indices is itself closed, and the loop corresponds to the trace of the product of the matrices found on it. This trace must be taken with negative sign, as is easily seen. A loop with $k$ vertices corresponds to a set of $k$ contractions:
+\[\qedgraph{chain77}\]
+
+(or to another which is equivalent, differing only in an interchange of the vertices). In the $(k-1)$th contraction the operators $\hat{\psi}$ and $\hat{\bar{\psi}}$ are together in the order ($\hat{\bar{\psi}}$ to the right of $\hat{\psi}$) in which they must appear in the electron propagator. The operators at the ends are brought together by an even number of interchanges with other $\psi$-operators, and are then in the order $\hat{\bar{\psi}}\hat{\psi}$.
+
+Since
+\[\langle 0 | T \bar{\psi}' \psi | 0 \rangle = - \langle 0 | T \psi \bar{\psi}' | 0 \rangle\]
+(see the second footnote to \S{}74), the replacement of this contraction by the corresponding propagator means a change in the sign of the whole expression.
+
+In general, the change to the momentum representation is made in an exactly similar manner to that in \S{}\S{}73 and 74. As well as the general law of conservation of 4-momentum, ``conservation laws'' must also be satisfied at each vertex. But all these laws may not suffice to determine uniquely the momenta of all the internal lines in the diagram. In such cases, there remain integrations over $\dd^4p/(2\pi)^4$ for all
+% Source PDF 323
+\origpage{309}%
+the undetermined internal momenta; these integrations extend throughout $p$-space, including $p_0$ from $-\infty$ to $+\infty$.
+
+In the above discussion it has been assumed that the perturbation is represented by the interaction between those particles which are ``actively'' concerned in the reaction (i.e.~between particles whose state is altered as a result of the process). A similar treatment can be given for the case where there is an external electromagnetic field, i.e.~a field generated by ``passive'' particles, whose state is not altered in the process.
+
+Let $A^{(e)}(x)$ be the 4-potential of the external field. It appears in the Lagrangian of the interaction together with the photon operator $\hat{A}$, as the sum $\hat{A} + A^{(e)}$ (which is multiplied by the current operator $\hat{j}$). Since $A^{(e)}$ does not involve any operators, it cannot contract with other operators. Thus only external lines in Feynman diagrams can correspond to an external field.
+
+If $A^{(e)}$ is expressed as a Fourier integral:
+\[\left.\begin{aligned} A^{(e)}(x)&=\int A^{(e)}(q)\e^{-\ii qx}\dd^4q/(2\pi)^4, \\ A^{(e)}(q)&=\int A^{(e)}(x)\e^{\ii qx}\dd^4x,\end{aligned}\right\}\tag{77.6}\]
+
+the expressions for the matrix elements in the momentum representation will contain the 4-vector $q$ together with the 4-momenta of other external lines corresponding to real particles. Each such external-field line can be correlated with a factor $A^{(e)}(q)$, and the line is to be regarded as ``incoming'' (in accordance with the sign of the exponent in the factor $\e^{-\ii qx}$ which accompanies $A^{(e)}(q)$ in the Fourier integral; an ``outgoing line'' would be correlated with a factor $A^{(e)*}(q)$). If the 4-momenta of all the external-field lines are not uniquely defined (for given 4-momenta of all the real particles) by the law of conservation of 4-momentum, then there remain integrations over $\dd^4q / (2\pi)^4$ for all the ``free'' $q$ and over all the other undetermined 4-momenta of the diagram lines.
+
+If the external field is independent of time, then
+\[A^{(e)}(q) = 2\pi\delta(q^0)A^{(e)}(\mathbf{q}),\tag{77.7}\]
+where $A^{(e)}(\mathbf{q})$ is the three-dimensional Fourier component:
+\[A^{(e)}(\mathbf{q}) = \int A^{(e)}(\mathbf{r}) \e^{-\ii \mathbf{q} \cdot \mathbf{r}} \dd^3x.\tag{77.8}\]
+In this case the external line is correlated with $A^{(e)}(\mathbf{q})$ and assigned a 4-momentum $q^\mu = (0, \mathbf{q})$; the energies of the electron lines which (together with the field line) meet at a vertex will be equal by virtue of the conservation law. Integration over $\dd^3p / (2\pi)^3$ is necessary for the other ``free'' three-dimensional momenta $\mathbf{p}$ of the internal lines. The amplitude $M_{fi}$ thus calculated determines, for example, the scattering cross-section by (64.25).
+
+We may give a list of final rules for the \emph{diagram technique} whereby an
+% Source PDF 324
+\origpage{310}%
+expression may be obtained for the scattering amplitude (or rather for $\ii M_{fi}$) in the momentum representation.
+
+\begin{enumerate}[label=(\arabic*),leftmargin=2.1em,itemsep=.3em]
+\item The $n$th approximation of perturbation theory corresponds to diagrams with $n$ vertices, each of which is the meeting point of one incoming and one outgoing electron line (continuous) and one photon line (broken). The amplitude of the scattering process involves all the diagrams having free ends (external lines) equal in number to the initial and final particles.
+
+\item Each incoming continuous external line is associated with the amplitude $u(p)$ of an initial electron or $u(-p)$ of a final positron (where $p$ is the 4-momentum of the particle). Each outgoing continuous line is associated with the amplitude $\bar{u}(p)$ of a final electron or $\bar{u}(-p)$ of an initial positron.
+
+\item Each vertex is associated with a 4-vector $-\ii e\gamma^\mu$.
+
+\item Each incoming broken external line is associated with the amplitude $\sqrt{4\pi}e_\mu$ of an initial photon, and each such outgoing line with the amplitude $\sqrt{4\pi}e_\mu^*$ of a final photon, where $e$ is the polarization 4-vector. The vector index $\mu$ is the same as the index of the matrix $\gamma^\mu$ at the corresponding vertex, so that the scalar product $\gamma e$ or $\gamma e^*$ is obtained.
+
+\item Each continuous internal line is associated with a factor $\ii G(p)$, and each broken internal line with a factor $-\ii D_{\mu\nu}(p)$. The tensor indices $\mu, \nu$ are the same as the indices of the matrices $\gamma^\mu, \gamma^\nu$ at the vertices joined by the broken line.
+
+\item The arrows have a constant direction along any continuous sequence of electron lines, and the arrangement of the bispinor indices along them corresponds to writing the matrices from left to right in motion contrary to the arrows. A closed electron loop corresponds to the trace of the product of the matrices found on it.
+
+\item At each vertex, the 4-momenta of the lines which meet there satisfy a conservation law, i.e.~the sum of the momenta of the incoming lines is equal to the sum of the momenta of the outgoing lines. The momenta of the free ends are given quantities (subject to the general conservation law), with momentum $-p$ assigned to the positron line. Integration over $\dd^4p/(2\pi)^4$ is carried out for the momenta of internal lines which remain undetermined after application of the conservation laws at every vertex.
+
+\item An incoming free end corresponding to an external field is associated with a factor $A^{(e)}(q)$; the 4-vector $q$ is related to the 4-momenta of the other lines by the conservation law at the vertex. If the field is constant, the line is associated with a factor $A^{(e)}(\mathbf{q})$, and integration over $\dd^3p/(2\pi)^3$ is carried out for the three-dimensional momenta of internal lines which remain undetermined.
+
+\item An additional factor $-1$ is included in $\ii M_{fi}$ for each closed electron loop in the diagram and for each pair of positron external lines if these are the beginning and end of a single sequence of continuous lines. If the initial particles or the final particles include more than one electron or positron, the diagrams differing by an odd number of interchanges of identical particles (i.e.~of the corresponding external lines) must have opposite signs.
+
+\end{enumerate}
+To clarify the last rule, it may be added that diagrams having the same continuous lines, i.e.~diagrams which would be identical after removal of all photon lines, must always have the same sign. When identical fermions are present, the sign of the amplitude as a whole is arbitrary.
+
+% Source PDF 325
+\origpage{311}%
+\section{Crossing invariance}
+
+The representation of the scattering amplitudes $M_{fi}$ by Feynman integrals reveals the following noteworthy symmetry property of these amplitudes.
+
+Any of the incoming external lines in a Feynman diagram may be regarded (without changing the direction of its arrow) as either an initial particle or a final antiparticle, and any outgoing line as either a final particle or an initial antiparticle. When the change is made from particle to antiparticle, the significance of the 4-momentum $p$ assigned to the line also changes: $p = p_e$ for the electron (say), and $p = -p_p$ for the positron. The polarization assigned to the particle is also changed. Since an incoming external line must correspond to an amplitude $u$ and an outgoing one to $u^*$, we have $u = u_e$ for the electron and $u = u_p^*$ for the positron; and the change from $u$ to $u^*$ signifies a change in the sign of the spin component (or the helicity) of the particle.
+
+For the photon, a strictly neutral particle, this is simply a change from emission to absorption or vice versa: an external photon line with momentum $k$ corresponds either to the absorption of a photon with momentum $k_a = k$, or to the emission of a photon with momentum $k_e = -k$ and the opposite helicity.
+
+This change in the significance of the external lines is equivalent to a change from one cross-channel of the reaction to others. Hence it follows that the same amplitude, as a function of the momenta of the free ends of the diagrams, describes every channel of the reaction.\fn{If a particular channel is forbidden by the conservation of 4-momentum, the transition probability is necessarily zero because of the delta function which appears as a factor in (64.5).} Only the meaning of the arguments of the function varies with the channel: the change from particle to antiparticle implies $p_i \rightarrow -p_f$, where $p_i$ is the 4-momentum of the initial particle (in one channel) and $p_f$ the 4-momentum of the final particle (in the other channel). This property of the scattering amplitude is called \emph{crossing symmetry} or \emph{crossing invariance}.
+
+In terms of the invariant amplitudes defined in \S{}70 as functions of the kinematic invariants, we can say that these functions will be the same for all channels, but for each channel their arguments will take values in the corresponding physical region. Thus the Feynman integrals determine the invariant amplitudes as analytic functions; their values in the various physical regions are the analytical continuation of a function specified in one region. Since the integrands in the Feynman integrals have singularities, so do the invariant amplitudes, and their singularities can be determined from the expressions for the integrals, using the rule of pole avoidance. If the invariant amplitudes are calculated for any one channel from the Feynman integrals, their analytical continuation to the other channels will necessarily take account of these singularities.
+
+It should be emphasized that crossing invariance goes beyond the properties of the scattering matrix which follow from the general requirements of space-time symmetry. The latter imply the equality of amplitudes for processes which differ by the interchange of initial and final states and the replacement of all particles by antiparticles (with the momenta $\mathbf{p}$ of all particles unchanged and the signs of their angular momentum components reversed). This is the condition of \emph{CPT} in%
+% Source PDF 326
+\origpage{312}%
+variance.\fn{The formal description of the change from one of these reactions to the other by reversing the signs of all the 4-momenta in the Feynman diagrams corresponds to the significance of the operation \emph{CPT} as 4-inversion.} Crossing invariance, however, allows this transformation not only for all the particles at once but also for any one particle.
+
+\section{Virtual particles}
+
+The internal lines in the Feynman diagrams play a role in invariant perturbation theory analogous to that of the intermediate states in the ``ordinary'' theory, but the nature of these states is different in the two theories. In the ordinary theory the (three-dimensional) momentum is conserved in the intermediate states, but the energy is not, and for this reason they are said to be \emph{virtual states}. In the invariant theory, the momentum and the energy appear on an equal footing: in the intermediate states, the whole 4-momentum is conserved (this results from the fact that the integration in the S-matrix elements is over both coordinates and time, thus ensuring the invariance of the theory). But the relation between energy and momentum which holds for real particles and is expressed by the equation $p^2 = m^2$ is no longer satisfied in the intermediate states, which are therefore spoken of as intermediate \emph{virtual particles}. The relation between the momentum and energy of a virtual particle may be anything required by the conservation of 4-momentum at the vertices.
+
+Let us consider a diagram consisting of two parts I and II, joined by a single line. Ignoring the internal structure of these parts, we can represent the diagram in the schematic form
+\[\qedgraph{eq79-1}\tag{79.1}\]
+
+(the lines shown may be either continuous or broken lines). By the general conservation law, the sums of the 4-momenta of the external lines for parts I and II are equal. Because of the conservation at each vertex, they are also equal to the 4-momentum $p$ of the internal line joining parts I and II. Thus this momentum is uniquely defined, and there is therefore no integration with respect to it in the matrix element.
+
+The quantity $p^2$ may be either positive or negative, depending on the reaction channel. There is always a channel in which $p^2 > 0$.\fn{For example, the channel (if it is allowable on energy grounds) in which all the free ends of part I correspond to initial particles and those of part II to final particles. Then $p = P_i$ (the sum of the 4-momenta of all the initial particles), and in the centre-of-mass system $p = (P_i^0, 0)$, so that $p^2 > 0$.} Then the virtual particle is entirely analogous, as regards its formal properties, to a real particle with real mass $M = \sqrt{p^2}$. Its rest frame can be defined, its spin determined, and so on.
+
+The tensor structure of the photon propagator (76.11) is the same as that of the density matrix of an unpolarized particle with spin 1 and non-zero mass:
+\[\rho_{\mu\nu} = -\frac{1}{3}(g_{\mu\nu} - p_\mu p_\nu / m^2)\]
+% Source PDF 327
+\origpage{313}%
+(see (14.15)). For a virtual particle the propagator (a quantity obtained from a quadratic combination of the field operators) plays a role analogous to that of the density matrix for a real particle. Thus a virtual photon, like a real photon, must be assigned spin 1. But, unlike the two independent polarizations of the real photon, all three polarizations are possible for the virtual photon, which is a ``particle'' with finite mass.
+
+The electron propagation function is
+\[G \propto \gamma p + m,\]
+where $m$ is the mass of the real electron, the ``mass'' of the virtual particle being $M = \sqrt{p^2}$. Putting
+\[\gamma p + m = \frac{M + m}{2M} (\gamma p + M) + \frac{M - m}{2M} (\gamma p - M),\tag{79.2}\]
+we see that the first term corresponds to the density matrix of a particle with mass $M$ and spin $\frac{1}{2}$, and the second term to that of a similar ``antiparticle''; cf.~(29.10) and (29.17). Since the particle and the antiparticle have different internal parities (\S{}27), we conclude that the same spin $\frac{1}{2}$ must be assigned to the virtual electron, but that no definite parity can be assigned to it.
+
+A characteristic feature of the diagram (79.1) is that it can be cut into two unconnected parts by dividing only one internal line.\fn{This property occurs for the diagrams of almost all processes in the first non-vanishing approximation.} This line corresponds, in such cases, to a \emph{one-particle} intermediate state, i.e.~a state having only one virtual particle. The scattering amplitude corresponding to such a diagram contains the characteristic factor (which does not undergo integration)
+\[\frac{1}{p^2 - m^2 + \ii 0},\]
+arising from the internal line $p$; $m$ is the electron mass for an electron line and zero for a photon line. Thus the scattering amplitude has poles at the values of $p$ for which the virtual particle would become a physical one ($p^2 = m^2$). This situation is similar to the one in non-relativistic quantum mechanics, where the scattering amplitude has poles for energy values corresponding to bound states of the system of colliding particles (\emph{QM}, \S{}128).
+
+Let us consider the diagram (79.1) for the reaction channel in which all the free ends on the right correspond to initial particles, and all those on the left to final particles; then $p^2 > 0$. Then we can say that, in the intermediate state, all the initial particles are converted into one virtual particle. This is possible only if such a conversion would not contradict the necessary conservation laws (not including the conservation of 4-momentum), namely the conservation of angular momentum, charge, charge parity, etc. This is the necessary condition for the occurrence of what are called \emph{pole diagrams}. If these exist for one reaction channel, they exist also for the remaining channels, because of crossing invariance.
+
+% Source PDF 328
+\origpage{314}%
+For example, the conservation laws mentioned do not preclude the formation of a virtual electron by $e + \gamma \rightarrow e$. This corresponds to a pole of the Compton effect amplitude (and therefore a pole of the other channel of this reaction, namely two-photon annihilation of an electron--positron pair). The formation of a virtual photon by $e^- + e^+ \rightarrow \gamma$ corresponds to a pole of the amplitude for the scattering of an electron by a positron, and therefore that of an electron by an electron. Two photons can give neither a virtual electron nor a virtual photon: the conversion $\gamma + \gamma \rightarrow e$ is forbidden by the conservation of charge or angular momentum, and $\gamma + \gamma \rightarrow \gamma$ by that of charge parity. Accordingly, the photon--photon scattering amplitude cannot involve pole diagrams.
+
+The origin of the pole singularities of the scattering amplitudes, which has been discussed above on the basis of Feynman integrals, is really more general and is not dependent on perturbation theory. We shall show that such singularities arise simply as a consequence of the unitarity condition (71.2).
+
+Let us assume that the intermediate states $n$ which appear in (71.2) include a one-particle state. The contribution of this state is
+\[(T_{fi} - T_{if}^*)^{(\text{one-p})} = \ii(2\pi)^4 \sum_{\lambda} \int \delta^{(4)}(P_f - p) T_{fn} T_{in}^* \frac{V \dd^3p}{(2\pi)^3},\]
+where $p$ and $\lambda$ are the 4-momentum and helicity of the intermediate particle. The integration over $\dd^3p$ is replaced by one over $\dd^4p$ (in the range $p_0 \equiv \varepsilon > 0$):
+\[\dd^3p \rightarrow 2\varepsilon\delta(p^2 - M^2) \dd^4p,\]
+where $M$ is the mass of the intermediate particle. The integration eliminates the delta function $\delta^{(4)}(P_f - p)$; we then change from the amplitudes $T_{fi}$ to $M_{fi}$ by (64.10), obtaining
+\[(M_{fi} - M_{if}^*)^{(\text{one-p})} = 2\pi\ii \delta(p^2 - M^2) \sum_{\lambda} M_{fn} M_{in}^*.\tag{79.3}\]
+Assuming $T$ and $P$ invariance, we have (apart from a phase factor) $M_{if} = M_{f'i'}$, where the states $i', f'$ differ from $i, f$ only in the sign of the particle helicities (with the same momenta). Taking the sum of equation (79.3) and the corresponding equation for $M_{f'i'} - M_{i'f'}^*$, we have
+\[\text{im } \overline{M}_{fi}^{(\text{one-p})} = -\pi \delta(p^2 - M^2) R,\tag{79.4}\]
+where
+\[\overline{M}_{fi} = M_{fi} + M_{f'i'},\]
+\[R = - \sum_{\lambda} (M_{fn} M_{in}^* + M_{f'n} M_{i'n}^*).\]
+Hence it follows that $\overline{M}_{fi}$, as an analytic function of $p^2 = P_i^2 = P_f^2$, has a pole at
+% Source PDF 329
+\origpage{315}%
+$p^2 = M^2$. According to (75.18) the pole part is
+\[\overline{M}_{fi}^{(\text{one-p})} = \frac{R}{p^2 - M^2 + \ii 0}.\tag{79.5}\]
+Real transitions to a one-particle state are possible only for one value of $P_i^2 = P_f^2$, namely $M^2$. Thus we in fact obtain the scattering amplitude structure corresponding to a diagram of the form (79.1).
+
+Finally, let us consider an important property of diagrams containing closed electron loops. This property is easily derived by applying the concept of charge parity to a virtual photon: a virtual photon, like a real photon, must be assigned a definite (negative) charge parity.\fn{This follows from the same arguments as were given at the end of \S{}13 for a real photon, concerning the electromagnetic interaction operator acting at each vertex.}
+
+If a diagram contains a closed loop (with number of vertices $N > 2$), the amplitude for the process concerned must include not only that diagram but also another which differs only in the direction of traversal of the loop (if $N = 2$, there is evidently no distinguishable ``direction of traversal''). If these loops are ``cut out'' along the broken lines which come to them, we obtain two loops, $\Pi_1$ and $\Pi_{ii}$:
+\[\qedgraph{eq79-6}\tag{79.6}\]
+
+which may be regarded as diagrams determining the amplitude for the process of conversion of one set of photons (real or virtual) into another; the number $N$ is the sum of the numbers of initial and final photons. But the conservation of charge parity forbids the conversion of an even number of photons into an odd number. When $N$ is odd, therefore, the sum of the expressions corresponding to the loops (79.6) must be zero. The total contribution to the scattering amplitude from two diagrams containing these loops as constituent parts is consequently zero also, a result known as \emph{Furry's theorem} (W. H. Furry, 1937).
+
+Thus, in constructing the amplitude for a given process, we can ignore diagrams containing loops with an odd number of vertices.
+
+This cancellation of diagrams occurs for the following reason. A closed electron loop corresponds to an expression (with given momenta $k_1, k_2, \dots, k_N$ of the photon lines)
+\[\int \dd^4p \cdot \tr [(\gamma e_1)G(p)(\gamma e_2)G(p + k_1) \dots],\tag{79.7}\]
+where $p, p + k_1, \dots$ are the momenta of the electron lines (which are not completely determined after the conservation laws have been applied at the vertices). Let the operation of charge conjugation be applied to all matrices $\gamma^\mu$ and $G$, replacing them
+% Source PDF 330
+\origpage{316}%
+by $U_C^{-1}\gamma^\mu U_C$ and $U_C^{-1}GU_C$. The expression (79.7) is then unchanged, since the trace of a product of matrices is unaffected by such a transformation. According to (26.3),
+\[U_C^{-1}\gamma^\mu U_C = -\tilde{\gamma}^\mu,\tag{79.8}\]
+and hence
+\[U_C^{-1}G(p)U_C = \frac{-p\tilde{\gamma} + m}{p^2 - m^2} = \tilde{G}(-p).\tag{79.9}\]
+But the replacement of $G(p)$ by the transposed matrix with the sign of $p$ changed is clearly equivalent to a change in the direction of traversal of the loop, all the arrows being reversed. Thus this transformation changes one loop into the other, and there is a factor $(-1)^N$ from the change (79.8) at each vertex. Hence
+\[\Pi_{\mathrm{I}} = (-1)^N \Pi_{\mathrm{II}},\tag{79.10}\]
+i.e.~the contributions from the two loops are the same when the number of vertices is even, but equal and opposite when this number is odd.

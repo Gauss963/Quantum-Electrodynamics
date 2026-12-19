@@ -1,0 +1,45 @@
+\begin{tikzpicture}[qed,scale=.91,font=\footnotesize]
+\foreach \x in {-4.72,4.72}{
+ \begin{scope}[shift={(\x,0)}]
+ \draw[fermion] (1.29,1.28) node[right] {$p_-$}--(.64,.58);
+ \draw[fermion] (-.64,.58)--(-1.29,1.28) node[left] {$p'_-$};
+ \draw[fermion] (.64,.58)--(-.64,.58);
+ \end{scope}}
+\begin{scope}[shift={(-4.72,0)}]
+\node at (0,.87) {$q$};
+\draw[photon] (-.64,-.58)--node[left=2pt] {$q-p'_-$} (-.64,.58);
+\draw[photon] (.64,.58)--node[right=2pt] {$p_--q$} (.64,-.58);
+\draw[fermion] (-.64,-.58)--node[below=7pt,font=\scriptsize] {$q-p_+-p_-$} (.64,-.58);
+\draw[fermion] (-1.29,-1.28) node[left] {$-p'_+$}--(-.64,-.58);
+\draw[fermion] (.64,-.58)--(1.29,-1.28) node[right] {$-p_+$};
+\end{scope}
+\draw[fermion] (1.06,1.78) node[right] {$p_-$}--(0,1.16);
+\draw[fermion] (0,1.16)--(-1.06,1.78) node[left] {$-p_+$};
+\draw[fermion] (1.06,-1.78) node[right] {$-p'_+$}--(0,-1.16);
+\draw[fermion] (0,-1.16)--(-1.06,-1.78) node[left] {$p'_-$};
+\draw[virtual] (0,1.16)--(0,.53) (0,-.53)--(0,-1.16);
+\draw[fermion] (0,.53) to[bend right=60] (0,-.53);
+\draw[fermion] (0,-.53) to[bend right=60] (0,.53);
+\begin{scope}[shift={(4.72,0)}]
+\draw[virtual] (-.64,-.58)--(-.64,.58) (.64,.58)--(.64,-.58);
+\draw[fermion] (.64,-.58)--(-.64,-.58);
+\draw[fermion] (-.64,-.58)--(-1.29,-1.28) node[left] {$-p_+$};
+\draw[fermion] (1.29,-1.28) node[right] {$-p'_+$}--(.64,-.58);
+\end{scope}
+\foreach \x/\l in {-4.72/a,0/b,4.72/c}\node at (\x,-2.13) {(\l)};
+\foreach \x/\s/\l in {-2.48/1/d,2.48/-1/e}{
+ \begin{scope}[shift={(\x,-4.21)}]
+ \draw[virtual] (0,.59)--(0,-.59) (-.86,\s*1.09)--(.86,\s*1.09);
+ \foreach \t/\a/\b in {1/{p'_-}/{p_-},-1/{-p_+}/{-p'_+}}{
+ \ifdim\t pt=\s pt
+  \draw[fermion] (1.548,\t*1.49) node[right] {$\b$}--(.86,\t*1.09);
+  \draw[fermion] (.86,\t*1.09)--(0,\t*.59);
+  \draw[fermion] (0,\t*.59)--(-.86,\t*1.09);
+  \draw[fermion] (-.86,\t*1.09)--(-1.548,\t*1.49) node[left] {$\a$};
+ \else
+  \draw[fermion] (1.548,\t*1.49) node[right] {$\b$}--(0,\t*.59);
+  \draw[fermion] (0,\t*.59)--(-1.548,\t*1.49) node[left] {$\a$};
+ \fi}
+ \node at (0,-1.79) {(\l)};
+ \end{scope}}
+\end{tikzpicture}

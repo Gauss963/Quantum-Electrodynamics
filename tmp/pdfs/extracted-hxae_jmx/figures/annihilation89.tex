@@ -1,0 +1,8 @@
+\begin{tikzpicture}[qed]
+\draw[fermion] (1.14,.9) node[right] {$p_-$}--(0,.9);
+\draw[fermion] (0,.9)--(0,0);
+\draw[fermion] (0,0)--(0,-.9);
+\draw[fermion] (0,-.9)--(1.14,-.9) node[right] {$-p_+$};
+\foreach \y/\j in {.9/1,0/2,-.9/3}
+  \draw[photon] (0,\y)--(-1.35,\y) node[left] {$k_\j$};
+\end{tikzpicture}

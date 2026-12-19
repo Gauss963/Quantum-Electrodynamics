@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+  \draw[contour,motion=.42] (4.654,.2)--(.346,.2);
+  \draw[contour] (.346,.2) arc[start angle=30,end angle=330,radius=.4];
+  \draw[contour,motion=.65] (.346,-.2)--(4.654,-.2);
+  \draw[contour] (4.654,-.2) arc[start angle=210,end angle=510,radius=.4];
+  \foreach \x/\t in {0/0,5/1}{
+    \node[pole] at (\x,0) {};
+    \node[below=5mm] at (\x,0) {$t=\t$};}
+\end{tikzpicture}

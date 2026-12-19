@@ -1,0 +1,10 @@
+\begin{tikzpicture}[qed]
+\draw[fermion] (.84,.84)--node[above=1pt] {$q$} (-.84,.84);
+\draw[fermion] (-.84,.84)--node[left=2pt] {$q-k_4$} (-.84,-.84);
+\draw[fermion] (-.84,-.84)--node[below=1pt] {$q-k_1-k_2$} (.84,-.84);
+\draw[fermion] (.84,-.84)--node[right=2pt] {$q-k_2$} (.84,.84);
+\draw[photon] (-.84,.84)--(-1.84,1.84) node[above] {$k_4=k_1+k_2-k_3$};
+\draw[photon] (1.84,1.84) node[right] {$k_2$}--(.84,.84);
+\draw[photon] (1.84,-1.84) node[right] {$k_1$}--(.84,-.84);
+\draw[photon] (-.84,-.84)--(-1.84,-1.84) node[left] {$k_3$};
+\end{tikzpicture}

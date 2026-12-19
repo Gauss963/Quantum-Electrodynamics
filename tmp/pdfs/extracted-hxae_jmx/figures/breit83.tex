@@ -1,0 +1,8 @@
+\begin{tikzpicture}[qed,photon/.style={virtual,flow=.56}]
+
+\draw[fermion] (1.15,1.06) node[right] {$p_1$} -- (0,.48);
+\draw[fermion] (0,.48) -- (-1.15,1.06) node[left] {$p'_1$};
+\draw[fermion] (1.15,-1.06) node[right] {$p_2$} -- (0,-.48);
+\draw[fermion] (0,-.48) -- (-1.15,-1.06) node[left] {$p'_2$};
+\draw[photon] (0,-.48) -- node[right=2pt] {$q$} (0,.48);
+\end{tikzpicture}

@@ -1,0 +1,18 @@
+\begin{tikzpicture}[mechanics]
+  \node[plane] at (10.4,.96) {$p_0$};
+  \foreach \y/\styleName/\name in {0/contour/C,-2.35/deformed/C'}{
+    \begin{scope}[yshift=\y cm]
+      \draw[\styleName,motion=.14] (0,0) node[left,black] {$\name$}--(1.45,0)
+        arc(180:360:.3)--(3.65,0) arc(180:360:.3)--(5.55,0);
+      \foreach \x/\t in {1.75/a',3.95/b}{\node[pole,label=above:{$\t$}] at (\x,0) {};}
+      \draw[\styleName,motion=.8] (6.75,0)--(8.05,0) arc(180:0:.3)--(10.3,0);
+      \node[pole,label=below:{$b'$}] at (8.35,0) {};
+      \node[pole] at (6.15,0) {};
+    \end{scope}}
+  \draw[contour] (5.55,0)--(5.85,0) arc(180:0:.3)--(6.75,0);
+  \node[below] at (6.15,-.03) {$a$};
+  \draw[deformed,motion=.55] (5.55,-2.35) arc(180:360:.6);
+  \draw[AngleInk,thick,forward] (6.15,-2.01) arc(90:-270:.34);
+  \node[above left,AngleInk] at (5.89,-2.05) {$C''$};
+  \node[above right] at (6.4,-2.11) {$a$};
+\end{tikzpicture}

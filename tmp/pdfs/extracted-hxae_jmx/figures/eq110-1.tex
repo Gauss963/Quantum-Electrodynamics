@@ -1,0 +1,10 @@
+\begin{tikzpicture}[qed]
+\draw[fullphoton] (-1.6,0)--node[below=2pt] {$k=P$} (1.6,0);
+\foreach \x/\y in {-2.63/.82,-2.93/0,-2.63/-.82}
+ \draw[electron,flow=.7] (-1.6,0)--(\x,\y);
+\node[blob] at (-1.6,0) {};
+\foreach \x/\y in {2.63/.82,2.93/0,2.63/-.82}
+ \draw[electron,flow=.43] (\x,\y)--(1.6,0);
+\node[blob] at (1.6,0) {};
+\draw[decorate,decoration={brace,amplitude=4pt}] (3.09,.91)--node[right=4pt] {$P$} (3.09,-.91);
+\end{tikzpicture}

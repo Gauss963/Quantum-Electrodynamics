@@ -1,0 +1,29 @@
+\begin{tikzpicture}[qed,scale=.743,font=\footnotesize]
+\begin{scope}[shift={(0,0)}]
+\draw[fermion] (.84,.84)--node[above=1pt] {$q$} (-.84,.84);
+\draw[fermion] (-.84,.84)--node[left=2pt] {$q-k_4$} (-.84,-.84);
+\draw[fermion] (-.84,-.84)--node[below=1pt] {$q-k_1-k_2$} (.84,-.84);
+\draw[fermion] (.84,-.84)--node[right=2pt] {$q-k_2$} (.84,.84);
+\draw[photon] (-.84,.84)--(-1.84,1.84) node[left] {$k_4$};
+\draw[photon] (1.84,1.84) node[right] {$k_2$}--(.84,.84);
+\draw[photon] (1.84,-1.84) node[right] {$k_1$}--(.84,-.84);
+\draw[photon] (-.84,-.84)--(-1.84,-1.84) node[left] {$k_3$};\node at (0,-2.12) {(a)};\end{scope}\begin{scope}[shift={(5.57,0)}]
+\draw[fermion] (.84,.84)-- (-.84,.84);
+\draw[fermion] (-.84,.84)-- (-.84,-.84);
+\draw[fermion] (-.84,-.84)-- (.84,-.84);
+\draw[fermion] (.84,-.84)-- (.84,.84);
+\draw[photon] (-1.84,1.84) node[left] {$k_2$}--(-0.84,0.84);
+\draw[photon] (0.84,0.84)--(1.84,1.84) node[right] {$k_4$};
+\draw[photon] (-0.84,-0.84)--(-1.84,-1.84) node[left] {$k_3$};
+\draw[photon] (1.84,-1.84) node[right] {$k_1$}--(0.84,-0.84);
+\node at (0,-2.12) {(b)};\end{scope}\begin{scope}[shift={(11.14,0)}]
+\draw[fermion] (.84,.84)-- (-.84,.84);
+\draw[fermion] (-.84,.84)-- (-.84,-.84);
+\draw[fermion] (-.84,-.84)-- (.84,-.84);
+\draw[fermion] (.84,-.84)-- (.84,.84);
+\draw[photon] (-0.84,0.84)--(-1.84,1.84) node[left] {$k_3$};
+\draw[photon] (1.84,1.84) node[right] {$k_2$}--(0.84,0.84);
+\draw[photon] (-0.84,-0.84)--(-1.84,-1.84) node[left] {$k_4$};
+\draw[photon] (1.84,-1.84) node[right] {$k_1$}--(0.84,-0.84);
+\node at (0,-2.12) {(c)};\end{scope}
+\end{tikzpicture}

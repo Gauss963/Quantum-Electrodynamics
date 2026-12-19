@@ -1,0 +1,10 @@
+\begin{tikzpicture}[qed]
+\draw[contour,flow] (-3,0)--(-2,0);
+\draw[contour] (-2,0) arc (180:360:.32);
+\draw[contour,flow=.78] (-1.36,0)--(1.36,0);
+\draw[contour] (1.36,0) arc (180:0:.32);
+\draw[contour,flow] (2,0)--(3,0);
+\fill (0,0) circle(1.6pt) node[below=2pt] {$0$};
+\fill[ForceRed] (-1.68,0) circle(1.9pt) node[above=2pt] {$-\varepsilon$}
+ (1.68,0) circle(1.9pt) node[below=2pt] {$+\varepsilon$};
+\end{tikzpicture}

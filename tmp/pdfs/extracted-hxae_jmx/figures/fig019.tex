@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+  \node[plane] at (.5,.95) {$t$};
+  \draw[contour,motion] (0,0)--(1.8,0) node[below,black] {$0$};
+  \draw[ForceRed,thick,densely dotted,motion] (1.8,0)--(3.6,0) node[below,black] {$4m^2$};
+  \draw[deformed,dashed,motion] (3.6,0)--(5.4,0);
+  \node[plane] at (11.6,1.8) {$\xi$};
+  \draw[deformed,dashed,motion] (6.9,0) node[below,black] {$-1$}--(9.1,0);
+  \draw[contour,motion] (9.1,0) node[below,black] {$0$}--(11.3,0) node[below,black] {$1$};
+  \draw[ForceRed,thick,densely dotted,motion] (11.3,0) arc(0:180:2.2);
+  \draw (9.1,-.08)--(9.1,.08);
+\end{tikzpicture}

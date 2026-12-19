@@ -1,0 +1,8 @@
+% Turning points at the same radial coordinate, eq. (53.17).
+\begin{tikzpicture}[mechanics]
+\draw[track] (.5,5.05) node[above] {$U(r)$} .. controls (.55,1.84) and (1.31,1.80) .. (2.26,3.65) .. controls (2.7,4.5) and (3.2,4.6) .. (4,4.65);
+\draw[FieldTeal,thick] (-.02,3.25) node[above] {$U'(r)$} .. controls (.35,-.65) and (1.13,-.65) .. (2.26,1.54) .. controls (2.62,2.15) and (3.3,2.3) .. (4,2.35);
+\draw[Guide,thin] (.605,3.65)--(2.26,3.65) node[midway,above] {$E$};
+\draw[Guide,thin] (.21,1.54)--(2.26,1.54) node[midway,above] {$E'$};
+\draw[ForceRed,dashed,->,thick] (2.26,3.65)--(2.26,1.54);
+\end{tikzpicture}

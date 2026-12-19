@@ -1,0 +1,11 @@
+\begin{tikzpicture}[qed]
+\draw[photon] (0,2.71)--node[right] {$k$} (0,1.68);
+\draw[FieldTeal,densely dotted,thick] (-1.96,.92)--(1.96,.92);
+\draw[fermion] (0,1.68)--(-.96,0);
+\draw[fermion] (-.96,0)--(-1.56,-1.05) node[below] {$p_-$};
+\draw[fermion] (1.56,-1.05) node[below] {$-p_+$}--(.96,0);
+\draw[fermion] (.96,0)--(0,1.68);
+\node[left] at (-.69,.61) {$p$};
+\node[right] at (.69,.61) {$p-k$};
+\draw[photon] (-.96,0)--node[below] {$f=p-p_-$} (.96,0);
+\end{tikzpicture}

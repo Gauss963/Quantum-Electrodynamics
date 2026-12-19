@@ -1,0 +1,7 @@
+\begin{tikzpicture}[qed]
+\draw[fermion,line width=1.65pt] (.2,0) node[right] {$p$}--(-1.6,0);
+\foreach \x/\y in {-2.63/.82,-2.93/0,-2.63/-.82}
+ \draw[electron,flow=.7] (-1.6,0)--(\x,\y);
+\node[blob] at (-1.6,0) {};
+\draw[decorate,decoration={brace,amplitude=4pt}] (-3.09,-.91)--node[left=4pt] {$P_f$} (-3.09,.91);
+\end{tikzpicture}

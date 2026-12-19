@@ -1,0 +1,14 @@
+\begin{tikzpicture}[qed]
+\draw[fermion] (1.52,0)--(.62,0) (-.62,0)--(-1.52,0);
+\foreach \x in {-1.35,1.35} \node[below] at (\x,0) {$p$};
+\draw[FieldTeal,thick] (0,0) ellipse (.62 and .43);
+\node at (0,0) {$-\ii\mathscr M$};
+\node at (2.05,0) {$=$};
+\begin{scope}[shift={(4.16,0)}]
+\draw[fermion] (1.52,0)--(.62,0) (-.62,0)--(-1.52,0);
+\foreach \x in {-1.35,1.35} \node[below] at (\x,0) {$p$};
+\draw[fermion,line width=1.6pt] (.62,0) to[bend right=57] node[above] {$p+k$} (-.62,0);
+\draw[fullphoton] (.62,0) to[bend left=57] node[below] {$k$} (-.62,0);
+\node[vertex,inner sep=2.3pt] at (.62,0) {};
+\end{scope}
+\end{tikzpicture}

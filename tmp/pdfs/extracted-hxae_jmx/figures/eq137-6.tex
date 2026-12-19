@@ -1,0 +1,10 @@
+\begin{tikzpicture}[qed]
+\draw[fermion] (3.2,.88) node[right] {$p_e$}--(1,.88);
+\draw[fermion] (1,.88)--node[above=2pt] {$f$} (-1,.88);
+\draw[fermion] (-1,.88)--(-3.2,.88) node[left] {$p'_e$};
+\draw[photon] (1,.88)--node[right=2pt] {$p_e-f$} (1,-.88);
+\draw[photon] (-1,.88)--node[left=2pt] {$f-p'_e$} (-1,-.88);
+\draw[fermion] (-3.2,-.88) node[left] {$p_\mu$}--(-1,-.88);
+\draw[fermion] (-1,-.88)--node[below=2pt] {$p'_\mu-p_e+f$} (1,-.88);
+\draw[fermion] (1,-.88)--(3.2,-.88) node[right] {$p'_\mu$};
+\end{tikzpicture}

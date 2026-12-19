@@ -1,0 +1,27 @@
+% Eq. (53.15), B>B'. Relative frequency origin chosen for clarity.
+\begin{tikzpicture}[mechanics,x=.089cm,y=.45cm]
+\draw[axisline] (0,0)--(129,0) node[right] {$\omega$};
+\draw[axisline] (0,-.15)--(0,10.2) node[above] {$J$};
+\foreach \j in {0,...,9} {
+ \node[left] at (0,\j) {$\j$};
+ \ifnum\j>0\draw[Guide!40,thin] (0,\j)--(123,\j);\fi
+}
+\draw[Guide] (0,-1.2)--(123,-1.2);
+\foreach \step/\col/\limit/\start in {1/BodyBlue/9/0,0/FieldTeal/5/1,-1/ForceRed/3/1}{
+ \foreach \j in {\start,...,\limit}{
+  \pgfmathsetmacro{\freq}{35+2.5*\j*(\j+1)-7.1*(\step*(2*\j+1)+\step*\step)}
+  \ifdim\freq pt<124pt
+    \draw[\col!60,densely dashed,thin] (\freq,\j)--(\freq,-.95);
+    \draw[\col,thick] (\freq,-.95)--(\freq,-1.2);
+    \fill[\col] (\freq,\j) circle(1.25pt);
+  \fi}
+}
+\begin{scope}
+\clip (0,-.2) rectangle (124,9.65);
+\foreach \step/\col in {1/BodyBlue,0/FieldTeal,-1/ForceRed}
+ \draw[thick,\col] plot[domain=0:9.5,samples=80,variable=\j]
+ ({35+2.5*\j*(\j+1)-7.1*(\step*(2*\j+1)+\step*\step)},\j);
+\end{scope}
+\foreach \y/\t/\col in {9.82/{J'=J+1}/BodyBlue,6.32/{J'=J}/FieldTeal,3.72/{J'=J-1}/ForceRed}
+ \node[fill=white,inner sep=1pt,text=\col] at (96,\y) {$\t$};
+\end{tikzpicture}

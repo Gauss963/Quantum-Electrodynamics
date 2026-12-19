@@ -1,0 +1,19 @@
+% Signed perpendicular distances to the three sides of the Mandelstam triangle.
+\begin{tikzpicture}[mechanics]
+\coordinate (A) at (-2,0); \coordinate (B) at (0,3.4641); \coordinate (C) at (2,0);
+\draw[Guide] (-3.9,0)--(3.9,0) node[right] {$t=0$};
+\draw[Guide] ($(A)!-.4!(B)$)--($(A)!1.45!(B)$) node[above] {$s=0$};
+\draw[Guide] ($(C)!-.4!(B)$)--($(C)!1.45!(B)$) node[above] {$u=0$};
+\draw[vec] (3.6,0)--++(0,.67);
+\draw[vec] ($(A)!1.29!(B)$)--++(-30:.67);
+\draw[vec] ($(C)!1.29!(B)$)--++(210:.67);
+\node[below right] at (A) {$A$};\node[above=4pt] at (B) {$B$};\node[below left] at (C) {$C$};
+\coordinate (P) at (-.55,1.12); \coordinate (Q) at (2.65,1.82);
+\foreach \p/\sign in {P/{},Q/{-}}{
+ \draw[BodyBlue,dashed] (\p)--($(A)!(\p)!(B)$) node[midway,above] {$s$};
+ \draw[FieldTeal,dashed] (\p)--($(C)!(\p)!(B)$) node[midway,below] {$\sign u$};
+ \draw[ForceRed,dashed] (\p)--($(A)!(\p)!(C)$) node[midway,right] {$t$};
+ \filldraw[fill=white] (\p) circle(1.65pt);
+}
+\node[above=3pt] at (P) {$P$};
+\end{tikzpicture}

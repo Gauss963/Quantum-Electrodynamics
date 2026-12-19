@@ -1,0 +1,14 @@
+\begin{tikzpicture}[qed,scale=.87]
+\draw[fermion,line width=1.75pt] (-3.7,1.73)--(-5.04,1.73);
+\node at (-3.16,1.73) {$\approx$};
+\draw[fermion] (-1.22,1.73)--(-2.6,1.73);
+\node at (-.72,1.73) {$+$};
+\begin{scope}[shift={(1.12,1.73)}]\mixedloop\end{scope}
+\node at (2.97,1.73) {$+$};
+\begin{scope}[shift={(-3.7,0)}]
+ \selfline
+ \draw[virtual] (-.915,0) to[bend left=74] (-.305,0) (.305,0) to[bend left=74] (.915,0);
+\end{scope}
+\node at (-1.85,0) {$+$};
+\begin{scope}[xshift=3.7cm]\selfterms{-1}\end{scope}
+\end{tikzpicture}
